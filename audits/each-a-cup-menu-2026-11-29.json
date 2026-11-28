@@ -1,0 +1,5225 @@
+{
+  "brand": "Each A Cup",
+  "checkedAt": "2026-11-29",
+  "requestId": "each-a-cup-menu-2026-11-29-2b5a495d",
+  "baseId": "appDx02VjVHFsHlAj",
+  "brandRecordId": "recFsGw2Fsti7tp5T",
+  "sources": {
+    "catalogue": "https://www.each-a-cup.com/products/",
+    "productPages": "73 current product pages; exact size prices read from WooCommerce product variations.",
+    "nutrition": "Official product artwork, visually reviewed. Source image filenames contain February 2024; current pages checked 29 November 2026. No official energy figures found.",
+    "logoPage": "https://www.causewaypoint.com.sg/content/frasersexperience/cwp/en/stores/each-a-cup.html",
+    "logoImage": "https://www.causewaypoint.com.sg/content/dam/frasersexperience/cwp/store-logos/CWP_EachaCup_Logo.png"
+  },
+  "method": {
+    "coverage": "73 catalogue products expanded to 93 entries by retaining three distinct preparations for ten flavours; combined Caramel / Hazelnut names preserved as officially listed.",
+    "prices": "Numeric M/L prices in their matching fields. The six Exclusive 1000CC products use the 1 litre field. Other Extra Large prices are retained in Description because no volume is stated and the schema has no XL field.",
+    "calories": "All energy fields left blank: neither directly published energy nor ingredients/quantities support calculations. No energy inferred from sugar or Nutri-Grade. No statistics or calorie calculations performed.",
+    "labels": "Nutri-Grade read only from each matching official preparation photo. Healthier Choice set only for the 13 photos displaying the red Lower in sugar symbol. Missing photos and unmatched preparations left blank.",
+    "duplicates": "Existing brand reused; no existing linked drinks; all current drink slugs checked before selecting globally unique slugs."
+  },
+  "products": [
+    {
+      "name": "Alisan Tea",
+      "url": "https://www.each-a-cup.com/product/alisan-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "name": "Avocado Fresh Milk",
+      "url": "https://www.each-a-cup.com/product/avocado-fresh-milk/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.9,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Avacado-Fresh-Milk.jpg"
+      ]
+    },
+    {
+      "name": "Azuki Bean Extreme",
+      "url": "https://www.each-a-cup.com/product/azuki-bean-extreme/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 9.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Azuki-Bean-Extreme.jpg"
+      ]
+    },
+    {
+      "name": "Azuki Brown Rice Pearl Milk Tea",
+      "url": "https://www.each-a-cup.com/product/azuki-brown-rice-pearl-milk-tea/",
+      "categories": [
+        "milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 9.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Azuki-Brown-Rice-Pearl.jpg"
+      ]
+    },
+    {
+      "name": "Black Tea",
+      "url": "https://www.each-a-cup.com/product/black-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 2.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 3.5,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 5.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.HPBMenu_750pxwx750pxh.jpg"
+      ]
+    },
+    {
+      "name": "Blue Coral",
+      "url": "https://www.each-a-cup.com/product/blue-coral/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Blue-Coral-Ice-Blend.jpg"
+      ]
+    },
+    {
+      "name": "Blue Lagoon",
+      "url": "https://www.each-a-cup.com/product/blue-lagoon/",
+      "categories": [
+        "exclusive-1000cc"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 5.9,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Blue-Lagoon.jpg"
+      ]
+    },
+    {
+      "name": "Brown Sugar Pearl Milk Tea",
+      "url": "https://www.each-a-cup.com/product/brown-sugar-pearl-milk-tea/",
+      "categories": [
+        "flavoured-milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.2,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Brown-Sugar.jpg"
+      ]
+    },
+    {
+      "name": "Caramel / Hazelnut Coffee",
+      "url": "https://www.each-a-cup.com/product/caramel-hazelnut-coffee/",
+      "categories": [
+        "coffee"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.2,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Caramel.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Hazelnut-1.jpg"
+      ]
+    },
+    {
+      "name": "Caramel / Hazelnut Milk Tea",
+      "url": "https://www.each-a-cup.com/product/caramel-hazelnut-milk-tea/",
+      "categories": [
+        "flavoured-milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Hazelnut.jpg"
+      ]
+    },
+    {
+      "name": "Chocolate Ice",
+      "url": "https://www.each-a-cup.com/product/chocolate-ice/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Chocolate-Ice.jpg"
+      ]
+    },
+    {
+      "name": "Chocolate Milk Tea",
+      "url": "https://www.each-a-cup.com/product/chocolate-milk-tea/",
+      "categories": [
+        "flavoured-milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Chocolate.jpg"
+      ]
+    },
+    {
+      "name": "Chocolate Oreo",
+      "url": "https://www.each-a-cup.com/product/chocolate-oreo/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Chocolate-Oreo.jpg"
+      ]
+    },
+    {
+      "name": "Citron Lemon with Basil Seeds",
+      "url": "https://www.each-a-cup.com/product/citron-lemon-with-basil-seeds/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "name": "Coconut Smoothie",
+      "url": "https://www.each-a-cup.com/product/coconut-smoothie/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.4,
+          "active": true
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "name": "Earl Grey Pearl Milk Tea",
+      "url": "https://www.each-a-cup.com/product/earl-grey-pearl-milk-tea/",
+      "categories": [
+        "milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Earl-Grey-Milk-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Fresh Grapefruit Green Tea",
+      "url": "https://www.each-a-cup.com/product/fresh-grapefruit-green-tea/",
+      "categories": [
+        "fresh-fruit-tea-juices"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Fresh-Grapefruit-Green-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Fresh Lemon Earl Grey",
+      "url": "https://www.each-a-cup.com/product/fresh-lemon-earl-grey/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/10.FreshLemonEarlGrey.jpg"
+      ]
+    },
+    {
+      "name": "Fresh Lemon Green Tea",
+      "url": "https://www.each-a-cup.com/product/fresh-lemon-green-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "name": "Fresh Passion Fruit Green Tea",
+      "url": "https://www.each-a-cup.com/product/fresh-passion-fruit-green-tea/",
+      "categories": [
+        "fresh-fruit-tea-juices"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Fresh-Passion-Fruit-Green-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Fresh Passion Lime Amber Tea",
+      "url": "https://www.each-a-cup.com/product/fresh-passion-lime-amber-tea/",
+      "categories": [
+        "fresh-fruit-tea-juices"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.5,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 9,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Fresh-Passion-Lime-Amber-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Fresh Passion Lime Lychee Green Tea",
+      "url": "https://www.each-a-cup.com/product/fresh-passion-lime-lychee-green-tea/",
+      "categories": [
+        "fresh-fruit-tea-juices"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.5,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 9,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Passion-Lime-Lychee-Green-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Fresh Plum Green Tea",
+      "url": "https://www.each-a-cup.com/product/fresh-plum-green-tea/",
+      "categories": [
+        "fresh-fruit-tea-juices"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Fresh-Plum-Green-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Fresh Plum Lime Juice",
+      "url": "https://www.each-a-cup.com/product/fresh-plum-lime-juice/",
+      "categories": [
+        "fresh-fruit-tea-juices"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "name": "Golden Buckwheat Tea with Aloe Vera",
+      "url": "https://www.each-a-cup.com/product/golden-buckwheat-tea-with-aloe-vera/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/12.GoldeBuckwheat.jpg"
+      ]
+    },
+    {
+      "name": "Grape",
+      "url": "https://www.each-a-cup.com/product/grape/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.-Grape-Ice-Blend.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.-Grape-Smoothie.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.-Grape-Sunrise.jpg"
+      ]
+    },
+    {
+      "name": "Grape Red Tea",
+      "url": "https://www.each-a-cup.com/product/grape-red-tea/",
+      "categories": [
+        "flavoured-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 6.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Grape-Red-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Green Apple",
+      "url": "https://www.each-a-cup.com/product/green-apple/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/9.-Green-Apple-Ice-Blend.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/9.-Green-Apple-Smoothie.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/9.-Green-Apple-Sunrise.jpg"
+      ]
+    },
+    {
+      "name": "Green Apple Green Tea",
+      "url": "https://www.each-a-cup.com/product/green-apple-green-tea/",
+      "categories": [
+        "flavoured-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 6.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Green-Apple-Green-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Honey Green Tea",
+      "url": "https://www.each-a-cup.com/product/honey-green-tea/",
+      "categories": [
+        "flavoured-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 6.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Honey-Green-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Honey Lemon with Ai-Yu",
+      "url": "https://www.each-a-cup.com/product/honey-lemon-with-ai-yu/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/9.HoneyLemonwithAiyu.jpg"
+      ]
+    },
+    {
+      "name": "Honey Milk Tea",
+      "url": "https://www.each-a-cup.com/product/honey-milk-tea/",
+      "categories": [
+        "flavoured-milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Honey.jpg"
+      ]
+    },
+    {
+      "name": "Honeydew",
+      "url": "https://www.each-a-cup.com/product/honeydew/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Honeydew-Ice-Blend.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Honeydew-Smoothie.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Honeydew-Sunrise.jpg"
+      ]
+    },
+    {
+      "name": "Honeydew Milk Tea",
+      "url": "https://www.each-a-cup.com/product/honeydew-milk-tea/",
+      "categories": [
+        "flavoured-milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Honeydew.jpg"
+      ]
+    },
+    {
+      "name": "Jasmine Pearl Milk Tea",
+      "url": "https://www.each-a-cup.com/product/jasmine-pearl-milk-tea/",
+      "categories": [
+        "milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Jasmine-Milk-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Korean Citron Juice",
+      "url": "https://www.each-a-cup.com/product/korean-citron-juice/",
+      "categories": [
+        "fresh-fruit-tea-juices"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Korean-Citron.jpg"
+      ]
+    },
+    {
+      "name": "Lychee",
+      "url": "https://www.each-a-cup.com/product/lychee/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Lychee-Ice-Blend.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Lychee-Smoothie.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Lychee-Sunrise.jpg"
+      ]
+    },
+    {
+      "name": "Mango",
+      "url": "https://www.each-a-cup.com/product/mango/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Mango-Ice-Blend.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Mango-Smoothie.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Mango-Sunrise.jpg"
+      ]
+    },
+    {
+      "name": "Mango Milk Tea",
+      "url": "https://www.each-a-cup.com/product/mango-milk-tea/",
+      "categories": [
+        "flavoured-milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Mango.jpg"
+      ]
+    },
+    {
+      "name": "Mango Passion Pop Smoothie",
+      "url": "https://www.each-a-cup.com/product/mango-passion-pop-smoothie/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 9.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.-Mango-Passion-Pop.jpg"
+      ]
+    },
+    {
+      "name": "Milk Tea Ice",
+      "url": "https://www.each-a-cup.com/product/milk-tea-ice/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 9.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Milk-Tea-Ice.jpg"
+      ]
+    },
+    {
+      "name": "Mocha Coffee",
+      "url": "https://www.each-a-cup.com/product/mocha-coffee/",
+      "categories": [
+        "coffee"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.2,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Mocha.jpg"
+      ]
+    },
+    {
+      "name": "Old School Plum Juice",
+      "url": "https://www.each-a-cup.com/product/old-school-plum-juice/",
+      "categories": [
+        "exclusive-1000cc"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 5.9,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Old-School-Plum-Juice.jpg"
+      ]
+    },
+    {
+      "name": "Oolong Green Tea",
+      "url": "https://www.each-a-cup.com/product/oolong-green-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.OolongGreenTea.jpg"
+      ]
+    },
+    {
+      "name": "Oolong Milk Tea",
+      "url": "https://www.each-a-cup.com/product/oolong-milk-tea/",
+      "categories": [
+        "milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Oolong-Milk-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Oreo Crush",
+      "url": "https://www.each-a-cup.com/product/oreo-crush/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Oreo-Crush.jpg"
+      ]
+    },
+    {
+      "name": "Osmanthus Honey Green Tea",
+      "url": "https://www.each-a-cup.com/product/osmanthus-honey-green-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.OsmanHoneyGreen.jpg"
+      ]
+    },
+    {
+      "name": "Passion Fruit",
+      "url": "https://www.each-a-cup.com/product/passion-fruit/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Passion-Fruit-Ice-Blend.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Passionfruit-Smoothie.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Passionfruit-Sunrise.jpg"
+      ]
+    },
+    {
+      "name": "Peach",
+      "url": "https://www.each-a-cup.com/product/peach/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Peach-Smoothie.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Peach-Sunrise.jpg"
+      ]
+    },
+    {
+      "name": "Peach Melon Tea",
+      "url": "https://www.each-a-cup.com/product/peach-melon-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.PeachMelonTea.jpg"
+      ]
+    },
+    {
+      "name": "Peach Oolong Tea",
+      "url": "https://www.each-a-cup.com/product/peach-oolong-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.PeachOolong.jpg"
+      ]
+    },
+    {
+      "name": "Peach Red Tea",
+      "url": "https://www.each-a-cup.com/product/peach-red-tea/",
+      "categories": [
+        "flavoured-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 6.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Peach-Red-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Peachy",
+      "url": "https://www.each-a-cup.com/product/peachy/",
+      "categories": [
+        "exclusive-1000cc"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 5.9,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Peachy.jpg"
+      ]
+    },
+    {
+      "name": "Pearl Milk Tea",
+      "url": "https://www.each-a-cup.com/product/pearl-milk-tea/",
+      "categories": [
+        "milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Milk-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Peppermint",
+      "url": "https://www.each-a-cup.com/product/peppermint/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Peppermint-Ice-Blend.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Peppermint-Smoothie.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Peppermint-Sunrise.jpg"
+      ]
+    },
+    {
+      "name": "Peppermint Coffee",
+      "url": "https://www.each-a-cup.com/product/peppermint-coffee/",
+      "categories": [
+        "coffee"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.2,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Peppermint.jpg"
+      ]
+    },
+    {
+      "name": "Pu-Er Chrysanthemum Tea",
+      "url": "https://www.each-a-cup.com/product/pu-er-chrysanthemum-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.PuerChrys.jpg"
+      ]
+    },
+    {
+      "name": "Purple Plum Tea with Ai-Yu",
+      "url": "https://www.each-a-cup.com/product/purple-plum-tea-with-ai-yu/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/11.PurplePlumwithAiyu.jpg"
+      ]
+    },
+    {
+      "name": "Roasted Milk Tea",
+      "url": "https://www.each-a-cup.com/product/roasted-milk-tea/",
+      "categories": [
+        "milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Roasted-Milk-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Rooibos Tea",
+      "url": "https://www.each-a-cup.com/product/rooibos-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "name": "Rose Lychee Black Tea",
+      "url": "https://www.each-a-cup.com/product/rose-lychee-black-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.7,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.RoseLychee.jpg"
+      ]
+    },
+    {
+      "name": "Strawberry",
+      "url": "https://www.each-a-cup.com/product/strawberry/",
+      "categories": [
+        "flavour"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "ice-blend"
+          },
+          "price": 6.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "smoothie-sunrise"
+          },
+          "price": 7.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "medium",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large",
+            "attribute_pa_flavour": "sunrise-fruit-yogurt-blend"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Strawberry-Ice-Blend.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Strawberry-Smoothie.jpg",
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Strawberry-Sunrise.jpg"
+      ]
+    },
+    {
+      "name": "Strawberry Coconut",
+      "url": "https://www.each-a-cup.com/product/strawberry-coconut/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 6.2,
+          "active": true
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "name": "Strawberry Jelly Fresh Grapefruit Juice",
+      "url": "https://www.each-a-cup.com/product/strawberry-jelly-fresh-grapefruit-juice/",
+      "categories": [
+        "exclusive-1000cc"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.5,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Strawberry-Jelly-Fresh-Grapefruit.jpg"
+      ]
+    },
+    {
+      "name": "Strawberry Red Tea",
+      "url": "https://www.each-a-cup.com/product/strawberry-red-tea/",
+      "categories": [
+        "flavoured-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 6.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Strawberry-Red-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Taiwan Fresh Fruit Sling",
+      "url": "https://www.each-a-cup.com/product/taiwan-fresh-fruit-sling/",
+      "categories": [
+        "exclusive-1000cc"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.5,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Taiwan-Fresh-Fruit-Sling.jpg"
+      ]
+    },
+    {
+      "name": "Taro Ice",
+      "url": "https://www.each-a-cup.com/product/taro-ice/",
+      "categories": [
+        "premium-ice-blend"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 4.8,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Taro-Ice.jpg"
+      ]
+    },
+    {
+      "name": "Taro Milk Tea",
+      "url": "https://www.each-a-cup.com/product/taro-milk-tea/",
+      "categories": [
+        "flavoured-milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 3.9,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.1,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 7.8,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Taro.jpg"
+      ]
+    },
+    {
+      "name": "Three Gems",
+      "url": "https://www.each-a-cup.com/product/three-gems/",
+      "categories": [
+        "milk-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 9.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Three-Gems.jpg"
+      ]
+    },
+    {
+      "name": "Winter Melon Bliss",
+      "url": "https://www.each-a-cup.com/product/winter-melon-bliss/",
+      "categories": [
+        "exclusive-1000cc"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 5.9,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Winter-Melon-Bliss.jpg"
+      ]
+    },
+    {
+      "name": "Yakult Apple Jelly Green Tea",
+      "url": "https://www.each-a-cup.com/product/yakult-apple-jelly-green-tea/",
+      "categories": [
+        "flavoured-tea"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 9.2,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Yakult-Apple-Jelly-Green-Tea.jpg"
+      ]
+    },
+    {
+      "name": "Yakult Green Tea",
+      "url": "https://www.each-a-cup.com/product/yakult-green-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/13.YakultGreenTea.jpg"
+      ]
+    },
+    {
+      "name": "Yakult Lemon Green Tea",
+      "url": "https://www.each-a-cup.com/product/yakult-lemon-green-tea/",
+      "categories": [
+        "daily-dose"
+      ],
+      "variations": [
+        {
+          "attributes": {
+            "attribute_pa_size": "medium"
+          },
+          "price": 4.3,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "large"
+          },
+          "price": 5.6,
+          "active": true
+        },
+        {
+          "attributes": {
+            "attribute_pa_size": "extra-large"
+          },
+          "price": 8.6,
+          "active": true
+        }
+      ],
+      "gallery": [
+        "https://www.each-a-cup.com/wp-content/uploads/2024/02/14.YakultLemonGreenTea.jpg"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "sourceIndex": 0,
+      "source": "https://www.each-a-cup.com/product/alisan-tea/",
+      "name": "Alisan Tea",
+      "slug": "alisan-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Alisan Tea",
+        "fld6cJn7bkETDWUKy": "alisan-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20."
+      },
+      "recordId": "recaoFm3YdGk6obdM"
+    },
+    {
+      "sourceIndex": 1,
+      "source": "https://www.each-a-cup.com/product/avocado-fresh-milk/",
+      "name": "Avocado Fresh Milk",
+      "slug": "avocado-fresh-milk",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "large": 5.9
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Avacado-Fresh-Milk.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Avocado Fresh Milk",
+        "fld6cJn7bkETDWUKy": "avocado-fresh-milk",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fld6NIafSQQyYJAkP": 5.9,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recFs6HGSSwtQhiBQ"
+    },
+    {
+      "sourceIndex": 2,
+      "source": "https://www.each-a-cup.com/product/azuki-bean-extreme/",
+      "name": "Azuki Bean Extreme",
+      "slug": "azuki-bean-extreme",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.6,
+        "large": 6,
+        "extra-large": 9.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Azuki-Bean-Extreme.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Azuki Bean Extreme",
+        "fld6cJn7bkETDWUKy": "azuki-bean-extreme",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fldEgGhc5iNKHLiMM": 4.6,
+        "fld6NIafSQQyYJAkP": 6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $9.20.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recxg7OFGSKxaTLqN"
+    },
+    {
+      "sourceIndex": 3,
+      "source": "https://www.each-a-cup.com/product/azuki-brown-rice-pearl-milk-tea/",
+      "name": "Azuki Brown Rice Pearl Milk Tea",
+      "slug": "azuki-brown-rice-pearl-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.6,
+        "large": 6,
+        "extra-large": 9.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Azuki-Brown-Rice-Pearl.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Azuki Brown Rice Pearl Milk Tea",
+        "fld6cJn7bkETDWUKy": "azuki-brown-rice-pearl-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Milk Tea",
+        "fldEgGhc5iNKHLiMM": 4.6,
+        "fld6NIafSQQyYJAkP": 6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $9.20.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "rec3sPraEZhC8rYtc"
+    },
+    {
+      "sourceIndex": 4,
+      "source": "https://www.each-a-cup.com/product/black-tea/",
+      "name": "Black Tea",
+      "slug": "black-tea-each-a-cup",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 2.6,
+        "large": 3.5,
+        "extra-large": 5.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.HPBMenu_750pxwx750pxh.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Black Tea",
+        "fld6cJn7bkETDWUKy": "black-tea-each-a-cup",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 2.6,
+        "fld6NIafSQQyYJAkP": 3.5,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $5.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recTrSl6KcV6doEd4"
+    },
+    {
+      "sourceIndex": 5,
+      "source": "https://www.each-a-cup.com/product/blue-coral/",
+      "name": "Blue Coral (Ice Blend)",
+      "slug": "blue-coral-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Blue-Coral-Ice-Blend.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Blue Coral (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "blue-coral-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "rec2S8khn9Vls3rQB"
+    },
+    {
+      "sourceIndex": 5,
+      "source": "https://www.each-a-cup.com/product/blue-coral/",
+      "name": "Blue Coral (Smoothie Sunrise)",
+      "slug": "blue-coral-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Blue Coral (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "blue-coral-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80."
+      },
+      "recordId": "rectKr8VjjwV1sEI1"
+    },
+    {
+      "sourceIndex": 5,
+      "source": "https://www.each-a-cup.com/product/blue-coral/",
+      "name": "Blue Coral (Sunrise (Fruit Yogurt Blend))",
+      "slug": "blue-coral-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Blue Coral (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "blue-coral-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80."
+      },
+      "recordId": "recpb8RqutnpxGQ5x"
+    },
+    {
+      "sourceIndex": 6,
+      "source": "https://www.each-a-cup.com/product/blue-lagoon/",
+      "name": "Blue Lagoon",
+      "slug": "blue-lagoon",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "extra-large": 5.9
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Blue-Lagoon.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Blue Lagoon",
+        "fld6cJn7bkETDWUKy": "blue-lagoon",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Exclusive 1000CC",
+        "fldn7vAQndMsWWaQG": 5.9,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recFUqU5rIHaKveAG"
+    },
+    {
+      "sourceIndex": 7,
+      "source": "https://www.each-a-cup.com/product/brown-sugar-pearl-milk-tea/",
+      "name": "Brown Sugar Pearl Milk Tea",
+      "slug": "brown-sugar-pearl-milk-tea-each-a-cup",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4,
+        "large": 5.2,
+        "extra-large": 8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Brown-Sugar.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Brown Sugar Pearl Milk Tea",
+        "fld6cJn7bkETDWUKy": "brown-sugar-pearl-milk-tea-each-a-cup",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Milk Tea",
+        "fldEgGhc5iNKHLiMM": 4,
+        "fld6NIafSQQyYJAkP": 5.2,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.00.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "rec5yqeJyL3HblJrv"
+    },
+    {
+      "sourceIndex": 8,
+      "source": "https://www.each-a-cup.com/product/caramel-hazelnut-coffee/",
+      "name": "Caramel / Hazelnut Coffee",
+      "slug": "caramel-hazelnut-coffee",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4,
+        "large": 5.2,
+        "extra-large": 8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Caramel.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Caramel / Hazelnut Coffee",
+        "fld6cJn7bkETDWUKy": "caramel-hazelnut-coffee",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Coffee",
+        "fldEgGhc5iNKHLiMM": 4,
+        "fld6NIafSQQyYJAkP": 5.2,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.00.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recs2RYEoaOauGG1l"
+    },
+    {
+      "sourceIndex": 9,
+      "source": "https://www.each-a-cup.com/product/caramel-hazelnut-milk-tea/",
+      "name": "Caramel / Hazelnut Milk Tea",
+      "slug": "caramel-hazelnut-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Hazelnut.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Caramel / Hazelnut Milk Tea",
+        "fld6cJn7bkETDWUKy": "caramel-hazelnut-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Milk Tea",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recBqi7uvQ4BAy3kF"
+    },
+    {
+      "sourceIndex": 10,
+      "source": "https://www.each-a-cup.com/product/chocolate-ice/",
+      "name": "Chocolate Ice",
+      "slug": "chocolate-ice",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.8,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Chocolate-Ice.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Chocolate Ice",
+        "fld6cJn7bkETDWUKy": "chocolate-ice",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.8,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recZGTTTpKbWnD50D"
+    },
+    {
+      "sourceIndex": 11,
+      "source": "https://www.each-a-cup.com/product/chocolate-milk-tea/",
+      "name": "Chocolate Milk Tea",
+      "slug": "chocolate-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Chocolate.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Chocolate Milk Tea",
+        "fld6cJn7bkETDWUKy": "chocolate-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Milk Tea",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "rec3XzNJqyweNK0sI"
+    },
+    {
+      "sourceIndex": 12,
+      "source": "https://www.each-a-cup.com/product/chocolate-oreo/",
+      "name": "Chocolate Oreo",
+      "slug": "chocolate-oreo",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Chocolate-Oreo.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Chocolate Oreo",
+        "fld6cJn7bkETDWUKy": "chocolate-oreo",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recNAjYL2ePIRObtd"
+    },
+    {
+      "sourceIndex": 13,
+      "source": "https://www.each-a-cup.com/product/citron-lemon-with-basil-seeds/",
+      "name": "Citron Lemon with Basil Seeds",
+      "slug": "citron-lemon-with-basil-seeds",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Citron Lemon with Basil Seeds",
+        "fld6cJn7bkETDWUKy": "citron-lemon-with-basil-seeds",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20."
+      },
+      "recordId": "reczkKG67QnsDlFHp"
+    },
+    {
+      "sourceIndex": 14,
+      "source": "https://www.each-a-cup.com/product/coconut-smoothie/",
+      "name": "Coconut Smoothie",
+      "slug": "coconut-smoothie",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "large": 5.4
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Coconut Smoothie",
+        "fld6cJn7bkETDWUKy": "coconut-smoothie",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fld6NIafSQQyYJAkP": 5.4
+      },
+      "recordId": "receKAwNWdeSE0cfs"
+    },
+    {
+      "sourceIndex": 15,
+      "source": "https://www.each-a-cup.com/product/earl-grey-pearl-milk-tea/",
+      "name": "Earl Grey Pearl Milk Tea",
+      "slug": "earl-grey-pearl-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.3,
+        "large": 5.6,
+        "extra-large": 8.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Earl-Grey-Milk-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Earl Grey Pearl Milk Tea",
+        "fld6cJn7bkETDWUKy": "earl-grey-pearl-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Milk Tea",
+        "fldEgGhc5iNKHLiMM": 4.3,
+        "fld6NIafSQQyYJAkP": 5.6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.60.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recVV6V4GrN5S8c00"
+    },
+    {
+      "sourceIndex": 16,
+      "source": "https://www.each-a-cup.com/product/fresh-grapefruit-green-tea/",
+      "name": "Fresh Grapefruit Green Tea",
+      "slug": "fresh-grapefruit-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.3,
+        "large": 5.6,
+        "extra-large": 8.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Fresh-Grapefruit-Green-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Fresh Grapefruit Green Tea",
+        "fld6cJn7bkETDWUKy": "fresh-grapefruit-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea & Juices",
+        "fldEgGhc5iNKHLiMM": 4.3,
+        "fld6NIafSQQyYJAkP": 5.6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recrL6lYflsgg9uTn"
+    },
+    {
+      "sourceIndex": 17,
+      "source": "https://www.each-a-cup.com/product/fresh-lemon-earl-grey/",
+      "name": "Fresh Lemon Earl Grey",
+      "slug": "fresh-lemon-earl-grey",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/10.FreshLemonEarlGrey.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Fresh Lemon Earl Grey",
+        "fld6cJn7bkETDWUKy": "fresh-lemon-earl-grey",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recQYLLPixrIXUKl2"
+    },
+    {
+      "sourceIndex": 18,
+      "source": "https://www.each-a-cup.com/product/fresh-lemon-green-tea/",
+      "name": "Fresh Lemon Green Tea",
+      "slug": "fresh-lemon-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Fresh Lemon Green Tea",
+        "fld6cJn7bkETDWUKy": "fresh-lemon-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20."
+      },
+      "recordId": "recTzMlcO2UBVDFTn"
+    },
+    {
+      "sourceIndex": 19,
+      "source": "https://www.each-a-cup.com/product/fresh-passion-fruit-green-tea/",
+      "name": "Fresh Passion Fruit Green Tea",
+      "slug": "fresh-passion-fruit-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.3,
+        "large": 5.6,
+        "extra-large": 8.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Fresh-Passion-Fruit-Green-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Fresh Passion Fruit Green Tea",
+        "fld6cJn7bkETDWUKy": "fresh-passion-fruit-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea & Juices",
+        "fldEgGhc5iNKHLiMM": 4.3,
+        "fld6NIafSQQyYJAkP": 5.6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "rece6f4aE6dW7OxkE"
+    },
+    {
+      "sourceIndex": 20,
+      "source": "https://www.each-a-cup.com/product/fresh-passion-lime-amber-tea/",
+      "name": "Fresh Passion Lime Amber Tea",
+      "slug": "fresh-passion-lime-amber-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.5,
+        "large": 5.9,
+        "extra-large": 9
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Fresh-Passion-Lime-Amber-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Fresh Passion Lime Amber Tea",
+        "fld6cJn7bkETDWUKy": "fresh-passion-lime-amber-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea & Juices",
+        "fldEgGhc5iNKHLiMM": 4.5,
+        "fld6NIafSQQyYJAkP": 5.9,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $9.00.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recE3TY7Kj2P6ySc4"
+    },
+    {
+      "sourceIndex": 21,
+      "source": "https://www.each-a-cup.com/product/fresh-passion-lime-lychee-green-tea/",
+      "name": "Fresh Passion Lime Lychee Green Tea",
+      "slug": "fresh-passion-lime-lychee-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.5,
+        "large": 5.9,
+        "extra-large": 9
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Passion-Lime-Lychee-Green-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Fresh Passion Lime Lychee Green Tea",
+        "fld6cJn7bkETDWUKy": "fresh-passion-lime-lychee-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea & Juices",
+        "fldEgGhc5iNKHLiMM": 4.5,
+        "fld6NIafSQQyYJAkP": 5.9,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $9.00.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recIltbjtbdfpMHUd"
+    },
+    {
+      "sourceIndex": 22,
+      "source": "https://www.each-a-cup.com/product/fresh-plum-green-tea/",
+      "name": "Fresh Plum Green Tea",
+      "slug": "fresh-plum-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Fresh-Plum-Green-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Fresh Plum Green Tea",
+        "fld6cJn7bkETDWUKy": "fresh-plum-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea & Juices",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recuYlyKx7CsdaU5k"
+    },
+    {
+      "sourceIndex": 23,
+      "source": "https://www.each-a-cup.com/product/fresh-plum-lime-juice/",
+      "name": "Fresh Plum Lime Juice",
+      "slug": "fresh-plum-lime-juice",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Fresh Plum Lime Juice",
+        "fld6cJn7bkETDWUKy": "fresh-plum-lime-juice",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea & Juices",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20."
+      },
+      "recordId": "recpnusy9xVgF1Heh"
+    },
+    {
+      "sourceIndex": 24,
+      "source": "https://www.each-a-cup.com/product/golden-buckwheat-tea-with-aloe-vera/",
+      "name": "Golden Buckwheat Tea with Aloe Vera",
+      "slug": "golden-buckwheat-tea-with-aloe-vera",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.3,
+        "large": 5.6,
+        "extra-large": 8.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/12.GoldeBuckwheat.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Golden Buckwheat Tea with Aloe Vera",
+        "fld6cJn7bkETDWUKy": "golden-buckwheat-tea-with-aloe-vera",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 4.3,
+        "fld6NIafSQQyYJAkP": 5.6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.60.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recSaweb17OJNHPGT"
+    },
+    {
+      "sourceIndex": 25,
+      "source": "https://www.each-a-cup.com/product/grape/",
+      "name": "Grape (Ice Blend)",
+      "slug": "grape-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.-Grape-Ice-Blend.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Grape (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "grape-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recpmuGQZRjfKXHoe"
+    },
+    {
+      "sourceIndex": 25,
+      "source": "https://www.each-a-cup.com/product/grape/",
+      "name": "Grape (Smoothie Sunrise)",
+      "slug": "grape-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.-Grape-Smoothie.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Grape (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "grape-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recoZjegGEFea6wB3"
+    },
+    {
+      "sourceIndex": 25,
+      "source": "https://www.each-a-cup.com/product/grape/",
+      "name": "Grape (Sunrise (Fruit Yogurt Blend))",
+      "slug": "grape-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.-Grape-Sunrise.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Grape (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "grape-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recwuV1yxWBc08HJD"
+    },
+    {
+      "sourceIndex": 26,
+      "source": "https://www.each-a-cup.com/product/grape-red-tea/",
+      "name": "Grape Red Tea",
+      "slug": "grape-red-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Grape-Red-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Grape Red Tea",
+        "fld6cJn7bkETDWUKy": "grape-red-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Tea",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recho10fqn6yjay3M"
+    },
+    {
+      "sourceIndex": 27,
+      "source": "https://www.each-a-cup.com/product/green-apple/",
+      "name": "Green Apple (Ice Blend)",
+      "slug": "green-apple-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/9.-Green-Apple-Ice-Blend.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Green Apple (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "green-apple-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recApjpIqpQRrjilK"
+    },
+    {
+      "sourceIndex": 27,
+      "source": "https://www.each-a-cup.com/product/green-apple/",
+      "name": "Green Apple (Smoothie Sunrise)",
+      "slug": "green-apple-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/9.-Green-Apple-Smoothie.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Green Apple (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "green-apple-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recN37JdxYqG8dwCY"
+    },
+    {
+      "sourceIndex": 27,
+      "source": "https://www.each-a-cup.com/product/green-apple/",
+      "name": "Green Apple (Sunrise (Fruit Yogurt Blend))",
+      "slug": "green-apple-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/9.-Green-Apple-Sunrise.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Green Apple (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "green-apple-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recLVJUbPsgZG7C7I"
+    },
+    {
+      "sourceIndex": 28,
+      "source": "https://www.each-a-cup.com/product/green-apple-green-tea/",
+      "name": "Green Apple Green Tea",
+      "slug": "green-apple-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Green-Apple-Green-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Green Apple Green Tea",
+        "fld6cJn7bkETDWUKy": "green-apple-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Tea",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recqfqwRZspZ43MEN"
+    },
+    {
+      "sourceIndex": 29,
+      "source": "https://www.each-a-cup.com/product/honey-green-tea/",
+      "name": "Honey Green Tea",
+      "slug": "honey-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Honey-Green-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Honey Green Tea",
+        "fld6cJn7bkETDWUKy": "honey-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Tea",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recu9FxHDVVEjIMsQ"
+    },
+    {
+      "sourceIndex": 30,
+      "source": "https://www.each-a-cup.com/product/honey-lemon-with-ai-yu/",
+      "name": "Honey Lemon with Ai-Yu",
+      "slug": "honey-lemon-with-ai-yu",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/9.HoneyLemonwithAiyu.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Honey Lemon with Ai-Yu",
+        "fld6cJn7bkETDWUKy": "honey-lemon-with-ai-yu",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recrWwHzj58vN40pI"
+    },
+    {
+      "sourceIndex": 31,
+      "source": "https://www.each-a-cup.com/product/honey-milk-tea/",
+      "name": "Honey Milk Tea",
+      "slug": "honey-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.8,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Honey.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Honey Milk Tea",
+        "fld6cJn7bkETDWUKy": "honey-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Milk Tea",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.8,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recoDDIFhN5pVBDPe"
+    },
+    {
+      "sourceIndex": 32,
+      "source": "https://www.each-a-cup.com/product/honeydew/",
+      "name": "Honeydew (Ice Blend)",
+      "slug": "honeydew-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Honeydew-Ice-Blend.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Honeydew (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "honeydew-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recxeF3Fq5KMpEDrk"
+    },
+    {
+      "sourceIndex": 32,
+      "source": "https://www.each-a-cup.com/product/honeydew/",
+      "name": "Honeydew (Smoothie Sunrise)",
+      "slug": "honeydew-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Honeydew-Smoothie.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Honeydew (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "honeydew-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recUFz5splQHcUKzg"
+    },
+    {
+      "sourceIndex": 32,
+      "source": "https://www.each-a-cup.com/product/honeydew/",
+      "name": "Honeydew (Sunrise (Fruit Yogurt Blend))",
+      "slug": "honeydew-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Honeydew-Sunrise.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Honeydew (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "honeydew-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recLRKOdRfVrBlQEy"
+    },
+    {
+      "sourceIndex": 33,
+      "source": "https://www.each-a-cup.com/product/honeydew-milk-tea/",
+      "name": "Honeydew Milk Tea",
+      "slug": "honeydew-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.8,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Honeydew.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Honeydew Milk Tea",
+        "fld6cJn7bkETDWUKy": "honeydew-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Milk Tea",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.8,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recQviGwqFI1aQpom"
+    },
+    {
+      "sourceIndex": 34,
+      "source": "https://www.each-a-cup.com/product/jasmine-pearl-milk-tea/",
+      "name": "Jasmine Pearl Milk Tea",
+      "slug": "jasmine-pearl-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Jasmine-Milk-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jasmine Pearl Milk Tea",
+        "fld6cJn7bkETDWUKy": "jasmine-pearl-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Milk Tea",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "reclXR75sx48xrLMF"
+    },
+    {
+      "sourceIndex": 35,
+      "source": "https://www.each-a-cup.com/product/korean-citron-juice/",
+      "name": "Korean Citron Juice",
+      "slug": "korean-citron-juice",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Korean-Citron.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Korean Citron Juice",
+        "fld6cJn7bkETDWUKy": "korean-citron-juice",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea & Juices",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recEpaXpc7W7XLhAF"
+    },
+    {
+      "sourceIndex": 36,
+      "source": "https://www.each-a-cup.com/product/lychee/",
+      "name": "Lychee (Ice Blend)",
+      "slug": "lychee-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Lychee-Ice-Blend.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Lychee (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "lychee-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recfgCkbADrkkiDD0"
+    },
+    {
+      "sourceIndex": 36,
+      "source": "https://www.each-a-cup.com/product/lychee/",
+      "name": "Lychee (Smoothie Sunrise)",
+      "slug": "lychee-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Lychee-Smoothie.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Lychee (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "lychee-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "rec0Upp7TtfnM7rnP"
+    },
+    {
+      "sourceIndex": 36,
+      "source": "https://www.each-a-cup.com/product/lychee/",
+      "name": "Lychee (Sunrise (Fruit Yogurt Blend))",
+      "slug": "lychee-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Lychee-Sunrise.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Lychee (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "lychee-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recdIUYes1OLbjEWj"
+    },
+    {
+      "sourceIndex": 37,
+      "source": "https://www.each-a-cup.com/product/mango/",
+      "name": "Mango (Ice Blend)",
+      "slug": "mango-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Mango-Ice-Blend.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mango (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "mango-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recjgaNC23ouLzs1B"
+    },
+    {
+      "sourceIndex": 37,
+      "source": "https://www.each-a-cup.com/product/mango/",
+      "name": "Mango (Smoothie Sunrise)",
+      "slug": "mango-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Mango-Smoothie.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mango (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "mango-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recCXKnjienN6Ejnq"
+    },
+    {
+      "sourceIndex": 37,
+      "source": "https://www.each-a-cup.com/product/mango/",
+      "name": "Mango (Sunrise (Fruit Yogurt Blend))",
+      "slug": "mango-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Mango-Sunrise.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mango (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "mango-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "rec0tJV9b3OBWnDRO"
+    },
+    {
+      "sourceIndex": 38,
+      "source": "https://www.each-a-cup.com/product/mango-milk-tea/",
+      "name": "Mango Milk Tea",
+      "slug": "mango-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.8,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Mango.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mango Milk Tea",
+        "fld6cJn7bkETDWUKy": "mango-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Milk Tea",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.8,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "reciB3KWO50EzTiRD"
+    },
+    {
+      "sourceIndex": 39,
+      "source": "https://www.each-a-cup.com/product/mango-passion-pop-smoothie/",
+      "name": "Mango Passion Pop Smoothie",
+      "slug": "mango-passion-pop-smoothie",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.6,
+        "large": 6,
+        "extra-large": 9.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.-Mango-Passion-Pop.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mango Passion Pop Smoothie",
+        "fld6cJn7bkETDWUKy": "mango-passion-pop-smoothie",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fldEgGhc5iNKHLiMM": 4.6,
+        "fld6NIafSQQyYJAkP": 6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $9.20.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recbRaDvSNpg5KcA7"
+    },
+    {
+      "sourceIndex": 40,
+      "source": "https://www.each-a-cup.com/product/milk-tea-ice/",
+      "name": "Milk Tea Ice",
+      "slug": "milk-tea-ice",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.6,
+        "large": 6,
+        "extra-large": 9.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Milk-Tea-Ice.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Milk Tea Ice",
+        "fld6cJn7bkETDWUKy": "milk-tea-ice",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fldEgGhc5iNKHLiMM": 4.6,
+        "fld6NIafSQQyYJAkP": 6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $9.20.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recR3UF0SpAKO7GYO"
+    },
+    {
+      "sourceIndex": 41,
+      "source": "https://www.each-a-cup.com/product/mocha-coffee/",
+      "name": "Mocha Coffee",
+      "slug": "mocha-coffee",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4,
+        "large": 5.2,
+        "extra-large": 8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Mocha.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mocha Coffee",
+        "fld6cJn7bkETDWUKy": "mocha-coffee",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Coffee",
+        "fldEgGhc5iNKHLiMM": 4,
+        "fld6NIafSQQyYJAkP": 5.2,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.00.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recx2IdkbRKQtrcan"
+    },
+    {
+      "sourceIndex": 42,
+      "source": "https://www.each-a-cup.com/product/old-school-plum-juice/",
+      "name": "Old School Plum Juice",
+      "slug": "old-school-plum-juice",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "extra-large": 5.9
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Old-School-Plum-Juice.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Old School Plum Juice",
+        "fld6cJn7bkETDWUKy": "old-school-plum-juice",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Exclusive 1000CC",
+        "fldn7vAQndMsWWaQG": 5.9,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recw8BeZmVIWh7yQv"
+    },
+    {
+      "sourceIndex": 43,
+      "source": "https://www.each-a-cup.com/product/oolong-green-tea/",
+      "name": "Oolong Green Tea",
+      "slug": "oolong-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.OolongGreenTea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Oolong Green Tea",
+        "fld6cJn7bkETDWUKy": "oolong-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recQcQqYblEbPaObP"
+    },
+    {
+      "sourceIndex": 44,
+      "source": "https://www.each-a-cup.com/product/oolong-milk-tea/",
+      "name": "Oolong Milk Tea",
+      "slug": "oolong-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4,
+        "large": 5.3,
+        "extra-large": 8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Oolong-Milk-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Oolong Milk Tea",
+        "fld6cJn7bkETDWUKy": "oolong-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Milk Tea",
+        "fldEgGhc5iNKHLiMM": 4,
+        "fld6NIafSQQyYJAkP": 5.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.00.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recjjXw1NV6tkcPAg"
+    },
+    {
+      "sourceIndex": 45,
+      "source": "https://www.each-a-cup.com/product/oreo-crush/",
+      "name": "Oreo Crush",
+      "slug": "oreo-crush",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.8,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Oreo-Crush.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Oreo Crush",
+        "fld6cJn7bkETDWUKy": "oreo-crush",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.8,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recc0r3tVp35JCde2"
+    },
+    {
+      "sourceIndex": 46,
+      "source": "https://www.each-a-cup.com/product/osmanthus-honey-green-tea/",
+      "name": "Osmanthus Honey Green Tea",
+      "slug": "osmanthus-honey-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/8.OsmanHoneyGreen.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Osmanthus Honey Green Tea",
+        "fld6cJn7bkETDWUKy": "osmanthus-honey-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recDMwdeapl6eYRWF"
+    },
+    {
+      "sourceIndex": 47,
+      "source": "https://www.each-a-cup.com/product/passion-fruit/",
+      "name": "Passion Fruit (Ice Blend)",
+      "slug": "passion-fruit-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Passion-Fruit-Ice-Blend.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Passion Fruit (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "passion-fruit-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recvTgcBGwAliog8g"
+    },
+    {
+      "sourceIndex": 47,
+      "source": "https://www.each-a-cup.com/product/passion-fruit/",
+      "name": "Passion Fruit (Smoothie Sunrise)",
+      "slug": "passion-fruit-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Passionfruit-Smoothie.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Passion Fruit (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "passion-fruit-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recviiHHmBAJILca4"
+    },
+    {
+      "sourceIndex": 47,
+      "source": "https://www.each-a-cup.com/product/passion-fruit/",
+      "name": "Passion Fruit (Sunrise (Fruit Yogurt Blend))",
+      "slug": "passion-fruit-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Passionfruit-Sunrise.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Passion Fruit (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "passion-fruit-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recNAPxv1RQrrjxEq"
+    },
+    {
+      "sourceIndex": 48,
+      "source": "https://www.each-a-cup.com/product/peach/",
+      "name": "Peach (Ice Blend)",
+      "slug": "peach-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peach (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "peach-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60."
+      },
+      "recordId": "recQun7zz6kdllzfa"
+    },
+    {
+      "sourceIndex": 48,
+      "source": "https://www.each-a-cup.com/product/peach/",
+      "name": "Peach (Smoothie Sunrise)",
+      "slug": "peach-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Peach-Smoothie.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peach (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "peach-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recAsk2kUBYcqw1W4"
+    },
+    {
+      "sourceIndex": 48,
+      "source": "https://www.each-a-cup.com/product/peach/",
+      "name": "Peach (Sunrise (Fruit Yogurt Blend))",
+      "slug": "peach-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Peach-Sunrise.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peach (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "peach-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "rec4KcqbyB0elzUIy"
+    },
+    {
+      "sourceIndex": 49,
+      "source": "https://www.each-a-cup.com/product/peach-melon-tea/",
+      "name": "Peach Melon Tea",
+      "slug": "peach-melon-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.PeachMelonTea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peach Melon Tea",
+        "fld6cJn7bkETDWUKy": "peach-melon-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recwWkqAvihnuWAz7"
+    },
+    {
+      "sourceIndex": 50,
+      "source": "https://www.each-a-cup.com/product/peach-oolong-tea/",
+      "name": "Peach Oolong Tea",
+      "slug": "peach-oolong-tea-each-a-cup",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.PeachOolong.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peach Oolong Tea",
+        "fld6cJn7bkETDWUKy": "peach-oolong-tea-each-a-cup",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recKFNlSr510nXC5l"
+    },
+    {
+      "sourceIndex": 51,
+      "source": "https://www.each-a-cup.com/product/peach-red-tea/",
+      "name": "Peach Red Tea",
+      "slug": "peach-red-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Peach-Red-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peach Red Tea",
+        "fld6cJn7bkETDWUKy": "peach-red-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Tea",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recSHe1fGzjA9eTG1"
+    },
+    {
+      "sourceIndex": 52,
+      "source": "https://www.each-a-cup.com/product/peachy/",
+      "name": "Peachy",
+      "slug": "peachy",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "extra-large": 5.9
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Peachy.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peachy",
+        "fld6cJn7bkETDWUKy": "peachy",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Exclusive 1000CC",
+        "fldn7vAQndMsWWaQG": 5.9,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recbNaRNXe3Zq5gUw"
+    },
+    {
+      "sourceIndex": 53,
+      "source": "https://www.each-a-cup.com/product/pearl-milk-tea/",
+      "name": "Pearl Milk Tea",
+      "slug": "pearl-milk-tea-each-a-cup",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Milk-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Pearl Milk Tea",
+        "fld6cJn7bkETDWUKy": "pearl-milk-tea-each-a-cup",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Milk Tea",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recl47HjPNyVYseQ4"
+    },
+    {
+      "sourceIndex": 54,
+      "source": "https://www.each-a-cup.com/product/peppermint/",
+      "name": "Peppermint (Ice Blend)",
+      "slug": "peppermint-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Peppermint-Ice-Blend.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peppermint (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "peppermint-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recTq3cJNzLYZMYEB"
+    },
+    {
+      "sourceIndex": 54,
+      "source": "https://www.each-a-cup.com/product/peppermint/",
+      "name": "Peppermint (Smoothie Sunrise)",
+      "slug": "peppermint-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Peppermint-Smoothie.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peppermint (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "peppermint-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recfDQvsgSNJehS57"
+    },
+    {
+      "sourceIndex": 54,
+      "source": "https://www.each-a-cup.com/product/peppermint/",
+      "name": "Peppermint (Sunrise (Fruit Yogurt Blend))",
+      "slug": "peppermint-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/5.-Peppermint-Sunrise.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peppermint (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "peppermint-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "reclWQd34LDH6DzUZ"
+    },
+    {
+      "sourceIndex": 55,
+      "source": "https://www.each-a-cup.com/product/peppermint-coffee/",
+      "name": "Peppermint Coffee",
+      "slug": "peppermint-coffee",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4,
+        "large": 5.2,
+        "extra-large": 8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Peppermint.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peppermint Coffee",
+        "fld6cJn7bkETDWUKy": "peppermint-coffee",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Coffee",
+        "fldEgGhc5iNKHLiMM": 4,
+        "fld6NIafSQQyYJAkP": 5.2,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.00.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recmEXoXZ7aZE1B8J"
+    },
+    {
+      "sourceIndex": 56,
+      "source": "https://www.each-a-cup.com/product/pu-er-chrysanthemum-tea/",
+      "name": "Pu-Er Chrysanthemum Tea",
+      "slug": "pu-er-chrysanthemum-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.PuerChrys.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Pu-Er Chrysanthemum Tea",
+        "fld6cJn7bkETDWUKy": "pu-er-chrysanthemum-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recpi3vZbRdjJw20b"
+    },
+    {
+      "sourceIndex": 57,
+      "source": "https://www.each-a-cup.com/product/purple-plum-tea-with-ai-yu/",
+      "name": "Purple Plum Tea with Ai-Yu",
+      "slug": "purple-plum-tea-with-ai-yu",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/11.PurplePlumwithAiyu.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Purple Plum Tea with Ai-Yu",
+        "fld6cJn7bkETDWUKy": "purple-plum-tea-with-ai-yu",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recbBoYH2RtBqnwYy"
+    },
+    {
+      "sourceIndex": 58,
+      "source": "https://www.each-a-cup.com/product/roasted-milk-tea/",
+      "name": "Roasted Milk Tea",
+      "slug": "roasted-milk-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4,
+        "large": 5.3,
+        "extra-large": 8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Roasted-Milk-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Roasted Milk Tea",
+        "fld6cJn7bkETDWUKy": "roasted-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Milk Tea",
+        "fldEgGhc5iNKHLiMM": 4,
+        "fld6NIafSQQyYJAkP": 5.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.00.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recIhUI8C8u0ksp8O"
+    },
+    {
+      "sourceIndex": 59,
+      "source": "https://www.each-a-cup.com/product/rooibos-tea/",
+      "name": "Rooibos Tea",
+      "slug": "rooibos-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Rooibos Tea",
+        "fld6cJn7bkETDWUKy": "rooibos-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20."
+      },
+      "recordId": "recZURGd3A8LZ5pNY"
+    },
+    {
+      "sourceIndex": 60,
+      "source": "https://www.each-a-cup.com/product/rose-lychee-black-tea/",
+      "name": "Rose Lychee Black Tea",
+      "slug": "rose-lychee-black-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.7,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.RoseLychee.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Rose Lychee Black Tea",
+        "fld6cJn7bkETDWUKy": "rose-lychee-black-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.7,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "rec0ipoSW63nSjBW8"
+    },
+    {
+      "sourceIndex": 61,
+      "source": "https://www.each-a-cup.com/product/strawberry/",
+      "name": "Strawberry (Ice Blend)",
+      "slug": "strawberry-ice-blend",
+      "preparation": "ice-blend",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Strawberry-Ice-Blend.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry (Ice Blend)",
+        "fld6cJn7bkETDWUKy": "strawberry-ice-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recpPlNFwk5DPseay"
+    },
+    {
+      "sourceIndex": 61,
+      "source": "https://www.each-a-cup.com/product/strawberry/",
+      "name": "Strawberry (Smoothie Sunrise)",
+      "slug": "strawberry-smoothie-sunrise",
+      "preparation": "smoothie-sunrise",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Strawberry-Smoothie.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry (Smoothie Sunrise)",
+        "fld6cJn7bkETDWUKy": "strawberry-smoothie-sunrise",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "reccYJBEeQZAJRCdF"
+    },
+    {
+      "sourceIndex": 61,
+      "source": "https://www.each-a-cup.com/product/strawberry/",
+      "name": "Strawberry (Sunrise (Fruit Yogurt Blend))",
+      "slug": "strawberry-sunrise-fruit-yogurt-blend",
+      "preparation": "sunrise-fruit-yogurt-blend",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/7.-Strawberry-Sunrise.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry (Sunrise (Fruit Yogurt Blend))",
+        "fld6cJn7bkETDWUKy": "strawberry-sunrise-fruit-yogurt-blend",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavour",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recrexybaJ5W1Bntf"
+    },
+    {
+      "sourceIndex": 62,
+      "source": "https://www.each-a-cup.com/product/strawberry-coconut/",
+      "name": "Strawberry Coconut",
+      "slug": "strawberry-coconut",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "large": 6.2
+      },
+      "nutritionImage": null,
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry Coconut",
+        "fld6cJn7bkETDWUKy": "strawberry-coconut",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fld6NIafSQQyYJAkP": 6.2
+      },
+      "recordId": "reckxPz03VaVDSgCN"
+    },
+    {
+      "sourceIndex": 63,
+      "source": "https://www.each-a-cup.com/product/strawberry-jelly-fresh-grapefruit-juice/",
+      "name": "Strawberry Jelly Fresh Grapefruit Juice",
+      "slug": "strawberry-jelly-fresh-grapefruit-juice",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "extra-large": 7.5
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/2.-Strawberry-Jelly-Fresh-Grapefruit.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry Jelly Fresh Grapefruit Juice",
+        "fld6cJn7bkETDWUKy": "strawberry-jelly-fresh-grapefruit-juice",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Exclusive 1000CC",
+        "fldn7vAQndMsWWaQG": 7.5,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recEYAnHFrjtOXAyf"
+    },
+    {
+      "sourceIndex": 64,
+      "source": "https://www.each-a-cup.com/product/strawberry-red-tea/",
+      "name": "Strawberry Red Tea",
+      "slug": "strawberry-red-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.3,
+        "large": 4.3,
+        "extra-large": 6.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Strawberry-Red-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry Red Tea",
+        "fld6cJn7bkETDWUKy": "strawberry-red-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Tea",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $6.60.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "rec0MV46iaPofKLD0"
+    },
+    {
+      "sourceIndex": 65,
+      "source": "https://www.each-a-cup.com/product/taiwan-fresh-fruit-sling/",
+      "name": "Taiwan Fresh Fruit Sling",
+      "slug": "taiwan-fresh-fruit-sling",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "extra-large": 7.5
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Taiwan-Fresh-Fruit-Sling.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Taiwan Fresh Fruit Sling",
+        "fld6cJn7bkETDWUKy": "taiwan-fresh-fruit-sling",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Exclusive 1000CC",
+        "fldn7vAQndMsWWaQG": 7.5,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "rec70fvoCk9SghiyO"
+    },
+    {
+      "sourceIndex": 66,
+      "source": "https://www.each-a-cup.com/product/taro-ice/",
+      "name": "Taro Ice",
+      "slug": "taro-ice",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.6,
+        "large": 4.8,
+        "extra-large": 7.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Taro-Ice.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Taro Ice",
+        "fld6cJn7bkETDWUKy": "taro-ice",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Premium Ice Blend",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld6NIafSQQyYJAkP": 4.8,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.20.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "reclI9XD1gWFPwzyT"
+    },
+    {
+      "sourceIndex": 67,
+      "source": "https://www.each-a-cup.com/product/taro-milk-tea/",
+      "name": "Taro Milk Tea",
+      "slug": "taro-milk-tea-each-a-cup",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 3.9,
+        "large": 5.1,
+        "extra-large": 7.8
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/4.-Taro.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Taro Milk Tea",
+        "fld6cJn7bkETDWUKy": "taro-milk-tea-each-a-cup",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Milk Tea",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fld6NIafSQQyYJAkP": 5.1,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $7.80.",
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recByJ9e3ypHT24yx"
+    },
+    {
+      "sourceIndex": 68,
+      "source": "https://www.each-a-cup.com/product/three-gems/",
+      "name": "Three Gems",
+      "slug": "three-gems",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.6,
+        "large": 6,
+        "extra-large": 9.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/6.-Three-Gems.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Three Gems",
+        "fld6cJn7bkETDWUKy": "three-gems",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Milk Tea",
+        "fldEgGhc5iNKHLiMM": 4.6,
+        "fld6NIafSQQyYJAkP": 6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $9.20.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recH7EbIwFAHkDnrY"
+    },
+    {
+      "sourceIndex": 69,
+      "source": "https://www.each-a-cup.com/product/winter-melon-bliss/",
+      "name": "Winter Melon Bliss",
+      "slug": "winter-melon-bliss",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "extra-large": 5.9
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/3.-Winter-Melon-Bliss.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Winter Melon Bliss",
+        "fld6cJn7bkETDWUKy": "winter-melon-bliss",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Exclusive 1000CC",
+        "fldn7vAQndMsWWaQG": 5.9,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recRvayRhTWO52hwv"
+    },
+    {
+      "sourceIndex": 70,
+      "source": "https://www.each-a-cup.com/product/yakult-apple-jelly-green-tea/",
+      "name": "Yakult Apple Jelly Green Tea",
+      "slug": "yakult-apple-jelly-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.6,
+        "large": 6,
+        "extra-large": 9.2
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/1.-Yakult-Apple-Jelly-Green-Tea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Yakult Apple Jelly Green Tea",
+        "fld6cJn7bkETDWUKy": "yakult-apple-jelly-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Flavoured Tea",
+        "fldEgGhc5iNKHLiMM": 4.6,
+        "fld6NIafSQQyYJAkP": 6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $9.20.",
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recujnhxt6iDAWHlT"
+    },
+    {
+      "sourceIndex": 71,
+      "source": "https://www.each-a-cup.com/product/yakult-green-tea/",
+      "name": "Yakult Green Tea",
+      "slug": "yakult-green-tea-each-a-cup",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.3,
+        "large": 5.6,
+        "extra-large": 8.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/13.YakultGreenTea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Yakult Green Tea",
+        "fld6cJn7bkETDWUKy": "yakult-green-tea-each-a-cup",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 4.3,
+        "fld6NIafSQQyYJAkP": 5.6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.60.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "rec6RwAPDzHNR99bN"
+    },
+    {
+      "sourceIndex": 72,
+      "source": "https://www.each-a-cup.com/product/yakult-lemon-green-tea/",
+      "name": "Yakult Lemon Green Tea",
+      "slug": "yakult-lemon-green-tea",
+      "preparation": "Official listed preparation",
+      "officialPrices": {
+        "medium": 4.3,
+        "large": 5.6,
+        "extra-large": 8.6
+      },
+      "nutritionImage": "https://www.each-a-cup.com/wp-content/uploads/2024/02/14.YakultLemonGreenTea.jpg",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Yakult Lemon Green Tea",
+        "fld6cJn7bkETDWUKy": "yakult-lemon-green-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recFsGw2Fsti7tp5T"
+        ],
+        "fldg31a9rKincFfv8": "Daily Dose",
+        "fldEgGhc5iNKHLiMM": 4.3,
+        "fld6NIafSQQyYJAkP": 5.6,
+        "fldwvgRLJpK7r7PNu": "Extra Large: $8.60.",
+        "fldI15HsmZAGp2OMB": true,
+        "fldsB9Cc2Xy7LbBcR": "Lower in sugar"
+      },
+      "recordId": "recFH8FUEZpDi3VRC"
+    }
+  ],
+  "verification": {
+    "status": "Manifest prepared before writes; copy Humanizer reviewed.",
+    "humanizer": "Reviewed product/preparation names, Extra Large price text, source note and logo alt text. Kept official names, factual wording and explicit missing data; no invented descriptions.",
+    "airtable": {
+      "count": 93,
+      "matchedFields": true,
+      "errors": []
+    },
+    "tests": "npm test: 68 passed, zero failures",
+    "build": "npm run build:verify: passed; 4453 pages indexed",
+    "links": "node scripts/internal-link-audit.mjs --fail-on-error: passed",
+    "builtPages": "93 drink pages and all 93 menu rows checked against manifest: prices, grades, HCS, XL descriptions, blank calories, links, canonicals and Menu structured data passed",
+    "responsive": "Menu hub and brand menu checked at 1440px and 390px: logo loads with correct alt; no page overflow; nine focusable tables scroll inside their mobile regions",
+    "humanizerFinal": "Final review completed for all 93 names and XL descriptions, source note, generated template text and logo alt before publishing; factual wording retained without invented ingredients or energy claims.",
+    "logo": "Public URL returned HTTP 200; SHA-256 matched the 640x640 lossless WebP recovery copy",
+    "graph": "graphify update . completed; unrelated untracked graph output excluded from commit"
+  },
+  "menuRecordId": "recl2WYFIyvA1t1zE"
+}

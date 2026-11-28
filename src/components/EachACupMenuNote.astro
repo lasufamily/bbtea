@@ -1,0 +1,15 @@
+---
+interface Props {
+  show: boolean;
+}
+
+const { show } = Astro.props;
+---
+
+{show && (
+  <aside class="text-sm text-[var(--color-stone-600)] space-y-2" aria-label="Each A Cup menu sources">
+    <p>Prices follow Each A Cup's official product pages, checked on 29 November 2026. Extra Large prices appear below the drink names; the brand does not state their volume. The Exclusive 1000CC range is listed as 1 litre.</p>
+    <p>Nutri-Grade and Lower in sugar labels follow the matching official drink photos. Calories are not listed because these sources do not give energy figures. Labels are unavailable for drinks and preparations without matching photos.</p>
+    <p><a href="https://www.each-a-cup.com/products/" class="underline" target="_blank" rel="noopener noreferrer">Each A Cup's official products and prices</a></p>
+  </aside>
+)}

@@ -98,5 +98,15 @@
     "sourcePage": "https://itea.sg/",
     "sourceImage": "https://itea.sg/assets/brand/itea-logo-primary.png",
     "sha256": "3a6e1be04123fe504b612236695fe6ea3c06f65da50f7cc1976ec7c2475ba8d7"
+  },
+  "each-a-cup": {
+    "name": "Each A Cup",
+    "alt": "Each A Cup logo",
+    "url": "https://images.bbtea.sg/brands/each-a-cup-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.causewaypoint.com.sg/content/frasersexperience/cwp/en/stores/each-a-cup.html",
+    "sourceImage": "https://www.causewaypoint.com.sg/content/dam/frasersexperience/cwp/store-logos/CWP_EachaCup_Logo.png",
+    "sha256": "4849aa79ae4d19957f4524e2ad5f2ec9f0c50322d951f20f946449a939ecb0c9"
   }
 }
