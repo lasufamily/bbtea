@@ -61,10 +61,19 @@ const groupedDrinks = Array.from(
   }))
   .sort((a, b) => a.category.localeCompare(b.category));
 
+const extraLargePricePattern = /\bExtra Large:\s*\$(\d+(?:\.\d{1,2})?)\.?/;
+const extraLargePrice = (drink: Drink) => brand.slug === 'each-a-cup'
+  ? drink.description?.match(extraLargePricePattern)?.[1]
+  : undefined;
+const menuDescription = (drink: Drink) => extraLargePrice(drink)
+  ? drink.description?.replace(extraLargePricePattern, '').trim()
+  : drink.description;
+
 const retailPriceParts = (drink: Drink) => (
   [
     typeof drink.priceM === 'number' ? `${brand.slug === 'mr-coconut' && drink.name.startsWith('Hot ') ? 'Hot' : 'M'} $${drink.priceM.toFixed(2)}` : undefined,
     typeof drink.priceL === 'number' ? `${isBoost ? 'Original' : 'L'} $${drink.priceL.toFixed(2)}` : undefined,
+    extraLargePrice(drink) ? `XL $${Number(extraLargePrice(drink)).toFixed(2)}` : undefined,
     typeof drink.priceOneLitre === 'number' ? `1L $${drink.priceOneLitre.toFixed(2)}` : undefined,
   ].filter((price): price is string => Boolean(price))
 );
@@ -188,7 +197,7 @@ const jsonLd = {
                     <a href={`/drinks/${drink.slug}/`} class="font-semibold underline">{drink.name}</a>
                     {drink.healthierChoice && <img src="/healthier-choice-symbol.jpg" alt="Healthier Choice" class="h-7 w-7 shrink-0 object-contain" width="28" height="28" loading="lazy" decoding="async" />}
                   </div>
-                  {drink.description && <p class="mt-2 text-[var(--color-stone-600)]">{drink.description}</p>}
+                  {menuDescription(drink) && <p class="mt-2 text-[var(--color-stone-600)]">{menuDescription(drink)}</p>}
                 </th>
                 <td class="p-4 whitespace-nowrap">{retailPriceParts(drink).length > 0 ? retailPriceParts(drink).map(price => <span class="block">{price}</span>) : 'Price not recorded'}</td>
                 <td class="p-4">{caloriesText(drink.caloriesPer100ml)}</td>
