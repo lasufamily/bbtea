@@ -43,6 +43,7 @@ const drinks = await getDrinksByBrand(brand.slug);
 const isBoost = brand.slug === 'boost';
 const isHeytea = brand.slug === 'heytea';
 const isMollyTea = brand.slug === 'molly-tea';
+const isChicha = brand.slug === 'chicha-san-chen';
 const hasEstimatedCalories = ['itea', 'each-a-cup'].includes(brand.slug);
 
 const groupedDrinks = Array.from(
@@ -74,6 +75,7 @@ const menuDescription = (drink: Drink) => extraLargePrice(drink)
   : drink.description;
 
 const regularPriceLabel = (drink: Drink) => {
+  if (isChicha) return drink.name.startsWith('Hot ') ? 'Hot' : 'Regular';
   if (isMollyTea) return mollyTeaServings[drink.slug as keyof typeof mollyTeaServings]?.servingLabel ?? 'Regular';
   if (brand.slug === 'mr-coconut' && drink.name.startsWith('Hot ')) return 'Hot';
   if (!isHeytea) return 'M';
@@ -81,7 +83,7 @@ const regularPriceLabel = (drink: Drink) => {
   return serving;
 };
 
-const retailPriceParts = (drink: Drink) => isMollyTea ? [
+const retailPriceParts = (drink: Drink) => (isMollyTea || isChicha) ? [
   typeof drink.priceM === 'number' ? `${regularPriceLabel(drink)} $${drink.priceM.toFixed(2)}` : '-',
 ] : isHeytea ? [
   typeof drink.priceM === 'number' ? `${regularPriceLabel(drink)} $${drink.priceM.toFixed(2)}` : '-',
@@ -174,7 +176,7 @@ const jsonLd = {
               View brand profile
             </a>
           </div>
-          {!isMollyTea && <div class="pt-3">
+          {!isMollyTea && !isChicha && <div class="pt-3">
             <PreferredSource compact />
           </div>}
         </div>
@@ -203,7 +205,7 @@ const jsonLd = {
               <th scope="col" class="p-4">Drink</th>
               <th scope="col" class="p-4">{brand.slug === 'chapanda' ? 'Delivery prices (SGD)' : isHeytea ? 'Prices (SGD)' : 'Listed prices (SGD)'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml'}</th>
-              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isMollyTea ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup'}</th>
+              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : (isMollyTea || isChicha) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : 'Calories per L cup'}</th>
               {hasEstimatedCalories && group.drinks.some(drink => typeof drink.priceOneLitre === 'number') && <th scope="col" class="p-4">Estimated calories per 1 litre</th>}
               <th scope="col" class="p-4">Nutri-Grade</th>

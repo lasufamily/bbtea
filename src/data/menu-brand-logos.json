@@ -138,5 +138,15 @@
     "sourcePage": "https://sg.mollytea.com/",
     "sourceImage": "https://sg.mollytea.com/wp-content/uploads/2022/04/Molly-Tea-%E5%A2%A8%E7%A8%BFlogo.png",
     "sha256": "100309e539c7e4a165d7e1c03577396fcbc4ec8e0886d9b33f3216501bd12b1d"
+  },
+  "chicha-san-chen": {
+    "name": "CHICHA San Chen",
+    "alt": "CHICHA San Chen logo",
+    "url": "https://images.bbtea.sg/brands/chicha-san-chen-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.capitaland.com/sg/en/shop/malls/stores/chicha-san-chen.html",
+    "sourceImage": "https://www.capitaland.com/content/dam/capitaland-sites/singapore/shop/malls/lot-one/tenants/LO_ChiChaSanChen.png",
+    "sha256": "6134612f625c958efec5660ebd9ce43167fcbd5e312e922924940be728431981"
   }
 }

@@ -1,0 +1,1553 @@
+{
+  "requestId": "01a2272a-f5ec-7990-9467-5efacd698a66:chicha-menu",
+  "checkedDate": "2026-11-29",
+  "brandId": "reclh1vzxBGEM0VtL",
+  "sources": {
+    "official": "https://www.chichasanchen.com.sg/",
+    "currentOrdering": "https://www.foodpanda.sg/restaurant/rzyy/chicha-san-chen-plaza-singapura",
+    "starVistaBoard": "https://assets.makansouth.com/177270/a61f24b18c.jpg",
+    "starVistaContext": "https://makansouth.com/shop/chicha-san-chen-the-star-vista",
+    "otherRetail": "https://visitjurong.com/shop/chicha-san-chen-jem",
+    "retailConflict": "https://kallangwavemall.com/shop/chicha-san-chen-kallang-wave-mall",
+    "oldOfficialPartnerMenu": "https://cloud.shopback.com/image/upload/v1606371296/app-assets/SBGO/SBGO%20Web%20assets/CHICHA/Chicha_Menu_NOV_Update.pdf",
+    "thirdPartyNutrition": "https://simplemacros.com/restaurants/chicha-san-chen/",
+    "foreignNutrition": "https://calorietsek.com/restaurants/chicha",
+    "milk": "https://www.fatsecret.com.sg/calories-nutrition/farmhouse/fresh-milk/100ml",
+    "cream": "https://www.anchordairy.com/pacific/en/products/cream-custard/anchor-whipping-cream.html",
+    "oat": "https://www.oatly.com/en-au/random-answers/17-facts-about-oatly-and-nutrition?modal=table-two",
+    "toppings": "https://mtalvernia.sg/education/whats-in-my-bubble-tea/",
+    "fruit": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf",
+    "sugar": "https://www.fao.org/4/x0242e/x0242e02.htm"
+  },
+  "research": {
+    "availability": "52 current listed Singapore orderable beverages, with two classic customisable drinks corroborated by official tea selection and retail board. Tea-base options in generic honey milk and peach drinks use Black Tea and Green Tea respectively; no duplicate permutations. Retail taro and older pineapple series not in current ordering menu excluded.",
+    "retail": "Official SG site has no prices; gift-card shop and official order links do not expose verified retail drink prices. Current delivery prices excluded. Visually inspected Star Vista counter menu: pure tea3.80, bubble5.60,brown sugar milk5.80,sakura7.30,cassia mousse5.30,fruit6.20. Photo undated; page reviews dated May2026 do not establish image date. Other outlets show older3.50/5.50 and6.30 bubble; differences unresolved. These are last evidenced Star Vista regular retail prices, not asserted nationwide2026 prices. Honey additive price is ambiguous between1/1.5/2.5 so left blank. Other unverified retail prices blank.",
+    "nutrition": "No applicable official SG energy found through official site, ordering menu, official partner PDF and searches. Third-party SimpleMacros estimates rely on US/Doordash recipes and have materially conflicting high cream quantities. Philippine values use different sugar/preparation and have no verified SG serving match. Both rejected as direct SG values; use transparent ingredient estimates instead.",
+    "sourceDates": "Checked29Nov2026. Retail photo undated. Official partner PDF2020 excluded for current prices. SimpleMacros31Oct/5Nov2026 estimates not direct SG data. Seasonal Apple Cinnamon launched26Nov2026; Kyoho present on current official site and ordering menu."
+  },
+  "method": {
+    "preparation": "100%/Perfect sugar, regular ice; all included toppings counted once. Portions are assumed, not published recipes. Pure teas model30g sugar per500ml cup. Hot recipes use350ml nominal with smaller tea/milk/sugar portions where specified, not universal linear scaling. Honey milk tea uses Black Tea; peach uses Green Tea. Apple au Lait official site says oat milk while ordering distinguishes au Lait milk vs oat variant: ordering version retained, uncertainty explicit.",
+    "volume": "Regular500ml and Hot350ml are assumptions supported by third-party size leads, not verified brand specifications. Only one sold size; no L/1L values.",
+    "units": "milk/oat/cream/tea ml; fruit/sugar/honey/cinnamon g; pearls/konjac/mousse portions. Konjac uses hospital white-pearl42kcal proxy, not exact CHICHA recipe. Cream is dairy cream proxy; supplier unknown. Syrup-based fruit components approximated with fruit plus separate sugar.",
+    "energyPerUnit": {
+      "sugar": 4,
+      "honey": 3.04,
+      "milk": 0.65,
+      "oat": 0.61,
+      "cream": 3.35,
+      "apple": 0.52,
+      "grape": 0.69,
+      "peach": 0.39,
+      "lemon": 0.22,
+      "mango": 0.6,
+      "pineapple": 0.5,
+      "passionfruit": 0.97,
+      "pearls": 156,
+      "konjac": 42,
+      "mousse": 180,
+      "tea": 0.004,
+      "cinnamon": 2.47
+    },
+    "calculation": "cup=sum(quantity*energyPerUnit);per100ml=cup*100/nominalMl; whole kcal ROUND_HALF_UP, independent rounding. All populated fields numeric strings.",
+    "uncertainty": "Illustrative\u00b130% energy sensitivity per item; volume\u00b120% gives inverse per100ml sensitivity. These are scenarios, not CIs. Unknown syrup concentration, milk/cream supplier, hot portions and topping scoop size are material.",
+    "sampleSize": "0 cups measured; no sample-size inference or confidence interval is applicable.",
+    "validation": "ARS validate inline:11/11 fallacies checked. No group/population/diagnostic/longitudinal/causal/significance inference. Model-choice uncertainty addressed with disclosed ingredients, recipe transfer and sensitivity. Deterministic sums and rounding independently checked."
+  },
+  "humanizerReview": {
+    "draft": "Plain ingredient descriptions and serving labels.",
+    "antiAI": "No promotional, health or subjective tasting claims. Generic labels changed to Regular or Hot. Names preserve product wording.",
+    "final": "All54 names/descriptions, category headings, serving labels, metadata and logo alt reviewed. Sentence openings capitalised. No promotional health or subjective tasting claims, invented experiences, calorie estimation labels or source notes rendered."
+  },
+  "logo": {
+    "name": "CHICHA San Chen",
+    "alt": "CHICHA San Chen logo",
+    "url": "https://images.bbtea.sg/brands/chicha-san-chen-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.capitaland.com/sg/en/shop/malls/stores/chicha-san-chen.html",
+    "sourceImage": "https://www.capitaland.com/content/dam/capitaland-sites/singapore/shop/malls/lot-one/tenants/LO_ChiChaSanChen.png",
+    "sha256": "6134612f625c958efec5660ebd9ce43167fcbd5e312e922924940be728431981"
+  },
+  "items": [
+    {
+      "name": "Green Tea",
+      "slug": "green-tea-chicha-san-chen",
+      "category": "Freshly Brewed Tea",
+      "description": "Green Tea, brewed to order.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "sugar": 30
+      },
+      "rawCupKcal": 121.6,
+      "caloriesM": "122",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        85,
+        158
+      ],
+      "recordId": "reczELzElT0sZ9dKo"
+    },
+    {
+      "name": "Green Tea with Honey",
+      "slug": "green-tea-with-honey-chicha-san-chen",
+      "category": "Honey Tea",
+      "description": "Green Tea with honey.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "honey": 30,
+        "sugar": 10
+      },
+      "rawCupKcal": 132.8,
+      "caloriesM": "133",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        93,
+        173
+      ],
+      "recordId": "recF7kz85wXH89q8R"
+    },
+    {
+      "name": "Osmanthus Oolong Tea",
+      "slug": "osmanthus-oolong-tea-chicha-san-chen",
+      "category": "Freshly Brewed Tea",
+      "description": "Osmanthus Oolong Tea, brewed to order.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "sugar": 30
+      },
+      "rawCupKcal": 121.6,
+      "caloriesM": "122",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        85,
+        158
+      ],
+      "recordId": "rect4L04GdFSaZCjl"
+    },
+    {
+      "name": "Osmanthus Oolong Tea with Honey",
+      "slug": "osmanthus-oolong-tea-with-honey-chicha-san-chen",
+      "category": "Honey Tea",
+      "description": "Osmanthus Oolong Tea with honey.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "honey": 30,
+        "sugar": 10
+      },
+      "rawCupKcal": 132.8,
+      "caloriesM": "133",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        93,
+        173
+      ],
+      "recordId": "rechSC4SHuuaRUe7l"
+    },
+    {
+      "name": "High Mountain Pouchong Tea",
+      "slug": "high-mountain-pouchong-tea-chicha-san-chen",
+      "category": "Freshly Brewed Tea",
+      "description": "High Mountain Pouchong Tea, brewed to order.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "sugar": 30
+      },
+      "rawCupKcal": 121.6,
+      "caloriesM": "122",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        85,
+        158
+      ],
+      "recordId": "recX2Tt0brsI2NRYr"
+    },
+    {
+      "name": "High Mountain Pouchong Tea with Honey",
+      "slug": "high-mountain-pouchong-tea-with-honey-chicha-san-chen",
+      "category": "Honey Tea",
+      "description": "High Mountain Pouchong Tea with honey.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "honey": 30,
+        "sugar": 10
+      },
+      "rawCupKcal": 132.8,
+      "caloriesM": "133",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        93,
+        173
+      ],
+      "recordId": "recg33kqKquJ4fUXj"
+    },
+    {
+      "name": "Black Tea",
+      "slug": "black-tea-chicha-san-chen",
+      "category": "Freshly Brewed Tea",
+      "description": "Black Tea, brewed to order.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "sugar": 30
+      },
+      "rawCupKcal": 121.6,
+      "caloriesM": "122",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        85,
+        158
+      ],
+      "recordId": "rectCJJTxajwCoXzr"
+    },
+    {
+      "name": "Black Tea with Honey",
+      "slug": "black-tea-with-honey-chicha-san-chen",
+      "category": "Honey Tea",
+      "description": "Black Tea with honey.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "honey": 30,
+        "sugar": 10
+      },
+      "rawCupKcal": 132.8,
+      "caloriesM": "133",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        93,
+        173
+      ],
+      "recordId": "recvxA9lu2m536wZc"
+    },
+    {
+      "name": "Dong Ding Oolong Tea",
+      "slug": "dong-ding-oolong-tea-chicha-san-chen",
+      "category": "Freshly Brewed Tea",
+      "description": "Dong Ding Oolong Tea, brewed to order.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "sugar": 30
+      },
+      "rawCupKcal": 121.6,
+      "caloriesM": "122",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        85,
+        158
+      ],
+      "recordId": "rec5zYTsKC6XsggYL"
+    },
+    {
+      "name": "Dong Ding Oolong Tea with Honey",
+      "slug": "dong-ding-oolong-tea-with-honey-chicha-san-chen",
+      "category": "Honey Tea",
+      "description": "Dong Ding Oolong Tea with honey.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "honey": 30,
+        "sugar": 10
+      },
+      "rawCupKcal": 132.8,
+      "caloriesM": "133",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        93,
+        173
+      ],
+      "recordId": "reczeC4MqkZmiKIKK"
+    },
+    {
+      "name": "Cassia Black Tea",
+      "slug": "cassia-black-tea-chicha-san-chen",
+      "category": "Freshly Brewed Tea",
+      "description": "Cassia Black Tea, brewed to order.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "sugar": 30
+      },
+      "rawCupKcal": 121.6,
+      "caloriesM": "122",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        85,
+        158
+      ],
+      "recordId": "recb9LdknuXvjRD40"
+    },
+    {
+      "name": "Cassia Black Tea with Honey",
+      "slug": "cassia-black-tea-with-honey-chicha-san-chen",
+      "category": "Honey Tea",
+      "description": "Cassia Black Tea with honey.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 400,
+        "honey": 30,
+        "sugar": 10
+      },
+      "rawCupKcal": 132.8,
+      "caloriesM": "133",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        93,
+        173
+      ],
+      "recordId": "recFvDB4NCz3TOJuG"
+    },
+    {
+      "name": "Hot Green Tea",
+      "slug": "hot-green-tea-chicha-san-chen",
+      "category": "Hot Tea",
+      "description": "Hot green tea, brewed to order.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 350,
+        "sugar": 21
+      },
+      "rawCupKcal": 85.4,
+      "caloriesM": "85",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        60,
+        111
+      ],
+      "recordId": "recJdLOnKnioo0YG3"
+    },
+    {
+      "name": "Hot Green Tea with Honey",
+      "slug": "hot-green-tea-with-honey-chicha-san-chen",
+      "category": "Hot Honey Tea",
+      "description": "Green Tea with honey, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "honey": 21,
+        "sugar": 7
+      },
+      "rawCupKcal": 93.04,
+      "caloriesM": "93",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        65,
+        121
+      ],
+      "recordId": "recvh1NVYkBph7wV7"
+    },
+    {
+      "name": "Hot Osmanthus Oolong Tea",
+      "slug": "hot-osmanthus-oolong-tea-chicha-san-chen",
+      "category": "Hot Tea",
+      "description": "Hot osmanthus oolong tea, brewed to order.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 350,
+        "sugar": 21
+      },
+      "rawCupKcal": 85.4,
+      "caloriesM": "85",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        60,
+        111
+      ],
+      "recordId": "recM1yBK5Oz53VJCD"
+    },
+    {
+      "name": "Hot Osmanthus Oolong Tea with Honey",
+      "slug": "hot-osmanthus-oolong-tea-with-honey-chicha-san-chen",
+      "category": "Hot Honey Tea",
+      "description": "Osmanthus Oolong Tea with honey, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "honey": 21,
+        "sugar": 7
+      },
+      "rawCupKcal": 93.04,
+      "caloriesM": "93",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        65,
+        121
+      ],
+      "recordId": "recScPui0fGcp4vib"
+    },
+    {
+      "name": "Hot High Mountain Pouchong Tea",
+      "slug": "hot-high-mountain-pouchong-tea-chicha-san-chen",
+      "category": "Hot Tea",
+      "description": "Hot high mountain pouchong tea, brewed to order.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 350,
+        "sugar": 21
+      },
+      "rawCupKcal": 85.4,
+      "caloriesM": "85",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        60,
+        111
+      ],
+      "recordId": "rec1VHF1K5TcEQgLo"
+    },
+    {
+      "name": "Hot High Mountain Pouchong Tea with Honey",
+      "slug": "hot-high-mountain-pouchong-tea-with-honey-chicha-san-chen",
+      "category": "Hot Honey Tea",
+      "description": "High Mountain Pouchong Tea with honey, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "honey": 21,
+        "sugar": 7
+      },
+      "rawCupKcal": 93.04,
+      "caloriesM": "93",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        65,
+        121
+      ],
+      "recordId": "recdY1fyu9LkKP0b4"
+    },
+    {
+      "name": "Hot Black Tea",
+      "slug": "hot-black-tea-chicha-san-chen",
+      "category": "Hot Tea",
+      "description": "Hot black tea, brewed to order.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 350,
+        "sugar": 21
+      },
+      "rawCupKcal": 85.4,
+      "caloriesM": "85",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        60,
+        111
+      ],
+      "recordId": "recdb1j8ObvTQ1nsI"
+    },
+    {
+      "name": "Hot Black Tea with Honey",
+      "slug": "hot-black-tea-with-honey-chicha-san-chen",
+      "category": "Hot Honey Tea",
+      "description": "Black Tea with honey, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "honey": 21,
+        "sugar": 7
+      },
+      "rawCupKcal": 93.04,
+      "caloriesM": "93",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        65,
+        121
+      ],
+      "recordId": "recOrVRwNCkbKqjVq"
+    },
+    {
+      "name": "Hot Dong Ding Oolong Tea",
+      "slug": "hot-dong-ding-oolong-tea-chicha-san-chen",
+      "category": "Hot Tea",
+      "description": "Hot dong ding oolong tea, brewed to order.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 350,
+        "sugar": 21
+      },
+      "rawCupKcal": 85.4,
+      "caloriesM": "85",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        60,
+        111
+      ],
+      "recordId": "recSFUCl68D4I541X"
+    },
+    {
+      "name": "Hot Dong Ding Oolong Tea with Honey",
+      "slug": "hot-dong-ding-oolong-tea-with-honey-chicha-san-chen",
+      "category": "Hot Honey Tea",
+      "description": "Dong Ding Oolong Tea with honey, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "honey": 21,
+        "sugar": 7
+      },
+      "rawCupKcal": 93.04,
+      "caloriesM": "93",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        65,
+        121
+      ],
+      "recordId": "rec41EtOcvAd04T2a"
+    },
+    {
+      "name": "Hot Cassia Black Tea",
+      "slug": "hot-cassia-black-tea-chicha-san-chen",
+      "category": "Hot Tea",
+      "description": "Hot cassia black tea, brewed to order.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 350,
+        "sugar": 21
+      },
+      "rawCupKcal": 85.4,
+      "caloriesM": "85",
+      "caloriesPer100ml": "24",
+      "caloriesL": null,
+      "priceM": 3.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        60,
+        111
+      ],
+      "recordId": "rec3KGW9hJuvXdUmo"
+    },
+    {
+      "name": "Hot Cassia Black Tea with Honey",
+      "slug": "hot-cassia-black-tea-with-honey-chicha-san-chen",
+      "category": "Hot Honey Tea",
+      "description": "Cassia Black Tea with honey, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "honey": 21,
+        "sugar": 7
+      },
+      "rawCupKcal": 93.04,
+      "caloriesM": "93",
+      "caloriesPer100ml": "27",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        65,
+        121
+      ],
+      "recordId": "recz77ROTPwGZfiRt"
+    },
+    {
+      "name": "Bubble Milk Tea",
+      "slug": "bubble-milk-tea-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "Black tea with cream and tapioca pearls.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "cream": 40,
+        "sugar": 25,
+        "pearls": 1
+      },
+      "rawCupKcal": 391.2,
+      "caloriesM": "391",
+      "caloriesPer100ml": "78",
+      "caloriesL": null,
+      "priceM": 5.6,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        274,
+        509
+      ],
+      "recordId": "recZivVt8uQYbpWbw"
+    },
+    {
+      "name": "Fresh Milk with Brown Sugar Bubble",
+      "slug": "fresh-milk-with-brown-sugar-bubble-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "Fresh milk with brown sugar and tapioca pearls.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "milk": 250,
+        "sugar": 30,
+        "pearls": 1
+      },
+      "rawCupKcal": 438.5,
+      "caloriesM": "439",
+      "caloriesPer100ml": "88",
+      "caloriesL": null,
+      "priceM": 5.8,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        307,
+        570
+      ],
+      "recordId": "reciYu3KpSEoU4ybb"
+    },
+    {
+      "name": "Oat Milk with Brown Sugar Bubble",
+      "slug": "oat-milk-with-brown-sugar-bubble-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "Oat milk with brown sugar and tapioca pearls.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "oat": 250,
+        "sugar": 30,
+        "pearls": 1
+      },
+      "rawCupKcal": 428.5,
+      "caloriesM": "429",
+      "caloriesPer100ml": "86",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        300,
+        557
+      ],
+      "recordId": "recSfHhlVcVsoErnw"
+    },
+    {
+      "name": "Creamy Lemon Tart",
+      "slug": "creamy-lemon-tart-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "High Mountain Pouchong tea with lemon juice and mousse.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "lemon": 40,
+        "sugar": 30,
+        "mousse": 1
+      },
+      "rawCupKcal": 310.0,
+      "caloriesM": "310",
+      "caloriesPer100ml": "62",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        217,
+        403
+      ],
+      "recordId": "recQhOKd8BmA90iAl"
+    },
+    {
+      "name": "Mango Cream Pie",
+      "slug": "mango-cream-pie-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "High Mountain Pouchong tea with mango and mousse.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "mango": 100,
+        "sugar": 25,
+        "mousse": 1
+      },
+      "rawCupKcal": 341.2,
+      "caloriesM": "341",
+      "caloriesPer100ml": "68",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        239,
+        444
+      ],
+      "recordId": "recKUqyxASQ4jnWpk"
+    },
+    {
+      "name": "Fruit Tea",
+      "slug": "fruit-tea-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "Black tea with pineapple, passion fruit, lemon and seasonal fruit.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "pineapple": 50,
+        "passionfruit": 30,
+        "lemon": 20,
+        "apple": 40,
+        "sugar": 30
+      },
+      "rawCupKcal": 200.5,
+      "caloriesM": "201",
+      "caloriesPer100ml": "40",
+      "caloriesL": null,
+      "priceM": 6.2,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        140,
+        261
+      ],
+      "recordId": "recXjjqohPMjIC3Dh"
+    },
+    {
+      "name": "Perrier Lemon Black Tea",
+      "slug": "perrier-lemon-black-tea-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "Black tea with lemon juice and Perrier sparkling water.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 150,
+        "lemon": 40,
+        "sugar": 30
+      },
+      "rawCupKcal": 129.4,
+      "caloriesM": "129",
+      "caloriesPer100ml": "26",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        91,
+        168
+      ],
+      "recordId": "recaVFMTikGj99pj1"
+    },
+    {
+      "name": "Sakura Oat Milk Tea",
+      "slug": "sakura-oat-milk-tea-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "Sakura oat milk tea with sakura konjac jelly.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 200,
+        "oat": 200,
+        "sugar": 25,
+        "konjac": 1
+      },
+      "rawCupKcal": 264.8,
+      "caloriesM": "265",
+      "caloriesPer100ml": "53",
+      "caloriesL": null,
+      "priceM": 7.3,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        185,
+        344
+      ],
+      "recordId": "recoUjGd749clhZVH"
+    },
+    {
+      "name": "Iced Peach Tea with Konjac Jelly",
+      "slug": "iced-peach-tea-with-konjac-jelly-chicha-san-chen",
+      "category": "Peach Series",
+      "description": "Peach green tea with konjac jelly.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "peach": 100,
+        "sugar": 30,
+        "konjac": 1
+      },
+      "rawCupKcal": 202.2,
+      "caloriesM": "202",
+      "caloriesPer100ml": "40",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        142,
+        263
+      ],
+      "recordId": "recG7soubUZkiwE3Q"
+    },
+    {
+      "name": "Passion Fruit Summertini",
+      "slug": "passion-fruit-summertini-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "Tea with passion fruit.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 350,
+        "passionfruit": 80,
+        "sugar": 30
+      },
+      "rawCupKcal": 199.0,
+      "caloriesM": "199",
+      "caloriesPer100ml": "40",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        139,
+        259
+      ],
+      "recordId": "recMv8lF479IeZPfo"
+    },
+    {
+      "name": "Peach Tea with Mousse",
+      "slug": "peach-tea-with-mousse-chicha-san-chen",
+      "category": "Peach Series",
+      "description": "Peach green tea topped with mousse.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "peach": 100,
+        "sugar": 30,
+        "mousse": 1
+      },
+      "rawCupKcal": 340.2,
+      "caloriesM": "340",
+      "caloriesPer100ml": "68",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        238,
+        442
+      ],
+      "recordId": "recjm0vGSJLtaukwN"
+    },
+    {
+      "name": "Iced Peach Tea",
+      "slug": "iced-peach-tea-chicha-san-chen",
+      "category": "Peach Series",
+      "description": "Green tea with peach.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 350,
+        "peach": 100,
+        "sugar": 30
+      },
+      "rawCupKcal": 160.4,
+      "caloriesM": "160",
+      "caloriesPer100ml": "32",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        112,
+        209
+      ],
+      "recordId": "recEpG9CFdYouFTiU"
+    },
+    {
+      "name": "Perrier Sparkling Peach",
+      "slug": "perrier-sparkling-peach-chicha-san-chen",
+      "category": "Peach Series",
+      "description": "Peach with Perrier sparkling water.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "peach": 100,
+        "sugar": 30
+      },
+      "rawCupKcal": 159.0,
+      "caloriesM": "159",
+      "caloriesPer100ml": "32",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        111,
+        207
+      ],
+      "recordId": "recaPRK860hqkoaFV"
+    },
+    {
+      "name": "Fresh Honey Milk Tea",
+      "slug": "fresh-honey-milk-tea-chicha-san-chen",
+      "category": "Honey Milk Tea",
+      "description": "Black tea with honey and fresh milk.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 250,
+        "milk": 200,
+        "honey": 25,
+        "sugar": 10
+      },
+      "rawCupKcal": 247.0,
+      "caloriesM": "247",
+      "caloriesPer100ml": "49",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        173,
+        321
+      ],
+      "recordId": "recYOEHoKiaXW6oRI"
+    },
+    {
+      "name": "Oat Honey Milk Tea",
+      "slug": "oat-honey-milk-tea-chicha-san-chen",
+      "category": "Honey Milk Tea",
+      "description": "Black tea with honey and oat milk.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 250,
+        "oat": 200,
+        "honey": 25,
+        "sugar": 10
+      },
+      "rawCupKcal": 239.0,
+      "caloriesM": "239",
+      "caloriesPer100ml": "48",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        167,
+        311
+      ],
+      "recordId": "rec3oPPdqmUrYpWOB"
+    },
+    {
+      "name": "Honey Oat Green Milk Tea",
+      "slug": "honey-oat-green-milk-tea-chicha-san-chen",
+      "category": "Honey Milk Tea",
+      "description": "Green tea with honey and oat milk.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 250,
+        "oat": 200,
+        "honey": 25,
+        "sugar": 10
+      },
+      "rawCupKcal": 239.0,
+      "caloriesM": "239",
+      "caloriesPer100ml": "48",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        167,
+        311
+      ],
+      "recordId": "recYqWN7SdaTMHgYZ"
+    },
+    {
+      "name": "Hot Fresh Honey Milk Tea",
+      "slug": "hot-fresh-honey-milk-tea-chicha-san-chen",
+      "category": "Honey Milk Tea",
+      "description": "Black tea with honey and fresh milk, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 150,
+        "milk": 150,
+        "honey": 25,
+        "sugar": 10
+      },
+      "rawCupKcal": 214.1,
+      "caloriesM": "214",
+      "caloriesPer100ml": "61",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        150,
+        278
+      ],
+      "recordId": "recxcE5QyagmpqfZz"
+    },
+    {
+      "name": "Hot Oat Honey Milk Tea",
+      "slug": "hot-oat-honey-milk-tea-chicha-san-chen",
+      "category": "Honey Milk Tea",
+      "description": "Black tea with honey and oat milk, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 150,
+        "oat": 150,
+        "honey": 25,
+        "sugar": 10
+      },
+      "rawCupKcal": 208.1,
+      "caloriesM": "208",
+      "caloriesPer100ml": "59",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        146,
+        271
+      ],
+      "recordId": "reckCX7dz782z6Q2Q"
+    },
+    {
+      "name": "Hot Honey Oat Green Milk Tea",
+      "slug": "hot-honey-oat-green-milk-tea-chicha-san-chen",
+      "category": "Honey Milk Tea",
+      "description": "Green tea with honey and oat milk, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 150,
+        "oat": 150,
+        "honey": 25,
+        "sugar": 10
+      },
+      "rawCupKcal": 208.1,
+      "caloriesM": "208",
+      "caloriesPer100ml": "59",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        146,
+        271
+      ],
+      "recordId": "rec20K8R5nZFeK8yM"
+    },
+    {
+      "name": "Apple Cinnamon au Lait",
+      "slug": "apple-cinnamon-au-lait-chicha-san-chen",
+      "category": "Spin The Season",
+      "description": "Green tea with apple, cinnamon and fresh milk.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 200,
+        "milk": 200,
+        "apple": 60,
+        "cinnamon": 0.5,
+        "sugar": 20
+      },
+      "rawCupKcal": 243.235,
+      "caloriesM": "243",
+      "caloriesPer100ml": "49",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        170,
+        316
+      ],
+      "recordId": "reccn0n7TRhS9bkh0"
+    },
+    {
+      "name": "Apple Cinnamon Oat Milk",
+      "slug": "apple-cinnamon-oat-milk-chicha-san-chen",
+      "category": "Spin The Season",
+      "description": "Green tea with apple, cinnamon and oat milk.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 200,
+        "oat": 200,
+        "apple": 60,
+        "cinnamon": 0.5,
+        "sugar": 20
+      },
+      "rawCupKcal": 235.235,
+      "caloriesM": "235",
+      "caloriesPer100ml": "47",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        165,
+        306
+      ],
+      "recordId": "reciLcKYTmIsvoJvz"
+    },
+    {
+      "name": "Hot Apple Cinnamon au Lait",
+      "slug": "hot-apple-cinnamon-au-lait-chicha-san-chen",
+      "category": "Spin The Season",
+      "description": "Green tea with apple, cinnamon and fresh milk, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 100,
+        "milk": 150,
+        "apple": 60,
+        "cinnamon": 0.5,
+        "sugar": 20
+      },
+      "rawCupKcal": 210.335,
+      "caloriesM": "210",
+      "caloriesPer100ml": "60",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        147,
+        273
+      ],
+      "recordId": "reclrk6jgsZOKebBo"
+    },
+    {
+      "name": "Hot Apple Cinnamon Oat Milk",
+      "slug": "hot-apple-cinnamon-oat-milk-chicha-san-chen",
+      "category": "Spin The Season",
+      "description": "Green tea with apple, cinnamon and oat milk, served hot.",
+      "servingLabel": "Hot",
+      "nominalMl": 350,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 100,
+        "oat": 150,
+        "apple": 60,
+        "cinnamon": 0.5,
+        "sugar": 20
+      },
+      "rawCupKcal": 204.335,
+      "caloriesM": "204",
+      "caloriesPer100ml": "58",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        143,
+        266
+      ],
+      "recordId": "recqXSVuOqRq5K5dF"
+    },
+    {
+      "name": "Kyoho Velvet",
+      "slug": "kyoho-velvet-chicha-san-chen",
+      "category": "Spin The Season",
+      "description": "Kyoho grape drink topped with mousse.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "grape": 120,
+        "sugar": 25,
+        "mousse": 1
+      },
+      "rawCupKcal": 362.8,
+      "caloriesM": "363",
+      "caloriesPer100ml": "73",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        254,
+        472
+      ],
+      "recordId": "rec9O2Zh4aCrNLtwg"
+    },
+    {
+      "name": "Kyoho Sour",
+      "slug": "kyoho-sour-chicha-san-chen",
+      "category": "Spin The Season",
+      "description": "Kyoho grape drink with Taiwanese green lemon.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "grape": 120,
+        "lemon": 40,
+        "sugar": 25
+      },
+      "rawCupKcal": 191.6,
+      "caloriesM": "192",
+      "caloriesPer100ml": "38",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        134,
+        249
+      ],
+      "recordId": "recDINkiFKD1a0PZK"
+    },
+    {
+      "name": "Kyoho Jelly",
+      "slug": "kyoho-jelly-chicha-san-chen",
+      "category": "Spin The Season",
+      "description": "Osmanthus oolong tea with Kyoho grape and konjac jelly.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "grape": 120,
+        "sugar": 25,
+        "konjac": 1
+      },
+      "rawCupKcal": 226.0,
+      "caloriesM": "226",
+      "caloriesPer100ml": "45",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        158,
+        294
+      ],
+      "recordId": "recWX986GNN5iqknD"
+    },
+    {
+      "name": "Golden Kyoho Classic",
+      "slug": "golden-kyoho-classic-chicha-san-chen",
+      "category": "Spin The Season",
+      "description": "Osmanthus oolong tea with Kyoho grape.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 300,
+        "grape": 120,
+        "sugar": 25
+      },
+      "rawCupKcal": 184.0,
+      "caloriesM": "184",
+      "caloriesPer100ml": "37",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        129,
+        239
+      ],
+      "recordId": "recDViR3Dhx4PaIQ4"
+    },
+    {
+      "name": "Kyoho Sparkling",
+      "slug": "kyoho-sparkling-chicha-san-chen",
+      "category": "Spin The Season",
+      "description": "Kyoho grape with Perrier sparkling water and konjac jelly.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "grape": 120,
+        "sugar": 25,
+        "konjac": 1
+      },
+      "rawCupKcal": 224.8,
+      "caloriesM": "225",
+      "caloriesPer100ml": "45",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        157,
+        292
+      ],
+      "recordId": "recR2BHEgXyasfPjN"
+    },
+    {
+      "name": "Cassia Black Tea with Mousse",
+      "slug": "cassia-black-tea-with-mousse-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "Cassia black tea topped with mousse.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 350,
+        "sugar": 30,
+        "mousse": 1
+      },
+      "rawCupKcal": 301.4,
+      "caloriesM": "301",
+      "caloriesPer100ml": "60",
+      "caloriesL": null,
+      "priceM": 5.3,
+      "priceL": null,
+      "priceSource": "starVistaBoard",
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        211,
+        392
+      ],
+      "recordId": "recwxqJ81hqV7VIGv"
+    },
+    {
+      "name": "Dong Ding Oolong Fresh Milk Tea",
+      "slug": "dong-ding-oolong-fresh-milk-tea-chicha-san-chen",
+      "category": "Popular Drinks",
+      "description": "Dong Ding oolong tea with fresh milk.",
+      "servingLabel": "Regular",
+      "nominalMl": 500,
+      "volumeBasis": "assumed",
+      "recipe": {
+        "tea": 250,
+        "milk": 200,
+        "sugar": 25
+      },
+      "rawCupKcal": 231.0,
+      "caloriesM": "231",
+      "caloriesPer100ml": "46",
+      "caloriesL": null,
+      "priceM": null,
+      "priceL": null,
+      "priceSource": null,
+      "calorieBasis": "ingredient-based estimate",
+      "sensitivityCupKcal": [
+        162,
+        300
+      ],
+      "recordId": "rec0vnckaYCMUdNxD"
+    }
+  ],
+  "verification": {
+    "airtable": "54 records read back; exact names, unique slugs, links, prices and calorie strings matched import.",
+    "tests": "68/68 project tests passed",
+    "build": "npm run build:verify passed;4606 pages;0 broken internal links",
+    "strictLinks": "node scripts/internal-link-audit.mjs --fail-on-error passed",
+    "builtPages": "57 pages checked:54 drink pages,menu,hub,brand;54 numeric calorie pairs;37 ASCII price hyphens;17 applicable Menu offers;no menu source notes or calorie explanation labels",
+    "logo": "Remote R2 upload complete;public asset checksum equals recovery WebP;menu/header and hub use logo with factual alt text",
+    "responsive": "Desktop1280px and mobile390px inspected;logo clear and complete;mobile document390px with contained focusable scrolling tables",
+    "humanizer": "Final copy review completed after all wording changes;names, descriptions, headings, labels, metadata and alt text checked",
+    "graphify": "graphify update . completed;unrelated generated graph kept unstaged"
+  }
+}
