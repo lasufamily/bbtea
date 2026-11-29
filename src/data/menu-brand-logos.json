@@ -148,5 +148,15 @@
     "sourcePage": "https://www.capitaland.com/sg/en/shop/malls/stores/chicha-san-chen.html",
     "sourceImage": "https://www.capitaland.com/content/dam/capitaland-sites/singapore/shop/malls/lot-one/tenants/LO_ChiChaSanChen.png",
     "sha256": "6134612f625c958efec5660ebd9ce43167fcbd5e312e922924940be728431981"
+  },
+  "wanpo-tea-shop": {
+    "name": "Wanpo Tea Shop",
+    "alt": "Wanpo Tea Shop logo",
+    "url": "https://images.bbtea.sg/brands/wanpo-tea-shop-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.nex.com.sg/Directory/Shop/DFtpfGeKa8CtGsS_2bXcNZAA_3d_3d/Hb27JaWNtlg3aS26QjsZNw_3d_3d",
+    "sourceImage": "https://www.nex.com.sg/Image/Thumbnail?filename=5CltZDxAb5UxaGDnOZV41g38iN_2bHY4yG8HhRmEuIv35P32b_2fDuVEy_2bJ5pJm9A2e_2f&width=500&height=500",
+    "sha256": "ec31eb441b512f9aea8af89dcb7a16028521e565eb711531633e45dc3bdb138a"
   }
 }

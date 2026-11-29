@@ -1,0 +1,271 @@
+{
+  "island-black-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "luye-biluochun-green-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "alishan-oolong-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "muzha-baozhong-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "earl-grey-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "golden-barley-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "wanpo-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "green-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "alishan-oolong-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "earl-grey-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "golden-barley-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "boba-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "black-tea-latte-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "oolong-tea-latte-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "golden-barley-oat-milk-latte-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "taro-milk-wanpo-tea-shop": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "boba-taro-milk-wanpo-tea-shop": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "red-bean-jelly-milk-wanpo-tea-shop": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "purple-rice-taro-milk-wanpo-tea-shop": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "taro-green-milk-tea-with-taro-balls-wanpo-tea-shop": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "custard-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "custard-milk-tea-with-oreo-wanpo-tea-shop": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "custard-boba-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "custard-boba-milk-tea-with-oreo-wanpo-tea-shop": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "matcha-custard-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "aiyu-jelly-lemon-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "lemon-baozhong-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "iced-lemon-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "grapefruit-green-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "sugar-cane-baozhong-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "sugar-cane-lemonade-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "winter-melon-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "winter-melon-lemonade-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "winter-melon-barley-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "mango-pomelo-sago-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "mung-bean-smoothie-with-milk-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "mung-bean-smoothie-with-boba-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "aiyu-mango-iced-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "mochi-soy-creme-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "mochi-soy-creme-tea-latte-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "cheese-creme-brulee-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "cheese-creme-brulee-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "cheese-creme-brulee-tea-latte-wanpo-tea-shop": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "rice-mochi-tea-latte-wanpo-tea-shop": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "rice-mochi-taro-milk-tea-wanpo-tea-shop": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "rice-mochi-strawberry-milk-wanpo-tea-shop": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "cheese-cream-matcha-latte-wanpo-tea-shop": {
+    "sizes": [
+      "L"
+    ]
+  }
+}

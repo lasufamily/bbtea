@@ -1,0 +1,2013 @@
+{
+  "requestId": "01a22737-7e0a-7aa0-b50e-89c711939012:wanpo-menu",
+  "checkedDate": "2026-11-29",
+  "brandId": "recxX1kBKYgkpV0Pa",
+  "sources": {
+    "officialSingapore": "https://www.instagram.com/wanpotea_sg/",
+    "officialBrandProducts": "https://wanpotea.us/drink",
+    "currentSingapore": "https://www.foodpanda.sg/restaurant/yo9u/wanpo-tea-shop-singpost-centre-yo9u",
+    "otherOutlet": "https://www.foodpanda.sg/restaurant/m7nt/wanpo-tea-shop-suntec-city",
+    "retailContext": "https://visitjurong.com/shop/wanpo-tea-shop-jem",
+    "retailBoard": "https://assets.visitjurong.com/312044/dedd0b2d68.jpg",
+    "retailConflictingBoard": "https://assets.visitjurong.com/312123/d72445581c.jpg",
+    "oldRetail": "https://eatbook.sg/wanpo-tea-shop/amp/",
+    "recentRetailReview": "https://burpple.com/wanpo-tea-shop-lazada-one",
+    "unverifiedOrdering": "https://take.app/6597734301",
+    "foreignComparator": "https://www.foodpanda.com.tw/en/restaurant/o88w/wan-bo-dao-yu-hong-cha-tai-bei-zhong-shan-dian-o88w",
+    "milk": "https://www.fatsecret.com.sg/calories-nutrition/farmhouse/fresh-milk/100ml",
+    "oat": "https://www.oatly.com/en-au/random-answers/17-facts-about-oatly-and-nutrition?modal=table-two",
+    "cream": "https://www.anchordairy.com/pacific/en/products/cream-custard/anchor-whipping-cream.html",
+    "toppings": "https://mtalvernia.sg/education/whats-in-my-bubble-tea/",
+    "fruit": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf",
+    "sugar": "https://www.fao.org/4/x0242e/x0242e02.htm",
+    "creamer": "https://www.nestle-family.com/en/products/nestle-coffee-mate-original",
+    "taro": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf"
+  },
+  "research": {
+    "availability": "Union of current Singapore SingPost and Suntec ordering lists; not every size at every outlet. Promotional bow variants merged into one identical strawberry drink; duplicated Highlights merged. Standalone toppings/desserts excluded. Older board-only peach/grape/oreo-cheese products and hot variants excluded without current ordering corroboration. 2026 OSAMU launch drinks not in current ordering lists excluded.",
+    "retail": "Photo07 is an undated JEM digital counter board, visually inspected and directly mapped by drink and size; dates not asserted. Different older-looking printed boards use higher prices and Cheese Oreo instead of current Creme Brulee. No dependable chronological ordering. Values are last evidenced retail for the chosen photo, not a claim of nationwide current prices. Burpple has different outlet/date prices; no false reconciliation or delivery conversion. Unverified Take App prices rejected because owner/date/size/basis unclear. Unsupported per-size retail remains null, rendered ASCII hyphen.",
+    "nutrition": "Official SG Instagram inaccessible and no applicable SG nutrition surfaced in official/ordering searches. Official US products are foreign and not direct SG nutrition. Taiwan same-brand totals corroborated across multiple ordering branches but maximum full-sugar recipes and country transfer remain uncertain: used only as comparable estimates for matching milk/tea styles. Other items ingredient estimates. No certification inferred.",
+    "dates": "All checked29Nov2026. Retail photos undated. Eatbook29Nov2021 stale excluded; Burpple2024-2025 outlet-specific. Singapore ordering page current crawl last week; index can differ from live inventory."
+  },
+  "method": {
+    "preparation": "100% sugar, regular ice; Golden Barley Tea follows Singapore no-sugar description. Fixed ice where stated; included toppings once. Generic customisable tea/latte uses black tea. All portions assumed, never a measured brand recipe.",
+    "volume": "500ml M/700ml L are printed on JEM counter board; retained as nominal cups, not liquid fill after ice/toppings.",
+    "calculation": "Cup=sum(quantity*energyPerUnit); per100ml=cup*100/nominalCupMl. Foreign comparator totals retained size-specifically as estimates; per100ml from M. ROUND_HALF_UP whole kcal. Same ingredient quantities scale1.4 for L except fixed finishing portions.",
+    "units": "g solids, ml liquids; supplier not known. Custard1.5,soyCream2.5,mochi2.2,yellowJelly1.1 kcal/g are model proxies for composition, not sourced exact recipes. Cooked boba2kcal/g and cooked sago1.3 reflect generic hydrated starch portions; cooking/syrup uncertainty material. Creamer5.46kcal/g uses Nestle original as composition proxy, not claim of Wanpo supplier. Milk-tea reconstructed base assumes35g creamer per180ml displaced milk; fresh-milk lattes separate.",
+    "energyPerUnit": {
+      "sugar": 4,
+      "milk": 0.65,
+      "oat": 0.61,
+      "cream": 3.35,
+      "soyCream": 2.5,
+      "custard": 1.5,
+      "oreo": 4.76,
+      "taro": 1.42,
+      "coconutMilk": 1.7,
+      "cookedPurpleRice": 1.3,
+      "cookedMungBean": 1.05,
+      "mango": 0.6,
+      "pomelo": 0.38,
+      "strawberry": 0.32,
+      "grapefruit": 0.42,
+      "lemon": 0.22,
+      "sugarcaneJuice": 0.74,
+      "cookedSago": 1.3,
+      "cookedBoba": 2,
+      "mochi": 2.2,
+      "aiyu": 0.1,
+      "redBeanPaste": 2.2,
+      "yellowJelly": 1.1,
+      "matcha": 3.24,
+      "tea": 0.004,
+      "creamer": 5.46
+    },
+    "uncertainty": "Illustrative ±30% cup energy sensitivity; for branded comparator transfer widen to ±40%. Not a confidence interval. Volume ±10% affects per100ml inversely; unknown creamer/foam/fruit/syrup and topping scoop sizes dominate.",
+    "sampleSize": "0 cups measured. Deterministic recipe models; no inferential sample size, statistical test or CI applicable.",
+    "validation": "ARS validate inline11/11 fallacies checked: no group trends/ecological/selection/collider/diagnostic/repeated/attrition/multiple-tests/causal/reverse inference. Forking/model choices disclosed with sensitivity; no health ranking. Arithmetic rerun independently before delivery."
+  },
+  "humanizerReview": {
+    "draft": "Factual ingredient descriptions, product names, category labels and logo alt.",
+    "antiAI": "Removed delivery-platform generic rich/savory/comforting prose. No invented taste, experience, health or official nutrition claims.",
+    "final": "Reviewed all names/descriptions/labels and inherited metadata. Plain language; no source content or calorie explanations rendered."
+  },
+  "verification": {
+    "airtable": "47 records read back with exact names, descriptions, categories, prices, numeric calorie strings and Wanpo brand links; no slug collisions or duplicates. Menu record recXYNrWNi0XCBoeZ created.",
+    "project": "68 tests passed; build:verify and strict internal-link audit passed with zero broken links. Existing low-inlink advisory warnings remain.",
+    "pages": "All47 built drink pages and menu verified using the accompanying reproducible Python checker, including calorie arithmetic, missing-price hyphens, source suppression and logo links.",
+    "visual": "Desktop1440px and mobile390px inspected. Logo loads at640px intrinsic size on menu and hub. Seven-column tables scroll inside focusable regions; no whole-page overflow.",
+    "logo": "Remote R2 upload completed and public bytes match SHA256 ec31eb441b512f9aea8af89dcb7a16028521e565eb711531633e45dc3bdb138a.",
+    "humanizerFinal": "Reviewed all47 product names/descriptions, category labels, inherited headings/metadata, size labels and logo alt. Factual ingredient language; no promotional health claims, invented experience, source notes or calorie explanations.",
+    "graph": "graphify update . completed; unrelated generated graph files excluded from commit."
+  },
+  "items": [
+    {
+      "name": "Island Black Tea",
+      "slug": "island-black-tea-wanpo-tea-shop",
+      "recordId": "recoM7nsQB5vLiGcE",
+      "category": "Pure Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 2.8,
+      "priceL": 3.8,
+      "description": "Island Black Tea, served iced.",
+      "caloriesPer100ml": "24",
+      "caloriesM": "122",
+      "caloriesL": "171",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 450,
+          "sugar": 30
+        },
+        "L": {
+          "tea": 630.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 121.8,
+        "L": 170.52
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          85,
+          158
+        ],
+        "L": [
+          119,
+          222
+        ]
+      }
+    },
+    {
+      "name": "Luye Biluochun Green Tea",
+      "slug": "luye-biluochun-green-tea-wanpo-tea-shop",
+      "recordId": "recHbyA2vPNjxgEDY",
+      "category": "Pure Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 2.8,
+      "priceL": 3.8,
+      "description": "Luye Biluochun Green Tea, served iced.",
+      "caloriesPer100ml": "24",
+      "caloriesM": "122",
+      "caloriesL": "171",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 450,
+          "sugar": 30
+        },
+        "L": {
+          "tea": 630.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 121.8,
+        "L": 170.52
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          85,
+          158
+        ],
+        "L": [
+          119,
+          222
+        ]
+      }
+    },
+    {
+      "name": "Alishan Oolong Tea",
+      "slug": "alishan-oolong-tea-wanpo-tea-shop",
+      "recordId": "recoQv5TpwU3FSc7O",
+      "category": "Pure Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 2.8,
+      "priceL": 3.8,
+      "description": "Alishan Oolong Tea, served iced.",
+      "caloriesPer100ml": "24",
+      "caloriesM": "122",
+      "caloriesL": "171",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 450,
+          "sugar": 30
+        },
+        "L": {
+          "tea": 630.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 121.8,
+        "L": 170.52
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          85,
+          158
+        ],
+        "L": [
+          119,
+          222
+        ]
+      }
+    },
+    {
+      "name": "Muzha Baozhong Tea",
+      "slug": "muzha-baozhong-tea-wanpo-tea-shop",
+      "recordId": "rec3tuDiNtkgUew1B",
+      "category": "Pure Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 2.9,
+      "priceL": 3.9,
+      "description": "Muzha Baozhong Tea, served iced.",
+      "caloriesPer100ml": "24",
+      "caloriesM": "122",
+      "caloriesL": "171",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 450,
+          "sugar": 30
+        },
+        "L": {
+          "tea": 630.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 121.8,
+        "L": 170.52
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          85,
+          158
+        ],
+        "L": [
+          119,
+          222
+        ]
+      }
+    },
+    {
+      "name": "Earl Grey Tea",
+      "slug": "earl-grey-tea-wanpo-tea-shop",
+      "recordId": "recVf0QJlgOW1mXXQ",
+      "category": "Pure Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Earl Grey Tea, served iced.",
+      "caloriesPer100ml": "24",
+      "caloriesM": "122",
+      "caloriesL": "171",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 450,
+          "sugar": 30
+        },
+        "L": {
+          "tea": 630.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 121.8,
+        "L": 170.52
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "M": [
+          85,
+          158
+        ],
+        "L": [
+          119,
+          222
+        ]
+      }
+    },
+    {
+      "name": "Golden Barley Tea",
+      "slug": "golden-barley-tea-wanpo-tea-shop",
+      "recordId": "recB8la4wUeIb2dr0",
+      "category": "Pure Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 2.8,
+      "priceL": 3.8,
+      "description": "Unsweetened barley tea.",
+      "caloriesPer100ml": "0",
+      "caloriesM": "2",
+      "caloriesL": "3",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 450
+        },
+        "L": {
+          "tea": 630.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 1.8,
+        "L": 2.52
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          1,
+          2
+        ],
+        "L": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "Wanpo Milk Tea",
+      "slug": "wanpo-milk-tea-wanpo-tea-shop",
+      "recordId": "reczOXjU6oDRgUquW",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.6,
+      "priceL": 4.6,
+      "description": "Island black tea with creamer.",
+      "caloriesPer100ml": "66",
+      "caloriesM": "332",
+      "caloriesL": "438",
+      "energyBasis": "estimated from foreign same-brand comparator",
+      "recipes": {},
+      "comparatorTotals": {
+        "M": 332,
+        "L": 438
+      },
+      "unroundedCupKcal": {
+        "M": 332,
+        "L": 438
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          199,
+          465
+        ],
+        "L": [
+          263,
+          613
+        ]
+      }
+    },
+    {
+      "name": "Green Milk Tea",
+      "slug": "green-milk-tea-wanpo-tea-shop",
+      "recordId": "recKVtEd7NlRK8AO5",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.6,
+      "priceL": 4.6,
+      "description": "Biluochun green tea with creamer.",
+      "caloriesPer100ml": "66",
+      "caloriesM": "332",
+      "caloriesL": "438",
+      "energyBasis": "estimated from foreign same-brand comparator",
+      "recipes": {},
+      "comparatorTotals": {
+        "M": 332,
+        "L": 438
+      },
+      "unroundedCupKcal": {
+        "M": 332,
+        "L": 438
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          199,
+          465
+        ],
+        "L": [
+          263,
+          613
+        ]
+      }
+    },
+    {
+      "name": "Alishan Oolong Milk Tea",
+      "slug": "alishan-oolong-milk-tea-wanpo-tea-shop",
+      "recordId": "recgb1saaOzUfiFlt",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.6,
+      "priceL": 4.6,
+      "description": "Alishan oolong tea with creamer.",
+      "caloriesPer100ml": "66",
+      "caloriesM": "332",
+      "caloriesL": "438",
+      "energyBasis": "estimated from foreign same-brand comparator",
+      "recipes": {},
+      "comparatorTotals": {
+        "M": 332,
+        "L": 438
+      },
+      "unroundedCupKcal": {
+        "M": 332,
+        "L": 438
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          199,
+          465
+        ],
+        "L": [
+          263,
+          613
+        ]
+      }
+    },
+    {
+      "name": "Earl Grey Milk Tea",
+      "slug": "earl-grey-milk-tea-wanpo-tea-shop",
+      "recordId": "recG048qWK3G43Skv",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Earl Grey tea with creamer.",
+      "caloriesPer100ml": "66",
+      "caloriesM": "332",
+      "caloriesL": "438",
+      "energyBasis": "estimated from foreign same-brand comparator",
+      "recipes": {},
+      "comparatorTotals": {
+        "M": 332,
+        "L": 438
+      },
+      "unroundedCupKcal": {
+        "M": 332,
+        "L": 438
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "M": [
+          199,
+          465
+        ],
+        "L": [
+          263,
+          613
+        ]
+      }
+    },
+    {
+      "name": "Golden Barley Milk Tea",
+      "slug": "golden-barley-milk-tea-wanpo-tea-shop",
+      "recordId": "recBIXmaIoRXwvgO7",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.6,
+      "priceL": 4.6,
+      "description": "Barley tea with creamer.",
+      "caloriesPer100ml": "49",
+      "caloriesM": "247",
+      "caloriesL": "355",
+      "energyBasis": "estimated from foreign same-brand comparator",
+      "recipes": {},
+      "comparatorTotals": {
+        "M": 247,
+        "L": 355
+      },
+      "unroundedCupKcal": {
+        "M": 247,
+        "L": 355
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          148,
+          346
+        ],
+        "L": [
+          213,
+          497
+        ]
+      }
+    },
+    {
+      "name": "Boba Milk Tea",
+      "slug": "boba-milk-tea-wanpo-tea-shop",
+      "recordId": "rec9FyVGmOmvmrZvp",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.5,
+      "priceL": 5.5,
+      "description": "Wanpo milk tea with boba.",
+      "caloriesPer100ml": "101",
+      "caloriesM": "507",
+      "caloriesL": "725",
+      "energyBasis": "estimated from foreign same-brand comparator",
+      "recipes": {},
+      "comparatorTotals": {
+        "M": 507,
+        "L": 725
+      },
+      "unroundedCupKcal": {
+        "M": 507,
+        "L": 725
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          304,
+          710
+        ],
+        "L": [
+          435,
+          1015
+        ]
+      }
+    },
+    {
+      "name": "Black Tea Latte",
+      "slug": "black-tea-latte-wanpo-tea-shop",
+      "recordId": "recFo1CwepAXVSLl5",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 5.4,
+      "description": "Black tea with fresh milk.",
+      "caloriesPer100ml": "50",
+      "caloriesM": "250",
+      "caloriesL": "329",
+      "energyBasis": "estimated from foreign same-brand comparator",
+      "recipes": {},
+      "comparatorTotals": {
+        "M": 250,
+        "L": 329
+      },
+      "unroundedCupKcal": {
+        "M": 250,
+        "L": 329
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          150,
+          350
+        ],
+        "L": [
+          197,
+          461
+        ]
+      }
+    },
+    {
+      "name": "Oolong Tea Latte",
+      "slug": "oolong-tea-latte-wanpo-tea-shop",
+      "recordId": "recGO9uRpw8tEJGvv",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 5.4,
+      "description": "Oolong tea with fresh milk.",
+      "caloriesPer100ml": "50",
+      "caloriesM": "250",
+      "caloriesL": "329",
+      "energyBasis": "estimated from foreign same-brand comparator",
+      "recipes": {},
+      "comparatorTotals": {
+        "M": 250,
+        "L": 329
+      },
+      "unroundedCupKcal": {
+        "M": 250,
+        "L": 329
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          150,
+          350
+        ],
+        "L": [
+          197,
+          461
+        ]
+      }
+    },
+    {
+      "name": "Golden Barley Oat Milk Latte",
+      "slug": "golden-barley-oat-milk-latte-wanpo-tea-shop",
+      "recordId": "recxrXlbxW1HjTF6p",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.2,
+      "priceL": 5.7,
+      "description": "Barley tea with oat milk.",
+      "caloriesPer100ml": "46",
+      "caloriesM": "231",
+      "caloriesL": "323",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "oat": 180,
+          "sugar": 30
+        },
+        "L": {
+          "tea": 392.0,
+          "oat": 252.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 230.92,
+        "L": 323.288
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          162,
+          300
+        ],
+        "L": [
+          226,
+          420
+        ]
+      }
+    },
+    {
+      "name": "Taro Milk",
+      "slug": "taro-milk-wanpo-tea-shop",
+      "recordId": "reclSGpW6ESrZDdtq",
+      "category": "Milk Tea",
+      "sizes": [
+        "M"
+      ],
+      "priceM": 5.7,
+      "priceL": null,
+      "description": "Fresh milk with taro, served with fixed ice.",
+      "caloriesPer100ml": "74",
+      "caloriesM": "370",
+      "caloriesL": null,
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "milk": 250,
+          "taro": 90,
+          "sugar": 20
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 370.3
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          259,
+          481
+        ]
+      }
+    },
+    {
+      "name": "Boba Taro Milk",
+      "slug": "boba-taro-milk-wanpo-tea-shop",
+      "recordId": "recvSQZ0ONjGGVsv8",
+      "category": "Milk Tea",
+      "sizes": [
+        "M"
+      ],
+      "priceM": 6.2,
+      "priceL": null,
+      "description": "Fresh milk with taro and boba, served with fixed ice.",
+      "caloriesPer100ml": "91",
+      "caloriesM": "457",
+      "caloriesL": null,
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "milk": 220,
+          "taro": 80,
+          "cookedBoba": 60,
+          "sugar": 20
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 456.6
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          320,
+          594
+        ]
+      }
+    },
+    {
+      "name": "Red Bean Jelly Milk",
+      "slug": "red-bean-jelly-milk-wanpo-tea-shop",
+      "recordId": "reczeWKcmsfuZaRzv",
+      "category": "Milk Tea",
+      "sizes": [
+        "M"
+      ],
+      "priceM": 5.7,
+      "priceL": null,
+      "description": "Fresh milk with red bean and yellow jelly, served with fixed ice.",
+      "caloriesPer100ml": "82",
+      "caloriesM": "410",
+      "caloriesL": null,
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "milk": 250,
+          "redBeanPaste": 60,
+          "yellowJelly": 50,
+          "sugar": 15
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 409.5
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          287,
+          532
+        ]
+      }
+    },
+    {
+      "name": "Purple Rice Taro Milk",
+      "slug": "purple-rice-taro-milk-wanpo-tea-shop",
+      "recordId": "recWgoGdcHAkcRnXp",
+      "category": "Milk Tea",
+      "sizes": [
+        "M"
+      ],
+      "priceM": 6.7,
+      "priceL": null,
+      "description": "Coconut milk with purple rice and taro.",
+      "caloriesPer100ml": "116",
+      "caloriesM": "578",
+      "caloriesL": null,
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "coconutMilk": 180,
+          "taro": 80,
+          "cookedPurpleRice": 60,
+          "sugar": 20
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 577.6
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          404,
+          751
+        ]
+      }
+    },
+    {
+      "name": "Taro Green Milk Tea with Taro Balls",
+      "slug": "taro-green-milk-tea-with-taro-balls-wanpo-tea-shop",
+      "recordId": "recvOy2AjlQcPMoaf",
+      "category": "Milk Tea",
+      "sizes": [
+        "M"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Green milk tea with taro and taro balls.",
+      "caloriesPer100ml": "95",
+      "caloriesM": "474",
+      "caloriesL": null,
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 150,
+          "sugar": 25,
+          "taro": 80,
+          "mochi": 60,
+          "creamer": 23.33
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 473.5818
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "M": [
+          332,
+          616
+        ]
+      }
+    },
+    {
+      "name": "Custard Milk Tea",
+      "slug": "custard-milk-tea-wanpo-tea-shop",
+      "recordId": "rec03UyOwNLZL4GGo",
+      "category": "Milk Tea",
+      "sizes": [
+        "M"
+      ],
+      "priceM": 4.8,
+      "priceL": null,
+      "description": "Milk tea with custard.",
+      "caloriesPer100ml": "80",
+      "caloriesM": "402",
+      "caloriesL": null,
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "sugar": 30,
+          "custard": 60,
+          "creamer": 35.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 402.21999999999997
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          282,
+          523
+        ]
+      }
+    },
+    {
+      "name": "Custard Milk Tea with Oreo",
+      "slug": "custard-milk-tea-with-oreo-wanpo-tea-shop",
+      "recordId": "recLzFEOYtj58Gdmf",
+      "category": "Milk Tea",
+      "sizes": [
+        "M"
+      ],
+      "priceM": 5.3,
+      "priceL": null,
+      "description": "Milk tea with custard and Oreo pieces.",
+      "caloriesPer100ml": "92",
+      "caloriesM": "459",
+      "caloriesL": null,
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "sugar": 30,
+          "custard": 60,
+          "oreo": 12,
+          "creamer": 35.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 459.34
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          322,
+          597
+        ]
+      }
+    },
+    {
+      "name": "Custard Boba Milk Tea",
+      "slug": "custard-boba-milk-tea-wanpo-tea-shop",
+      "recordId": "recLx2W2yjYV9VIg0",
+      "category": "Milk Tea",
+      "sizes": [
+        "M"
+      ],
+      "priceM": 5.8,
+      "priceL": null,
+      "description": "Milk tea with custard and boba.",
+      "caloriesPer100ml": "104",
+      "caloriesM": "522",
+      "caloriesL": null,
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "sugar": 30,
+          "custard": 60,
+          "cookedBoba": 60,
+          "creamer": 35.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 522.22
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          366,
+          679
+        ]
+      }
+    },
+    {
+      "name": "Custard Boba Milk Tea with Oreo",
+      "slug": "custard-boba-milk-tea-with-oreo-wanpo-tea-shop",
+      "recordId": "reccrbfQALF7orbFI",
+      "category": "Milk Tea",
+      "sizes": [
+        "M"
+      ],
+      "priceM": 6.2,
+      "priceL": null,
+      "description": "Milk tea with custard and boba and Oreo pieces.",
+      "caloriesPer100ml": "116",
+      "caloriesM": "579",
+      "caloriesL": null,
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "sugar": 30,
+          "custard": 60,
+          "cookedBoba": 60,
+          "oreo": 12,
+          "creamer": 35.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 579.34
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          406,
+          753
+        ]
+      }
+    },
+    {
+      "name": "Matcha Custard Milk Tea",
+      "slug": "matcha-custard-milk-tea-wanpo-tea-shop",
+      "recordId": "recE6eMqe98IHCyQQ",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Milk tea with custard and matcha.",
+      "caloriesPer100ml": "82",
+      "caloriesM": "412",
+      "caloriesL": "537",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "sugar": 30,
+          "custard": 60,
+          "matcha": 3,
+          "creamer": 35.0
+        },
+        "L": {
+          "tea": 392.0,
+          "sugar": 42.0,
+          "custard": 60,
+          "matcha": 3,
+          "creamer": 49.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 411.94,
+        "L": 536.828
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "M": [
+          288,
+          536
+        ],
+        "L": [
+          376,
+          698
+        ]
+      }
+    },
+    {
+      "name": "Aiyu Jelly Lemon Tea",
+      "slug": "aiyu-jelly-lemon-tea-wanpo-tea-shop",
+      "recordId": "rec7qoyWyxwY4bjZL",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.5,
+      "priceL": 5.5,
+      "description": "Lemon tea with aiyu jelly.",
+      "caloriesPer100ml": "36",
+      "caloriesM": "178",
+      "caloriesL": "249",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 320,
+          "lemon": 40,
+          "sugar": 40,
+          "aiyu": 80
+        },
+        "L": {
+          "tea": 448.0,
+          "lemon": 56.0,
+          "sugar": 56.0,
+          "aiyu": 112.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 178.08,
+        "L": 249.312
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          125,
+          232
+        ],
+        "L": [
+          175,
+          324
+        ]
+      }
+    },
+    {
+      "name": "Lemon Baozhong Tea",
+      "slug": "lemon-baozhong-tea-wanpo-tea-shop",
+      "recordId": "recuYVgqHeOMaj0nH",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Baozhong tea with lemon.",
+      "caloriesPer100ml": "30",
+      "caloriesM": "150",
+      "caloriesL": "211",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 400,
+          "lemon": 40,
+          "sugar": 35
+        },
+        "L": {
+          "tea": 560.0,
+          "lemon": 56.0,
+          "sugar": 49.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 150.4,
+        "L": 210.56
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "M": [
+          105,
+          196
+        ],
+        "L": [
+          147,
+          274
+        ]
+      }
+    },
+    {
+      "name": "Iced Lemon Tea",
+      "slug": "iced-lemon-tea-wanpo-tea-shop",
+      "recordId": "reclpqV13WSGHMSoY",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Black tea with lemon.",
+      "caloriesPer100ml": "30",
+      "caloriesM": "150",
+      "caloriesL": "211",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 400,
+          "lemon": 40,
+          "sugar": 35
+        },
+        "L": {
+          "tea": 560.0,
+          "lemon": 56.0,
+          "sugar": 49.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 150.4,
+        "L": 210.56
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "M": [
+          105,
+          196
+        ],
+        "L": [
+          147,
+          274
+        ]
+      }
+    },
+    {
+      "name": "Grapefruit Green Tea",
+      "slug": "grapefruit-green-tea-wanpo-tea-shop",
+      "recordId": "recu8pLo0aWB3fWCL",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.9,
+      "priceL": 6.7,
+      "description": "Green tea with grapefruit juice and pulp.",
+      "caloriesPer100ml": "37",
+      "caloriesM": "184",
+      "caloriesL": "258",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 250,
+          "grapefruit": 150,
+          "sugar": 30
+        },
+        "L": {
+          "tea": 350.0,
+          "grapefruit": 210.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 184.0,
+        "L": 257.6
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          129,
+          239
+        ],
+        "L": [
+          180,
+          335
+        ]
+      }
+    },
+    {
+      "name": "Sugar Cane Baozhong Tea",
+      "slug": "sugar-cane-baozhong-tea-wanpo-tea-shop",
+      "recordId": "recXir74ZDJlIMKDi",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.3,
+      "priceL": 5.3,
+      "description": "Baozhong tea with sugar cane juice.",
+      "caloriesPer100ml": "30",
+      "caloriesM": "149",
+      "caloriesL": "209",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 250,
+          "sugarcaneJuice": 200
+        },
+        "L": {
+          "tea": 350.0,
+          "sugarcaneJuice": 280.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 149.0,
+        "L": 208.6
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          104,
+          194
+        ],
+        "L": [
+          146,
+          271
+        ]
+      }
+    },
+    {
+      "name": "Sugar Cane Lemonade",
+      "slug": "sugar-cane-lemonade-wanpo-tea-shop",
+      "recordId": "recnEQzxP7u2Hq9ta",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.6,
+      "priceL": 4.9,
+      "description": "Sugar cane juice with lemon.",
+      "caloriesPer100ml": "46",
+      "caloriesM": "231",
+      "caloriesL": "323",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "sugarcaneJuice": 300,
+          "lemon": 40
+        },
+        "L": {
+          "sugarcaneJuice": 420.0,
+          "lemon": 56.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 230.8,
+        "L": 323.12
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          162,
+          300
+        ],
+        "L": [
+          226,
+          420
+        ]
+      }
+    },
+    {
+      "name": "Winter Melon",
+      "slug": "winter-melon-wanpo-tea-shop",
+      "recordId": "recUaehmwUTSY1jN3",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 2.5,
+      "priceL": 3.5,
+      "description": "Winter melon drink.",
+      "caloriesPer100ml": "32",
+      "caloriesM": "160",
+      "caloriesL": "224",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "sugar": 40
+        },
+        "L": {
+          "sugar": 56.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 160,
+        "L": 224.0
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          112,
+          208
+        ],
+        "L": [
+          157,
+          291
+        ]
+      }
+    },
+    {
+      "name": "Winter Melon Lemonade",
+      "slug": "winter-melon-lemonade-wanpo-tea-shop",
+      "recordId": "recaamS2bTfc9bEhI",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 2.9,
+      "priceL": 3.9,
+      "description": "Winter melon drink with lemon.",
+      "caloriesPer100ml": "34",
+      "caloriesM": "169",
+      "caloriesL": "236",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "sugar": 40,
+          "lemon": 40
+        },
+        "L": {
+          "sugar": 56.0,
+          "lemon": 56.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 168.8,
+        "L": 236.32
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          118,
+          219
+        ],
+        "L": [
+          165,
+          307
+        ]
+      }
+    },
+    {
+      "name": "Winter Melon Barley Tea",
+      "slug": "winter-melon-barley-tea-wanpo-tea-shop",
+      "recordId": "recFKShg9gkvsX4hj",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 2.9,
+      "priceL": 3.9,
+      "description": "Winter melon drink with barley tea.",
+      "caloriesPer100ml": "24",
+      "caloriesM": "122",
+      "caloriesL": "170",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "sugar": 30,
+          "tea": 400
+        },
+        "L": {
+          "sugar": 42.0,
+          "tea": 560.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 121.6,
+        "L": 170.24
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          85,
+          158
+        ],
+        "L": [
+          119,
+          221
+        ]
+      }
+    },
+    {
+      "name": "Mango Pomelo Sago",
+      "slug": "mango-pomelo-sago-wanpo-tea-shop",
+      "recordId": "recqzO1xA0ivKaaWw",
+      "category": "Seasonal",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 6.5,
+      "priceL": 7.5,
+      "description": "Mango slush with pomelo, sago and milk.",
+      "caloriesPer100ml": "83",
+      "caloriesM": "416",
+      "caloriesL": "556",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "milk": 100,
+          "mango": 120,
+          "pomelo": 40,
+          "cookedSago": 60,
+          "mochi": 30,
+          "sugar": 30
+        },
+        "L": {
+          "milk": 140.0,
+          "mango": 168.0,
+          "pomelo": 56.0,
+          "cookedSago": 84.0,
+          "mochi": 30,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 416.2,
+        "L": 556.28
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          291,
+          541
+        ],
+        "L": [
+          389,
+          723
+        ]
+      }
+    },
+    {
+      "name": "Mung Bean Smoothie with Milk",
+      "slug": "mung-bean-smoothie-with-milk-wanpo-tea-shop",
+      "recordId": "recGOqW0S9Hj5u71j",
+      "category": "Seasonal",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 5.5,
+      "priceL": 6.5,
+      "description": "Mung bean smoothie with milk.",
+      "caloriesPer100ml": "75",
+      "caloriesM": "374",
+      "caloriesL": "523",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "milk": 180,
+          "cookedMungBean": 130,
+          "sugar": 30
+        },
+        "L": {
+          "milk": 252.0,
+          "cookedMungBean": 182.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 373.5,
+        "L": 522.9
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          261,
+          486
+        ],
+        "L": [
+          366,
+          680
+        ]
+      }
+    },
+    {
+      "name": "Mung Bean Smoothie with Boba",
+      "slug": "mung-bean-smoothie-with-boba-wanpo-tea-shop",
+      "recordId": "recgfx1ZBW5S22qNx",
+      "category": "Seasonal",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 6.3,
+      "priceL": 7.3,
+      "description": "Mung bean smoothie with boba.",
+      "caloriesPer100ml": "91",
+      "caloriesM": "455",
+      "caloriesL": "636",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "milk": 120,
+          "cookedMungBean": 130,
+          "cookedBoba": 60,
+          "sugar": 30
+        },
+        "L": {
+          "milk": 168.0,
+          "cookedMungBean": 182.0,
+          "cookedBoba": 84.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 454.5,
+        "L": 636.3
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          318,
+          591
+        ],
+        "L": [
+          445,
+          827
+        ]
+      }
+    },
+    {
+      "name": "Aiyu Mango Iced Tea",
+      "slug": "aiyu-mango-iced-tea-wanpo-tea-shop",
+      "recordId": "recxVsKm8mMQvkuQP",
+      "category": "Seasonal",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 6,
+      "priceL": 7.5,
+      "description": "Green tea with mango and aiyu jelly.",
+      "caloriesPer100ml": "41",
+      "caloriesM": "207",
+      "caloriesL": "290",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 220,
+          "mango": 130,
+          "aiyu": 80,
+          "sugar": 30
+        },
+        "L": {
+          "tea": 308.0,
+          "mango": 182.0,
+          "aiyu": 112.0,
+          "sugar": 42.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 206.88,
+        "L": 289.632
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          145,
+          269
+        ],
+        "L": [
+          203,
+          377
+        ]
+      }
+    },
+    {
+      "name": "Mochi Soy Creme Milk Tea",
+      "slug": "mochi-soy-creme-milk-tea-wanpo-tea-shop",
+      "recordId": "recRj2zpktSYoHt28",
+      "category": "Cheese",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 5.7,
+      "priceL": 6.7,
+      "description": "Milk tea with soy creme and a stick of mochi balls.",
+      "caloriesPer100ml": "109",
+      "caloriesM": "544",
+      "caloriesL": "669",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "sugar": 30,
+          "soyCream": 40,
+          "mochi": 60,
+          "creamer": 35.0
+        },
+        "L": {
+          "tea": 392.0,
+          "sugar": 42.0,
+          "soyCream": 40,
+          "mochi": 60,
+          "creamer": 49.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 544.22,
+        "L": 669.1080000000001
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          381,
+          707
+        ],
+        "L": [
+          468,
+          870
+        ]
+      }
+    },
+    {
+      "name": "Mochi Soy Creme Tea Latte",
+      "slug": "mochi-soy-creme-tea-latte-wanpo-tea-shop",
+      "recordId": "recKvPVvQdqOAbZ8W",
+      "category": "Cheese",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 5.9,
+      "priceL": 6.9,
+      "description": "Tea latte with soy creme and a stick of mochi balls.",
+      "caloriesPer100ml": "94",
+      "caloriesM": "470",
+      "caloriesL": "565",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "sugar": 30,
+          "milk": 180,
+          "soyCream": 40,
+          "mochi": 60
+        },
+        "L": {
+          "tea": 392.0,
+          "sugar": 42.0,
+          "milk": 252.0,
+          "soyCream": 40,
+          "mochi": 60
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 470.12,
+        "L": 565.368
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          329,
+          611
+        ],
+        "L": [
+          396,
+          735
+        ]
+      }
+    },
+    {
+      "name": "Cheese Crème Brûlée Tea",
+      "slug": "cheese-creme-brulee-tea-wanpo-tea-shop",
+      "recordId": "recIlAryxPVVjHQLT",
+      "category": "Cheese",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.5,
+      "priceL": 5.5,
+      "description": "Black tea with cheese cream and caramelised sugar.",
+      "caloriesPer100ml": "59",
+      "caloriesM": "295",
+      "caloriesL": "360",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 350,
+          "sugar": 40,
+          "cream": 40
+        },
+        "L": {
+          "tea": 490.0,
+          "sugar": 56.0,
+          "cream": 40
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 295.4,
+        "L": 359.96
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          207,
+          384
+        ],
+        "L": [
+          252,
+          468
+        ]
+      }
+    },
+    {
+      "name": "Cheese Crème Brûlée Milk Tea",
+      "slug": "cheese-creme-brulee-milk-tea-wanpo-tea-shop",
+      "recordId": "recBJpLLNgXEgw0JQ",
+      "category": "Cheese",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 5.5,
+      "priceL": 6.5,
+      "description": "Black milk tea with cheese cream and caramelised sugar.",
+      "caloriesPer100ml": "97",
+      "caloriesM": "486",
+      "caloriesL": "627",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "sugar": 40,
+          "cream": 40,
+          "creamer": 35.0
+        },
+        "L": {
+          "tea": 392.0,
+          "sugar": 56.0,
+          "cream": 40,
+          "creamer": 49.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 486.21999999999997,
+        "L": 627.1080000000001
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          340,
+          632
+        ],
+        "L": [
+          439,
+          815
+        ]
+      }
+    },
+    {
+      "name": "Cheese Crème Brûlée Tea Latte",
+      "slug": "cheese-creme-brulee-tea-latte-wanpo-tea-shop",
+      "recordId": "recE2cxTVEwU53S1E",
+      "category": "Cheese",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 5.8,
+      "priceL": 6.8,
+      "description": "Black tea latte with cheese cream and caramelised sugar.",
+      "caloriesPer100ml": "82",
+      "caloriesM": "412",
+      "caloriesL": "523",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "M": {
+          "tea": 280,
+          "sugar": 40,
+          "milk": 180,
+          "cream": 40
+        },
+        "L": {
+          "tea": 392.0,
+          "sugar": 56.0,
+          "milk": 252.0,
+          "cream": 40
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "M": 412.12,
+        "L": 523.368
+      },
+      "priceBasis": "JEM photographed counter menu, undated",
+      "sensitivityKcal": {
+        "M": [
+          288,
+          536
+        ],
+        "L": [
+          366,
+          680
+        ]
+      }
+    },
+    {
+      "name": "Rice Mochi Tea Latte",
+      "slug": "rice-mochi-tea-latte-wanpo-tea-shop",
+      "recordId": "recA0Gg98jGH04Z3S",
+      "category": "Wanpo's Highlights",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Black tea latte with rice mochi.",
+      "caloriesPer100ml": "63",
+      "caloriesM": null,
+      "caloriesL": "442",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "L": {
+          "tea": 200.0,
+          "milk": 220.0,
+          "mochi": 90.0,
+          "sugar": 25.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "L": 441.8
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "L": [
+          309,
+          574
+        ]
+      }
+    },
+    {
+      "name": "Rice Mochi Taro Milk Tea",
+      "slug": "rice-mochi-taro-milk-tea-wanpo-tea-shop",
+      "recordId": "rec4aWqPAwST6Phxz",
+      "category": "Wanpo's Highlights",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Black milk tea with taro and rice mochi.",
+      "caloriesPer100ml": "88",
+      "caloriesM": null,
+      "caloriesL": "618",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "L": {
+          "tea": 150.0,
+          "taro": 90.0,
+          "mochi": 90.0,
+          "sugar": 25.0,
+          "creamer": 35.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "L": 617.5
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "L": [
+          432,
+          803
+        ]
+      }
+    },
+    {
+      "name": "Rice Mochi Strawberry Milk",
+      "slug": "rice-mochi-strawberry-milk-wanpo-tea-shop",
+      "recordId": "recjjrHrx10D0fHJD",
+      "category": "Wanpo's Highlights",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Fresh milk with strawberry and rice mochi.",
+      "caloriesPer100ml": "75",
+      "caloriesM": null,
+      "caloriesL": "522",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "L": {
+          "milk": 280.0,
+          "strawberry": 130.0,
+          "mochi": 90.0,
+          "sugar": 25.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "L": 521.6
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "L": [
+          365,
+          678
+        ]
+      }
+    },
+    {
+      "name": "Cheese Cream Matcha Latte",
+      "slug": "cheese-cream-matcha-latte-wanpo-tea-shop",
+      "recordId": "rec0AHnnHovszDkH6",
+      "category": "Wanpo's Highlights",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "description": "Matcha latte with cheese cream.",
+      "caloriesPer100ml": "61",
+      "caloriesM": null,
+      "caloriesL": "429",
+      "energyBasis": "ingredient estimate",
+      "recipes": {
+        "L": {
+          "milk": 250.0,
+          "cream": 40.0,
+          "matcha": 4.0,
+          "sugar": 30.0
+        }
+      },
+      "comparatorTotals": null,
+      "unroundedCupKcal": {
+        "L": 429.46
+      },
+      "priceBasis": "Retail search unresolved; null fields",
+      "sensitivityKcal": {
+        "L": [
+          301,
+          558
+        ]
+      }
+    }
+  ]
+}
