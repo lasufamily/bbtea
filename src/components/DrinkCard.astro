@@ -6,7 +6,7 @@ interface Props {
 }
 
 const { drink } = Astro.props;
-const caloriePrefix = drink.brands.some(brand => brand.slug === 'itea') ? 'Est. ' : '';
+const caloriePrefix = drink.brands.some(brand => ['itea', 'each-a-cup'].includes(brand.slug)) ? 'Est. ' : '';
 
 const priceParts = [
   typeof drink.priceM === 'number' ? `M $${drink.priceM.toFixed(2)}` : undefined,

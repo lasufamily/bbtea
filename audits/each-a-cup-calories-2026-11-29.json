@@ -1,0 +1,3234 @@
+{
+  "requestId": "0748fac3-e834-49f5-89ef-f1d3850ef567",
+  "brand": "Each A Cup",
+  "checkedAt": "2026-11-29",
+  "sources": {
+    "alvernia": {
+      "url": "https://mtalvernia.sg/wp-content/uploads/2019/12/My-Alvernia_issue-39_FA4_spread.pdf",
+      "role": "Generic Singapore serving and topping reference; 500ml/700ml nominal cups, black pearls156, white pearls42, aloe31, herbal jelly57, aiyu45 kcal per scoop; cheese foam160\u2013200 kcal, chosen midpoint180"
+    },
+    "chestnut": {
+      "url": "https://bffdistribution.com.sg/product/pink-color-water-chestnut-popping-boba-%E7%B2%89%E8%89%B2%E9%A9%AC%E8%B9%84%E7%88%86%E7%88%86%E7%8F%A0/",
+      "role": "Singapore supplier proxy:524kJ/100g, not confirmed iTEA supplier; assumed50g topping"
+    },
+    "peach": {
+      "url": "https://www.galaxus.ch/en/s7/product/monin-peach-1-x-100-cl-syrups-15800280",
+      "role": "Retailer supplier-label proxy:313kcal/100ml peach fruit preparation; assumed35ml in fruit tea,50ml in ice blend"
+    },
+    "milk": {
+      "url": "https://www.fatsecret.com.sg/calories-nutrition/farmhouse/fresh-milk/100ml",
+      "role": "Third-party Singapore product label proxy:65kcal/100ml;300ml dairy-rich fresh milk drinks,50ml Milo assumed"
+    },
+    "coconut": {
+      "url": "https://drive.google.com/file/d/1EvkCOmlwp-J7bVDlMTpZd_cc2K21Kl-U/view",
+      "authorityPage": "https://mrcoconut.sg/faq/",
+      "documentDate": "2026-06-12",
+      "priorVerifiedAudit": "audits/mr-coconut-menu-2026-11-27.json",
+      "role": "Official Mr Coconut standard signature shake53kcal/100ml; recipe proxy for Coco Shiok, not same brand"
+    },
+    "fruit": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf",
+      "role": "USDA SR28 pomelo38 and lemon juice22 kcal/100g;20g fruit/juice assumed; juice density approximated1g/ml"
+    },
+    "taro": {
+      "url": "https://i.fnri.dost.gov.ph/fct/library/report/3182",
+      "role": "DOST-FNRI food composition:141kcal/100g edible taro;60g puree plus10g sucrose assumed; no oil added"
+    },
+    "playmade": {
+      "url": "https://playmade-hq.vercel.app/nutrition",
+      "authority": "https://www.playmade.com/menu",
+      "snapshotSha256": "a3567850db07a075f68355e4ae2eea3bac3098f95f8265513367b52cbbd886f7"
+    },
+    "fao": {
+      "url": "https://www.fao.org/4/y5022e/y5022e04.htm",
+      "kcalPerGSucrose": 4
+    },
+    "mint": {
+      "url": "https://www.sephra.com/Media/PDF%20Spec%20Sheets/Monin/Spec-Sheet-Monin-Syrup-Green-Mint.pdf",
+      "kcalPer100ml": 307
+    },
+    "avocado": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR27/reports/sr27fg09.pdf",
+      "kcalPer100g": 160
+    },
+    "azuki": {
+      "url": "https://seenergyfoods.com/products/beans/adzuki-beans/",
+      "kcalPer100g": 128
+    },
+    "seeds": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR27/reports/sr27fg12.pdf",
+      "role": "Dried chia seeds486kcal/100g as basil-seed composition proxy"
+    },
+    "coffee": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR27/reports/sr27fg14.pdf",
+      "role": "Brewed coffee approximately2kcal/cup"
+    }
+  },
+  "officialSearch": {
+    "urls": [
+      "https://www.each-a-cup.com/products/",
+      "https://www.each-a-cup.com/product/pearl-milk-tea/",
+      "https://www.each-a-cup.com/product/three-gems/"
+    ],
+    "result": "No matching brand-published energy or measured M/L volumes located. Third party calorie tables without traceable measurements rejected; third party sugar chart is not energy data."
+  },
+  "method": {
+    "authorization": "Owner confirmed Each A Cup; best research/calculation estimates explicitly requested.",
+    "preparation": "Reference50% added sugar where donor permits; intrinsic sugar and fixed recipes retained. Included toppings counted once, no optional extras. Donor whole Medium recipe transferred to nominal500ml regular-ice target; L scales1.4.",
+    "servings": "M500ml and L700ml are modelling assumptions, not verified Each A Cup volumes. Per100ml includes nominal cup volume/regular ice. Only sold sizes get cup fields; six Exclusive1000CC rows receive per100ml and derived1L display, never fictitious M/L values.",
+    "equations": "Energy=sum(component amount * kcal / basis); per100ml=reference/5; L=reference*1.4; 1L=reference*2. Decimal ROUND_HALF_UP: whole cup kcal, one decimal per100ml.",
+    "proxyLimitations": "Recipe-family analogues only: lychee for grape/apple/honeydew, yuzu for passion/plum/citron, mint energy density for blue syrups, mango cultured dairy smoothie for all fruit yogurt blends, chia for basil seeds, fresh taro for taro preparations. Supplier brands and portions are assumptions. Coffee proxy lacks measured Each A Cup creamer/syrup ratios.",
+    "uncertainty": "No measured target cups(n=0);93 deterministic recipes, not a sampling study. Scenario +/-25% ingredient portions is a sensitivity illustration, not a confidence interval or guaranteed error bound. No total energy inferred solely from sugar percentages or Nutri-Grade.",
+    "statisticsValidation": "ARS experiment-agent validate applied proportionately: units, equations, serving eligibility, rounding and all93 recipe mappings reviewed;11 fallacy types checked, none of the inferential/causal claims made. Cross-brand transport and ingredient quantities remain uncertain.",
+    "aiDisclosure": "AI-assisted research and deterministic recipe modelling; no values are official Each A Cup nutrition."
+  },
+  "humanizerFinal": "Requested explanatory paragraphs and anchor removed. Added only short Estimated calorie labels and1litre serving label; reviewed for factual accuracy and plain wording before push.",
+  "items": [
+    {
+      "recordId": "recaoFm3YdGk6obdM",
+      "name": "Alisan Tea",
+      "slug": "alisan-tea",
+      "source": "https://www.each-a-cup.com/product/alisan-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "40.8",
+          "donorServingMl": 368,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "40.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "8.2",
+        "fldLrw0evtwSf4IyM": "41",
+        "fldJR3stkFoVh1ATp": "57"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "31",
+        "high25Percent": "51"
+      }
+    },
+    {
+      "recordId": "recFs6HGSSwtQhiBQ",
+      "name": "Avocado Fresh Milk",
+      "slug": "avocado-fresh-milk",
+      "source": "https://www.each-a-cup.com/product/avocado-fresh-milk/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "250",
+          "basis": 100,
+          "energyKcal": "65"
+        },
+        {
+          "label": "Raw avocado pulp",
+          "source": "avocado",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "160"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "402.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "80.5",
+        "fldJR3stkFoVh1ATp": "564"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "302",
+        "high25Percent": "503"
+      }
+    },
+    {
+      "recordId": "recxg7OFGSKxaTLqN",
+      "name": "Azuki Bean Extreme",
+      "slug": "azuki-bean-extreme",
+      "source": "https://www.each-a-cup.com/product/azuki-bean-extreme/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "200",
+          "basis": 100,
+          "energyKcal": "65"
+        },
+        {
+          "label": "Cooked azuki beans",
+          "source": "azuki",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "128"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "338",
+      "fields": {
+        "fldN4zstqWe07gjSe": "67.6",
+        "fldLrw0evtwSf4IyM": "338",
+        "fldJR3stkFoVh1ATp": "473"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "254",
+        "high25Percent": "423"
+      }
+    },
+    {
+      "recordId": "rec3sPraEZhC8rYtc",
+      "name": "Azuki Brown Rice Pearl Milk Tea",
+      "slug": "azuki-brown-rice-pearl-milk-tea",
+      "source": "https://www.each-a-cup.com/product/azuki-brown-rice-pearl-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included tapioca pearl scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "156"
+        },
+        {
+          "label": "Cooked azuki beans",
+          "source": "azuki",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "128"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "10",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "465.4",
+      "fields": {
+        "fldN4zstqWe07gjSe": "93.1",
+        "fldLrw0evtwSf4IyM": "465",
+        "fldJR3stkFoVh1ATp": "652"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "349",
+        "high25Percent": "582"
+      }
+    },
+    {
+      "recordId": "recTrSl6KcV6doEd4",
+      "name": "Black Tea",
+      "slug": "black-tea-each-a-cup",
+      "source": "https://www.each-a-cup.com/product/black-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "40.8",
+          "donorServingMl": 368,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "40.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "8.2",
+        "fldLrw0evtwSf4IyM": "41",
+        "fldJR3stkFoVh1ATp": "57"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "31",
+        "high25Percent": "51"
+      }
+    },
+    {
+      "recordId": "rec2S8khn9Vls3rQB",
+      "name": "Blue Coral (Ice Blend)",
+      "slug": "blue-coral-ice-blend",
+      "source": "https://www.each-a-cup.com/product/blue-coral/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Flavoured syrup, green mint energy-density proxy",
+          "source": "mint",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "307"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "233.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "46.7",
+        "fldLrw0evtwSf4IyM": "234",
+        "fldJR3stkFoVh1ATp": "327"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "175",
+        "high25Percent": "292"
+      }
+    },
+    {
+      "recordId": "rectKr8VjjwV1sEI1",
+      "name": "Blue Coral (Smoothie Sunrise)",
+      "slug": "blue-coral-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/blue-coral/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Flavoured syrup, green mint energy-density proxy",
+          "source": "mint",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "307"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "298.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "59.7",
+        "fldLrw0evtwSf4IyM": "299",
+        "fldJR3stkFoVh1ATp": "418"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "224",
+        "high25Percent": "373"
+      }
+    },
+    {
+      "recordId": "recpb8RqutnpxGQ5x",
+      "name": "Blue Coral (Sunrise (Fruit Yogurt Blend))",
+      "slug": "blue-coral-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/blue-coral/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "recFUqU5rIHaKveAG",
+      "name": "Blue Lagoon",
+      "slug": "blue-lagoon",
+      "source": "https://www.each-a-cup.com/product/blue-lagoon/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Flavoured syrup, manufacturer mint syrup energy-density proxy",
+          "source": "mint",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "307"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "153.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "30.7"
+      },
+      "estimated1Lkcal": "307",
+      "sensitivity500ml": {
+        "low25Percent": "115",
+        "high25Percent": "192"
+      }
+    },
+    {
+      "recordId": "rec5yqeJyL3HblJrv",
+      "name": "Brown Sugar Pearl Milk Tea",
+      "slug": "brown-sugar-pearl-milk-tea-each-a-cup",
+      "source": "https://www.each-a-cup.com/product/brown-sugar-pearl-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Brown Sugar Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "330.9",
+          "donorServingMl": 350,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included tapioca pearl scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "156"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "486.9",
+      "fields": {
+        "fldN4zstqWe07gjSe": "97.4",
+        "fldLrw0evtwSf4IyM": "487",
+        "fldJR3stkFoVh1ATp": "682"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "365",
+        "high25Percent": "609"
+      }
+    },
+    {
+      "recordId": "recs2RYEoaOauGG1l",
+      "name": "Caramel / Hazelnut Coffee",
+      "slug": "caramel-hazelnut-coffee",
+      "source": "https://www.each-a-cup.com/product/caramel-hazelnut-coffee/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Hazelnut Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "252.5",
+          "donorServingMl": 408,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Black coffee infusion, negligible-energy proxy",
+          "source": "coffee",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "2"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "254.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "50.9",
+        "fldLrw0evtwSf4IyM": "255",
+        "fldJR3stkFoVh1ATp": "356"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "191",
+        "high25Percent": "318"
+      }
+    },
+    {
+      "recordId": "recBqi7uvQ4BAy3kF",
+      "name": "Caramel / Hazelnut Milk Tea",
+      "slug": "caramel-hazelnut-milk-tea",
+      "source": "https://www.each-a-cup.com/product/caramel-hazelnut-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Hazelnut Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "252.5",
+          "donorServingMl": 408,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "252.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "50.5",
+        "fldLrw0evtwSf4IyM": "253",
+        "fldJR3stkFoVh1ATp": "354"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "189",
+        "high25Percent": "316"
+      }
+    },
+    {
+      "recordId": "recZGTTTpKbWnD50D",
+      "name": "Chocolate Ice",
+      "slug": "chocolate-ice",
+      "source": "https://www.each-a-cup.com/product/chocolate-ice/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Cocoa",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "237.8",
+          "donorServingMl": 361,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "237.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "47.6",
+        "fldLrw0evtwSf4IyM": "238",
+        "fldJR3stkFoVh1ATp": "333"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "178",
+        "high25Percent": "297"
+      }
+    },
+    {
+      "recordId": "rec3XzNJqyweNK0sI",
+      "name": "Chocolate Milk Tea",
+      "slug": "chocolate-milk-tea",
+      "source": "https://www.each-a-cup.com/product/chocolate-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Cocoa",
+          "source": "playmade",
+          "amount": "0.5",
+          "basis": 1,
+          "energyKcal": "197",
+          "donorServingMl": 361,
+          "donorSugarLevel": 0
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "303.9",
+      "fields": {
+        "fldN4zstqWe07gjSe": "60.8",
+        "fldLrw0evtwSf4IyM": "304",
+        "fldJR3stkFoVh1ATp": "425"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "228",
+        "high25Percent": "380"
+      }
+    },
+    {
+      "recordId": "recNAjYL2ePIRObtd",
+      "name": "Chocolate Oreo",
+      "slug": "chocolate-oreo",
+      "source": "https://www.each-a-cup.com/product/chocolate-oreo/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Cocoa",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "237.8",
+          "donorServingMl": 361,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Oreo topping scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "116"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "353.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "70.8",
+        "fldLrw0evtwSf4IyM": "354",
+        "fldJR3stkFoVh1ATp": "495"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "265",
+        "high25Percent": "442"
+      }
+    },
+    {
+      "recordId": "reczkKG67QnsDlFHp",
+      "name": "Citron Lemon with Basil Seeds",
+      "slug": "citron-lemon-with-basil-seeds",
+      "source": "https://www.each-a-cup.com/product/citron-lemon-with-basil-seeds/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yuzu Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "84.5",
+          "donorServingMl": 437,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Basil seeds, dry chia seed composition proxy",
+          "source": "seeds",
+          "amount": "5",
+          "basis": 100,
+          "energyKcal": "486"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "108.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "21.8",
+        "fldLrw0evtwSf4IyM": "109",
+        "fldJR3stkFoVh1ATp": "152"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "82",
+        "high25Percent": "136"
+      }
+    },
+    {
+      "recordId": "receKAwNWdeSE0cfs",
+      "name": "Coconut Smoothie",
+      "slug": "coconut-smoothie",
+      "source": "https://www.each-a-cup.com/product/coconut-smoothie/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mr Coconut signature shake proxy",
+          "source": "coconut",
+          "amount": "500",
+          "basis": 100,
+          "energyKcal": "53"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "265",
+      "fields": {
+        "fldN4zstqWe07gjSe": "53",
+        "fldJR3stkFoVh1ATp": "371"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "199",
+        "high25Percent": "331"
+      }
+    },
+    {
+      "recordId": "recVV6V4GrN5S8c00",
+      "name": "Earl Grey Pearl Milk Tea",
+      "slug": "earl-grey-pearl-milk-tea",
+      "source": "https://www.each-a-cup.com/product/earl-grey-pearl-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included tapioca pearl scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "156"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "361.4",
+      "fields": {
+        "fldN4zstqWe07gjSe": "72.3",
+        "fldLrw0evtwSf4IyM": "361",
+        "fldJR3stkFoVh1ATp": "506"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "271",
+        "high25Percent": "452"
+      }
+    },
+    {
+      "recordId": "recrL6lYflsgg9uTn",
+      "name": "Fresh Grapefruit Green Tea",
+      "slug": "fresh-grapefruit-green-tea",
+      "source": "https://www.each-a-cup.com/product/fresh-grapefruit-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Grapefruit Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "113.6",
+          "donorServingMl": 418,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "113.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "22.7",
+        "fldLrw0evtwSf4IyM": "114",
+        "fldJR3stkFoVh1ATp": "159"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "85",
+        "high25Percent": "142"
+      }
+    },
+    {
+      "recordId": "recQYLLPixrIXUKl2",
+      "name": "Fresh Lemon Earl Grey",
+      "slug": "fresh-lemon-earl-grey",
+      "source": "https://www.each-a-cup.com/product/fresh-lemon-earl-grey/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "40.8",
+          "donorServingMl": 368,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Fresh lemon juice",
+          "source": "fruit",
+          "amount": "20",
+          "basis": 100,
+          "energyKcal": "22"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "45.2",
+      "fields": {
+        "fldN4zstqWe07gjSe": "9",
+        "fldLrw0evtwSf4IyM": "45",
+        "fldJR3stkFoVh1ATp": "63"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "34",
+        "high25Percent": "57"
+      }
+    },
+    {
+      "recordId": "recTzMlcO2UBVDFTn",
+      "name": "Fresh Lemon Green Tea",
+      "slug": "fresh-lemon-green-tea",
+      "source": "https://www.each-a-cup.com/product/fresh-lemon-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "40.8",
+          "donorServingMl": 368,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Fresh lemon juice",
+          "source": "fruit",
+          "amount": "20",
+          "basis": 100,
+          "energyKcal": "22"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "45.2",
+      "fields": {
+        "fldN4zstqWe07gjSe": "9",
+        "fldLrw0evtwSf4IyM": "45",
+        "fldJR3stkFoVh1ATp": "63"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "34",
+        "high25Percent": "57"
+      }
+    },
+    {
+      "recordId": "rece6f4aE6dW7OxkE",
+      "name": "Fresh Passion Fruit Green Tea",
+      "slug": "fresh-passion-fruit-green-tea",
+      "source": "https://www.each-a-cup.com/product/fresh-passion-fruit-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yuzu Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "84.5",
+          "donorServingMl": 437,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "84.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "16.9",
+        "fldLrw0evtwSf4IyM": "85",
+        "fldJR3stkFoVh1ATp": "118"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "63",
+        "high25Percent": "106"
+      }
+    },
+    {
+      "recordId": "recE3TY7Kj2P6ySc4",
+      "name": "Fresh Passion Lime Amber Tea",
+      "slug": "fresh-passion-lime-amber-tea",
+      "source": "https://www.each-a-cup.com/product/fresh-passion-lime-amber-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yuzu Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "84.5",
+          "donorServingMl": 437,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "84.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "16.9",
+        "fldLrw0evtwSf4IyM": "85",
+        "fldJR3stkFoVh1ATp": "118"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "63",
+        "high25Percent": "106"
+      }
+    },
+    {
+      "recordId": "recIltbjtbdfpMHUd",
+      "name": "Fresh Passion Lime Lychee Green Tea",
+      "slug": "fresh-passion-lime-lychee-green-tea",
+      "source": "https://www.each-a-cup.com/product/fresh-passion-lime-lychee-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "121.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Lemon/lime juice proxy",
+          "source": "fruit",
+          "amount": "20",
+          "basis": 100,
+          "energyKcal": "22"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "126.0",
+      "fields": {
+        "fldN4zstqWe07gjSe": "25.2",
+        "fldLrw0evtwSf4IyM": "126",
+        "fldJR3stkFoVh1ATp": "176"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "95",
+        "high25Percent": "158"
+      }
+    },
+    {
+      "recordId": "recuYlyKx7CsdaU5k",
+      "name": "Fresh Plum Green Tea",
+      "slug": "fresh-plum-green-tea",
+      "source": "https://www.each-a-cup.com/product/fresh-plum-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yuzu Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "84.5",
+          "donorServingMl": 437,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "84.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "16.9",
+        "fldLrw0evtwSf4IyM": "85",
+        "fldJR3stkFoVh1ATp": "118"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "63",
+        "high25Percent": "106"
+      }
+    },
+    {
+      "recordId": "recpnusy9xVgF1Heh",
+      "name": "Fresh Plum Lime Juice",
+      "slug": "fresh-plum-lime-juice",
+      "source": "https://www.each-a-cup.com/product/fresh-plum-lime-juice/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yuzu Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "84.5",
+          "donorServingMl": 437,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "84.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "16.9",
+        "fldLrw0evtwSf4IyM": "85",
+        "fldJR3stkFoVh1ATp": "118"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "63",
+        "high25Percent": "106"
+      }
+    },
+    {
+      "recordId": "recSaweb17OJNHPGT",
+      "name": "Golden Buckwheat Tea with Aloe Vera",
+      "slug": "golden-buckwheat-tea-with-aloe-vera",
+      "source": "https://www.each-a-cup.com/product/golden-buckwheat-tea-with-aloe-vera/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "40.8",
+          "donorServingMl": 368,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included aloe scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "31"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "71.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "14.4",
+        "fldLrw0evtwSf4IyM": "72",
+        "fldJR3stkFoVh1ATp": "101"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "54",
+        "high25Percent": "90"
+      }
+    },
+    {
+      "recordId": "recpmuGQZRjfKXHoe",
+      "name": "Grape (Ice Blend)",
+      "slug": "grape-ice-blend",
+      "source": "https://www.each-a-cup.com/product/grape/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "179.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "35.9",
+        "fldLrw0evtwSf4IyM": "180",
+        "fldJR3stkFoVh1ATp": "251"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "135",
+        "high25Percent": "225"
+      }
+    },
+    {
+      "recordId": "recoZjegGEFea6wB3",
+      "name": "Grape (Smoothie Sunrise)",
+      "slug": "grape-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/grape/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "244.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "48.9",
+        "fldLrw0evtwSf4IyM": "245",
+        "fldJR3stkFoVh1ATp": "342"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "183",
+        "high25Percent": "306"
+      }
+    },
+    {
+      "recordId": "recwuV1yxWBc08HJD",
+      "name": "Grape (Sunrise (Fruit Yogurt Blend))",
+      "slug": "grape-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/grape/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "recho10fqn6yjay3M",
+      "name": "Grape Red Tea",
+      "slug": "grape-red-tea",
+      "source": "https://www.each-a-cup.com/product/grape-red-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "121.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "121.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "24.3",
+        "fldLrw0evtwSf4IyM": "122",
+        "fldJR3stkFoVh1ATp": "170"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "91",
+        "high25Percent": "152"
+      }
+    },
+    {
+      "recordId": "recApjpIqpQRrjilK",
+      "name": "Green Apple (Ice Blend)",
+      "slug": "green-apple-ice-blend",
+      "source": "https://www.each-a-cup.com/product/green-apple/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "179.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "35.9",
+        "fldLrw0evtwSf4IyM": "180",
+        "fldJR3stkFoVh1ATp": "251"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "135",
+        "high25Percent": "225"
+      }
+    },
+    {
+      "recordId": "recN37JdxYqG8dwCY",
+      "name": "Green Apple (Smoothie Sunrise)",
+      "slug": "green-apple-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/green-apple/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "244.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "48.9",
+        "fldLrw0evtwSf4IyM": "245",
+        "fldJR3stkFoVh1ATp": "342"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "183",
+        "high25Percent": "306"
+      }
+    },
+    {
+      "recordId": "recLVJUbPsgZG7C7I",
+      "name": "Green Apple (Sunrise (Fruit Yogurt Blend))",
+      "slug": "green-apple-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/green-apple/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "recqfqwRZspZ43MEN",
+      "name": "Green Apple Green Tea",
+      "slug": "green-apple-green-tea",
+      "source": "https://www.each-a-cup.com/product/green-apple-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "121.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "121.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "24.3",
+        "fldLrw0evtwSf4IyM": "122",
+        "fldJR3stkFoVh1ATp": "170"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "91",
+        "high25Percent": "152"
+      }
+    },
+    {
+      "recordId": "recu9FxHDVVEjIMsQ",
+      "name": "Honey Green Tea",
+      "slug": "honey-green-tea",
+      "source": "https://www.each-a-cup.com/product/honey-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Honey Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99",
+          "donorServingMl": 410,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "99",
+      "fields": {
+        "fldN4zstqWe07gjSe": "19.8",
+        "fldLrw0evtwSf4IyM": "99",
+        "fldJR3stkFoVh1ATp": "139"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "74",
+        "high25Percent": "124"
+      }
+    },
+    {
+      "recordId": "recrWwHzj58vN40pI",
+      "name": "Honey Lemon with Ai-Yu",
+      "slug": "honey-lemon-with-ai-yu",
+      "source": "https://www.each-a-cup.com/product/honey-lemon-with-ai-yu/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Fresh Honey Lemon",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "105",
+          "donorServingMl": 404,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included ai-yu scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "45"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "150",
+      "fields": {
+        "fldN4zstqWe07gjSe": "30",
+        "fldLrw0evtwSf4IyM": "150",
+        "fldJR3stkFoVh1ATp": "210"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "113",
+        "high25Percent": "188"
+      }
+    },
+    {
+      "recordId": "recoDDIFhN5pVBDPe",
+      "name": "Honey Milk Tea",
+      "slug": "honey-milk-tea",
+      "source": "https://www.each-a-cup.com/product/honey-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Honey Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "263.6",
+          "donorServingMl": 375,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "263.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "52.7",
+        "fldLrw0evtwSf4IyM": "264",
+        "fldJR3stkFoVh1ATp": "369"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "198",
+        "high25Percent": "330"
+      }
+    },
+    {
+      "recordId": "recxeF3Fq5KMpEDrk",
+      "name": "Honeydew (Ice Blend)",
+      "slug": "honeydew-ice-blend",
+      "source": "https://www.each-a-cup.com/product/honeydew/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "179.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "35.9",
+        "fldLrw0evtwSf4IyM": "180",
+        "fldJR3stkFoVh1ATp": "251"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "135",
+        "high25Percent": "225"
+      }
+    },
+    {
+      "recordId": "recUFz5splQHcUKzg",
+      "name": "Honeydew (Smoothie Sunrise)",
+      "slug": "honeydew-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/honeydew/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "244.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "48.9",
+        "fldLrw0evtwSf4IyM": "245",
+        "fldJR3stkFoVh1ATp": "342"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "183",
+        "high25Percent": "306"
+      }
+    },
+    {
+      "recordId": "recLRKOdRfVrBlQEy",
+      "name": "Honeydew (Sunrise (Fruit Yogurt Blend))",
+      "slug": "honeydew-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/honeydew/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "recQviGwqFI1aQpom",
+      "name": "Honeydew Milk Tea",
+      "slug": "honeydew-milk-tea",
+      "source": "https://www.each-a-cup.com/product/honeydew-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "286.2",
+          "donorServingMl": 377,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "286.2",
+      "fields": {
+        "fldN4zstqWe07gjSe": "57.2",
+        "fldLrw0evtwSf4IyM": "286",
+        "fldJR3stkFoVh1ATp": "401"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "215",
+        "high25Percent": "358"
+      }
+    },
+    {
+      "recordId": "reclXR75sx48xrLMF",
+      "name": "Jasmine Pearl Milk Tea",
+      "slug": "jasmine-pearl-milk-tea",
+      "source": "https://www.each-a-cup.com/product/jasmine-pearl-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included tapioca pearl scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "156"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "361.4",
+      "fields": {
+        "fldN4zstqWe07gjSe": "72.3",
+        "fldLrw0evtwSf4IyM": "361",
+        "fldJR3stkFoVh1ATp": "506"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "271",
+        "high25Percent": "452"
+      }
+    },
+    {
+      "recordId": "recEpaXpc7W7XLhAF",
+      "name": "Korean Citron Juice",
+      "slug": "korean-citron-juice",
+      "source": "https://www.each-a-cup.com/product/korean-citron-juice/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yuzu Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "84.5",
+          "donorServingMl": 437,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "84.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "16.9",
+        "fldLrw0evtwSf4IyM": "85",
+        "fldJR3stkFoVh1ATp": "118"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "63",
+        "high25Percent": "106"
+      }
+    },
+    {
+      "recordId": "recfgCkbADrkkiDD0",
+      "name": "Lychee (Ice Blend)",
+      "slug": "lychee-ice-blend",
+      "source": "https://www.each-a-cup.com/product/lychee/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "179.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "35.9",
+        "fldLrw0evtwSf4IyM": "180",
+        "fldJR3stkFoVh1ATp": "251"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "135",
+        "high25Percent": "225"
+      }
+    },
+    {
+      "recordId": "rec0Upp7TtfnM7rnP",
+      "name": "Lychee (Smoothie Sunrise)",
+      "slug": "lychee-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/lychee/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "244.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "48.9",
+        "fldLrw0evtwSf4IyM": "245",
+        "fldJR3stkFoVh1ATp": "342"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "183",
+        "high25Percent": "306"
+      }
+    },
+    {
+      "recordId": "recdIUYes1OLbjEWj",
+      "name": "Lychee (Sunrise (Fruit Yogurt Blend))",
+      "slug": "lychee-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/lychee/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "recjgaNC23ouLzs1B",
+      "name": "Mango (Ice Blend)",
+      "slug": "mango-ice-blend",
+      "source": "https://www.each-a-cup.com/product/mango/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "152",
+          "donorServingMl": 417,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "232",
+      "fields": {
+        "fldN4zstqWe07gjSe": "46.4",
+        "fldLrw0evtwSf4IyM": "232",
+        "fldJR3stkFoVh1ATp": "325"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "174",
+        "high25Percent": "290"
+      }
+    },
+    {
+      "recordId": "recCXKnjienN6Ejnq",
+      "name": "Mango (Smoothie Sunrise)",
+      "slug": "mango-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/mango/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "152",
+          "donorServingMl": 417,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "297",
+      "fields": {
+        "fldN4zstqWe07gjSe": "59.4",
+        "fldLrw0evtwSf4IyM": "297",
+        "fldJR3stkFoVh1ATp": "416"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "223",
+        "high25Percent": "371"
+      }
+    },
+    {
+      "recordId": "rec0tJV9b3OBWnDRO",
+      "name": "Mango (Sunrise (Fruit Yogurt Blend))",
+      "slug": "mango-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/mango/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "reciB3KWO50EzTiRD",
+      "name": "Mango Milk Tea",
+      "slug": "mango-milk-tea",
+      "source": "https://www.each-a-cup.com/product/mango-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "286.2",
+          "donorServingMl": 377,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "286.2",
+      "fields": {
+        "fldN4zstqWe07gjSe": "57.2",
+        "fldLrw0evtwSf4IyM": "286",
+        "fldJR3stkFoVh1ATp": "401"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "215",
+        "high25Percent": "358"
+      }
+    },
+    {
+      "recordId": "recbRaDvSNpg5KcA7",
+      "name": "Mango Passion Pop Smoothie",
+      "slug": "mango-passion-pop-smoothie",
+      "source": "https://www.each-a-cup.com/product/mango-passion-pop-smoothie/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "255.6",
+          "donorServingMl": 497,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Popping boba, water chestnut supplier proxy",
+          "source": "chestnut",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "125.2390057361376673040152964"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "318.2195028680688336520076482",
+      "fields": {
+        "fldN4zstqWe07gjSe": "63.6",
+        "fldLrw0evtwSf4IyM": "318",
+        "fldJR3stkFoVh1ATp": "446"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "239",
+        "high25Percent": "398"
+      }
+    },
+    {
+      "recordId": "recR3UF0SpAKO7GYO",
+      "name": "Milk Tea Ice",
+      "slug": "milk-tea-ice",
+      "source": "https://www.each-a-cup.com/product/milk-tea-ice/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "205.4",
+      "fields": {
+        "fldN4zstqWe07gjSe": "41.1",
+        "fldLrw0evtwSf4IyM": "205",
+        "fldJR3stkFoVh1ATp": "288"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "154",
+        "high25Percent": "257"
+      }
+    },
+    {
+      "recordId": "recx2IdkbRKQtrcan",
+      "name": "Mocha Coffee",
+      "slug": "mocha-coffee",
+      "source": "https://www.each-a-cup.com/product/mocha-coffee/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Cocoa",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "237.8",
+          "donorServingMl": 361,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Black coffee infusion",
+          "source": "coffee",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "2"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "239.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "48",
+        "fldLrw0evtwSf4IyM": "240",
+        "fldJR3stkFoVh1ATp": "336"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "180",
+        "high25Percent": "300"
+      }
+    },
+    {
+      "recordId": "recw8BeZmVIWh7yQv",
+      "name": "Old School Plum Juice",
+      "slug": "old-school-plum-juice",
+      "source": "https://www.each-a-cup.com/product/old-school-plum-juice/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yuzu Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "84.5",
+          "donorServingMl": 437,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "84.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "16.9"
+      },
+      "estimated1Lkcal": "169",
+      "sensitivity500ml": {
+        "low25Percent": "63",
+        "high25Percent": "106"
+      }
+    },
+    {
+      "recordId": "recQcQqYblEbPaObP",
+      "name": "Oolong Green Tea",
+      "slug": "oolong-green-tea",
+      "source": "https://www.each-a-cup.com/product/oolong-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "40.8",
+          "donorServingMl": 368,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "40.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "8.2",
+        "fldLrw0evtwSf4IyM": "41",
+        "fldJR3stkFoVh1ATp": "57"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "31",
+        "high25Percent": "51"
+      }
+    },
+    {
+      "recordId": "recjjXw1NV6tkcPAg",
+      "name": "Oolong Milk Tea",
+      "slug": "oolong-milk-tea",
+      "source": "https://www.each-a-cup.com/product/oolong-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Dong Ding Oolong Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "205.4",
+      "fields": {
+        "fldN4zstqWe07gjSe": "41.1",
+        "fldLrw0evtwSf4IyM": "205",
+        "fldJR3stkFoVh1ATp": "288"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "154",
+        "high25Percent": "257"
+      }
+    },
+    {
+      "recordId": "recc0r3tVp35JCde2",
+      "name": "Oreo Crush",
+      "slug": "oreo-crush",
+      "source": "https://www.each-a-cup.com/product/oreo-crush/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Oreo topping scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "116"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.4",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "321",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "recDMwdeapl6eYRWF",
+      "name": "Osmanthus Honey Green Tea",
+      "slug": "osmanthus-honey-green-tea",
+      "source": "https://www.each-a-cup.com/product/osmanthus-honey-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Honey Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99",
+          "donorServingMl": 410,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "99",
+      "fields": {
+        "fldN4zstqWe07gjSe": "19.8",
+        "fldLrw0evtwSf4IyM": "99",
+        "fldJR3stkFoVh1ATp": "139"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "74",
+        "high25Percent": "124"
+      }
+    },
+    {
+      "recordId": "recvTgcBGwAliog8g",
+      "name": "Passion Fruit (Ice Blend)",
+      "slug": "passion-fruit-ice-blend",
+      "source": "https://www.each-a-cup.com/product/passion-fruit/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "179.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "35.9",
+        "fldLrw0evtwSf4IyM": "180",
+        "fldJR3stkFoVh1ATp": "251"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "135",
+        "high25Percent": "225"
+      }
+    },
+    {
+      "recordId": "recviiHHmBAJILca4",
+      "name": "Passion Fruit (Smoothie Sunrise)",
+      "slug": "passion-fruit-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/passion-fruit/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "99.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "244.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "48.9",
+        "fldLrw0evtwSf4IyM": "245",
+        "fldJR3stkFoVh1ATp": "342"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "183",
+        "high25Percent": "306"
+      }
+    },
+    {
+      "recordId": "recNAPxv1RQrrjxEq",
+      "name": "Passion Fruit (Sunrise (Fruit Yogurt Blend))",
+      "slug": "passion-fruit-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/passion-fruit/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "recQun7zz6kdllzfa",
+      "name": "Peach (Ice Blend)",
+      "slug": "peach-ice-blend",
+      "source": "https://www.each-a-cup.com/product/peach/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Peach fruit preparation",
+          "source": "peach",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "313"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "236.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "47.3",
+        "fldLrw0evtwSf4IyM": "237",
+        "fldJR3stkFoVh1ATp": "331"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "177",
+        "high25Percent": "296"
+      }
+    },
+    {
+      "recordId": "recAsk2kUBYcqw1W4",
+      "name": "Peach (Smoothie Sunrise)",
+      "slug": "peach-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/peach/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Peach fruit preparation",
+          "source": "peach",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "313"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "301.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "60.3",
+        "fldLrw0evtwSf4IyM": "302",
+        "fldJR3stkFoVh1ATp": "422"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "226",
+        "high25Percent": "377"
+      }
+    },
+    {
+      "recordId": "rec4KcqbyB0elzUIy",
+      "name": "Peach (Sunrise (Fruit Yogurt Blend))",
+      "slug": "peach-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/peach/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "recwWkqAvihnuWAz7",
+      "name": "Peach Melon Tea",
+      "slug": "peach-melon-tea",
+      "source": "https://www.each-a-cup.com/product/peach-melon-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "121.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "121.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "24.3",
+        "fldLrw0evtwSf4IyM": "122",
+        "fldJR3stkFoVh1ATp": "170"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "91",
+        "high25Percent": "152"
+      }
+    },
+    {
+      "recordId": "recKFNlSr510nXC5l",
+      "name": "Peach Oolong Tea",
+      "slug": "peach-oolong-tea-each-a-cup",
+      "source": "https://www.each-a-cup.com/product/peach-oolong-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "White Peach Oolong Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "40.8",
+          "donorServingMl": 398,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "40.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "8.2",
+        "fldLrw0evtwSf4IyM": "41",
+        "fldJR3stkFoVh1ATp": "57"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "31",
+        "high25Percent": "51"
+      }
+    },
+    {
+      "recordId": "recSHe1fGzjA9eTG1",
+      "name": "Peach Red Tea",
+      "slug": "peach-red-tea",
+      "source": "https://www.each-a-cup.com/product/peach-red-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "121.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "121.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "24.3",
+        "fldLrw0evtwSf4IyM": "122",
+        "fldJR3stkFoVh1ATp": "170"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "91",
+        "high25Percent": "152"
+      }
+    },
+    {
+      "recordId": "recbNaRNXe3Zq5gUw",
+      "name": "Peachy",
+      "slug": "peachy",
+      "source": "https://www.each-a-cup.com/product/peachy/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Peach fruit preparation",
+          "source": "peach",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "313"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "156.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "31.3"
+      },
+      "estimated1Lkcal": "313",
+      "sensitivity500ml": {
+        "low25Percent": "117",
+        "high25Percent": "196"
+      }
+    },
+    {
+      "recordId": "recl47HjPNyVYseQ4",
+      "name": "Pearl Milk Tea",
+      "slug": "pearl-milk-tea-each-a-cup",
+      "source": "https://www.each-a-cup.com/product/pearl-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included tapioca pearl scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "156"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "361.4",
+      "fields": {
+        "fldN4zstqWe07gjSe": "72.3",
+        "fldLrw0evtwSf4IyM": "361",
+        "fldJR3stkFoVh1ATp": "506"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "271",
+        "high25Percent": "452"
+      }
+    },
+    {
+      "recordId": "recTq3cJNzLYZMYEB",
+      "name": "Peppermint (Ice Blend)",
+      "slug": "peppermint-ice-blend",
+      "source": "https://www.each-a-cup.com/product/peppermint/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mint syrup",
+          "source": "mint",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "307"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "233.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "46.7",
+        "fldLrw0evtwSf4IyM": "234",
+        "fldJR3stkFoVh1ATp": "327"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "175",
+        "high25Percent": "292"
+      }
+    },
+    {
+      "recordId": "recfDQvsgSNJehS57",
+      "name": "Peppermint (Smoothie Sunrise)",
+      "slug": "peppermint-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/peppermint/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mint syrup",
+          "source": "mint",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "307"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "298.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "59.7",
+        "fldLrw0evtwSf4IyM": "299",
+        "fldJR3stkFoVh1ATp": "418"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "224",
+        "high25Percent": "373"
+      }
+    },
+    {
+      "recordId": "reclWQd34LDH6DzUZ",
+      "name": "Peppermint (Sunrise (Fruit Yogurt Blend))",
+      "slug": "peppermint-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/peppermint/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "recmEXoXZ7aZE1B8J",
+      "name": "Peppermint Coffee",
+      "slug": "peppermint-coffee",
+      "source": "https://www.each-a-cup.com/product/peppermint-coffee/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Mint syrup, MONIN manufacturer specification",
+          "source": "mint",
+          "amount": "30",
+          "basis": 100,
+          "energyKcal": "307"
+        },
+        {
+          "label": "Black coffee infusion",
+          "source": "coffee",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "2"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "299.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "59.9",
+        "fldLrw0evtwSf4IyM": "300",
+        "fldJR3stkFoVh1ATp": "419"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "225",
+        "high25Percent": "374"
+      }
+    },
+    {
+      "recordId": "recpi3vZbRdjJw20b",
+      "name": "Pu-Er Chrysanthemum Tea",
+      "slug": "pu-er-chrysanthemum-tea",
+      "source": "https://www.each-a-cup.com/product/pu-er-chrysanthemum-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Chrysanthemum Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "78.9",
+          "donorServingMl": 398,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "78.9",
+      "fields": {
+        "fldN4zstqWe07gjSe": "15.8",
+        "fldLrw0evtwSf4IyM": "79",
+        "fldJR3stkFoVh1ATp": "110"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "59",
+        "high25Percent": "99"
+      }
+    },
+    {
+      "recordId": "recbBoYH2RtBqnwYy",
+      "name": "Purple Plum Tea with Ai-Yu",
+      "slug": "purple-plum-tea-with-ai-yu",
+      "source": "https://www.each-a-cup.com/product/purple-plum-tea-with-ai-yu/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yuzu Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "84.5",
+          "donorServingMl": 437,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included ai-yu scoop",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "45"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "129.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "25.9",
+        "fldLrw0evtwSf4IyM": "130",
+        "fldJR3stkFoVh1ATp": "181"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "97",
+        "high25Percent": "162"
+      }
+    },
+    {
+      "recordId": "recIhUI8C8u0ksp8O",
+      "name": "Roasted Milk Tea",
+      "slug": "roasted-milk-tea",
+      "source": "https://www.each-a-cup.com/product/roasted-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Dong Ding Oolong Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "205.4",
+      "fields": {
+        "fldN4zstqWe07gjSe": "41.1",
+        "fldLrw0evtwSf4IyM": "205",
+        "fldJR3stkFoVh1ATp": "288"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "154",
+        "high25Percent": "257"
+      }
+    },
+    {
+      "recordId": "recZURGd3A8LZ5pNY",
+      "name": "Rooibos Tea",
+      "slug": "rooibos-tea",
+      "source": "https://www.each-a-cup.com/product/rooibos-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "40.8",
+          "donorServingMl": 368,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "40.8",
+      "fields": {
+        "fldN4zstqWe07gjSe": "8.2",
+        "fldLrw0evtwSf4IyM": "41",
+        "fldJR3stkFoVh1ATp": "57"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "31",
+        "high25Percent": "51"
+      }
+    },
+    {
+      "recordId": "rec0ipoSW63nSjBW8",
+      "name": "Rose Lychee Black Tea",
+      "slug": "rose-lychee-black-tea",
+      "source": "https://www.each-a-cup.com/product/rose-lychee-black-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Lychee Green/Dong Ding Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "121.6",
+          "donorServingMl": 372,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "121.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "24.3",
+        "fldLrw0evtwSf4IyM": "122",
+        "fldJR3stkFoVh1ATp": "170"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "91",
+        "high25Percent": "152"
+      }
+    },
+    {
+      "recordId": "recpPlNFwk5DPseay",
+      "name": "Strawberry (Ice Blend)",
+      "slug": "strawberry-ice-blend",
+      "source": "https://www.each-a-cup.com/product/strawberry/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Fresh Strawberry Black Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "98.5",
+          "donorServingMl": 352,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "178.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "35.7",
+        "fldLrw0evtwSf4IyM": "179",
+        "fldJR3stkFoVh1ATp": "250"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "134",
+        "high25Percent": "223"
+      }
+    },
+    {
+      "recordId": "reccYJBEeQZAJRCdF",
+      "name": "Strawberry (Smoothie Sunrise)",
+      "slug": "strawberry-smoothie-sunrise",
+      "source": "https://www.each-a-cup.com/product/strawberry/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Fresh Strawberry Black Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "98.5",
+          "donorServingMl": 352,
+          "donorSugarLevel": 0
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "20",
+          "basis": 1,
+          "energyKcal": "4"
+        },
+        {
+          "label": "Fresh dairy milk proxy",
+          "source": "milk",
+          "amount": "100",
+          "basis": 100,
+          "energyKcal": "65"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "243.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "48.7",
+        "fldLrw0evtwSf4IyM": "244",
+        "fldJR3stkFoVh1ATp": "341"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "183",
+        "high25Percent": "304"
+      }
+    },
+    {
+      "recordId": "recrexybaJ5W1Bntf",
+      "name": "Strawberry (Sunrise (Fruit Yogurt Blend))",
+      "slug": "strawberry-sunrise-fruit-yogurt-blend",
+      "source": "https://www.each-a-cup.com/product/strawberry/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Yoghurt Protein Smoothie",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "321.7",
+          "donorServingMl": 400,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "321.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "64.3",
+        "fldLrw0evtwSf4IyM": "322",
+        "fldJR3stkFoVh1ATp": "450"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "241",
+        "high25Percent": "402"
+      }
+    },
+    {
+      "recordId": "reckxPz03VaVDSgCN",
+      "name": "Strawberry Coconut",
+      "slug": "strawberry-coconut",
+      "source": "https://www.each-a-cup.com/product/strawberry-coconut/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mr Coconut signature shake proxy",
+          "source": "coconut",
+          "amount": "500",
+          "basis": 100,
+          "energyKcal": "53"
+        },
+        {
+          "label": "Fresh Strawberry Black Tea",
+          "source": "playmade",
+          "amount": "0.5",
+          "basis": 1,
+          "energyKcal": "98.5",
+          "donorServingMl": 352,
+          "donorSugarLevel": 0
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "314.25",
+      "fields": {
+        "fldN4zstqWe07gjSe": "62.9",
+        "fldJR3stkFoVh1ATp": "440"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "236",
+        "high25Percent": "393"
+      }
+    },
+    {
+      "recordId": "recEYAnHFrjtOXAyf",
+      "name": "Strawberry Jelly Fresh Grapefruit Juice",
+      "slug": "strawberry-jelly-fresh-grapefruit-juice",
+      "source": "https://www.each-a-cup.com/product/strawberry-jelly-fresh-grapefruit-juice/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Grapefruit Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "113.6",
+          "donorServingMl": 418,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included jelly scoop, herbal jelly proxy",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "57"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "170.6",
+      "fields": {
+        "fldN4zstqWe07gjSe": "34.1"
+      },
+      "estimated1Lkcal": "341",
+      "sensitivity500ml": {
+        "low25Percent": "128",
+        "high25Percent": "213"
+      }
+    },
+    {
+      "recordId": "rec0MV46iaPofKLD0",
+      "name": "Strawberry Red Tea",
+      "slug": "strawberry-red-tea",
+      "source": "https://www.each-a-cup.com/product/strawberry-red-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Fresh Strawberry Black Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "120.5",
+          "donorServingMl": 352,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "120.5",
+      "fields": {
+        "fldN4zstqWe07gjSe": "24.1",
+        "fldLrw0evtwSf4IyM": "121",
+        "fldJR3stkFoVh1ATp": "169"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "90",
+        "high25Percent": "151"
+      }
+    },
+    {
+      "recordId": "rec70fvoCk9SghiyO",
+      "name": "Taiwan Fresh Fruit Sling",
+      "slug": "taiwan-fresh-fruit-sling",
+      "source": "https://www.each-a-cup.com/product/taiwan-fresh-fruit-sling/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Mango Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "174",
+          "donorServingMl": 417,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Mixed fruit pulp, mango nutrition proxy",
+          "source": "fruit",
+          "amount": "50",
+          "basis": 100,
+          "energyKcal": "60"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "204",
+      "fields": {
+        "fldN4zstqWe07gjSe": "40.8"
+      },
+      "estimated1Lkcal": "408",
+      "sensitivity500ml": {
+        "low25Percent": "153",
+        "high25Percent": "255"
+      }
+    },
+    {
+      "recordId": "reclI9XD1gWFPwzyT",
+      "name": "Taro Ice",
+      "slug": "taro-ice",
+      "source": "https://www.each-a-cup.com/product/taro-ice/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Taro puree proxy",
+          "source": "taro",
+          "amount": "60",
+          "basis": 100,
+          "energyKcal": "141"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "10",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "330.0",
+      "fields": {
+        "fldN4zstqWe07gjSe": "66",
+        "fldLrw0evtwSf4IyM": "330",
+        "fldJR3stkFoVh1ATp": "462"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "248",
+        "high25Percent": "413"
+      }
+    },
+    {
+      "recordId": "recByJ9e3ypHT24yx",
+      "name": "Taro Milk Tea",
+      "slug": "taro-milk-tea-each-a-cup",
+      "source": "https://www.each-a-cup.com/product/taro-milk-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Taro puree proxy",
+          "source": "taro",
+          "amount": "60",
+          "basis": 100,
+          "energyKcal": "141"
+        },
+        {
+          "label": "Assumed sucrose equivalent",
+          "source": "fao",
+          "amount": "10",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "330.0",
+      "fields": {
+        "fldN4zstqWe07gjSe": "66",
+        "fldLrw0evtwSf4IyM": "330",
+        "fldJR3stkFoVh1ATp": "462"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "248",
+        "high25Percent": "413"
+      }
+    },
+    {
+      "recordId": "recH7EbIwFAHkDnrY",
+      "name": "Three Gems",
+      "slug": "three-gems",
+      "source": "https://www.each-a-cup.com/product/three-gems/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Queen Jasmine Green Milk Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "205.4",
+          "donorServingMl": 363,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Partial pearl scoop",
+          "source": "alvernia",
+          "amount": "0.5",
+          "basis": 1,
+          "energyKcal": "156"
+        },
+        {
+          "label": "Partial jelly scoop",
+          "source": "alvernia",
+          "amount": "0.5",
+          "basis": 1,
+          "energyKcal": "57"
+        },
+        {
+          "label": "Pudding topping, assumed egg pudding scoop",
+          "source": "alvernia",
+          "amount": "0.5",
+          "basis": 1,
+          "energyKcal": "89"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "356.4",
+      "fields": {
+        "fldN4zstqWe07gjSe": "71.3",
+        "fldLrw0evtwSf4IyM": "356",
+        "fldJR3stkFoVh1ATp": "499"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "267",
+        "high25Percent": "446"
+      }
+    },
+    {
+      "recordId": "recRvayRhTWO52hwv",
+      "name": "Winter Melon Bliss",
+      "slug": "winter-melon-bliss",
+      "source": "https://www.each-a-cup.com/product/winter-melon-bliss/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Winter melon syrup sugar solids equivalent, assumed40g",
+          "source": "fao",
+          "amount": "40",
+          "basis": 1,
+          "energyKcal": "4"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "160",
+      "fields": {
+        "fldN4zstqWe07gjSe": "32"
+      },
+      "estimated1Lkcal": "320",
+      "sensitivity500ml": {
+        "low25Percent": "120",
+        "high25Percent": "200"
+      }
+    },
+    {
+      "recordId": "recujnhxt6iDAWHlT",
+      "name": "Yakult Apple Jelly Green Tea",
+      "slug": "yakult-apple-jelly-green-tea",
+      "source": "https://www.each-a-cup.com/product/yakult-apple-jelly-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yakult Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "150.3",
+          "donorServingMl": 398,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Included jelly scoop, herbal jelly proxy",
+          "source": "alvernia",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "57"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "207.3",
+      "fields": {
+        "fldN4zstqWe07gjSe": "41.5",
+        "fldLrw0evtwSf4IyM": "207",
+        "fldJR3stkFoVh1ATp": "290"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "155",
+        "high25Percent": "259"
+      }
+    },
+    {
+      "recordId": "rec6RwAPDzHNR99bN",
+      "name": "Yakult Green Tea",
+      "slug": "yakult-green-tea-each-a-cup",
+      "source": "https://www.each-a-cup.com/product/yakult-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yakult Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "150.3",
+          "donorServingMl": 398,
+          "donorSugarLevel": 50
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "150.3",
+      "fields": {
+        "fldN4zstqWe07gjSe": "30.1",
+        "fldLrw0evtwSf4IyM": "150",
+        "fldJR3stkFoVh1ATp": "210"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "113",
+        "high25Percent": "188"
+      }
+    },
+    {
+      "recordId": "recFH8FUEZpDi3VRC",
+      "name": "Yakult Lemon Green Tea",
+      "slug": "yakult-lemon-green-tea",
+      "source": "https://www.each-a-cup.com/product/yakult-lemon-green-tea/",
+      "status": "estimated",
+      "components": [
+        {
+          "label": "Yakult Queen Jasmine Green Tea",
+          "source": "playmade",
+          "amount": "1",
+          "basis": 1,
+          "energyKcal": "150.3",
+          "donorServingMl": 398,
+          "donorSugarLevel": 50
+        },
+        {
+          "label": "Lemon juice",
+          "source": "fruit",
+          "amount": "20",
+          "basis": 100,
+          "energyKcal": "22"
+        }
+      ],
+      "energyPer500mlReferenceUnrounded": "154.7",
+      "fields": {
+        "fldN4zstqWe07gjSe": "30.9",
+        "fldLrw0evtwSf4IyM": "155",
+        "fldJR3stkFoVh1ATp": "217"
+      },
+      "estimated1Lkcal": null,
+      "sensitivity500ml": {
+        "low25Percent": "116",
+        "high25Percent": "193"
+      }
+    }
+  ],
+  "verification": {
+    "airtable": "Final readback all93 records matches all264 numeric calorie cells, including corrected Three Gems.",
+    "tests": "npm test:68 passed,0 failed",
+    "humanizer": "Final review complete: removed requested source paragraphs/link; only concise Estimated calorie labels added.",
+    "graph": "graphify update . completed; pre-existing untracked graph excluded from commit.",
+    "build": "npm run build:verify passed;4453 pages indexed; zero broken internal links.",
+    "builtPages": "All93 menu rows and individual drink pages matched all applicable numeric fields; six1L servings verified; requested paragraphs and anchor absent.",
+    "links": "node scripts/internal-link-audit.mjs --fail-on-error passed.",
+    "responsive": "390px mobile: no page overflow; all9 tables have consistent columns and keyboard-focusable horizontal scroll regions."
+  }
+}

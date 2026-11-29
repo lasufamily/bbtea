@@ -1,0 +1,145 @@
+{
+  "source": "https://playmade-hq.vercel.app/nutrition",
+  "authority": "https://www.playmade.com/menu",
+  "retrieved": "2026-11-29",
+  "drinks": [
+    {
+      "name": "Fresh Honey Lemon",
+      "donorServingMl": 404,
+      "kcalAt50PercentSugar": 105,
+      "kcalAtZeroAddedSugar": 105
+    },
+    {
+      "name": "Mango Smoothie",
+      "donorServingMl": 497,
+      "kcalAt50PercentSugar": 255.6,
+      "kcalAtZeroAddedSugar": 255.6
+    },
+    {
+      "name": "Dong Ding Oolong Tea",
+      "donorServingMl": 368,
+      "kcalAt50PercentSugar": 40.8,
+      "kcalAtZeroAddedSugar": 0
+    },
+    {
+      "name": "Queen Jasmine Green Tea",
+      "donorServingMl": 368,
+      "kcalAt50PercentSugar": 40.8,
+      "kcalAtZeroAddedSugar": 0
+    },
+    {
+      "name": "White Peach Oolong Tea",
+      "donorServingMl": 398,
+      "kcalAt50PercentSugar": 40.8,
+      "kcalAtZeroAddedSugar": 0
+    },
+    {
+      "name": "Yakult Queen Jasmine Green Tea",
+      "donorServingMl": 398,
+      "kcalAt50PercentSugar": 150.3,
+      "kcalAtZeroAddedSugar": 109.5
+    },
+    {
+      "name": "Brown Sugar Milk Tea",
+      "donorServingMl": 350,
+      "kcalAt50PercentSugar": 330.9,
+      "kcalAtZeroAddedSugar": 330.9
+    },
+    {
+      "name": "Dong Ding Oolong Milk Tea",
+      "donorServingMl": 363,
+      "kcalAt50PercentSugar": 205.4,
+      "kcalAtZeroAddedSugar": 164.6
+    },
+    {
+      "name": "Hazelnut Milk Tea",
+      "donorServingMl": 408,
+      "kcalAt50PercentSugar": 252.5,
+      "kcalAtZeroAddedSugar": 211.7
+    },
+    {
+      "name": "Queen Jasmine Green Milk Tea",
+      "donorServingMl": 363,
+      "kcalAt50PercentSugar": 205.4,
+      "kcalAtZeroAddedSugar": 164.6
+    },
+    {
+      "name": "Cocoa",
+      "donorServingMl": 361,
+      "kcalAt50PercentSugar": 237.8,
+      "kcalAtZeroAddedSugar": 197
+    },
+    {
+      "name": "Honey Queen Jasmine Green Milk Tea",
+      "donorServingMl": 375,
+      "kcalAt50PercentSugar": 263.6,
+      "kcalAtZeroAddedSugar": 263.6
+    },
+    {
+      "name": "Honey Queen Jasmine Green Tea",
+      "donorServingMl": 410,
+      "kcalAt50PercentSugar": 99,
+      "kcalAtZeroAddedSugar": 99
+    },
+    {
+      "name": "Chrysanthemum Tea",
+      "donorServingMl": 398,
+      "kcalAt50PercentSugar": 78.9,
+      "kcalAtZeroAddedSugar": 38.1
+    },
+    {
+      "name": "Fresh Strawberry Black Tea",
+      "donorServingMl": 352,
+      "kcalAt50PercentSugar": 120.5,
+      "kcalAtZeroAddedSugar": 98.5
+    },
+    {
+      "name": "Fresh Strawberry Milk Tea",
+      "donorServingMl": 377,
+      "kcalAt50PercentSugar": 285.1,
+      "kcalAtZeroAddedSugar": 263.1
+    },
+    {
+      "name": "Fresh Strawberry Smoothie",
+      "donorServingMl": 477,
+      "kcalAt50PercentSugar": 260.6,
+      "kcalAtZeroAddedSugar": 238.6
+    },
+    {
+      "name": "Grapefruit Queen Jasmine Green Tea",
+      "donorServingMl": 418,
+      "kcalAt50PercentSugar": 113.6,
+      "kcalAtZeroAddedSugar": 72.8
+    },
+    {
+      "name": "Lychee Green/Dong Ding Tea",
+      "donorServingMl": 372,
+      "kcalAt50PercentSugar": 121.6,
+      "kcalAtZeroAddedSugar": 99.6
+    },
+    {
+      "name": "Lychee Milk Tea",
+      "donorServingMl": 377,
+      "kcalAt50PercentSugar": 286.2,
+      "kcalAtZeroAddedSugar": 264.2
+    },
+    {
+      "name": "Mango Queen Jasmine Green Tea",
+      "donorServingMl": 417,
+      "kcalAt50PercentSugar": 174,
+      "kcalAtZeroAddedSugar": 152
+    },
+    {
+      "name": "Mango Yoghurt Protein Smoothie",
+      "donorServingMl": 400,
+      "kcalAt50PercentSugar": 321.7,
+      "kcalAtZeroAddedSugar": 321.7
+    },
+    {
+      "name": "Yuzu Queen Jasmine Green Tea",
+      "donorServingMl": 437,
+      "kcalAt50PercentSugar": 84.5,
+      "kcalAtZeroAddedSugar": 62.5
+    }
+  ]
+}
