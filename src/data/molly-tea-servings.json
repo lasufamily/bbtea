@@ -1,0 +1,119 @@
+{
+  "salted-cheese-thai-tea": {
+    "servingLabel": "Regular"
+  },
+  "dual-layer-salted-cheese-thai-tea": {
+    "servingLabel": "Regular"
+  },
+  "premium-jasmine-grape-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "premium-jasmine-grape-salted-cheese": {
+    "servingLabel": "Regular"
+  },
+  "premium-jasmine-apple-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "matcha-jasmine-salted-cheese": {
+    "servingLabel": "Regular"
+  },
+  "matcha-white-champaca-salted-cheese": {
+    "servingLabel": "Regular"
+  },
+  "velvety-matcha-champaca-medium-cup": {
+    "servingLabel": "Medium"
+  },
+  "velvety-matcha-champaca-classic-cup": {
+    "servingLabel": "Classic"
+  },
+  "velvety-matcha-supreme-classic-cup": {
+    "servingLabel": "Classic"
+  },
+  "velvety-matcha-supreme-medium-cup": {
+    "servingLabel": "Medium"
+  },
+  "peach-tieguanyin-oolong-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "premium-jasmine-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "white-champaca-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "tongmu-lapsang-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "white-champaca-oolong-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "peach-oolong-oat-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "white-champaca-oolong-oat-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "tongmu-lapsang-oat-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "white-champaca-oat-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "premium-jasmine-oat-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "avocado-mango-smoothie": {
+    "servingLabel": "Regular"
+  },
+  "avocado-greek-yogurt-smoothie": {
+    "servingLabel": "Regular"
+  },
+  "pistachio-avocado-smoothie": {
+    "servingLabel": "Regular"
+  },
+  "tongmu-lapsang-bubble-tea": {
+    "servingLabel": "Regular"
+  },
+  "tongmu-lapsang-salted-cheese-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "jasmine-mango-smoothie": {
+    "servingLabel": "Regular"
+  },
+  "premium-jasmine-iced-tea": {
+    "servingLabel": "Regular"
+  },
+  "white-champaca-coconut": {
+    "servingLabel": "Regular"
+  },
+  "jasmine-coconut": {
+    "servingLabel": "Regular"
+  },
+  "pistachio-white-champaca-coconut": {
+    "servingLabel": "Regular"
+  },
+  "pistachio-jasmine-coconut": {
+    "servingLabel": "Regular"
+  },
+  "gardenia-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "gardenia-oolong-milk-tea": {
+    "servingLabel": "Regular"
+  },
+  "gardenia-iced-tea": {
+    "servingLabel": "Regular"
+  },
+  "snowy-jasmine": {
+    "servingLabel": "Regular"
+  },
+  "snowy-gardenia": {
+    "servingLabel": "Regular"
+  },
+  "snowy-peach-oolong": {
+    "servingLabel": "Regular"
+  },
+  "premium-jasmine-mango-coconut-tea": {
+    "servingLabel": "Regular"
+  }
+}

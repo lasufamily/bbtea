@@ -9,6 +9,7 @@ import { pathSegment } from '../../lib/url';
 import type { Brand, Drink } from '../../lib/types';
 import menuBrandLogos from '../../data/menu-brand-logos.json';
 import heyteaLargeCupSlugs from '../../data/heytea-large-cup-slugs.json';
+import mollyTeaServings from '../../data/molly-tea-servings.json';
 
 export async function getStaticPaths() {
   const [brands, drinks] = await Promise.all([getBrands(), getDrinks()]);
@@ -41,6 +42,7 @@ const logoAlt = menuLogo?.alt ?? `${brand.name} logo`;
 const drinks = await getDrinksByBrand(brand.slug);
 const isBoost = brand.slug === 'boost';
 const isHeytea = brand.slug === 'heytea';
+const isMollyTea = brand.slug === 'molly-tea';
 const hasEstimatedCalories = ['itea', 'each-a-cup'].includes(brand.slug);
 
 const groupedDrinks = Array.from(
@@ -72,13 +74,16 @@ const menuDescription = (drink: Drink) => extraLargePrice(drink)
   : drink.description;
 
 const regularPriceLabel = (drink: Drink) => {
+  if (isMollyTea) return mollyTeaServings[drink.slug as keyof typeof mollyTeaServings]?.servingLabel ?? 'Regular';
   if (brand.slug === 'mr-coconut' && drink.name.startsWith('Hot ')) return 'Hot';
   if (!isHeytea) return 'M';
   const serving = drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular';
   return serving;
 };
 
-const retailPriceParts = (drink: Drink) => isHeytea ? [
+const retailPriceParts = (drink: Drink) => isMollyTea ? [
+  typeof drink.priceM === 'number' ? `${regularPriceLabel(drink)} $${drink.priceM.toFixed(2)}` : '-',
+] : isHeytea ? [
   typeof drink.priceM === 'number' ? `${regularPriceLabel(drink)} $${drink.priceM.toFixed(2)}` : '-',
   ...(heyteaLargeCupSlugs.includes(drink.slug)
     ? [typeof drink.priceL === 'number' ? `Large $${drink.priceL.toFixed(2)}` : 'Large -']
@@ -169,9 +174,9 @@ const jsonLd = {
               View brand profile
             </a>
           </div>
-          <div class="pt-3">
+          {!isMollyTea && <div class="pt-3">
             <PreferredSource compact />
-          </div>
+          </div>}
         </div>
       </div>
     </div>
@@ -198,7 +203,7 @@ const jsonLd = {
               <th scope="col" class="p-4">Drink</th>
               <th scope="col" class="p-4">{brand.slug === 'chapanda' ? 'Delivery prices (SGD)' : isHeytea ? 'Prices (SGD)' : 'Listed prices (SGD)'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml'}</th>
-              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup'}</th>
+              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isMollyTea ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : 'Calories per L cup'}</th>
               {hasEstimatedCalories && group.drinks.some(drink => typeof drink.priceOneLitre === 'number') && <th scope="col" class="p-4">Estimated calories per 1 litre</th>}
               <th scope="col" class="p-4">Nutri-Grade</th>

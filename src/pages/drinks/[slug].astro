@@ -10,6 +10,7 @@ import { menuLinksForBrands } from '../../lib/internalLinks';
 import { pathSegment } from '../../lib/url';
 import type { Drink } from '../../lib/types';
 import heyteaLargeCupSlugs from '../../data/heytea-large-cup-slugs.json';
+import mollyTeaServings from '../../data/molly-tea-servings.json';
 
 export async function getStaticPaths() {
   const drinks = await getDrinks();
@@ -27,6 +28,8 @@ const { drink } = Astro.props;
 const isBoost = drink.brands.some(brand => brand.slug === 'boost');
 const isChapanda = drink.brands.some(brand => brand.slug === 'chapanda');
 const isHeytea = drink.brands.some(brand => brand.slug === 'heytea');
+const isMollyTea = drink.brands.some(brand => brand.slug === 'molly-tea');
+const mollyTeaServing = mollyTeaServings[drink.slug as keyof typeof mollyTeaServings]?.servingLabel ?? 'Regular';
 const hasEstimatedCalories = drink.brands.some(brand => ['itea', 'each-a-cup'].includes(brand.slug));
 const allDrinks = await getDrinks();
 const relatedDrinks = allDrinks
@@ -35,16 +38,17 @@ const relatedDrinks = allDrinks
 const brandMenuLinks = menuLinksForBrands(drink.brands, 6);
 
 const priceRows = [
-  { label: drink.brands.some(brand => brand.slug === 'mr-coconut') && drink.name.startsWith('Hot ') ? 'Hot' : isHeytea ? (drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular') : 'Medium', value: drink.priceM },
+  { label: drink.brands.some(brand => brand.slug === 'mr-coconut') && drink.name.startsWith('Hot ') ? 'Hot' : isMollyTea ? mollyTeaServing : isHeytea ? (drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular') : 'Medium', value: drink.priceM },
   { label: isBoost ? 'Original' : 'Large', value: drink.priceL },
   { label: '1 litre', value: drink.priceOneLitre },
 ].filter((row, index) => typeof row.value === 'number'
+  || (isMollyTea && index === 0)
   || (isHeytea && (index === 0 || (index === 1 && heyteaLargeCupSlugs.includes(drink.slug)))));
 
 const brandNames = drink.brands.map(brand => brand.name).join(', ');
 const nutritionRows = [
   { label: hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml', value: drink.caloriesPer100ml ? `${drink.caloriesPer100ml} kcal` : undefined },
-  { label: hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup', value: drink.caloriesM ? `${drink.caloriesM} kcal` : undefined },
+  { label: hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isMollyTea ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup', value: drink.caloriesM ? `${drink.caloriesM} kcal` : undefined },
   { label: hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : 'Calories per L cup', value: drink.caloriesL ? `${drink.caloriesL} kcal` : undefined },
   ...(!drink.caloriesM && !drink.caloriesL && !drink.caloriesPer100ml && drink.calories
     ? [{ label: 'Calories (serving not specified)', value: `${drink.calories} kcal` }] : []),
@@ -158,7 +162,7 @@ const jsonLd = {
             <thead><tr><th scope="col" class="p-3 border-b">Details</th><th scope="col" class="p-3 border-b">Listed value</th></tr></thead>
             <tbody>{nutritionRows.map(row => <tr><th scope="row" class="p-3 border-b">{row.label}</th><td class="p-3 border-b">{row.value ?? 'Not listed'}</td></tr>)}</tbody>
           </table>
-          <p class="text-sm text-[var(--color-stone-600)]">Confirm current prices and availability with the shop.{!isChapanda && !isHeytea && ' Calories and nutrition labels apply to the listed serving; size, sugar level and toppings can change the values.'}</p>
+          <p class="text-sm text-[var(--color-stone-600)]">Confirm current prices and availability with the shop.{!isChapanda && !isHeytea && !isMollyTea && ' Calories and nutrition labels apply to the listed serving; size, sugar level and toppings can change the values.'}</p>
           <MrCoconutNutritionNote show={drink.brands.some(brand => brand.slug === 'mr-coconut')} />
           <PlayMadeNutritionNote show={drink.brands.some(brand => brand.slug === 'playmade')} />
           <BoostNutritionNote show={isBoost} />

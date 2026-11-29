@@ -1,0 +1,2119 @@
+{
+  "requestId": "01a226fc-e8c6-73a2-8472-27ea312d67b0:molly-tea-menu",
+  "checkedDate": "2026-11-29",
+  "brandId": "recwZRumtnuaaINRx",
+  "sources": {
+    "officialCatalogue": "https://sg.mollytea.com/product-categories-sg/",
+    "officialCataloguePage2": "https://sg.mollytea.com/product-categories-sg/?e-page-c8c1f76=2",
+    "allergens": "https://w1.mollytea.com/wp-content/uploads/2022/04/Allergen_Book_2026.pdf",
+    "officialOrder": "https://sg.mollytea.com/rs-app-download-sg/",
+    "oddle": "https://mollyteasingapore.oddle.me/en_SG",
+    "foodpandaCurrent": "https://www.foodpanda.sg/restaurant/lcip/molly-tea-orchard-central",
+    "raffles": "https://www.foodpanda.sg/restaurant/yimx/molly-tea-raffles-place?opening_type=pickup",
+    "retailBoardAndGetGo": [
+      "https://assets.makancentral.com/358474/c1de508d66.jpg",
+      "https://makancentral.com/shop/molly-tea-orchard-central",
+      "https://www.getgo.sg/blog/we-reviewed-every-drink-on-mollyteas-menu"
+    ],
+    "8worldMatcha": "https://vibes.8world.com/food/molly-tea-is-elevating-its-signature-matcha-series-3281801",
+    "qsrAvocado": "https://qsrmedia.asia/news/molly-tea-launches-avocado-smoothie-series-in-singapore",
+    "danamicThai": "https://danamic.org/2026/11/17/molly-tea-salted-cheese-thai-tea-from-11-november-the-woven-bag-costs-less-in-pairs/",
+    "novemberCoconut": "https://www.celebratesg.com/discover/molly-tea-holiday-bogo-2026",
+    "hillionRetail": "https://www.misslobang.com/article/molly-tea-hillion-mall-opening-1-for-1-oct-2026",
+    "eatbookHillion": "https://eatbook.sg/molly-tea-hillion-mall/amp/",
+    "sgMenuGuide": "https://www.sgmenuguide.com/molly-tea-menu-singapore/",
+    "milk": "https://www.fatsecret.com.sg/calories-nutrition/farmhouse/fresh-milk/100ml",
+    "cream": "https://www.anchordairy.com/pacific/en/products/cream-custard/anchor-whipping-cream.html",
+    "oatMilk": "https://www.oatly.com/en-au/random-answers/17-facts-about-oatly-and-nutrition?modal=table-two",
+    "fruit": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf",
+    "nutsAndCoconut": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg12.pdf",
+    "coconutWater": "https://payment.fairprice.com.sg/product/ufc-refresh-100-natural-coconut-carton-water-1l-13052052",
+    "toppings": "https://mtalvernia.sg/education/whats-in-my-bubble-tea/",
+    "biscoff": "https://www.lotusbiscoff.com/en-gb/foodprofessionals/products/lotus-biscoffr-cookie-1kg",
+    "sugar": "https://www.fao.org/4/x0242e/x0242e02.htm",
+    "yogurt": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg01.pdf",
+    "sago": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf",
+    "cocoa": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg19.pdf"
+  },
+  "sourceDates": {
+    "retailBoard": "undated; captured at launch, visually inspected",
+    "retailBoardAndGetGo": "2026-03-31; later October retail reporting cross-checked where available",
+    "8worldMatcha": "2026-09-17",
+    "qsrAvocado": "October2026; launch14October",
+    "danamicThai": "2026-11-17; media release10November",
+    "novemberCoconut": "2026-11-19; regular prices retained, expired BOGO excluded",
+    "hillionRetail": "October2026",
+    "eatbookHillion": "October2026",
+    "sgMenuGuide": "2026-10-17",
+    "allergens": "July2026; seven-page allergen table, no energy figures"
+  },
+  "research": {
+    "nutrition": "Official SG catalogue, July2026 Allergen Book and ordering links checked. Allergen guide has no kcal despite nutrition heading. No applicable official SG energy or volumes found. Third-party searches found unsupported forum estimates and foreign recipes, rejected as direct measurements. Ingredient estimates used.",
+    "retail": "Official ordering app has no public web prices; Oddle returns empty item arrays. Retail menu-board photo and dated in-store reviews checked before fallback searches. No delivery prices imported, per user correction. Missing retail prices display ASCII hyphen.",
+    "availability": "32 live Orchard Central orderable drinks plus7 drinks supported by SG official catalogue and Raffles listing or November Singapore launch reporting. Outlet availability varies.",
+    "conflicts": [
+      "Makan Central text incorrectly lists White Champaca Oolong6.50 while board says coming soon; chose reviewed in-store5.20 cross-checked with launch reporting.",
+      "Tongmu retail6.90 in October Eatbook differs from Orchard delivery6.20; no conversion or averaging.",
+      "SGMenuGuide oat8.60–8.90 figures conflict with lower current ordering prices and have no retail photo; not used.",
+      "Premium Jasmine Grape retail6.50 reported October with approximate wording; cross-checked local guide, no direct counter photo.",
+      "Classic/Medium are distinct sold menu options, not relabelled as large."
+    ]
+  },
+  "method": {
+    "preparation": "Cold/default sweetness and regular ice; all included toppings counted once. No optional toppings. Ingredients and amounts are explicit assumptions, not supplier or recipe facts.",
+    "volume": "Regular and Medium nominal500ml; Classic nominal400ml. Generic central references inferred from smaller Classic vs Medium labels and common bubble-tea portions; no published Molly Tea specification found.400/500±20% volume sensitivity retained. No L or1L fields populated because no such sold size verified.",
+    "formula": "cup=sum(amount*kcalPerUnit);per100ml=cup*100/nominalVolume; Decimal half-up whole kcal. Tea contribution rounded negligible.",
+    "uncertainty": "Illustrative±30% energy scenarios, not confidence intervals or exhaustive bounds; volumes±20% alter per100ml inversely. Whole milk, cream, sweetness and topping portions unknown. Nutrient proxies may differ by country/supplier.",
+    "sampleSize": "Not applicable;0 cups measured. Deterministic ingredient model, no inferential study.",
+    "proxyNotes": [
+      "Milk65kcal/100ml; cream335kcal/100ml (primary Pacific label resolves inconsistent355kcal/100g listing); oat61kcal/100ml.",
+      "USDA fruit,nut,coconut reference values; juice density approximated1g/ml; pineapple-lime pulp uses pineapple50kcal/100g proxy.",
+      "CheeseFoam central180kcal per hospital reference scoop, fractions are assumed; hazelnut,pistachio,avocado cheese represented by dairy/nut component or foam proxy.",
+      "Yogurt97kcal/100g generic whole-milk Greek yogurt proxy; sago358kcal/100g dry equivalent; cocoa228kcal/100g; matcha300kcal/100g conservative powder allowance."
+    ],
+    "validation": "ARS validate:11/11 fallacies reviewed. No grouped, population, diagnostic, time-series, significance or causal inference; model-choice uncertainty and recipe transfer disclosed. Deterministic arithmetic independently checked."
+  },
+  "humanizerReview": {
+    "draft": "Factual ingredients only.",
+    "antiAI": "Removed promotional language, subjective tasting claims, health claims and repeated flourish.",
+    "final": "Plain ingredient descriptions, serving labels and Molly Tea logo alt text reviewed; no calorie estimation labels or source notes rendered."
+  },
+  "logo": {
+    "name": "Molly Tea",
+    "alt": "Molly Tea logo",
+    "url": "https://images.bbtea.sg/brands/molly-tea-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://sg.mollytea.com/",
+    "sourceImage": "https://sg.mollytea.com/wp-content/uploads/2022/04/Molly-Tea-%E5%A2%A8%E7%A8%BFlogo.png",
+    "sha256": "100309e539c7e4a165d7e1c03577396fcbc4ec8e0886d9b33f3216501bd12b1d"
+  },
+  "excluded": [
+    "Optional toppings and merchandise",
+    "December Pink Guava range: launch1December, after check date",
+    "Older Premium Jasmine Matcha and White Champaca Matcha: potentially superseded by current Velvety recipes; not duplicated",
+    "Osmanthus,DanCong and Snowy DanCong: only official catalogue support, not corroborated in current local ordering availability"
+  ],
+  "items": [
+    {
+      "name": "Salted Cheese Thai Tea",
+      "recordId": "reciBzAV1GVaTFxsX",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Salted Cheese Thai Tea",
+        "fld6cJn7bkETDWUKy": "salted-cheese-thai-tea",
+        "fldg31a9rKincFfv8": "Thai Tea",
+        "fldwvgRLJpK7r7PNu": "Thai tea with salted cheese milk.",
+        "fldN4zstqWe07gjSe": "69",
+        "fldLrw0evtwSf4IyM": "345",
+        "fldEgGhc5iNKHLiMM": 5.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "danamicThai",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 160,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 30,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 35,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "344.50",
+      "sensitivityKcal": [
+        "241",
+        "448"
+      ]
+    },
+    {
+      "name": "Dual-Layer Salted Cheese Thai Tea",
+      "recordId": "recuvkwJbhmIGlPbH",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Dual-Layer Salted Cheese Thai Tea",
+        "fld6cJn7bkETDWUKy": "dual-layer-salted-cheese-thai-tea",
+        "fldg31a9rKincFfv8": "Thai Tea",
+        "fldwvgRLJpK7r7PNu": "Thai tea with salted cheese milk, Thai tea foam and Biscoff crumbs.",
+        "fldN4zstqWe07gjSe": "98",
+        "fldLrw0evtwSf4IyM": "491",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "danamicThai",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 160,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 30,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 35,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.6,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "biscoff",
+          "assumedAmount": 8,
+          "unit": "g",
+          "kcalPerUnit": 4.84
+        }
+      ],
+      "unroundedCupKcal": "491.22",
+      "sensitivityKcal": [
+        "344",
+        "639"
+      ]
+    },
+    {
+      "name": "Premium Jasmine Grape Milk Tea",
+      "recordId": "recuc4Kf2bXDsIdod",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Premium Jasmine Grape Milk Tea",
+        "fld6cJn7bkETDWUKy": "premium-jasmine-grape-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Fruity Milk",
+        "fldwvgRLJpK7r7PNu": "Jasmine milk tea with grape juice.",
+        "fldN4zstqWe07gjSe": "57",
+        "fldLrw0evtwSf4IyM": "283",
+        "fldEgGhc5iNKHLiMM": 6.5,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "hillionRetail",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 150,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 10,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "grapeJuice",
+          "assumedAmount": 120,
+          "unit": "ml",
+          "kcalPerUnit": 0.6
+        }
+      ],
+      "unroundedCupKcal": "283.00",
+      "sensitivityKcal": [
+        "198",
+        "368"
+      ]
+    },
+    {
+      "name": "Premium Jasmine Grape Salted Cheese",
+      "recordId": "recexVudy19jtMYAh",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Premium Jasmine Grape Salted Cheese",
+        "fld6cJn7bkETDWUKy": "premium-jasmine-grape-salted-cheese",
+        "fldg31a9rKincFfv8": "Floral Fruity Milk",
+        "fldwvgRLJpK7r7PNu": "Jasmine milk tea with grape juice and salted cheese.",
+        "fldN4zstqWe07gjSe": "82",
+        "fldLrw0evtwSf4IyM": "409",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 150,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 10,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "grapeJuice",
+          "assumedAmount": 120,
+          "unit": "ml",
+          "kcalPerUnit": 0.6
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.7,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        }
+      ],
+      "unroundedCupKcal": "409.00",
+      "sensitivityKcal": [
+        "286",
+        "532"
+      ]
+    },
+    {
+      "name": "Premium Jasmine Apple Milk Tea",
+      "recordId": "recLprVxwDzN9ArB3",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Premium Jasmine Apple Milk Tea",
+        "fld6cJn7bkETDWUKy": "premium-jasmine-apple-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Fruity Milk",
+        "fldwvgRLJpK7r7PNu": "Jasmine milk tea with apple juice.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "266",
+        "fldEgGhc5iNKHLiMM": 5.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 150,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 10,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "appleJuice",
+          "assumedAmount": 120,
+          "unit": "ml",
+          "kcalPerUnit": 0.46
+        }
+      ],
+      "unroundedCupKcal": "266.20",
+      "sensitivityKcal": [
+        "186",
+        "346"
+      ]
+    },
+    {
+      "name": "Matcha Jasmine Salted Cheese",
+      "recordId": "recYEn6jenZVBX9lH",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Matcha Jasmine Salted Cheese",
+        "fld6cJn7bkETDWUKy": "matcha-jasmine-salted-cheese",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with matcha and salted cheese milk.",
+        "fldN4zstqWe07gjSe": "83",
+        "fldLrw0evtwSf4IyM": "417",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 180,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 30,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "matchaPowder",
+          "assumedAmount": 3,
+          "unit": "g",
+          "kcalPerUnit": 3,
+          "basis": "generic tea powder proxy; powder energy sensitivity negligible relative to dairy"
+        }
+      ],
+      "unroundedCupKcal": "416.50",
+      "sensitivityKcal": [
+        "292",
+        "541"
+      ]
+    },
+    {
+      "name": "Matcha White Champaca Salted Cheese",
+      "recordId": "recX2nGbqlcLTxTqf",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Matcha White Champaca Salted Cheese",
+        "fld6cJn7bkETDWUKy": "matcha-white-champaca-salted-cheese",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "White champaca tea with matcha and salted cheese milk.",
+        "fldN4zstqWe07gjSe": "83",
+        "fldLrw0evtwSf4IyM": "417",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 180,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 30,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "matchaPowder",
+          "assumedAmount": 3,
+          "unit": "g",
+          "kcalPerUnit": 3,
+          "basis": "generic tea powder proxy; powder energy sensitivity negligible relative to dairy"
+        }
+      ],
+      "unroundedCupKcal": "416.50",
+      "sensitivityKcal": [
+        "292",
+        "541"
+      ]
+    },
+    {
+      "name": "Velvety Matcha Champaca (Medium Cup)",
+      "recordId": "rec4ODDcvurBL9K09",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Velvety Matcha Champaca (Medium Cup)",
+        "fld6cJn7bkETDWUKy": "velvety-matcha-champaca-medium-cup",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "White champaca tea with matcha, cheese milk and matcha foam.",
+        "fldN4zstqWe07gjSe": "91",
+        "fldLrw0evtwSf4IyM": "453",
+        "fldEgGhc5iNKHLiMM": 7.5,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "8worldMatcha",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 180,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 30,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.7,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "matchaPowder",
+          "assumedAmount": 3,
+          "unit": "g",
+          "kcalPerUnit": 3,
+          "basis": "generic tea powder proxy; powder energy sensitivity negligible relative to dairy"
+        }
+      ],
+      "unroundedCupKcal": "452.50",
+      "sensitivityKcal": [
+        "317",
+        "588"
+      ]
+    },
+    {
+      "name": "Velvety Matcha Champaca (Classic Cup)",
+      "recordId": "reco7edj58f3VMikp",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Velvety Matcha Champaca (Classic Cup)",
+        "fld6cJn7bkETDWUKy": "velvety-matcha-champaca-classic-cup",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "White champaca tea with matcha, cheese milk and matcha foam.",
+        "fldN4zstqWe07gjSe": "91",
+        "fldLrw0evtwSf4IyM": "362",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "8worldMatcha",
+      "priceBasis": "retail",
+      "volumeMl": 400,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 144.0,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 24.0,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20.0,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.56,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "matchaPowder",
+          "assumedAmount": 2.4,
+          "unit": "g",
+          "kcalPerUnit": 3,
+          "basis": "generic tea powder proxy; powder energy sensitivity negligible relative to dairy"
+        }
+      ],
+      "unroundedCupKcal": "362.000",
+      "sensitivityKcal": [
+        "253",
+        "471"
+      ]
+    },
+    {
+      "name": "Velvety Matcha Supreme (Classic Cup)",
+      "recordId": "recfadOOBidFFOqcp",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Velvety Matcha Supreme (Classic Cup)",
+        "fld6cJn7bkETDWUKy": "velvety-matcha-supreme-classic-cup",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with matcha, cheese milk and matcha foam.",
+        "fldN4zstqWe07gjSe": "91",
+        "fldLrw0evtwSf4IyM": "362",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "8worldMatcha",
+      "priceBasis": "retail",
+      "volumeMl": 400,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 144.0,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 24.0,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20.0,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.56,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "matchaPowder",
+          "assumedAmount": 2.4,
+          "unit": "g",
+          "kcalPerUnit": 3,
+          "basis": "generic tea powder proxy; powder energy sensitivity negligible relative to dairy"
+        }
+      ],
+      "unroundedCupKcal": "362.000",
+      "sensitivityKcal": [
+        "253",
+        "471"
+      ]
+    },
+    {
+      "name": "Velvety Matcha Supreme (Medium Cup)",
+      "recordId": "recmGZyzMAF1zRp9l",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Velvety Matcha Supreme (Medium Cup)",
+        "fld6cJn7bkETDWUKy": "velvety-matcha-supreme-medium-cup",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with matcha, cheese milk and matcha foam.",
+        "fldN4zstqWe07gjSe": "91",
+        "fldLrw0evtwSf4IyM": "453",
+        "fldEgGhc5iNKHLiMM": 7.5,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "8worldMatcha",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 180,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 30,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.7,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "matchaPowder",
+          "assumedAmount": 3,
+          "unit": "g",
+          "kcalPerUnit": 3,
+          "basis": "generic tea powder proxy; powder energy sensitivity negligible relative to dairy"
+        }
+      ],
+      "unroundedCupKcal": "452.50",
+      "sensitivityKcal": [
+        "317",
+        "588"
+      ]
+    },
+    {
+      "name": "Peach Tieguanyin Oolong Milk Tea",
+      "recordId": "recRVxnwKEtjS5emk",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peach Tieguanyin Oolong Milk Tea",
+        "fld6cJn7bkETDWUKy": "peach-tieguanyin-oolong-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Peach Tieguanyin Oolong tea with milk.",
+        "fldN4zstqWe07gjSe": "59",
+        "fldLrw0evtwSf4IyM": "293",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 15,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "293.25",
+      "sensitivityKcal": [
+        "205",
+        "381"
+      ]
+    },
+    {
+      "name": "Premium Jasmine Milk Tea",
+      "recordId": "rectwSCByzkkmzdk8",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Premium Jasmine Milk Tea",
+        "fld6cJn7bkETDWUKy": "premium-jasmine-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Premium Jasmine tea with milk.",
+        "fldN4zstqWe07gjSe": "59",
+        "fldLrw0evtwSf4IyM": "293",
+        "fldEgGhc5iNKHLiMM": 5.2,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 15,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "293.25",
+      "sensitivityKcal": [
+        "205",
+        "381"
+      ]
+    },
+    {
+      "name": "White Champaca Milk Tea",
+      "recordId": "recGoS7goyW2CrPvr",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "White Champaca Milk Tea",
+        "fld6cJn7bkETDWUKy": "white-champaca-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "White Champaca tea with milk.",
+        "fldN4zstqWe07gjSe": "59",
+        "fldLrw0evtwSf4IyM": "293",
+        "fldEgGhc5iNKHLiMM": 5.2,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 15,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "293.25",
+      "sensitivityKcal": [
+        "205",
+        "381"
+      ]
+    },
+    {
+      "name": "Tongmu Lapsang Milk Tea",
+      "recordId": "recsZhg0Z4G7y28Z9",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Tongmu Lapsang Milk Tea",
+        "fld6cJn7bkETDWUKy": "tongmu-lapsang-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Tongmu Lapsang tea with milk.",
+        "fldN4zstqWe07gjSe": "59",
+        "fldLrw0evtwSf4IyM": "293",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "eatbookHillion",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 15,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "293.25",
+      "sensitivityKcal": [
+        "205",
+        "381"
+      ]
+    },
+    {
+      "name": "White Champaca Oolong Milk Tea",
+      "recordId": "rec95TI1CtOJuUk6L",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "White Champaca Oolong Milk Tea",
+        "fld6cJn7bkETDWUKy": "white-champaca-oolong-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "White Champaca Oolong tea with milk.",
+        "fldN4zstqWe07gjSe": "59",
+        "fldLrw0evtwSf4IyM": "293",
+        "fldEgGhc5iNKHLiMM": 5.2,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 15,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "293.25",
+      "sensitivityKcal": [
+        "205",
+        "381"
+      ]
+    },
+    {
+      "name": "Peach Oolong Oat Milk Tea",
+      "recordId": "recMVKn4mtItpqnXC",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peach Oolong Oat Milk Tea",
+        "fld6cJn7bkETDWUKy": "peach-oolong-oat-milk-tea",
+        "fldg31a9rKincFfv8": "Oat Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Peach Oolong tea with oat milk.",
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "234",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "oatMilk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.61
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "234.20",
+      "sensitivityKcal": [
+        "164",
+        "304"
+      ]
+    },
+    {
+      "name": "White Champaca Oolong Oat Milk Tea",
+      "recordId": "recyEwnv7TUvTh3a1",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "White Champaca Oolong Oat Milk Tea",
+        "fld6cJn7bkETDWUKy": "white-champaca-oolong-oat-milk-tea",
+        "fldg31a9rKincFfv8": "Oat Milk Tea",
+        "fldwvgRLJpK7r7PNu": "White Champaca Oolong tea with oat milk.",
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "234",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "oatMilk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.61
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "234.20",
+      "sensitivityKcal": [
+        "164",
+        "304"
+      ]
+    },
+    {
+      "name": "Tongmu Lapsang Oat Milk Tea",
+      "recordId": "rec0ZZmaAtUoKupam",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Tongmu Lapsang Oat Milk Tea",
+        "fld6cJn7bkETDWUKy": "tongmu-lapsang-oat-milk-tea",
+        "fldg31a9rKincFfv8": "Oat Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Tongmu Lapsang tea with oat milk.",
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "234",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "oatMilk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.61
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "234.20",
+      "sensitivityKcal": [
+        "164",
+        "304"
+      ]
+    },
+    {
+      "name": "White Champaca Oat Milk Tea",
+      "recordId": "rec9PgETgLqNGR7Cj",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "White Champaca Oat Milk Tea",
+        "fld6cJn7bkETDWUKy": "white-champaca-oat-milk-tea",
+        "fldg31a9rKincFfv8": "Oat Milk Tea",
+        "fldwvgRLJpK7r7PNu": "White Champaca tea with oat milk.",
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "234",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "oatMilk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.61
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "234.20",
+      "sensitivityKcal": [
+        "164",
+        "304"
+      ]
+    },
+    {
+      "name": "Premium Jasmine Oat Milk Tea",
+      "recordId": "recTgKPe81ZnoBW0R",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Premium Jasmine Oat Milk Tea",
+        "fld6cJn7bkETDWUKy": "premium-jasmine-oat-milk-tea",
+        "fldg31a9rKincFfv8": "Oat Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Premium Jasmine tea with oat milk.",
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "234",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "oatMilk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.61
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "234.20",
+      "sensitivityKcal": [
+        "164",
+        "304"
+      ]
+    },
+    {
+      "name": "Avocado Mango Smoothie",
+      "recordId": "recmG7u4Ggl1UFTOs",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Avocado Mango Smoothie",
+        "fld6cJn7bkETDWUKy": "avocado-mango-smoothie",
+        "fldg31a9rKincFfv8": "Avocado Smoothies",
+        "fldwvgRLJpK7r7PNu": "Avocado smoothie with mango, grapefruit, coconut, white boba and sago.",
+        "fldN4zstqWe07gjSe": "89",
+        "fldLrw0evtwSf4IyM": "446",
+        "fldEgGhc5iNKHLiMM": 7.5,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "qsrAvocado",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "avocado",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": 1.6
+        },
+        {
+          "ingredient": "milk",
+          "assumedAmount": 120,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "mango",
+          "assumedAmount": 70,
+          "unit": "g",
+          "kcalPerUnit": 0.6
+        },
+        {
+          "ingredient": "grapefruit",
+          "assumedAmount": 30,
+          "unit": "g",
+          "kcalPerUnit": 0.42
+        },
+        {
+          "ingredient": "coconutMilk",
+          "assumedAmount": 30,
+          "unit": "g",
+          "kcalPerUnit": 2.3
+        },
+        {
+          "ingredient": "sago",
+          "assumedAmount": 10,
+          "unit": "gDryEquivalent",
+          "kcalPerUnit": 3.58
+        },
+        {
+          "ingredient": "whitePearls",
+          "assumedAmount": 0.5,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 42
+        }
+      ],
+      "unroundedCupKcal": "446.40",
+      "sensitivityKcal": [
+        "312",
+        "580"
+      ]
+    },
+    {
+      "name": "Avocado Greek Yogurt Smoothie",
+      "recordId": "recxETMY2iKi34cLj",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Avocado Greek Yogurt Smoothie",
+        "fld6cJn7bkETDWUKy": "avocado-greek-yogurt-smoothie",
+        "fldg31a9rKincFfv8": "Avocado Smoothies",
+        "fldwvgRLJpK7r7PNu": "Avocado smoothie with Greek yogurt and avocado cheese.",
+        "fldN4zstqWe07gjSe": "94",
+        "fldLrw0evtwSf4IyM": "472",
+        "fldEgGhc5iNKHLiMM": 7.2,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "qsrAvocado",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "avocado",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": 1.6
+        },
+        {
+          "ingredient": "milk",
+          "assumedAmount": 120,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "yogurt",
+          "assumedAmount": 120,
+          "unit": "g",
+          "kcalPerUnit": 0.97
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        }
+      ],
+      "unroundedCupKcal": "472.40",
+      "sensitivityKcal": [
+        "331",
+        "614"
+      ]
+    },
+    {
+      "name": "Pistachio Avocado Smoothie",
+      "recordId": "recwjYdd2mQ6PHGNA",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Pistachio Avocado Smoothie",
+        "fld6cJn7bkETDWUKy": "pistachio-avocado-smoothie",
+        "fldg31a9rKincFfv8": "Avocado Smoothies",
+        "fldwvgRLJpK7r7PNu": "Avocado and yogurt smoothie with pistachio foam.",
+        "fldN4zstqWe07gjSe": "98",
+        "fldLrw0evtwSf4IyM": "489",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "qsrAvocado",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "avocado",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": 1.6
+        },
+        {
+          "ingredient": "milk",
+          "assumedAmount": 120,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "yogurt",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": 0.97
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 30,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "pistachio",
+          "assumedAmount": 8,
+          "unit": "g",
+          "kcalPerUnit": 5.62
+        }
+      ],
+      "unroundedCupKcal": "489.06",
+      "sensitivityKcal": [
+        "342",
+        "636"
+      ]
+    },
+    {
+      "name": "Tongmu Lapsang Bubble Tea",
+      "recordId": "reckVb97pcOY42ZWk",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Tongmu Lapsang Bubble Tea",
+        "fld6cJn7bkETDWUKy": "tongmu-lapsang-bubble-tea",
+        "fldg31a9rKincFfv8": "Floral Signature",
+        "fldwvgRLJpK7r7PNu": "Lapsang milk tea with brown sugar boba, hazelnut cheese and cocoa.",
+        "fldN4zstqWe07gjSe": "116",
+        "fldLrw0evtwSf4IyM": "580",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 15,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "brownSugarBoba",
+          "assumedAmount": 1,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 156
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.7,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "cocoaDust",
+          "assumedAmount": 2,
+          "unit": "g",
+          "kcalPerUnit": 2.28,
+          "basis": "USDA unsweetened cocoa proxy; hazelnut cream represented by cheeseFoam allowance"
+        }
+      ],
+      "unroundedCupKcal": "579.81",
+      "sensitivityKcal": [
+        "406",
+        "754"
+      ]
+    },
+    {
+      "name": "Tongmu Lapsang Salted Cheese Milk Tea",
+      "recordId": "recRVlmcdK5qpdool",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Tongmu Lapsang Salted Cheese Milk Tea",
+        "fld6cJn7bkETDWUKy": "tongmu-lapsang-salted-cheese-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Signature",
+        "fldwvgRLJpK7r7PNu": "Lapsang tea with salted cheese milk, hazelnut cheese and cocoa.",
+        "fldN4zstqWe07gjSe": "96",
+        "fldLrw0evtwSf4IyM": "478",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 15,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 1,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "cocoaDust",
+          "assumedAmount": 2,
+          "unit": "g",
+          "kcalPerUnit": 2.28,
+          "basis": "USDA unsweetened cocoa proxy; hazelnut cream represented by cheeseFoam allowance"
+        }
+      ],
+      "unroundedCupKcal": "477.81",
+      "sensitivityKcal": [
+        "334",
+        "621"
+      ]
+    },
+    {
+      "name": "Jasmine Mango Smoothie",
+      "recordId": "rec8vGs2ZkaDWw1Jm",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jasmine Mango Smoothie",
+        "fld6cJn7bkETDWUKy": "jasmine-mango-smoothie",
+        "fldg31a9rKincFfv8": "Floral Signature",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea blended with mango, grapefruit and coconut milk.",
+        "fldN4zstqWe07gjSe": "65",
+        "fldLrw0evtwSf4IyM": "327",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "mango",
+          "assumedAmount": 120,
+          "unit": "g",
+          "kcalPerUnit": 0.6
+        },
+        {
+          "ingredient": "grapefruit",
+          "assumedAmount": 40,
+          "unit": "g",
+          "kcalPerUnit": 0.42
+        },
+        {
+          "ingredient": "coconutMilk",
+          "assumedAmount": 60,
+          "unit": "g",
+          "kcalPerUnit": 2.3
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "326.80",
+      "sensitivityKcal": [
+        "229",
+        "425"
+      ]
+    },
+    {
+      "name": "Premium Jasmine Iced Tea",
+      "recordId": "rec5G9llPAKewZ10b",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Premium Jasmine Iced Tea",
+        "fld6cJn7bkETDWUKy": "premium-jasmine-iced-tea",
+        "fldg31a9rKincFfv8": "Floral Brewed Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea served over ice.",
+        "fldN4zstqWe07gjSe": "20",
+        "fldLrw0evtwSf4IyM": "100",
+        "fldEgGhc5iNKHLiMM": 3.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "100",
+      "sensitivityKcal": [
+        "70",
+        "130"
+      ]
+    },
+    {
+      "name": "White Champaca Coconut",
+      "recordId": "rec2crB9DGi3JkW4x",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "White Champaca Coconut",
+        "fld6cJn7bkETDWUKy": "white-champaca-coconut",
+        "fldg31a9rKincFfv8": "Floral Brewed Tea",
+        "fldwvgRLJpK7r7PNu": "White champaca tea with coconut water.",
+        "fldN4zstqWe07gjSe": "23",
+        "fldLrw0evtwSf4IyM": "115",
+        "fldEgGhc5iNKHLiMM": 4.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "coconutWater",
+          "assumedAmount": 250,
+          "unit": "ml",
+          "kcalPerUnit": 0.22
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "115.00",
+      "sensitivityKcal": [
+        "81",
+        "150"
+      ]
+    },
+    {
+      "name": "Jasmine Coconut",
+      "recordId": "reckHKaOMwHydKmNz",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jasmine Coconut",
+        "fld6cJn7bkETDWUKy": "jasmine-coconut",
+        "fldg31a9rKincFfv8": "Floral Brewed Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with coconut water.",
+        "fldN4zstqWe07gjSe": "23",
+        "fldLrw0evtwSf4IyM": "115",
+        "fldEgGhc5iNKHLiMM": 4.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "coconutWater",
+          "assumedAmount": 250,
+          "unit": "ml",
+          "kcalPerUnit": 0.22
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "115.00",
+      "sensitivityKcal": [
+        "81",
+        "150"
+      ]
+    },
+    {
+      "name": "Pistachio White Champaca Coconut",
+      "recordId": "recaXS9UPjubsKN9J",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Pistachio White Champaca Coconut",
+        "fld6cJn7bkETDWUKy": "pistachio-white-champaca-coconut",
+        "fldg31a9rKincFfv8": "Floral Brewed Tea",
+        "fldwvgRLJpK7r7PNu": "White champaca tea with coconut water and pistachio cheese foam.",
+        "fldN4zstqWe07gjSe": "59",
+        "fldLrw0evtwSf4IyM": "297",
+        "fldEgGhc5iNKHLiMM": 6.2,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "coconutWater",
+          "assumedAmount": 250,
+          "unit": "ml",
+          "kcalPerUnit": 0.22
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 35,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "pistachio",
+          "assumedAmount": 8,
+          "unit": "g",
+          "kcalPerUnit": 5.62
+        }
+      ],
+      "unroundedCupKcal": "297.21",
+      "sensitivityKcal": [
+        "208",
+        "386"
+      ]
+    },
+    {
+      "name": "Pistachio Jasmine Coconut",
+      "recordId": "rechneakgj0oYwBXY",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Pistachio Jasmine Coconut",
+        "fld6cJn7bkETDWUKy": "pistachio-jasmine-coconut",
+        "fldg31a9rKincFfv8": "Floral Brewed Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with coconut water and pistachio cheese foam.",
+        "fldN4zstqWe07gjSe": "59",
+        "fldLrw0evtwSf4IyM": "297",
+        "fldEgGhc5iNKHLiMM": 6.2,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "foodpandaCurrent",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "coconutWater",
+          "assumedAmount": 250,
+          "unit": "ml",
+          "kcalPerUnit": 0.22
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 35,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "pistachio",
+          "assumedAmount": 8,
+          "unit": "g",
+          "kcalPerUnit": 5.62
+        }
+      ],
+      "unroundedCupKcal": "297.21",
+      "sensitivityKcal": [
+        "208",
+        "386"
+      ]
+    },
+    {
+      "name": "Gardenia Milk Tea",
+      "recordId": "recWgEAqscLp8bITb",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Gardenia Milk Tea",
+        "fld6cJn7bkETDWUKy": "gardenia-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Gardenia tea with milk.",
+        "fldN4zstqWe07gjSe": "59",
+        "fldLrw0evtwSf4IyM": "293",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "officialCatalogueAndRafflesListing",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 15,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "293.25",
+      "sensitivityKcal": [
+        "205",
+        "381"
+      ]
+    },
+    {
+      "name": "Gardenia Oolong Milk Tea",
+      "recordId": "recXf84yyT1IrtmZu",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Gardenia Oolong Milk Tea",
+        "fld6cJn7bkETDWUKy": "gardenia-oolong-milk-tea",
+        "fldg31a9rKincFfv8": "Floral Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Gardenia Oolong tea with milk.",
+        "fldN4zstqWe07gjSe": "59",
+        "fldLrw0evtwSf4IyM": "293",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "officialCatalogueAndRafflesListing",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 15,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "293.25",
+      "sensitivityKcal": [
+        "205",
+        "381"
+      ]
+    },
+    {
+      "name": "Gardenia Iced Tea",
+      "recordId": "recXCOKGnNoZesDZq",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Gardenia Iced Tea",
+        "fld6cJn7bkETDWUKy": "gardenia-iced-tea",
+        "fldg31a9rKincFfv8": "Floral Brewed Tea",
+        "fldwvgRLJpK7r7PNu": "Gardenia tea served over ice.",
+        "fldN4zstqWe07gjSe": "20",
+        "fldLrw0evtwSf4IyM": "100",
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "officialCatalogueAndRafflesListing",
+      "retailPriceSource": null,
+      "priceBasis": "unavailable; plain hyphen per user instruction",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": 4
+        }
+      ],
+      "unroundedCupKcal": "100",
+      "sensitivityKcal": [
+        "70",
+        "130"
+      ]
+    },
+    {
+      "name": "Snowy Jasmine",
+      "recordId": "rec1FqQ0s7zEUHCo5",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Snowy Jasmine",
+        "fld6cJn7bkETDWUKy": "snowy-jasmine",
+        "fldg31a9rKincFfv8": "Snowy Whipped Cream",
+        "fldwvgRLJpK7r7PNu": "Jasmine milk tea with jasmine whipped cream and pecans.",
+        "fldN4zstqWe07gjSe": "93",
+        "fldLrw0evtwSf4IyM": "465",
+        "fldEgGhc5iNKHLiMM": 6.5,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "officialCatalogueAndRafflesListing",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 50,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 30,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "pecan",
+          "assumedAmount": 5,
+          "unit": "g",
+          "kcalPerUnit": 6.91
+        }
+      ],
+      "unroundedCupKcal": "465.05",
+      "sensitivityKcal": [
+        "326",
+        "605"
+      ]
+    },
+    {
+      "name": "Snowy Gardenia",
+      "recordId": "reciry2YyxwaHySOx",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Snowy Gardenia",
+        "fld6cJn7bkETDWUKy": "snowy-gardenia",
+        "fldg31a9rKincFfv8": "Snowy Whipped Cream",
+        "fldwvgRLJpK7r7PNu": "Gardenia milk tea with jasmine whipped cream and pecans.",
+        "fldN4zstqWe07gjSe": "93",
+        "fldLrw0evtwSf4IyM": "465",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "officialCatalogueAndRafflesListing",
+      "retailPriceSource": "sgMenuGuide",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 50,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 30,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "pecan",
+          "assumedAmount": 5,
+          "unit": "g",
+          "kcalPerUnit": 6.91
+        }
+      ],
+      "unroundedCupKcal": "465.05",
+      "sensitivityKcal": [
+        "326",
+        "605"
+      ]
+    },
+    {
+      "name": "Snowy Peach Oolong",
+      "recordId": "recRw8MVsS6gkA6kV",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Snowy Peach Oolong",
+        "fld6cJn7bkETDWUKy": "snowy-peach-oolong",
+        "fldg31a9rKincFfv8": "Snowy Whipped Cream",
+        "fldwvgRLJpK7r7PNu": "Peach Oolong milk tea with jasmine whipped cream and pecans.",
+        "fldN4zstqWe07gjSe": "93",
+        "fldLrw0evtwSf4IyM": "465",
+        "fldEgGhc5iNKHLiMM": 6.5,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "officialCatalogueAndRafflesListing",
+      "retailPriceSource": "retailBoardAndGetGo",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": 0.65
+        },
+        {
+          "ingredient": "cream",
+          "assumedAmount": 50,
+          "unit": "ml",
+          "kcalPerUnit": 3.35
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 30,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "pecan",
+          "assumedAmount": 5,
+          "unit": "g",
+          "kcalPerUnit": 6.91
+        }
+      ],
+      "unroundedCupKcal": "465.05",
+      "sensitivityKcal": [
+        "326",
+        "605"
+      ]
+    },
+    {
+      "name": "Premium Jasmine Mango Coconut Tea",
+      "recordId": "rec46L3KQOyK8lJmF",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Premium Jasmine Mango Coconut Tea",
+        "fld6cJn7bkETDWUKy": "premium-jasmine-mango-coconut-tea",
+        "fldg31a9rKincFfv8": "Floral Signature",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with mango, coconut water, pineapple-lime pulp and cream foam.",
+        "fldN4zstqWe07gjSe": "48",
+        "fldLrw0evtwSf4IyM": "239",
+        "fldEgGhc5iNKHLiMM": 6.2,
+        "fldKQg2dBe7PPeP06": [
+          "recwZRumtnuaaINRx"
+        ]
+      },
+      "availabilitySource": "officialCatalogueAndRafflesListing",
+      "retailPriceSource": "novemberCoconut",
+      "priceBasis": "retail",
+      "volumeMl": 500,
+      "volumeBasis": "assumed nominal reference, not published by Molly Tea",
+      "energyBasis": "estimated",
+      "components": [
+        {
+          "ingredient": "mango",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": 0.6
+        },
+        {
+          "ingredient": "coconutWater",
+          "assumedAmount": 200,
+          "unit": "ml",
+          "kcalPerUnit": 0.22
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.4,
+          "unit": "referenceScoop",
+          "kcalPerUnit": 180
+        },
+        {
+          "ingredient": "pineappleLimePulp",
+          "assumedAmount": 30,
+          "unit": "g",
+          "kcalPerUnit": 0.5,
+          "basis": "pineapple proxy"
+        }
+      ],
+      "unroundedCupKcal": "239.00",
+      "sensitivityKcal": [
+        "167",
+        "311"
+      ]
+    }
+  ],
+  "menuRecordId": "recjlQsCpYuQJ08lN",
+  "verification": {
+    "airtableReadback": "39/39 exact field and brand-link matches after two Decimal half-up corrections; no duplicate brand or drink records",
+    "tests": "68/68 passed",
+    "humanizerFinal": "All39 descriptions, new brand description, logo alt and serving/calorie headings reviewed. No promotional claims, invented experience, calorie explanations or source notes.",
+    "build": "npm run build:verify passed;4551 pages;zero broken or non-canonical links",
+    "builtPages": "39 menu rows and39 drink pages;26 retail prices,13 ASCII dashes,39 independent Decimal calculations verified",
+    "viewport": "390px mobile has390px document width;9 focusable table regions scroll locally;1440px desktop and mobile screenshots inspected",
+    "logo": "Remote R2 upload verified by downloaded image;menu header and hub use expected URL;non-empty alt and loaded image verified",
+    "graphify": "AST update completed;generated graph output preserved outside commit"
+  }
+}

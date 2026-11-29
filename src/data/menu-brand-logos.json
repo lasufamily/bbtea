@@ -128,5 +128,15 @@
     "sourcePage": "https://photos.prnasia.com/prnh/20200511/2800047-1LOGO?lang=0",
     "sourceImage": "https://photos.prnasia.com/media_files/static/2020/05/202005111705_d2ef6527.jpg",
     "sha256": "7bced3bf29c182bcbf24f87276ea02f5897690cf4805dc28b9155c426633b39f"
+  },
+  "molly-tea": {
+    "name": "Molly Tea",
+    "alt": "Molly Tea logo",
+    "url": "https://images.bbtea.sg/brands/molly-tea-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://sg.mollytea.com/",
+    "sourceImage": "https://sg.mollytea.com/wp-content/uploads/2022/04/Molly-Tea-%E5%A2%A8%E7%A8%BFlogo.png",
+    "sha256": "100309e539c7e4a165d7e1c03577396fcbc4ec8e0886d9b33f3216501bd12b1d"
   }
 }
