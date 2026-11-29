@@ -1,0 +1,2416 @@
+{
+  "requestId": "fa558d2e-405e-4b1c-b560-8d2f4695e932",
+  "checkedDate": "2026-11-29",
+  "brandId": "recaIDU0gwvwOHt9p",
+  "sources": {
+    "officialSingapore": "https://www.instagram.com/caica_sg/",
+    "currentOrdering": "https://www.foodpanda.sg/chain/ch5vu/cai-ca",
+    "retailPage": "https://dineout.grab.com/sg/en/restaurants/cai-ca-century-square--4-C7VAMCKTFAVHTA",
+    "retailBoard": "https://huawei-food-cms.grab.com/Merchants/4-C7VAMCKTFAVHTA/merchantfiles/ce18a7d3e6af4cf3b90d8510058787ae_1778574949774672534.png",
+    "retailPDF": "https://huawei-food-cms.grab.com/Merchants/4-C7VAMCKTFAVHTA/merchantfiles/cc7aec2ae27d4b53ac1fa330b117e52f_1778574831039515349.pdf",
+    "brandAndLogo": "https://www.capitaland.com/sg/en/shop/malls/stores/cai-ca.html",
+    "logoImage": "https://www.capitaland.com/content/dam/capitaland/bugis/bugis-junction/BJ_cai-ca%20900x900_Key%20Logo.jpg",
+    "retailReview": "https://www.herworld.com/life/bye-gong-cha-soya-milk-bubble-tea-brand-cai-ca-could-be-upgrade-we-needed/",
+    "retailReview2": "https://www.timeout.com/singapore/news/gong-cha-reopens-as-cai-ca-with-milk-tea-fruit-tea-soy-based-drinks-and-more-112625",
+    "soy": "https://www.alpro.com/en-gb/products/drinks/soya-original",
+    "milk": "https://www.fairprice.com.sg/product/dutch-lady-uht-milk-full-cream-plain-12-x-1l-ctn-12700123",
+    "creamer": "https://www.nestle-family.com/en/products/nestle-coffee-mate-original",
+    "cream": "https://www.anchordairy.com/pacific/en/products/cream-custard/anchor-whipping-cream.html",
+    "fruitPuree": "https://monin.us/products/strawberry-fruit-puree",
+    "chocolate": "https://monin.us/products/dark-chocolate-sauce-1",
+    "honey": "https://monin.us/products/honey-syrup",
+    "genericBubbleTea": "https://mtalvernia.sg/education/whats-in-my-bubble-tea/"
+  },
+  "research": {
+    "retail": "Merchant-uploaded photographed Century Square retail board, undated; Grab page says updated five months ago. PDF independently rendered and matches the photo. Single price per item; no evidence for a second priced size. Prices are outlet-specific, not a claim of a chain-wide latest list. Older Time Out 2025-11-26 quotes pearl milk tea 4.60 vs board 4.30; use newer merchant board. Her World 2025-12-08 agrees soy pearl 5.50 and mulberry brulee6.20. No promotions applied.",
+    "coverage": "55 currently indexed Bugis ordering drinks plus four Soy Milk Cap items and four additional hot variants advertised by Century Square board. Soy Strawberry Brulee is not equated to board Soy Hawthorn Strawberry Brulee: its price and grade left blank. Board Golden Osmanthus Tea uses generic name; ordering identifies included osmanthus jelly, corroborated mall listing.",
+    "nutrition": "No matching official or credible third-party Cai-Ca energy sheet found after Singapore official/social, ordering and third-party searches. Nutri-Grades transcribed from photographed board only; no grade inferred for delivery-only/hot items. Healthier Choice not asserted.",
+    "volumes": "Brand-specific ml unavailable. Regular500ml is a nominal modelling assumption from typical Singapore bubble-tea comparator (Mount Alvernia500ml), not a Cai-Ca fact; Hot400ml is an assumed smaller hot cup. No Large calories/price inferred because a second size is not established by retail board. Prices held in M field solely as existing single-serving storage convention.",
+    "gaps": "Hot price not separately stated; leave null rather than assume same price. Soy Blends, Four Season Tea, Soy Taro/Strawberry Brulee have no matched retail evidence. Delivery prices are never copied."
+  },
+  "method": {
+    "preparation": "Standard full sugar, normal ice; included pearls/jelly counted once; no optional toppings. Golden Sugar/Brulee fixed preparation retained. All ingredient quantities are assumed model inputs, not a recovered proprietary recipe.",
+    "energyPerUnit": {
+      "soy": 0.42,
+      "milk": 0.64,
+      "creamer": 5.46,
+      "sugar": 4,
+      "pearls": 2,
+      "jelly": 1.1,
+      "fruitPuree": 3.3333333333333335,
+      "chocolateSauce": 3.6666666666666665,
+      "honeySyrup": 3.3333333333333335,
+      "cream": 3.35,
+      "taro": 1.42,
+      "matcha": 3.24,
+      "tea": 0.004,
+      "coffee": 0.02
+    },
+    "units": "ml liquids, g solids. Brand suppliers unknown. Named ingredient labels are composition proxies. Fruit puree100kcal/30ml from Monin strawberry applied to other fruit syrups as adjusted generic proxy. Taro1.42kcal/g generic cooked taro; matcha3.24kcal/g composition proxy; cooked pearls2kcal/g hydrated starch plus syrup; jelly1.1kcal/g sweetened jelly; tea0.004kcal/ml and coffee0.02kcal/ml small residual assumptions. These are not Cai-Ca measured ingredients.",
+    "calculation": "Cup=sum(quantity*energyPerUnit); per100ml=unroundedCup*100/assumedVolumeMl. Round whole kcal HALF_UP. Hot base quantities0.8 of cold except pearls/cream finishing portions. Never scale a published brand total: none available.",
+    "uncertainty": "Illustrative \u00b130% portion/composition energy sensitivity per item; not a confidence interval. Nominal volume \u00b120% changes per100ml inversely (divide by1.2 or0.8). Unknown soy concentration, ice, creamer, foam and sugar quantities dominate. No sampled cups, population estimate, hypothesis test, health comparison or confidence interval.",
+    "arsValidation": "Inline ANALYZED. All11 fallacies screened: Simpson/ecological/selection/collider/base-rate/regression-to-mean/survivorship/look-elsewhere/causation/reverse-causation not applicable to deterministic ingredient sums. Forking/model choices disclosed and sensitivity retained. Sample size0 measured cups; no inference claimed."
+  },
+  "humanizerReview": "Final Humanizer review completed for63 drink names/descriptions, serving labels, generated menu/drink headings and metadata, and Cai-Ca logo alt text. Corrected hot descriptions to preserve proper-name capitals. Short ingredient descriptions, no promotional filler, unsupported dietary promises, fabricated experience or nutrition claims. No source/estimate prose rendered on menu.",
+  "items": [
+    {
+      "name": "Da Hong Pao Soy Milk Tea",
+      "slug": "da-hong-pao-soy-milk-tea-cai-ca",
+      "category": "Soy Milk Tea",
+      "price": 4.5,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "B",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "tea": 100,
+        "sugar": 15
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "165.400",
+      "cupKcal": 165,
+      "per100ml": 33,
+      "sensitivityCupKcal": [
+        116,
+        215
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Da Hong Pao Soy Milk Tea",
+        "fldg31a9rKincFfv8": "Soy Milk Tea",
+        "fld6cJn7bkETDWUKy": "da-hong-pao-soy-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Da Hong Pao tea with soy milk.",
+        "fldN4zstqWe07gjSe": "33",
+        "fldLrw0evtwSf4IyM": "165",
+        "fldEgGhc5iNKHLiMM": 4.5,
+        "fld4G6dmdKvtN7p5p": "B"
+      },
+      "recordId": "recDvjVdVdfTlV3Rp"
+    },
+    {
+      "name": "Tie Guan Yin Soy Milk Tea",
+      "slug": "tie-guan-yin-soy-milk-tea-cai-ca",
+      "category": "Soy Milk Tea",
+      "price": 4.5,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "B",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "tea": 100,
+        "sugar": 15
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "165.400",
+      "cupKcal": 165,
+      "per100ml": 33,
+      "sensitivityCupKcal": [
+        116,
+        215
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Tie Guan Yin Soy Milk Tea",
+        "fldg31a9rKincFfv8": "Soy Milk Tea",
+        "fld6cJn7bkETDWUKy": "tie-guan-yin-soy-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Tie Guan Yin tea with soy milk.",
+        "fldN4zstqWe07gjSe": "33",
+        "fldLrw0evtwSf4IyM": "165",
+        "fldEgGhc5iNKHLiMM": 4.5,
+        "fld4G6dmdKvtN7p5p": "B"
+      },
+      "recordId": "recnv3iou1Sy2DI3v"
+    },
+    {
+      "name": "Toffee Chewy Pearl Soy Milk Tea",
+      "slug": "toffee-chewy-pearl-soy-milk-tea-cai-ca",
+      "category": "Soy Milk Tea",
+      "price": 5.5,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 220,
+        "tea": 100,
+        "sugar": 25,
+        "pearls": 60
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "312.800",
+      "cupKcal": 313,
+      "per100ml": 63,
+      "sensitivityCupKcal": [
+        219,
+        407
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Toffee Chewy Pearl Soy Milk Tea",
+        "fldg31a9rKincFfv8": "Soy Milk Tea",
+        "fld6cJn7bkETDWUKy": "toffee-chewy-pearl-soy-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy milk tea with toffee and chewy pearls.",
+        "fldN4zstqWe07gjSe": "63",
+        "fldLrw0evtwSf4IyM": "313",
+        "fldEgGhc5iNKHLiMM": 5.5,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recaoLhCllKENzJzJ"
+    },
+    {
+      "name": "Osmanthus Soy Milk Tea with Osmanthus Jelly",
+      "slug": "osmanthus-soy-milk-tea-with-osmanthus-jelly-cai-ca",
+      "category": "Soy Milk Tea",
+      "price": 5.5,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 220,
+        "tea": 100,
+        "sugar": 20,
+        "jelly": 60
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "238.800",
+      "cupKcal": 239,
+      "per100ml": 48,
+      "sensitivityCupKcal": [
+        167,
+        310
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Osmanthus Soy Milk Tea with Osmanthus Jelly",
+        "fldg31a9rKincFfv8": "Soy Milk Tea",
+        "fld6cJn7bkETDWUKy": "osmanthus-soy-milk-tea-with-osmanthus-jelly-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Osmanthus soy milk tea with osmanthus jelly.",
+        "fldN4zstqWe07gjSe": "48",
+        "fldLrw0evtwSf4IyM": "239",
+        "fldEgGhc5iNKHLiMM": 5.5,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recOfPuv2PpGinS3w"
+    },
+    {
+      "name": "Chewy Pearl Fresh Milk Tea",
+      "slug": "chewy-pearl-fresh-milk-tea-cai-ca",
+      "category": "Fresh Milk Tea",
+      "price": 5.1,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "milk": 180,
+        "tea": 150,
+        "sugar": 25,
+        "pearls": 60
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "335.800",
+      "cupKcal": 336,
+      "per100ml": 67,
+      "sensitivityCupKcal": [
+        235,
+        437
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Chewy Pearl Fresh Milk Tea",
+        "fldg31a9rKincFfv8": "Fresh Milk Tea",
+        "fld6cJn7bkETDWUKy": "chewy-pearl-fresh-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Tea with fresh milk and chewy pearls.",
+        "fldN4zstqWe07gjSe": "67",
+        "fldLrw0evtwSf4IyM": "336",
+        "fldEgGhc5iNKHLiMM": 5.1,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "rec4N7QRL9shPq3fS"
+    },
+    {
+      "name": "Da Hong Pao Fresh Milk Tea",
+      "slug": "da-hong-pao-fresh-milk-tea-cai-ca",
+      "category": "Fresh Milk Tea",
+      "price": 4.5,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "B",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "milk": 180,
+        "tea": 170,
+        "sugar": 20
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "195.880",
+      "cupKcal": 196,
+      "per100ml": 39,
+      "sensitivityCupKcal": [
+        137,
+        255
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Da Hong Pao Fresh Milk Tea",
+        "fldg31a9rKincFfv8": "Fresh Milk Tea",
+        "fld6cJn7bkETDWUKy": "da-hong-pao-fresh-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Da Hong Pao tea with fresh milk.",
+        "fldN4zstqWe07gjSe": "39",
+        "fldLrw0evtwSf4IyM": "196",
+        "fldEgGhc5iNKHLiMM": 4.5,
+        "fld4G6dmdKvtN7p5p": "B"
+      },
+      "recordId": "recyiMTLQrSsMM8Xo"
+    },
+    {
+      "name": "Earl's Fresh Milk Tea",
+      "slug": "earl-s-fresh-milk-tea-cai-ca",
+      "category": "Fresh Milk Tea",
+      "price": 4.5,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "B",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "milk": 180,
+        "tea": 170,
+        "sugar": 20
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "195.880",
+      "cupKcal": 196,
+      "per100ml": 39,
+      "sensitivityCupKcal": [
+        137,
+        255
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Earl's Fresh Milk Tea",
+        "fldg31a9rKincFfv8": "Fresh Milk Tea",
+        "fld6cJn7bkETDWUKy": "earl-s-fresh-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Earl Grey tea with fresh milk.",
+        "fldN4zstqWe07gjSe": "39",
+        "fldLrw0evtwSf4IyM": "196",
+        "fldEgGhc5iNKHLiMM": 4.5,
+        "fld4G6dmdKvtN7p5p": "B"
+      },
+      "recordId": "rectcn6Wzsie6iXqp"
+    },
+    {
+      "name": "Tie Guan Yin Fresh Milk Tea",
+      "slug": "tie-guan-yin-fresh-milk-tea-cai-ca",
+      "category": "Fresh Milk Tea",
+      "price": 4.5,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "B",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "milk": 180,
+        "tea": 170,
+        "sugar": 20
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "195.880",
+      "cupKcal": 196,
+      "per100ml": 39,
+      "sensitivityCupKcal": [
+        137,
+        255
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Tie Guan Yin Fresh Milk Tea",
+        "fldg31a9rKincFfv8": "Fresh Milk Tea",
+        "fld6cJn7bkETDWUKy": "tie-guan-yin-fresh-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Tie Guan Yin tea with fresh milk.",
+        "fldN4zstqWe07gjSe": "39",
+        "fldLrw0evtwSf4IyM": "196",
+        "fldEgGhc5iNKHLiMM": 4.5,
+        "fld4G6dmdKvtN7p5p": "B"
+      },
+      "recordId": "recTquXNsAC4CKLRx"
+    },
+    {
+      "name": "Classic Chewy Pearl Milk Tea",
+      "slug": "classic-chewy-pearl-milk-tea-cai-ca",
+      "category": "Classic Milk Tea",
+      "price": 4.3,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "D",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "tea": 290,
+        "sugar": 25,
+        "pearls": 60
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "384.960",
+      "cupKcal": 385,
+      "per100ml": 77,
+      "sensitivityCupKcal": [
+        269,
+        500
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Classic Chewy Pearl Milk Tea",
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fld6cJn7bkETDWUKy": "classic-chewy-pearl-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Milk tea with chewy pearls.",
+        "fldN4zstqWe07gjSe": "77",
+        "fldLrw0evtwSf4IyM": "385",
+        "fldEgGhc5iNKHLiMM": 4.3,
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recnHM6D8ZplUTHOT"
+    },
+    {
+      "name": "Da Hong Pao Milk Tea",
+      "slug": "da-hong-pao-milk-tea-cai-ca",
+      "category": "Classic Milk Tea",
+      "price": 3.7,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "tea": 330,
+        "sugar": 25
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "265.120",
+      "cupKcal": 265,
+      "per100ml": 53,
+      "sensitivityCupKcal": [
+        186,
+        345
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Da Hong Pao Milk Tea",
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fld6cJn7bkETDWUKy": "da-hong-pao-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Da Hong Pao milk tea.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "265",
+        "fldEgGhc5iNKHLiMM": 3.7,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recSREKrnj1fwLS65"
+    },
+    {
+      "name": "Imperial Jasmine Milk Tea",
+      "slug": "imperial-jasmine-milk-tea-cai-ca",
+      "category": "Classic Milk Tea",
+      "price": 3.7,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "tea": 330,
+        "sugar": 25
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "265.120",
+      "cupKcal": 265,
+      "per100ml": 53,
+      "sensitivityCupKcal": [
+        186,
+        345
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Imperial Jasmine Milk Tea",
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fld6cJn7bkETDWUKy": "imperial-jasmine-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine milk tea.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "265",
+        "fldEgGhc5iNKHLiMM": 3.7,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recuuPoQ3FSw1HW6J"
+    },
+    {
+      "name": "Earl's Milk Tea",
+      "slug": "earl-s-milk-tea-cai-ca",
+      "category": "Classic Milk Tea",
+      "price": 3.7,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "tea": 330,
+        "sugar": 25
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "265.120",
+      "cupKcal": 265,
+      "per100ml": 53,
+      "sensitivityCupKcal": [
+        186,
+        345
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Earl's Milk Tea",
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fld6cJn7bkETDWUKy": "earl-s-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Earl Grey milk tea.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "265",
+        "fldEgGhc5iNKHLiMM": 3.7,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recXLpFonJUFWMgiK"
+    },
+    {
+      "name": "Tie Guan Yin Milk Tea",
+      "slug": "tie-guan-yin-milk-tea-cai-ca",
+      "category": "Classic Milk Tea",
+      "price": 3.7,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "tea": 330,
+        "sugar": 25
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "265.120",
+      "cupKcal": 265,
+      "per100ml": 53,
+      "sensitivityCupKcal": [
+        186,
+        345
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Tie Guan Yin Milk Tea",
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fld6cJn7bkETDWUKy": "tie-guan-yin-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Tie Guan Yin milk tea.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "265",
+        "fldEgGhc5iNKHLiMM": 3.7,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recLv4WH2t37hfRyF"
+    },
+    {
+      "name": "Toffee Milk Tea",
+      "slug": "toffee-milk-tea-cai-ca",
+      "category": "Classic Milk Tea",
+      "price": 4.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "D",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "tea": 330,
+        "sugar": 35
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "305.120",
+      "cupKcal": 305,
+      "per100ml": 61,
+      "sensitivityCupKcal": [
+        214,
+        397
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Toffee Milk Tea",
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fld6cJn7bkETDWUKy": "toffee-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Milk tea with toffee.",
+        "fldN4zstqWe07gjSe": "61",
+        "fldLrw0evtwSf4IyM": "305",
+        "fldEgGhc5iNKHLiMM": 4.2,
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recaEvYn2lXczZ0F0"
+    },
+    {
+      "name": "Traditional Winter Melon Milk Tea",
+      "slug": "traditional-winter-melon-milk-tea-cai-ca",
+      "category": "Classic Milk Tea",
+      "price": 3.5,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "D",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "sugar": 40
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "323.80",
+      "cupKcal": 324,
+      "per100ml": 65,
+      "sensitivityCupKcal": [
+        227,
+        421
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Traditional Winter Melon Milk Tea",
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fld6cJn7bkETDWUKy": "traditional-winter-melon-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Winter melon milk tea.",
+        "fldN4zstqWe07gjSe": "65",
+        "fldLrw0evtwSf4IyM": "324",
+        "fldEgGhc5iNKHLiMM": 3.5,
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recBDtVS7M7HmJmyt"
+    },
+    {
+      "name": "Golden Sugar Fresh Milk with Chewy Pearl",
+      "slug": "golden-sugar-fresh-milk-with-chewy-pearl-cai-ca",
+      "category": "Golden Sugar",
+      "price": 5.3,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "D",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "milk": 250,
+        "sugar": 35,
+        "pearls": 60
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "420.00",
+      "cupKcal": 420,
+      "per100ml": 84,
+      "sensitivityCupKcal": [
+        294,
+        546
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Golden Sugar Fresh Milk with Chewy Pearl",
+        "fldg31a9rKincFfv8": "Golden Sugar",
+        "fld6cJn7bkETDWUKy": "golden-sugar-fresh-milk-with-chewy-pearl-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Fresh milk with golden sugar and chewy pearls.",
+        "fldN4zstqWe07gjSe": "84",
+        "fldLrw0evtwSf4IyM": "420",
+        "fldEgGhc5iNKHLiMM": 5.3,
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recKtohGsj7Y7PUIA"
+    },
+    {
+      "name": "Golden Sugar Earl's Milk Tea",
+      "slug": "golden-sugar-earl-s-milk-tea-cai-ca",
+      "category": "Golden Sugar",
+      "price": 4.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "D",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "tea": 330,
+        "sugar": 40
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "325.120",
+      "cupKcal": 325,
+      "per100ml": 65,
+      "sensitivityCupKcal": [
+        228,
+        423
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Golden Sugar Earl's Milk Tea",
+        "fldg31a9rKincFfv8": "Golden Sugar",
+        "fld6cJn7bkETDWUKy": "golden-sugar-earl-s-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Earl Grey milk tea with golden sugar.",
+        "fldN4zstqWe07gjSe": "65",
+        "fldLrw0evtwSf4IyM": "325",
+        "fldEgGhc5iNKHLiMM": 4.2,
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "rec38RH87bbzNnf1u"
+    },
+    {
+      "name": "Golden Sugar Da Hong Pao Milk Tea",
+      "slug": "golden-sugar-da-hong-pao-milk-tea-cai-ca",
+      "category": "Golden Sugar",
+      "price": 4.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "D",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "tea": 330,
+        "sugar": 40
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "325.120",
+      "cupKcal": 325,
+      "per100ml": 65,
+      "sensitivityCupKcal": [
+        228,
+        423
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Golden Sugar Da Hong Pao Milk Tea",
+        "fldg31a9rKincFfv8": "Golden Sugar",
+        "fld6cJn7bkETDWUKy": "golden-sugar-da-hong-pao-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Da Hong Pao milk tea with golden sugar.",
+        "fldN4zstqWe07gjSe": "65",
+        "fldLrw0evtwSf4IyM": "325",
+        "fldEgGhc5iNKHLiMM": 4.2,
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "rec3ymcOmAjQiTNR7"
+    },
+    {
+      "name": "Green Grape Imperial Jasmine",
+      "slug": "green-grape-imperial-jasmine-cai-ca",
+      "category": "Thirstea",
+      "price": 5.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 300,
+        "fruitPuree": 45,
+        "sugar": 10
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "191.2000000000000075",
+      "cupKcal": 191,
+      "per100ml": 38,
+      "sensitivityCupKcal": [
+        134,
+        249
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Green Grape Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Thirstea",
+        "fld6cJn7bkETDWUKy": "green-grape-imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with green grape.",
+        "fldN4zstqWe07gjSe": "38",
+        "fldLrw0evtwSf4IyM": "191",
+        "fldEgGhc5iNKHLiMM": 5.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recshoN62hS38zpkk"
+    },
+    {
+      "name": "Purple Grape Imperial Jasmine",
+      "slug": "purple-grape-imperial-jasmine-cai-ca",
+      "category": "Thirstea",
+      "price": 5.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 300,
+        "fruitPuree": 45,
+        "sugar": 10
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "191.2000000000000075",
+      "cupKcal": 191,
+      "per100ml": 38,
+      "sensitivityCupKcal": [
+        134,
+        249
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Purple Grape Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Thirstea",
+        "fld6cJn7bkETDWUKy": "purple-grape-imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with purple grape.",
+        "fldN4zstqWe07gjSe": "38",
+        "fldLrw0evtwSf4IyM": "191",
+        "fldEgGhc5iNKHLiMM": 5.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recFYaNCIvj9LLLWu"
+    },
+    {
+      "name": "Golden Osmanthus Tea with Osmanthus Jelly",
+      "slug": "golden-osmanthus-tea-with-osmanthus-jelly-cai-ca",
+      "category": "Thirstea",
+      "price": 5.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 300,
+        "sugar": 30,
+        "jelly": 60
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "187.200",
+      "cupKcal": 187,
+      "per100ml": 37,
+      "sensitivityCupKcal": [
+        131,
+        243
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Golden Osmanthus Tea with Osmanthus Jelly",
+        "fldg31a9rKincFfv8": "Thirstea",
+        "fld6cJn7bkETDWUKy": "golden-osmanthus-tea-with-osmanthus-jelly-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Osmanthus tea with osmanthus jelly.",
+        "fldN4zstqWe07gjSe": "37",
+        "fldLrw0evtwSf4IyM": "187",
+        "fldEgGhc5iNKHLiMM": 5.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recsa5t7ieDwl7Uj1"
+    },
+    {
+      "name": "Jade Plum Imperial Jasmine",
+      "slug": "jade-plum-imperial-jasmine-cai-ca",
+      "category": "Thirstea",
+      "price": 3.6,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 330,
+        "fruitPuree": 25,
+        "sugar": 15
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "144.6533333333333375",
+      "cupKcal": 145,
+      "per100ml": 29,
+      "sensitivityCupKcal": [
+        101,
+        188
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jade Plum Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Thirstea",
+        "fld6cJn7bkETDWUKy": "jade-plum-imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with jade plum.",
+        "fldN4zstqWe07gjSe": "29",
+        "fldLrw0evtwSf4IyM": "145",
+        "fldEgGhc5iNKHLiMM": 3.6,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recwNCyR4t2o8B5wP"
+    },
+    {
+      "name": "Peach Fruit Tea",
+      "slug": "peach-fruit-tea-cai-ca",
+      "category": "Thirstea",
+      "price": 5.0,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 300,
+        "fruitPuree": 45,
+        "sugar": 10
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "191.2000000000000075",
+      "cupKcal": 191,
+      "per100ml": 38,
+      "sensitivityCupKcal": [
+        134,
+        249
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Peach Fruit Tea",
+        "fldg31a9rKincFfv8": "Thirstea",
+        "fld6cJn7bkETDWUKy": "peach-fruit-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Fruit tea with peach.",
+        "fldN4zstqWe07gjSe": "38",
+        "fldLrw0evtwSf4IyM": "191",
+        "fldEgGhc5iNKHLiMM": 5.0,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recWJrCMv66MMkO1s"
+    },
+    {
+      "name": "Honey Imperial Jasmine",
+      "slug": "honey-imperial-jasmine-cai-ca",
+      "category": "Thirstea",
+      "price": 3.3,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 330,
+        "honeySyrup": 40
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "134.6533333333333400",
+      "cupKcal": 135,
+      "per100ml": 27,
+      "sensitivityCupKcal": [
+        94,
+        175
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Honey Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Thirstea",
+        "fld6cJn7bkETDWUKy": "honey-imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with honey.",
+        "fldN4zstqWe07gjSe": "27",
+        "fldLrw0evtwSf4IyM": "135",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recfi77FTzEoZKhWP"
+    },
+    {
+      "name": "Passion Imperial Jasmine",
+      "slug": "passion-imperial-jasmine-cai-ca",
+      "category": "Thirstea",
+      "price": 3.8,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 300,
+        "fruitPuree": 35,
+        "sugar": 15
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "177.8666666666666725",
+      "cupKcal": 178,
+      "per100ml": 36,
+      "sensitivityCupKcal": [
+        125,
+        231
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Passion Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Thirstea",
+        "fld6cJn7bkETDWUKy": "passion-imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with passion fruit.",
+        "fldN4zstqWe07gjSe": "36",
+        "fldLrw0evtwSf4IyM": "178",
+        "fldEgGhc5iNKHLiMM": 3.8,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recRGYUeoZ1sCrmHP"
+    },
+    {
+      "name": "Soy Mulberry Brulee",
+      "slug": "soy-mulberry-brulee-cai-ca",
+      "category": "Soy Brulee",
+      "price": 6.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "cream": 40,
+        "sugar": 15,
+        "fruitPuree": 40
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "432.3333333333333400",
+      "cupKcal": 432,
+      "per100ml": 86,
+      "sensitivityCupKcal": [
+        303,
+        562
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Soy Mulberry Brulee",
+        "fldg31a9rKincFfv8": "Soy Brulee",
+        "fld6cJn7bkETDWUKy": "soy-mulberry-brulee-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy milk with mulberry and a brulee topping.",
+        "fldN4zstqWe07gjSe": "86",
+        "fldLrw0evtwSf4IyM": "432",
+        "fldEgGhc5iNKHLiMM": 6.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "rec435yuQ6AonvRZp"
+    },
+    {
+      "name": "Soy Strawberry Brulee",
+      "slug": "soy-strawberry-brulee-cai-ca",
+      "category": "Soy Brulee",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "cream": 40,
+        "sugar": 15,
+        "fruitPuree": 40
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "432.3333333333333400",
+      "cupKcal": 432,
+      "per100ml": 86,
+      "sensitivityCupKcal": [
+        303,
+        562
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Soy Strawberry Brulee",
+        "fldg31a9rKincFfv8": "Soy Brulee",
+        "fld6cJn7bkETDWUKy": "soy-strawberry-brulee-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy milk with strawberry and a brulee topping.",
+        "fldN4zstqWe07gjSe": "86",
+        "fldLrw0evtwSf4IyM": "432"
+      },
+      "recordId": "recdfL4lPLvNe7oFZ"
+    },
+    {
+      "name": "Soy Matcha Brulee",
+      "slug": "soy-matcha-brulee-cai-ca",
+      "category": "Soy Brulee",
+      "price": 6.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "cream": 40,
+        "sugar": 15,
+        "matcha": 4
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "311.96",
+      "cupKcal": 312,
+      "per100ml": 62,
+      "sensitivityCupKcal": [
+        218,
+        406
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Soy Matcha Brulee",
+        "fldg31a9rKincFfv8": "Soy Brulee",
+        "fld6cJn7bkETDWUKy": "soy-matcha-brulee-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy milk with matcha and a brulee topping.",
+        "fldN4zstqWe07gjSe": "62",
+        "fldLrw0evtwSf4IyM": "312",
+        "fldEgGhc5iNKHLiMM": 6.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recpmrzxqSnOxY9Ds"
+    },
+    {
+      "name": "Soy Chocolate Brulee",
+      "slug": "soy-chocolate-brulee-cai-ca",
+      "category": "Soy Brulee",
+      "price": 6.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "cream": 40,
+        "sugar": 15,
+        "chocolateSauce": 35
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "427.3333333333333275",
+      "cupKcal": 427,
+      "per100ml": 85,
+      "sensitivityCupKcal": [
+        299,
+        556
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Soy Chocolate Brulee",
+        "fldg31a9rKincFfv8": "Soy Brulee",
+        "fld6cJn7bkETDWUKy": "soy-chocolate-brulee-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy milk with chocolate and a brulee topping.",
+        "fldN4zstqWe07gjSe": "85",
+        "fldLrw0evtwSf4IyM": "427",
+        "fldEgGhc5iNKHLiMM": 6.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recXMrbcLdRksThQs"
+    },
+    {
+      "name": "Soy Taro Brulee",
+      "slug": "soy-taro-brulee-cai-ca",
+      "category": "Soy Brulee",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "cream": 40,
+        "sugar": 15,
+        "taro": 80
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "412.60",
+      "cupKcal": 413,
+      "per100ml": 83,
+      "sensitivityCupKcal": [
+        289,
+        536
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Soy Taro Brulee",
+        "fldg31a9rKincFfv8": "Soy Brulee",
+        "fld6cJn7bkETDWUKy": "soy-taro-brulee-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy milk with taro and a brulee topping.",
+        "fldN4zstqWe07gjSe": "83",
+        "fldLrw0evtwSf4IyM": "413"
+      },
+      "recordId": "recL5jAeXPtPvLH8Y"
+    },
+    {
+      "name": "Choco Intense",
+      "slug": "choco-intense-cai-ca",
+      "category": "Zero Caffeine",
+      "price": 5.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "milk": 180,
+        "chocolateSauce": 45
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "280.1999999999999925",
+      "cupKcal": 280,
+      "per100ml": 56,
+      "sensitivityCupKcal": [
+        196,
+        364
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Choco Intense",
+        "fldg31a9rKincFfv8": "Zero Caffeine",
+        "fld6cJn7bkETDWUKy": "choco-intense-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Chocolate drink.",
+        "fldN4zstqWe07gjSe": "56",
+        "fldLrw0evtwSf4IyM": "280",
+        "fldEgGhc5iNKHLiMM": 5.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recxqoLnYIT09M0PK"
+    },
+    {
+      "name": "Milky Taro",
+      "slug": "milky-taro-cai-ca",
+      "category": "Zero Caffeine",
+      "price": 4.5,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "D",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "creamer": 30,
+        "taro": 100,
+        "sugar": 25
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "405.80",
+      "cupKcal": 406,
+      "per100ml": 81,
+      "sensitivityCupKcal": [
+        284,
+        528
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Milky Taro",
+        "fldg31a9rKincFfv8": "Zero Caffeine",
+        "fld6cJn7bkETDWUKy": "milky-taro-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Taro milk drink.",
+        "fldN4zstqWe07gjSe": "81",
+        "fldLrw0evtwSf4IyM": "406",
+        "fldEgGhc5iNKHLiMM": 4.5,
+        "fld4G6dmdKvtN7p5p": "D"
+      },
+      "recordId": "recTNgssSfqrnQfn4"
+    },
+    {
+      "name": "Honey Bliss",
+      "slug": "honey-bliss-cai-ca",
+      "category": "Zero Caffeine",
+      "price": 2.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "honeySyrup": 40
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "133.3333333333333400",
+      "cupKcal": 133,
+      "per100ml": 27,
+      "sensitivityCupKcal": [
+        93,
+        173
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Honey Bliss",
+        "fldg31a9rKincFfv8": "Zero Caffeine",
+        "fld6cJn7bkETDWUKy": "honey-bliss-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Honey drink.",
+        "fldN4zstqWe07gjSe": "27",
+        "fldLrw0evtwSf4IyM": "133",
+        "fldEgGhc5iNKHLiMM": 2.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recPagnoNP5mPY27f"
+    },
+    {
+      "name": "Traditional Winter Melon",
+      "slug": "traditional-winter-melon-cai-ca",
+      "category": "Zero Caffeine",
+      "price": 3.0,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "sugar": 35
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "140",
+      "cupKcal": 140,
+      "per100ml": 28,
+      "sensitivityCupKcal": [
+        98,
+        182
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Traditional Winter Melon",
+        "fldg31a9rKincFfv8": "Zero Caffeine",
+        "fld6cJn7bkETDWUKy": "traditional-winter-melon-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Traditional winter melon drink.",
+        "fldN4zstqWe07gjSe": "28",
+        "fldLrw0evtwSf4IyM": "140",
+        "fldEgGhc5iNKHLiMM": 3.0,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recNvaSWTPGQu4A6V"
+    },
+    {
+      "name": "Da Hong Pao",
+      "slug": "da-hong-pao-cai-ca",
+      "category": "Pure Tea",
+      "price": 3.0,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "B",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 350,
+        "sugar": 20
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "81.400",
+      "cupKcal": 81,
+      "per100ml": 16,
+      "sensitivityCupKcal": [
+        57,
+        106
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Da Hong Pao",
+        "fldg31a9rKincFfv8": "Pure Tea",
+        "fld6cJn7bkETDWUKy": "da-hong-pao-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Da Hong Pao tea.",
+        "fldN4zstqWe07gjSe": "16",
+        "fldLrw0evtwSf4IyM": "81",
+        "fldEgGhc5iNKHLiMM": 3.0,
+        "fld4G6dmdKvtN7p5p": "B"
+      },
+      "recordId": "recVXzNL8D4warAun"
+    },
+    {
+      "name": "Imperial Jasmine",
+      "slug": "imperial-jasmine-cai-ca",
+      "category": "Pure Tea",
+      "price": 3.0,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "B",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 350,
+        "sugar": 20
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "81.400",
+      "cupKcal": 81,
+      "per100ml": 16,
+      "sensitivityCupKcal": [
+        57,
+        106
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Pure Tea",
+        "fld6cJn7bkETDWUKy": "imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Imperial Jasmine tea.",
+        "fldN4zstqWe07gjSe": "16",
+        "fldLrw0evtwSf4IyM": "81",
+        "fldEgGhc5iNKHLiMM": 3.0,
+        "fld4G6dmdKvtN7p5p": "B"
+      },
+      "recordId": "recUbY9FcxebM3sQx"
+    },
+    {
+      "name": "Tie Guan Yin",
+      "slug": "tie-guan-yin-cai-ca",
+      "category": "Pure Tea",
+      "price": 3.0,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "B",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 350,
+        "sugar": 20
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "81.400",
+      "cupKcal": 81,
+      "per100ml": 16,
+      "sensitivityCupKcal": [
+        57,
+        106
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Tie Guan Yin",
+        "fldg31a9rKincFfv8": "Pure Tea",
+        "fld6cJn7bkETDWUKy": "tie-guan-yin-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Tie Guan Yin tea.",
+        "fldN4zstqWe07gjSe": "16",
+        "fldLrw0evtwSf4IyM": "81",
+        "fldEgGhc5iNKHLiMM": 3.0,
+        "fld4G6dmdKvtN7p5p": "B"
+      },
+      "recordId": "recXwz39TIPZE3jEu"
+    },
+    {
+      "name": "Four Season Tea",
+      "slug": "four-season-tea-cai-ca",
+      "category": "Pure Tea",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "tea": 350,
+        "sugar": 20
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "81.400",
+      "cupKcal": 81,
+      "per100ml": 16,
+      "sensitivityCupKcal": [
+        57,
+        106
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Four Season Tea",
+        "fldg31a9rKincFfv8": "Pure Tea",
+        "fld6cJn7bkETDWUKy": "four-season-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Four Season tea.",
+        "fldN4zstqWe07gjSe": "16",
+        "fldLrw0evtwSf4IyM": "81"
+      },
+      "recordId": "recFbP1KElKkgEYES"
+    },
+    {
+      "name": "Soy Milk Cap Da Hong Pao",
+      "slug": "soy-milk-cap-da-hong-pao-cai-ca",
+      "category": "Soy Milk Cap",
+      "price": 4.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 60,
+        "cream": 20,
+        "sugar": 25,
+        "tea": 300
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "193.400",
+      "cupKcal": 193,
+      "per100ml": 39,
+      "sensitivityCupKcal": [
+        135,
+        251
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Soy Milk Cap Da Hong Pao",
+        "fldg31a9rKincFfv8": "Soy Milk Cap",
+        "fld6cJn7bkETDWUKy": "soy-milk-cap-da-hong-pao-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Da Hong Pao with a soy milk cap.",
+        "fldN4zstqWe07gjSe": "39",
+        "fldLrw0evtwSf4IyM": "193",
+        "fldEgGhc5iNKHLiMM": 4.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recRJBqTPwMXa6qSY"
+    },
+    {
+      "name": "Soy Milk Cap Imperial Jasmine",
+      "slug": "soy-milk-cap-imperial-jasmine-cai-ca",
+      "category": "Soy Milk Cap",
+      "price": 4.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 60,
+        "cream": 20,
+        "sugar": 25,
+        "tea": 300
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "193.400",
+      "cupKcal": 193,
+      "per100ml": 39,
+      "sensitivityCupKcal": [
+        135,
+        251
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Soy Milk Cap Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Soy Milk Cap",
+        "fld6cJn7bkETDWUKy": "soy-milk-cap-imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Imperial Jasmine with a soy milk cap.",
+        "fldN4zstqWe07gjSe": "39",
+        "fldLrw0evtwSf4IyM": "193",
+        "fldEgGhc5iNKHLiMM": 4.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "reciYLOGKSTdvlmp5"
+    },
+    {
+      "name": "Soy Milk Cap Tie Guan Yin",
+      "slug": "soy-milk-cap-tie-guan-yin-cai-ca",
+      "category": "Soy Milk Cap",
+      "price": 4.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 60,
+        "cream": 20,
+        "sugar": 25,
+        "tea": 300
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "193.400",
+      "cupKcal": 193,
+      "per100ml": 39,
+      "sensitivityCupKcal": [
+        135,
+        251
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Soy Milk Cap Tie Guan Yin",
+        "fldg31a9rKincFfv8": "Soy Milk Cap",
+        "fld6cJn7bkETDWUKy": "soy-milk-cap-tie-guan-yin-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Tie Guan Yin with a soy milk cap.",
+        "fldN4zstqWe07gjSe": "39",
+        "fldLrw0evtwSf4IyM": "193",
+        "fldEgGhc5iNKHLiMM": 4.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recnIfd9lbthHQxzI"
+    },
+    {
+      "name": "Soy Milk Cap Traditional Winter Melon",
+      "slug": "soy-milk-cap-traditional-winter-melon-cai-ca",
+      "category": "Soy Milk Cap",
+      "price": 4.2,
+      "priceBasis": "retailBoard",
+      "nutriGrade": "C",
+      "nutriGradeBasis": "retailBoard",
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 60,
+        "cream": 20,
+        "sugar": 25
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "192.20",
+      "cupKcal": 192,
+      "per100ml": 38,
+      "sensitivityCupKcal": [
+        135,
+        250
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Soy Milk Cap Traditional Winter Melon",
+        "fldg31a9rKincFfv8": "Soy Milk Cap",
+        "fld6cJn7bkETDWUKy": "soy-milk-cap-traditional-winter-melon-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Traditional Winter Melon with a soy milk cap.",
+        "fldN4zstqWe07gjSe": "38",
+        "fldLrw0evtwSf4IyM": "192",
+        "fldEgGhc5iNKHLiMM": 4.2,
+        "fld4G6dmdKvtN7p5p": "C"
+      },
+      "recordId": "recwpECelelWfIOUe"
+    },
+    {
+      "name": "Strawberry Soy Latte",
+      "slug": "strawberry-soy-latte-cai-ca",
+      "category": "Soy Blends",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "coffee": 50,
+        "fruitPuree": 35
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "222.6666666666666725",
+      "cupKcal": 223,
+      "per100ml": 45,
+      "sensitivityCupKcal": [
+        156,
+        289
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry Soy Latte",
+        "fldg31a9rKincFfv8": "Soy Blends",
+        "fld6cJn7bkETDWUKy": "strawberry-soy-latte-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy latte with strawberry.",
+        "fldN4zstqWe07gjSe": "45",
+        "fldLrw0evtwSf4IyM": "223"
+      },
+      "recordId": "recoxyS65DnezmQcs"
+    },
+    {
+      "name": "Sea Salt Soy Latte",
+      "slug": "sea-salt-soy-latte-cai-ca",
+      "category": "Soy Blends",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "coffee": 50,
+        "cream": 20,
+        "sugar": 20
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "253.00",
+      "cupKcal": 253,
+      "per100ml": 51,
+      "sensitivityCupKcal": [
+        177,
+        329
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Sea Salt Soy Latte",
+        "fldg31a9rKincFfv8": "Soy Blends",
+        "fld6cJn7bkETDWUKy": "sea-salt-soy-latte-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy latte with sea salt.",
+        "fldN4zstqWe07gjSe": "51",
+        "fldLrw0evtwSf4IyM": "253"
+      },
+      "recordId": "recjFz3I8aQryFpSA"
+    },
+    {
+      "name": "Sea Salt Caramel Latte",
+      "slug": "sea-salt-caramel-latte-cai-ca",
+      "category": "Soy Blends",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "coffee": 50,
+        "cream": 20,
+        "sugar": 35
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "313.00",
+      "cupKcal": 313,
+      "per100ml": 63,
+      "sensitivityCupKcal": [
+        219,
+        407
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Sea Salt Caramel Latte",
+        "fldg31a9rKincFfv8": "Soy Blends",
+        "fld6cJn7bkETDWUKy": "sea-salt-caramel-latte-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Latte with sea salt and caramel.",
+        "fldN4zstqWe07gjSe": "63",
+        "fldLrw0evtwSf4IyM": "313"
+      },
+      "recordId": "recqY0bZlpHOUWzkO"
+    },
+    {
+      "name": "Mocha Soy Latte",
+      "slug": "mocha-soy-latte-cai-ca",
+      "category": "Soy Blends",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "coffee": 50,
+        "chocolateSauce": 35
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "234.3333333333333275",
+      "cupKcal": 234,
+      "per100ml": 47,
+      "sensitivityCupKcal": [
+        164,
+        305
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mocha Soy Latte",
+        "fldg31a9rKincFfv8": "Soy Blends",
+        "fld6cJn7bkETDWUKy": "mocha-soy-latte-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy latte with chocolate.",
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "234"
+      },
+      "recordId": "recdcQgZDvs7OdCDS"
+    },
+    {
+      "name": "Strawberry Soy Matcha Latte",
+      "slug": "strawberry-soy-matcha-latte-cai-ca",
+      "category": "Soy Blends",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "matcha": 4,
+        "fruitPuree": 35
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "234.6266666666666725",
+      "cupKcal": 235,
+      "per100ml": 47,
+      "sensitivityCupKcal": [
+        164,
+        305
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry Soy Matcha Latte",
+        "fldg31a9rKincFfv8": "Soy Blends",
+        "fld6cJn7bkETDWUKy": "strawberry-soy-matcha-latte-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy matcha latte with strawberry.",
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "235"
+      },
+      "recordId": "recmXsymkCftXKMC0"
+    },
+    {
+      "name": "Sea Salt Soy Matcha Latte",
+      "slug": "sea-salt-soy-matcha-latte-cai-ca",
+      "category": "Soy Blends",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Regular",
+      "assumedVolumeMl": 500,
+      "recipe": {
+        "soy": 250,
+        "matcha": 4,
+        "cream": 20,
+        "sugar": 20
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "264.96",
+      "cupKcal": 265,
+      "per100ml": 53,
+      "sensitivityCupKcal": [
+        185,
+        344
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Sea Salt Soy Matcha Latte",
+        "fldg31a9rKincFfv8": "Soy Blends",
+        "fld6cJn7bkETDWUKy": "sea-salt-soy-matcha-latte-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Soy matcha latte with sea salt.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "265"
+      },
+      "recordId": "recfLaSsgWbMO3Gu8"
+    },
+    {
+      "name": "Hot Honey Imperial Jasmine",
+      "slug": "hot-honey-imperial-jasmine-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "tea": 264.0,
+        "honeySyrup": 32.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "107.72266666666667200",
+      "cupKcal": 108,
+      "per100ml": 27,
+      "sensitivityCupKcal": [
+        75,
+        140
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Honey Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-honey-imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with honey, served hot.",
+        "fldN4zstqWe07gjSe": "27",
+        "fldLrw0evtwSf4IyM": "108"
+      },
+      "recordId": "recf08ww6f8juFc9P"
+    },
+    {
+      "name": "Hot Classic Chewy Pearl Milk Tea",
+      "slug": "hot-classic-chewy-pearl-milk-tea-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "creamer": 24.0,
+        "tea": 232.0,
+        "sugar": 20.0,
+        "pearls": 60
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "331.9680",
+      "cupKcal": 332,
+      "per100ml": 83,
+      "sensitivityCupKcal": [
+        232,
+        432
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Classic Chewy Pearl Milk Tea",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-classic-chewy-pearl-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Milk tea with chewy pearls, served hot.",
+        "fldN4zstqWe07gjSe": "83",
+        "fldLrw0evtwSf4IyM": "332"
+      },
+      "recordId": "recANOGwCPXjfUQnr"
+    },
+    {
+      "name": "Hot Da Hong Pao Milk Tea",
+      "slug": "hot-da-hong-pao-milk-tea-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "creamer": 24.0,
+        "tea": 264.0,
+        "sugar": 20.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "212.0960",
+      "cupKcal": 212,
+      "per100ml": 53,
+      "sensitivityCupKcal": [
+        148,
+        276
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Da Hong Pao Milk Tea",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-da-hong-pao-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Da Hong Pao milk tea, served hot.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "212"
+      },
+      "recordId": "rec7a9h2OewhWZTQN"
+    },
+    {
+      "name": "Hot Imperial Jasmine Milk Tea",
+      "slug": "hot-imperial-jasmine-milk-tea-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "creamer": 24.0,
+        "tea": 264.0,
+        "sugar": 20.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "212.0960",
+      "cupKcal": 212,
+      "per100ml": 53,
+      "sensitivityCupKcal": [
+        148,
+        276
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Imperial Jasmine Milk Tea",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-imperial-jasmine-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine milk tea, served hot.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "212"
+      },
+      "recordId": "rec2jLkKwJeJfsqaD"
+    },
+    {
+      "name": "Hot Earl's Milk Tea",
+      "slug": "hot-earl-s-milk-tea-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "creamer": 24.0,
+        "tea": 264.0,
+        "sugar": 20.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "212.0960",
+      "cupKcal": 212,
+      "per100ml": 53,
+      "sensitivityCupKcal": [
+        148,
+        276
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Earl's Milk Tea",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-earl-s-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Earl Grey milk tea, served hot.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "212"
+      },
+      "recordId": "recV8M2A2nbuTUuda"
+    },
+    {
+      "name": "Hot Tie Guan Yin Milk Tea",
+      "slug": "hot-tie-guan-yin-milk-tea-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "creamer": 24.0,
+        "tea": 264.0,
+        "sugar": 20.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "212.0960",
+      "cupKcal": 212,
+      "per100ml": 53,
+      "sensitivityCupKcal": [
+        148,
+        276
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Tie Guan Yin Milk Tea",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-tie-guan-yin-milk-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Tie Guan Yin milk tea, served hot.",
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "212"
+      },
+      "recordId": "reciS1WFvfCIXeznc"
+    },
+    {
+      "name": "Hot Milky Taro",
+      "slug": "hot-milky-taro-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "creamer": 24.0,
+        "taro": 80.0,
+        "sugar": 20.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "324.640",
+      "cupKcal": 325,
+      "per100ml": 81,
+      "sensitivityCupKcal": [
+        227,
+        422
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Milky Taro",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-milky-taro-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Taro milk drink, served hot.",
+        "fldN4zstqWe07gjSe": "81",
+        "fldLrw0evtwSf4IyM": "325"
+      },
+      "recordId": "recPFlT7zjr6pk1ri"
+    },
+    {
+      "name": "Hot Honey Bliss",
+      "slug": "hot-honey-bliss-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "honeySyrup": 32.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "106.66666666666667200",
+      "cupKcal": 107,
+      "per100ml": 27,
+      "sensitivityCupKcal": [
+        75,
+        139
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Honey Bliss",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-honey-bliss-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Honey drink, served hot.",
+        "fldN4zstqWe07gjSe": "27",
+        "fldLrw0evtwSf4IyM": "107"
+      },
+      "recordId": "rec0pA88BCMrWkdy6"
+    },
+    {
+      "name": "Hot Imperial Jasmine",
+      "slug": "hot-imperial-jasmine-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "tea": 280.0,
+        "sugar": 16.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "65.1200",
+      "cupKcal": 65,
+      "per100ml": 16,
+      "sensitivityCupKcal": [
+        46,
+        85
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Imperial Jasmine tea, served hot.",
+        "fldN4zstqWe07gjSe": "16",
+        "fldLrw0evtwSf4IyM": "65"
+      },
+      "recordId": "reclYcixpeGvfIkNF"
+    },
+    {
+      "name": "Hot Tie Guan Yin",
+      "slug": "hot-tie-guan-yin-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "tea": 280.0,
+        "sugar": 16.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "65.1200",
+      "cupKcal": 65,
+      "per100ml": 16,
+      "sensitivityCupKcal": [
+        46,
+        85
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Tie Guan Yin",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-tie-guan-yin-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Tie Guan Yin tea, served hot.",
+        "fldN4zstqWe07gjSe": "16",
+        "fldLrw0evtwSf4IyM": "65"
+      },
+      "recordId": "recNijoRaet393WFx"
+    },
+    {
+      "name": "Hot Four Season Tea",
+      "slug": "hot-four-season-tea-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "tea": 280.0,
+        "sugar": 16.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "65.1200",
+      "cupKcal": 65,
+      "per100ml": 16,
+      "sensitivityCupKcal": [
+        46,
+        85
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Four Season Tea",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-four-season-tea-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Four Season tea, served hot.",
+        "fldN4zstqWe07gjSe": "16",
+        "fldLrw0evtwSf4IyM": "65"
+      },
+      "recordId": "recmWAFAC1DbsiGMU"
+    },
+    {
+      "name": "Hot Da Hong Pao",
+      "slug": "hot-da-hong-pao-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "tea": 280.0,
+        "sugar": 16.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "65.1200",
+      "cupKcal": 65,
+      "per100ml": 16,
+      "sensitivityCupKcal": [
+        46,
+        85
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Da Hong Pao",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-da-hong-pao-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Da Hong Pao tea, served hot.",
+        "fldN4zstqWe07gjSe": "16",
+        "fldLrw0evtwSf4IyM": "65"
+      },
+      "recordId": "recFevbLe230zzDhz"
+    },
+    {
+      "name": "Hot Soy Milk Cap Da Hong Pao",
+      "slug": "hot-soy-milk-cap-da-hong-pao-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "soy": 48.0,
+        "cream": 20,
+        "sugar": 20.0,
+        "tea": 240.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "168.1200",
+      "cupKcal": 168,
+      "per100ml": 42,
+      "sensitivityCupKcal": [
+        118,
+        219
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Soy Milk Cap Da Hong Pao",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-soy-milk-cap-da-hong-pao-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Da Hong Pao with a soy milk cap, served hot.",
+        "fldN4zstqWe07gjSe": "42",
+        "fldLrw0evtwSf4IyM": "168"
+      },
+      "recordId": "recf1RHf0c1SLgI7P"
+    },
+    {
+      "name": "Hot Soy Milk Cap Imperial Jasmine",
+      "slug": "hot-soy-milk-cap-imperial-jasmine-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "soy": 48.0,
+        "cream": 20,
+        "sugar": 20.0,
+        "tea": 240.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "168.1200",
+      "cupKcal": 168,
+      "per100ml": 42,
+      "sensitivityCupKcal": [
+        118,
+        219
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Soy Milk Cap Imperial Jasmine",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-soy-milk-cap-imperial-jasmine-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Imperial Jasmine with a soy milk cap, served hot.",
+        "fldN4zstqWe07gjSe": "42",
+        "fldLrw0evtwSf4IyM": "168"
+      },
+      "recordId": "rec1wKrk7H0ehBcxg"
+    },
+    {
+      "name": "Hot Soy Milk Cap Tie Guan Yin",
+      "slug": "hot-soy-milk-cap-tie-guan-yin-cai-ca",
+      "category": "Hot Drinks",
+      "price": null,
+      "priceBasis": "unavailable; delivery prices excluded",
+      "nutriGrade": null,
+      "nutriGradeBasis": null,
+      "servingLabel": "Hot",
+      "assumedVolumeMl": 400,
+      "recipe": {
+        "soy": 48.0,
+        "cream": 20,
+        "sugar": 20.0,
+        "tea": 240.0
+      },
+      "calorieBasis": "estimated ingredients; not published Cai-Ca nutrition",
+      "unroundedCupKcal": "168.1200",
+      "cupKcal": 168,
+      "per100ml": 42,
+      "sensitivityCupKcal": [
+        118,
+        219
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Hot Soy Milk Cap Tie Guan Yin",
+        "fldg31a9rKincFfv8": "Hot Drinks",
+        "fld6cJn7bkETDWUKy": "hot-soy-milk-cap-tie-guan-yin-cai-ca",
+        "fldKQg2dBe7PPeP06": [
+          "recaIDU0gwvwOHt9p"
+        ],
+        "fldwvgRLJpK7r7PNu": "Tie Guan Yin with a soy milk cap, served hot.",
+        "fldN4zstqWe07gjSe": "42",
+        "fldLrw0evtwSf4IyM": "168"
+      },
+      "recordId": "rec77sluYhi7gi3f0"
+    }
+  ],
+  "verification": {
+    "airtable": {
+      "count": 63,
+      "readback": "All written fields and brand links match; unique slugs; missing prices blank.",
+      "menuRecordId": "rec76GMfmdpq9QhOB"
+    },
+    "arithmetic": "63 ingredient sums and HALF_UP totals independently recalculated",
+    "checks": "68 tests passed; build:verify and strict internal link audit passed",
+    "pages": "66 built pages verified; all63 menu and drink prices/calories/grades,24 ASCII hyphens,39 offers, canonical and internal menu links checked; no source/estimate content in menu main",
+    "responsive": "1280px desktop and390px mobile inspected; document scrollWidth390 at390 viewport; all11 tables have focusable horizontal scrolling; logo640px loaded without distortion",
+    "logo": "Public R2 image HTTP200 image/webp; checksum matches640x640 recovery copy"
+  }
+}

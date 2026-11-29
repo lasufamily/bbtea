@@ -1,0 +1,191 @@
+{
+  "da-hong-pao-soy-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "tie-guan-yin-soy-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "toffee-chewy-pearl-soy-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "osmanthus-soy-milk-tea-with-osmanthus-jelly-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "chewy-pearl-fresh-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "da-hong-pao-fresh-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "earl-s-fresh-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "tie-guan-yin-fresh-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "classic-chewy-pearl-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "da-hong-pao-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "imperial-jasmine-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "earl-s-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "tie-guan-yin-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "toffee-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "traditional-winter-melon-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "golden-sugar-fresh-milk-with-chewy-pearl-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "golden-sugar-earl-s-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "golden-sugar-da-hong-pao-milk-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "green-grape-imperial-jasmine-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "purple-grape-imperial-jasmine-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "golden-osmanthus-tea-with-osmanthus-jelly-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "jade-plum-imperial-jasmine-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "peach-fruit-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "honey-imperial-jasmine-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "passion-imperial-jasmine-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "soy-mulberry-brulee-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "soy-strawberry-brulee-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "soy-matcha-brulee-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "soy-chocolate-brulee-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "soy-taro-brulee-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "choco-intense-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "milky-taro-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "honey-bliss-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "traditional-winter-melon-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "da-hong-pao-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "imperial-jasmine-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "tie-guan-yin-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "four-season-tea-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "soy-milk-cap-da-hong-pao-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "soy-milk-cap-imperial-jasmine-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "soy-milk-cap-tie-guan-yin-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "soy-milk-cap-traditional-winter-melon-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "strawberry-soy-latte-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "sea-salt-soy-latte-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "sea-salt-caramel-latte-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "mocha-soy-latte-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "strawberry-soy-matcha-latte-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "sea-salt-soy-matcha-latte-cai-ca": {
+    "servingLabel": "Regular"
+  },
+  "hot-honey-imperial-jasmine-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-classic-chewy-pearl-milk-tea-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-da-hong-pao-milk-tea-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-imperial-jasmine-milk-tea-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-earl-s-milk-tea-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-tie-guan-yin-milk-tea-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-milky-taro-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-honey-bliss-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-imperial-jasmine-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-tie-guan-yin-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-four-season-tea-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-da-hong-pao-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-soy-milk-cap-da-hong-pao-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-soy-milk-cap-imperial-jasmine-cai-ca": {
+    "servingLabel": "Hot"
+  },
+  "hot-soy-milk-cap-tie-guan-yin-cai-ca": {
+    "servingLabel": "Hot"
+  }
+}

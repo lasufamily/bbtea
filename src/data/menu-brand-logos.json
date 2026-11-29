@@ -158,5 +158,15 @@
     "sourcePage": "https://www.nex.com.sg/Directory/Shop/DFtpfGeKa8CtGsS_2bXcNZAA_3d_3d/Hb27JaWNtlg3aS26QjsZNw_3d_3d",
     "sourceImage": "https://www.nex.com.sg/Image/Thumbnail?filename=5CltZDxAb5UxaGDnOZV41g38iN_2bHY4yG8HhRmEuIv35P32b_2fDuVEy_2bJ5pJm9A2e_2f&width=500&height=500",
     "sha256": "ec31eb441b512f9aea8af89dcb7a16028521e565eb711531633e45dc3bdb138a"
+  },
+  "cai-ca": {
+    "name": "Cai-Ca",
+    "alt": "Cai-Ca logo",
+    "url": "https://images.bbtea.sg/brands/cai-ca-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.capitaland.com/sg/en/shop/malls/stores/cai-ca.html",
+    "sourceImage": "https://www.capitaland.com/content/dam/capitaland/bugis/bugis-junction/BJ_cai-ca%20900x900_Key%20Logo.jpg",
+    "sha256": "36fed157862cbd4aef8f6dfe61f4176be970e0027a56034e03dcca4c3e6041ec"
   }
 }
