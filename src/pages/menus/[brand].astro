@@ -182,7 +182,7 @@ const jsonLd = {
           <table class="w-full text-left text-sm"><caption class="sr-only">{brand.name}: {group.category} prices and nutrition</caption>
             <thead class="bg-[var(--color-cream-100)]"><tr>
               <th scope="col" class="p-4">Drink</th>
-              <th scope="col" class="p-4">Listed prices (SGD)</th>
+              <th scope="col" class="p-4">{brand.slug === 'chapanda' ? 'Delivery prices (SGD)' : 'Listed prices (SGD)'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : 'Calories per M cup'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : 'Calories per L cup'}</th>

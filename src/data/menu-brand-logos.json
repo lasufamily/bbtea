@@ -108,5 +108,15 @@
     "sourcePage": "https://www.causewaypoint.com.sg/content/frasersexperience/cwp/en/stores/each-a-cup.html",
     "sourceImage": "https://www.causewaypoint.com.sg/content/dam/frasersexperience/cwp/store-logos/CWP_EachaCup_Logo.png",
     "sha256": "4849aa79ae4d19957f4524e2ad5f2ec9f0c50322d951f20f946449a939ecb0c9"
+  },
+  "chapanda": {
+    "name": "ChaPanda",
+    "alt": "ChaPanda logo",
+    "url": "https://images.bbtea.sg/brands/chapanda-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.scape.sg/visit-scape/directory/chapanda/",
+    "sourceImage": "https://www.scape.sg/app/uploads/2025/06/Frame-457.jpg",
+    "sha256": "27e9e3e9abd191657757916cf65beee4e5a2394ae418cc6fd21009e2ebcd76b3"
   }
 }

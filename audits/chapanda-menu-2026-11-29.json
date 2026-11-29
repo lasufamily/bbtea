@@ -1,0 +1,1041 @@
+{
+  "requestId": "01a22548-8c26-7860-9782-297f87f12895:chapanda-menu",
+  "checkedDate": "2026-11-29",
+  "brandId": "recs3N7ott1vB8wjc",
+  "sourceMenu": {
+    "url": "https://food.grab.com/sg/en/restaurant/chapanda-scape-delivery/4-C7KZVA2JVE3UFE",
+    "market": "Singapore",
+    "branch": "Scape",
+    "priceBasis": "Current displayed SGD delivery menu prices, not verified walk-in retail; stored in existing price fields and displayed as Delivery prices (SGD).",
+    "availability": "20 drinks with order buttons. Five listed seasonal drinks without order buttons excluded. No optional toppings or dessert bowl imported.",
+    "discrepancies": "Both durian descriptions incorrectly describe osmanthus drinks. Names establish durian/coconut/ice cream only; do not copy erroneous descriptions."
+  },
+  "research": {
+    "official": "https://www.chapanda.com/",
+    "singaporeOfficial": "https://www.instagram.com/chapanda.sg/",
+    "nutritionSearch": "Official global site and Singapore ordering page provide no matching energy sheet or volume specification. Web searches for official Singapore calories and cup ml found no applicable figures. Third-party Chinese menu nutrition uses different recipes, range-valued calories and uncertain sweetness; rejected as direct Singapore measurements.",
+    "thirdPartyLeads": [
+      "https://www.nckfhsm.com/en/brands/cha-bai-dao/menu/available?page=12",
+      "https://everydrinks.com/brand/chabaidao"
+    ],
+    "historicPriceLeads": "2025 press prices not mixed with current delivery prices."
+  },
+  "sources": {
+    "fruit": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf",
+      "documentDate": "2015",
+      "valuesKcalPer100g": {
+        "mango": 60,
+        "grapefruit": 42,
+        "watermelon": 30,
+        "grape": 69,
+        "durian": 147
+      },
+      "note": "Grape juice proxy60kcal/100ml; juice density approximated1g/ml."
+    },
+    "milk": {
+      "url": "https://www.fatsecret.com.sg/calories-nutrition/farmhouse/fresh-milk/100ml",
+      "value": "65kcal/100ml; Singapore label proxy, not confirmed brand supplier."
+    },
+    "creamer": {
+      "url": "https://omni.fairprice.com.sg/product/nestle-coffee-mate-creamer-pouch-450g-10370769",
+      "value": "33kcal/6g; generic creamer proxy, not confirmed brand supplier."
+    },
+    "coconut": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg12.pdf",
+      "entry": "NDB12117 raw coconut milk,230kcal/100g; assumed concentrate portion diluted with tea/water/ice, not230kcal per100ml finished drink."
+    },
+    "soy": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg16.pdf",
+      "entry": "Toasted full-fat soy flour,439kcal/100g; proxy for soybean powder."
+    },
+    "tapioca": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf",
+      "entry": "NDB20068 dry tapioca pearls358kcal/100g;15g dry equivalent sago;20g dry starch-equivalent taro balls. Taro portion not known; whole topping estimated as starch-equivalent rather than measured recipe."
+    },
+    "iceCream": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg19.pdf",
+      "entry": "Generic vanilla ice cream207kcal/100g, not confirmed supplier.",
+      "verificationUrl": "https://www.nist.gov/system/files/documents/2017/05/09/WMConnection-Vol5-Issue6-Aug27-2014.pdf",
+      "note": "NIST newsletter cites USDA NDB19095 as207kcal/100g; underlying USDA group19 fetch timed out."
+    },
+    "toppings": {
+      "url": "https://mtalvernia.sg/education/whats-in-my-bubble-tea/",
+      "values": "Reference scoops: pearls156,aiyu jelly45; cheese foam central180kcal from160–200 range. Chosen jelly proxy is not proof of matching jelly recipe. Half reference foam scoop assumed per M."
+    },
+    "sugar": {
+      "url": "https://www.fao.org/4/y5022e/y5022e04.htm",
+      "value": "4kcal/g carbohydrate; all sucrose doses are modelling assumptions, not inferred from Nutri-Grade."
+    }
+  },
+  "method": {
+    "preparation": "Cold, standard/default sweetness and regular ice; included toppings counted once, no optional extras. Sugar25–30g for tea bases,15–25g for fruit/milkshakes as explicit assumptions. Actual standard sweetness unmeasured. Pure tea defaults modelled with25g sugar rather than claiming unsweetened0kcal.",
+    "volume": "Assumed generic nominal M500ml,L700ml from Singapore hospital reference, not verified CHAPANDA Singapore specifications. Only sold sizes populated. Includes melted regular ice.",
+    "formula": "M=sum(assumed ingredient amount*kcal/basis);L=unrounded M*1.4;per100ml=unrounded M/5. Same recipe/portions scale with volume as an assumption.",
+    "rounding": "Decimal ROUND_HALF_UP whole kcal for cups and per100ml. No units or explanatory labels in Airtable calorie values.",
+    "uncertainty": "Ingredient suppliers, quantities, sweetness and cup fills unknown. ±30% energy scenarios model portion variability; not confidence intervals or exhaustive bounds. Volume500±50ml would alter per100ml about±10% at fixed total. L/M proportionality may fail for fixed topping scoops.",
+    "measuredCups": 0,
+    "sampleSize": "N/A deterministic ingredient model, no inferential study or lab measurement.",
+    "statisticsValidation": "ARS experiment-agent validate applied proportionately.11/11 fallacies reviewed; no group, association, selection, causal or significance inference. Recipe transfer and model-choice limits disclosed. Deterministic sums independently recomputed; no p-values or confidence intervals claimed."
+  },
+  "logo": {
+    "sourcePage": "https://www.scape.sg/visit-scape/directory/chapanda/",
+    "sourceImage": "https://www.scape.sg/app/uploads/2025/06/Frame-457.jpg",
+    "officialVectorChecked": "https://chapanda-global-web-prod.oss-ap-southeast-1.aliyuncs.com/build/assets/1.0.0_35f101b/_next/static/media/logo.ce282d5e.svg",
+    "choice": "Mall blue panda logo chosen for legibility at card size. White margins removed; complete mark contained within640px square; inspected source and final.",
+    "url": "https://images.bbtea.sg/brands/chapanda-logo.webp",
+    "sha256": "27e9e3e9abd191657757916cf65beee4e5a2394ae418cc6fd21009e2ebcd76b3"
+  },
+  "excluded": [
+    "Mango Pomelo Sago Yogurt Pudding:dessert",
+    "Starfruit & Green Grape Jasmine Tea Smoothie:unavailable",
+    "Peach Tea Smoothie:unavailable",
+    "Osmanthus Oolong Fresh Milk Tea:unavailable",
+    "Osmanthus Rice Mochi Milk Tea:unavailable",
+    "Peach Oolong Fresh Milk Tea:unavailable",
+    "Extra Topping:optional additions"
+  ],
+  "humanizerReview": {
+    "draft": "Short descriptions based on names and ordering menu ingredients.",
+    "antiAIReview": "Removed promotional adjectives, benefits, imported flourishes, unverified origins, low-calorie claims and erroneous durian descriptions.",
+    "final": "Direct ingredient descriptions and ChaPanda logo alt text; no nutrition/source explanations on menu or drink pages."
+  },
+  "items": [
+    {
+      "name": "D24 Durian Coconut Milkshake",
+      "recordId": "rec8VzLuytuuT0l7P",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "durian",
+          "assumedMediumAmount": 80,
+          "unit": "g",
+          "kcalPerBasis": 147,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "coconutMilk",
+          "assumedMediumAmount": 60,
+          "unit": "g",
+          "kcalPerBasis": 230,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "milk",
+          "assumedMediumAmount": 100,
+          "unit": "ml",
+          "kcalPerBasis": 65,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 20,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "400.6",
+      "mediumSensitivityKcal": [
+        "280",
+        "521"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "D24 Durian Coconut Milkshake",
+        "fld6cJn7bkETDWUKy": "d24-durian-coconut-milkshake",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "A coconut milkshake with D24 durian.",
+        "fldEgGhc5iNKHLiMM": 9.5,
+        "fldN4zstqWe07gjSe": "80",
+        "fldLrw0evtwSf4IyM": "401"
+      }
+    },
+    {
+      "name": "D24 Durian Milkshake with Ice Cream",
+      "recordId": "recmXlVvqX3uYAhSa",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "durian",
+          "assumedMediumAmount": 80,
+          "unit": "g",
+          "kcalPerBasis": 147,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "milk",
+          "assumedMediumAmount": 150,
+          "unit": "ml",
+          "kcalPerBasis": 65,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "iceCream",
+          "assumedMediumAmount": 60,
+          "unit": "g",
+          "kcalPerBasis": 207,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 15,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "399.3",
+      "mediumSensitivityKcal": [
+        "280",
+        "519"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "D24 Durian Milkshake with Ice Cream",
+        "fld6cJn7bkETDWUKy": "d24-durian-milkshake-with-ice-cream",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "A D24 durian milkshake with ice cream.",
+        "fldEgGhc5iNKHLiMM": 9.5,
+        "fldN4zstqWe07gjSe": "80",
+        "fldLrw0evtwSf4IyM": "399"
+      }
+    },
+    {
+      "name": "Grape Jasmine Milk Tea",
+      "recordId": "recdTggXGjlO7PLZR",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedMediumAmount": 150,
+          "unit": "ml",
+          "kcalPerBasis": 65,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "grapeJuice",
+          "assumedMediumAmount": 100,
+          "unit": "ml",
+          "kcalPerBasis": 60,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 20,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "237.5",
+      "mediumSensitivityKcal": [
+        "166",
+        "309"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Grape Jasmine Milk Tea",
+        "fld6cJn7bkETDWUKy": "grape-jasmine-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine green tea with grape juice and fresh milk.",
+        "fldEgGhc5iNKHLiMM": 7.5,
+        "fldN4zstqWe07gjSe": "48",
+        "fldLrw0evtwSf4IyM": "238"
+      }
+    },
+    {
+      "name": "Watermelon Tea Smoothie with Jelly",
+      "recordId": "recgcDrBC0IyO0kOZ",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "watermelon",
+          "assumedMediumAmount": 180,
+          "unit": "g",
+          "kcalPerBasis": 30,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        },
+        {
+          "ingredient": "jelly",
+          "assumedMediumAmount": 1,
+          "unit": "reference scoop",
+          "kcalPerBasis": 45,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "199",
+      "mediumSensitivityKcal": [
+        "139",
+        "259"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Watermelon Tea Smoothie with Jelly",
+        "fld6cJn7bkETDWUKy": "watermelon-tea-smoothie-with-jelly",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Watermelon and jasmine tea blended with ice and jelly.",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldN4zstqWe07gjSe": "40",
+        "fldLrw0evtwSf4IyM": "199",
+        "fld6NIafSQQyYJAkP": 7.9,
+        "fldJR3stkFoVh1ATp": "279"
+      }
+    },
+    {
+      "name": "Mango Pomelo Sago Smoothie",
+      "recordId": "recMRZhn7PNKqaLyF",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "mango",
+          "assumedMediumAmount": 100,
+          "unit": "g",
+          "kcalPerBasis": 60,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "grapefruit",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 42,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "coconutMilk",
+          "assumedMediumAmount": 45,
+          "unit": "g",
+          "kcalPerBasis": 230,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "dryTapioca",
+          "assumedMediumAmount": 15,
+          "unit": "g",
+          "kcalPerBasis": 358,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 20,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "307.7",
+      "mediumSensitivityKcal": [
+        "215",
+        "400"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mango Pomelo Sago Smoothie",
+        "fld6cJn7bkETDWUKy": "mango-pomelo-sago-smoothie",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "A blended coconut drink with mango, grapefruit and sago.",
+        "fldEgGhc5iNKHLiMM": 8,
+        "fldN4zstqWe07gjSe": "62",
+        "fldLrw0evtwSf4IyM": "308",
+        "fld6NIafSQQyYJAkP": 9,
+        "fldJR3stkFoVh1ATp": "431"
+      }
+    },
+    {
+      "name": "Kyoho Grape Jasmine Tea Smoothie with Jelly",
+      "recordId": "recoqKtwJipwTbQnX",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "grape",
+          "assumedMediumAmount": 80,
+          "unit": "g",
+          "kcalPerBasis": 69,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "grapeJuice",
+          "assumedMediumAmount": 80,
+          "unit": "ml",
+          "kcalPerBasis": 60,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 20,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        },
+        {
+          "ingredient": "jelly",
+          "assumedMediumAmount": 1,
+          "unit": "reference scoop",
+          "kcalPerBasis": 45,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "228.2",
+      "mediumSensitivityKcal": [
+        "160",
+        "297"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Kyoho Grape Jasmine Tea Smoothie with Jelly",
+        "fld6cJn7bkETDWUKy": "kyoho-grape-jasmine-tea-smoothie-with-jelly",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Kyoho grape, grape juice and jasmine tea blended with jelly.",
+        "fldEgGhc5iNKHLiMM": 7,
+        "fldN4zstqWe07gjSe": "46",
+        "fldLrw0evtwSf4IyM": "228",
+        "fld6NIafSQQyYJAkP": 8,
+        "fldJR3stkFoVh1ATp": "319"
+      }
+    },
+    {
+      "name": "Cheese Kyoho Grape",
+      "recordId": "reczX14mQilliQSDA",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "grape",
+          "assumedMediumAmount": 80,
+          "unit": "g",
+          "kcalPerBasis": 69,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "grapeJuice",
+          "assumedMediumAmount": 80,
+          "unit": "ml",
+          "kcalPerBasis": 60,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 20,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedMediumAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerBasis": 180,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "273.2",
+      "mediumSensitivityKcal": [
+        "191",
+        "355"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Cheese Kyoho Grape",
+        "fld6cJn7bkETDWUKy": "cheese-kyoho-grape",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "A Kyoho grape and jasmine tea smoothie topped with cheese foam.",
+        "fldEgGhc5iNKHLiMM": 7.5,
+        "fldN4zstqWe07gjSe": "55",
+        "fldLrw0evtwSf4IyM": "273",
+        "fld6NIafSQQyYJAkP": 8.5,
+        "fldJR3stkFoVh1ATp": "382"
+      }
+    },
+    {
+      "name": "Mango Pomelo Sago",
+      "recordId": "recWYoYlagVooRS1v",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "mango",
+          "assumedMediumAmount": 100,
+          "unit": "g",
+          "kcalPerBasis": 60,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "grapefruit",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 42,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "coconutMilk",
+          "assumedMediumAmount": 45,
+          "unit": "g",
+          "kcalPerBasis": 230,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "dryTapioca",
+          "assumedMediumAmount": 15,
+          "unit": "g",
+          "kcalPerBasis": 358,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 20,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "307.7",
+      "mediumSensitivityKcal": [
+        "215",
+        "400"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mango Pomelo Sago",
+        "fld6cJn7bkETDWUKy": "mango-pomelo-sago",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango, grapefruit and sago in coconut milk.",
+        "fldEgGhc5iNKHLiMM": 8,
+        "fldN4zstqWe07gjSe": "62",
+        "fldLrw0evtwSf4IyM": "308",
+        "fld6NIafSQQyYJAkP": 9,
+        "fldJR3stkFoVh1ATp": "431"
+      }
+    },
+    {
+      "name": "Shine Muscat Grape Jasmine Tea",
+      "recordId": "recuqZaJIRHFOnugF",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "grape",
+          "assumedMediumAmount": 80,
+          "unit": "g",
+          "kcalPerBasis": 69,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "grapeJuice",
+          "assumedMediumAmount": 80,
+          "unit": "ml",
+          "kcalPerBasis": 60,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 20,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        },
+        {
+          "ingredient": "jelly",
+          "assumedMediumAmount": 1,
+          "unit": "reference scoop",
+          "kcalPerBasis": 45,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "228.2",
+      "mediumSensitivityKcal": [
+        "160",
+        "297"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Shine Muscat Grape Jasmine Tea",
+        "fld6cJn7bkETDWUKy": "shine-muscat-grape-jasmine-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Shine Muscat grapes, grape juice and jasmine tea with jelly.",
+        "fldEgGhc5iNKHLiMM": 7.5,
+        "fldN4zstqWe07gjSe": "46",
+        "fldLrw0evtwSf4IyM": "228",
+        "fld6NIafSQQyYJAkP": 8.9,
+        "fldJR3stkFoVh1ATp": "319"
+      }
+    },
+    {
+      "name": "Jasmine Fresh Milk Tea",
+      "recordId": "recs4xqpHlx5kSDhe",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedMediumAmount": 180,
+          "unit": "ml",
+          "kcalPerBasis": 65,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 30,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "237",
+      "mediumSensitivityKcal": [
+        "166",
+        "308"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jasmine Fresh Milk Tea",
+        "fld6cJn7bkETDWUKy": "jasmine-fresh-milk-tea-chapanda",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine green tea with fresh milk.",
+        "fldEgGhc5iNKHLiMM": 5.3,
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "237",
+        "fld6NIafSQQyYJAkP": 6.3,
+        "fldJR3stkFoVh1ATp": "332"
+      }
+    },
+    {
+      "name": "Gardenia Dew Fresh Milk Tea",
+      "recordId": "reciK10orWnV8StCk",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedMediumAmount": 180,
+          "unit": "ml",
+          "kcalPerBasis": 65,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 30,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "237",
+      "mediumSensitivityKcal": [
+        "166",
+        "308"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Gardenia Dew Fresh Milk Tea",
+        "fld6cJn7bkETDWUKy": "gardenia-dew-fresh-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Gardenia-scented green tea with fresh milk.",
+        "fldEgGhc5iNKHLiMM": 5.5,
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "237",
+        "fld6NIafSQQyYJAkP": 6.5,
+        "fldJR3stkFoVh1ATp": "332"
+      }
+    },
+    {
+      "name": "Black Fresh Milk Tea",
+      "recordId": "rec5r63Oa4g1YZEGj",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedMediumAmount": 180,
+          "unit": "ml",
+          "kcalPerBasis": 65,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 30,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "237",
+      "mediumSensitivityKcal": [
+        "166",
+        "308"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Black Fresh Milk Tea",
+        "fld6cJn7bkETDWUKy": "black-fresh-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Meizhan black tea with fresh milk.",
+        "fldEgGhc5iNKHLiMM": 5.3,
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "237",
+        "fld6NIafSQQyYJAkP": 6.3,
+        "fldJR3stkFoVh1ATp": "332"
+      }
+    },
+    {
+      "name": "Oolong Fresh Milk Tea",
+      "recordId": "recP86W9kjk9aX9hg",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedMediumAmount": 180,
+          "unit": "ml",
+          "kcalPerBasis": 65,
+          "basisAmount": 100
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 30,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "237",
+      "mediumSensitivityKcal": [
+        "166",
+        "308"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Oolong Fresh Milk Tea",
+        "fld6cJn7bkETDWUKy": "oolong-fresh-milk-tea-chapanda",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Fresh Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Qilan oolong tea with fresh milk.",
+        "fldEgGhc5iNKHLiMM": 5.3,
+        "fldN4zstqWe07gjSe": "47",
+        "fldLrw0evtwSf4IyM": "237",
+        "fld6NIafSQQyYJAkP": 6.3,
+        "fldJR3stkFoVh1ATp": "332"
+      }
+    },
+    {
+      "name": "Signature Taro Ball Milk Tea",
+      "recordId": "recQG70cIqNQZLfNy",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "creamer",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 33,
+          "basisAmount": 6
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 30,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        },
+        {
+          "ingredient": "dryTapioca",
+          "assumedMediumAmount": 20,
+          "unit": "g",
+          "kcalPerBasis": 358,
+          "basisAmount": 100
+        }
+      ],
+      "unroundedMediumKcal": "329.1",
+      "mediumSensitivityKcal": [
+        "230",
+        "428"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Signature Taro Ball Milk Tea",
+        "fld6cJn7bkETDWUKy": "signature-taro-ball-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Milk tea with chewy taro balls.",
+        "fldEgGhc5iNKHLiMM": 5.5,
+        "fldN4zstqWe07gjSe": "66",
+        "fldLrw0evtwSf4IyM": "329",
+        "fld6NIafSQQyYJAkP": 6.5,
+        "fldJR3stkFoVh1ATp": "461"
+      }
+    },
+    {
+      "name": "Handmade Brown Sugar Pearl Milk Tea",
+      "recordId": "recqp3CYKWitLyyaJ",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "creamer",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 33,
+          "basisAmount": 6
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 30,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        },
+        {
+          "ingredient": "pearls",
+          "assumedMediumAmount": 1,
+          "unit": "reference scoop",
+          "kcalPerBasis": 156,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "413.5",
+      "mediumSensitivityKcal": [
+        "289",
+        "538"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Handmade Brown Sugar Pearl Milk Tea",
+        "fld6cJn7bkETDWUKy": "handmade-brown-sugar-pearl-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Meizhan milk tea with brown sugar pearls.",
+        "fldEgGhc5iNKHLiMM": 5.9,
+        "fldN4zstqWe07gjSe": "83",
+        "fldLrw0evtwSf4IyM": "414",
+        "fld6NIafSQQyYJAkP": 6.9,
+        "fldJR3stkFoVh1ATp": "579"
+      }
+    },
+    {
+      "name": "Jasmine Green Milk Tea",
+      "recordId": "recWU7juATrAtp0Wz",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "creamer",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 33,
+          "basisAmount": 6
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 30,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "257.5",
+      "mediumSensitivityKcal": [
+        "180",
+        "335"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jasmine Green Milk Tea",
+        "fld6cJn7bkETDWUKy": "jasmine-green-milk-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine green tea with a creamy milk tea base.",
+        "fldEgGhc5iNKHLiMM": 5.3,
+        "fldN4zstqWe07gjSe": "52",
+        "fldLrw0evtwSf4IyM": "258",
+        "fld6NIafSQQyYJAkP": 6.3,
+        "fldJR3stkFoVh1ATp": "361"
+      }
+    },
+    {
+      "name": "Oolong Milk Tea with Soybean Cheese Foam",
+      "recordId": "reck0f8MIoU9tvsDi",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "creamer",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 33,
+          "basisAmount": 6
+        },
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 30,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedMediumAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerBasis": 180,
+          "basisAmount": 1
+        },
+        {
+          "ingredient": "soyFlour",
+          "assumedMediumAmount": 5,
+          "unit": "g",
+          "kcalPerBasis": 439,
+          "basisAmount": 100
+        }
+      ],
+      "unroundedMediumKcal": "369.45",
+      "mediumSensitivityKcal": [
+        "259",
+        "480"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Oolong Milk Tea with Soybean Cheese Foam",
+        "fld6cJn7bkETDWUKy": "oolong-milk-tea-with-soybean-cheese-foam",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Classic Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Oolong milk tea topped with cheese foam and soybean powder.",
+        "fldEgGhc5iNKHLiMM": 6.5,
+        "fldN4zstqWe07gjSe": "74",
+        "fldLrw0evtwSf4IyM": "369",
+        "fld6NIafSQQyYJAkP": 7.5,
+        "fldJR3stkFoVh1ATp": "517"
+      }
+    },
+    {
+      "name": "Jasmine Ice Tea",
+      "recordId": "recNcmkLcaBFjhDKC",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "100",
+      "mediumSensitivityKcal": [
+        "70",
+        "130"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jasmine Ice Tea",
+        "fld6cJn7bkETDWUKy": "jasmine-ice-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Pure Tea",
+        "fldwvgRLJpK7r7PNu": "Iced jasmine tea.",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fldN4zstqWe07gjSe": "20",
+        "fldLrw0evtwSf4IyM": "100",
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldJR3stkFoVh1ATp": "140"
+      }
+    },
+    {
+      "name": "Black Ice Tea",
+      "recordId": "recYK6sFIv2WHi65r",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "100",
+      "mediumSensitivityKcal": [
+        "70",
+        "130"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Black Ice Tea",
+        "fld6cJn7bkETDWUKy": "black-ice-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Pure Tea",
+        "fldwvgRLJpK7r7PNu": "Iced Meizhan black tea.",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fldN4zstqWe07gjSe": "20",
+        "fldLrw0evtwSf4IyM": "100",
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldJR3stkFoVh1ATp": "140"
+      }
+    },
+    {
+      "name": "Oolong Ice Tea",
+      "recordId": "recWzGKtnuMrU5ebe",
+      "status": "estimated",
+      "components": [
+        {
+          "ingredient": "sugar",
+          "assumedMediumAmount": 25,
+          "unit": "g",
+          "kcalPerBasis": 4,
+          "basisAmount": 1
+        }
+      ],
+      "unroundedMediumKcal": "100",
+      "mediumSensitivityKcal": [
+        "70",
+        "130"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Oolong Ice Tea",
+        "fld6cJn7bkETDWUKy": "oolong-ice-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recs3N7ott1vB8wjc"
+        ],
+        "fldg31a9rKincFfv8": "Pure Tea",
+        "fldwvgRLJpK7r7PNu": "Iced Qilan oolong tea.",
+        "fldEgGhc5iNKHLiMM": 3.3,
+        "fldN4zstqWe07gjSe": "20",
+        "fldLrw0evtwSf4IyM": "100",
+        "fld6NIafSQQyYJAkP": 4.3,
+        "fldJR3stkFoVh1ATp": "140"
+      }
+    }
+  ],
+  "menuRecordId": "recHxE3QW49ydYzmD",
+  "verification": {
+    "airtable": "Read back20 records, exact field values and brand links matched. Initial brand had zero drinks.604 existing slugs checked; two collisions received chapanda suffix.",
+    "arithmetic": "Independent exact Fraction recomputation matched all57 populated numeric calorie cells;3 unsupported L sizes left blank.",
+    "checks": "68 tests passed; npm run build:verify passed; built23-page values/links/logo/canonical/schema/source-suppression checks passed.",
+    "responsive": "1280px desktop and390px mobile visually inspected. Logo loaded, full page width matched viewport;4 focusable table regions scroll internally710px within356px mobile regions.",
+    "humanizer": "Final review completed after all copy changes:20 ingredient descriptions, delivery-price captions, serving note suppression and logo alt. No promotional or unsupported nutrition/certification claims added.",
+    "logo": "R2 public image bytes match recovery copy sha256."
+  }
+}
