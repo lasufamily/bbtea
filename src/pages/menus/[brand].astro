@@ -8,7 +8,7 @@ import { getBrands, getDrinks, getDrinksByBrand } from '../../lib/airtable';
 import { pathSegment } from '../../lib/url';
 import type { Brand, Drink } from '../../lib/types';
 import menuBrandLogos from '../../data/menu-brand-logos.json';
-import heyteaRetailPriceSlugs from '../../data/heytea-retail-price-slugs.json';
+import heyteaLargeCupSlugs from '../../data/heytea-large-cup-slugs.json';
 
 export async function getStaticPaths() {
   const [brands, drinks] = await Promise.all([getBrands(), getDrinks()]);
@@ -75,14 +75,18 @@ const regularPriceLabel = (drink: Drink) => {
   if (brand.slug === 'mr-coconut' && drink.name.startsWith('Hot ')) return 'Hot';
   if (!isHeytea) return 'M';
   const serving = drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular';
-  const basis = heyteaRetailPriceSlugs.includes(drink.slug) ? 'retail' : 'delivery';
-  return `${serving} (${basis})`;
+  return serving;
 };
 
-const retailPriceParts = (drink: Drink) => (
+const retailPriceParts = (drink: Drink) => isHeytea ? [
+  typeof drink.priceM === 'number' ? `${regularPriceLabel(drink)} $${drink.priceM.toFixed(2)}` : '-',
+  ...(heyteaLargeCupSlugs.includes(drink.slug)
+    ? [typeof drink.priceL === 'number' ? `Large $${drink.priceL.toFixed(2)}` : 'Large -']
+    : []),
+] : (
   [
     typeof drink.priceM === 'number' ? `${regularPriceLabel(drink)} $${drink.priceM.toFixed(2)}` : undefined,
-    typeof drink.priceL === 'number' ? `${isBoost ? 'Original' : isHeytea ? 'Large (delivery)' : 'L'} $${drink.priceL.toFixed(2)}` : undefined,
+    typeof drink.priceL === 'number' ? `${isBoost ? 'Original' : 'L'} $${drink.priceL.toFixed(2)}` : undefined,
     extraLargePrice(drink) ? `XL $${Number(extraLargePrice(drink)).toFixed(2)}` : undefined,
     typeof drink.priceOneLitre === 'number' ? `1L $${drink.priceOneLitre.toFixed(2)}` : undefined,
   ].filter((price): price is string => Boolean(price))

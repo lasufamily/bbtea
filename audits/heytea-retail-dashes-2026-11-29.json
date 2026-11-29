@@ -1,0 +1,62 @@
+{
+  "requestId": "01a225b4-937b-7100-94f5-b5cfd11eb29c:heytea-unavailable-retail-dashes",
+  "priorAudit": "audits/heytea-retail-prices-2026-11-29.json",
+  "changes": [
+    {
+      "id": "rec7UUhtP39yTzXC7",
+      "fields": {
+        "fldEgGhc5iNKHLiMM": null
+      }
+    },
+    {
+      "id": "recBM3PtmlwdDzn4G",
+      "fields": {
+        "fldEgGhc5iNKHLiMM": null
+      }
+    },
+    {
+      "id": "recJEw4lZg98j4mWb",
+      "fields": {
+        "fld6NIafSQQyYJAkP": null
+      }
+    },
+    {
+      "id": "receIqIwHJlhZFPPk",
+      "fields": {
+        "fld6NIafSQQyYJAkP": null
+      }
+    },
+    {
+      "id": "recprCA92xHLthcKx",
+      "fields": {
+        "fldEgGhc5iNKHLiMM": null
+      }
+    },
+    {
+      "id": "recquUCbT1J1kekow",
+      "fields": {
+        "fldEgGhc5iNKHLiMM": null
+      }
+    },
+    {
+      "id": "rectvCTnGUbCQFWvW",
+      "fields": {
+        "fldEgGhc5iNKHLiMM": null
+      }
+    },
+    {
+      "id": "recyuViZGQn3dOZrh",
+      "fields": {
+        "fld6NIafSQQyYJAkP": null
+      }
+    }
+  ],
+  "scope": "Clear five regular and three large delivery-only price fields; show ASCII hyphen for unavailable retail prices; remove retail/delivery labels;preserve known sold sizes and18retail prices.",
+  "humanizerReview": "Final copy review:Regular,Bottle,Large,Prices (SGD),ASCII hyphen only for missing prices. No source or calorie text changed.",
+  "verification": {
+    "airtable": "Read back23records;only8delivery-only price fields cleared;18retail prices and49calorie cells unchanged.",
+    "checks": "68tests passed;build:verify and fail-on-error internal-link audit passed;26built pages verified for18prices,8ASCIIhyphens,no retail/delivery parenthetical labels,links,logo,canonical and source suppression.",
+    "visual": "Missing-price drink page and brand menu inspected;plain hyphen confirmed;no page overflow.",
+    "humanizer": "Final review after all text edits completed;simple serving labels and ASCIIhyphen placeholders only."
+  }
+}
