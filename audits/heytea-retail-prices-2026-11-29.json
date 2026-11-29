@@ -1,0 +1,1025 @@
+{
+  "requestId": "01a225b4-937b-7100-94f5-b5cfd11eb29c:heytea-retail-prices",
+  "checkedDate": "2026-11-29",
+  "brandId": "recBiQ5IikNcHReWl",
+  "purpose": "Replace supported delivery prices with researched Singapore retail prices.23 existing drinks;no new records.",
+  "sources": {
+    "ionBoard": {
+      "page": "https://www.makancentral.com/shop/heytea",
+      "image": "https://assets.makancentral.com/368940/58df53650b.jpg",
+      "corroboratingImages": [
+        "https://assets.makancentral.com/368943/7f14a2a7c2.jpg",
+        "https://assets.makancentral.com/368953/1c3be272fc.jpg"
+      ],
+      "branch": "ION Orchard",
+      "sourceDate": null,
+      "checkedDate": "2026-11-29",
+      "evidence": "Visually inspected in-store menu-board photographs; regular prices read directly. Capture date is not published. Older seasonal headings differ from current delivery availability; only exact matching current drinks used."
+    },
+    "orchardCentralBoard": {
+      "page": "https://makancentral.com/shop/heytea-orchard-central",
+      "image": "https://assets.makancentral.com/340484/2e49967530.jpg",
+      "branch": "Orchard Central",
+      "sourceDate": null,
+      "checkedDate": "2026-11-29",
+      "evidence": "Visually inspected in-store menu-board photograph:Guava Green Grape7.9,King Jasmine Guava6.9;other standard prices agree with ION. No promotional discount applied."
+    },
+    "eatbook": {
+      "url": "https://eatbook.sg/orchard-central-food-singapore/",
+      "publicationDate": "2026-11-23",
+      "evidence": "Recent cross-check:Grape Boom6.5,Cloud Grape6.9,Coconut Mango Boom5.9;Bobo Milk Tea4.5 is a different preparation and not applied to Supreme Brown Sugar Bobo Milk Tea."
+    },
+    "userExample": {
+      "url": "https://heyteame.com/heytea-singapore/",
+      "sourceDate": null,
+      "use": "Research lead and corroboration for several prices, not sole authority. Contains conflicting Mango Grapefruit6.9 versus board6.5, ambiguous Jasmine Latte5.9 versus Jasmine Milk Tea4.9, conflicting calories and malformed foreign-currency location text. No calories or health claims imported."
+    },
+    "originalDeliveryImport": {
+      "audit": "audits/heytea-menu-2026-11-29.json",
+      "url": "https://food.grab.com/sg/en/restaurant/heytea-vivocity-delivery/4-C2L2AKNYEENBVX",
+      "checkedDate": "2026-11-29",
+      "basis": "Previously verified live SGD delivery prices;retain only where matching retail evidence remains unavailable."
+    }
+  },
+  "searchCoverage": {
+    "remainingDrinks": [
+      "Golden Oolong Yuzu",
+      "Pistachio Cloud Jasmine Coconut",
+      "Roasted Oolong Milk Tea (Bottle)",
+      "King Jasmine Apple",
+      "Pistachio Cloud Magnolia"
+    ],
+    "retailAttempts": "Exact-name Singapore price searches;Makan Central ION/Orchard Central/Marina Bay Sands menus and photos;SGDtips launch/promotion article;user example;other Singapore menu guides.",
+    "rejected": "No retail markup subtraction, foreign-market prices, promotional 1-for-1 effective prices or unsupported size extrapolation. Canadian menu guide Golden Oolong Yuzu7.9 lacks traceable Singapore evidence. Similar Pistachio Cloud King Jasmine8.9 does not establish Magnolia or coconut drink price.",
+    "largeSizes": "Three large variants exist on original delivery listing but no exact retail large prices found. Retain original values, label delivery per size."
+  },
+  "coverage": {
+    "regularRetailPricesUpdated": 18,
+    "regularDeliveryFallbacks": 5,
+    "largeDeliveryFallbacks": 3,
+    "priceFieldsChanged": 18,
+    "calorieFieldsChanged": 0,
+    "largePricesChanged": 0
+  },
+  "limitations": "Photo capture dates unknown;Singapore outlets can vary. Prices are researched retail references, not verified November29 counter quotes. Current product availability confirmed in original same-day ordering-menu import.",
+  "humanizerReview": {
+    "draft": "Retail/delivery price-basis labels.",
+    "review": "Short literal labels;avoid source notes, claims of official verification or promotional wording.",
+    "final": "Regular (retail),Regular (delivery),Bottle (delivery),Large (delivery),Prices (SGD)."
+  },
+  "records": [
+    {
+      "id": "rec0eVWWySrpgVEJz",
+      "name": "Coconut Mango Boom",
+      "slug": "coconut-mango-boom",
+      "before": {
+        "fld6cJn7bkETDWUKy": "coconut-mango-boom",
+        "fldEgGhc5iNKHLiMM": 9.7,
+        "fldIiPtCUkfBS3BC1": "Coconut Mango Boom",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "309",
+        "fldN4zstqWe07gjSe": "62",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango and coconut milk with sago."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 5.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "coconut-mango-boom",
+        "fldEgGhc5iNKHLiMM": 5.9,
+        "fldIiPtCUkfBS3BC1": "Coconut Mango Boom",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "309",
+        "fldN4zstqWe07gjSe": "62",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango and coconut milk with sago."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "rec1mPfZRENUi47yx",
+      "name": "Supreme Brown Sugar Bobo Milk Tea",
+      "slug": "supreme-brown-sugar-bobo-milk-tea",
+      "before": {
+        "fld6cJn7bkETDWUKy": "supreme-brown-sugar-bobo-milk-tea",
+        "fldEgGhc5iNKHLiMM": 9.9,
+        "fldIiPtCUkfBS3BC1": "Supreme Brown Sugar Bobo Milk Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "366",
+        "fldN4zstqWe07gjSe": "73",
+        "fldg31a9rKincFfv8": "Bobo Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Milk tea with brown sugar pearls."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.5
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "supreme-brown-sugar-bobo-milk-tea",
+        "fldEgGhc5iNKHLiMM": 6.5,
+        "fldIiPtCUkfBS3BC1": "Supreme Brown Sugar Bobo Milk Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "366",
+        "fldN4zstqWe07gjSe": "73",
+        "fldg31a9rKincFfv8": "Bobo Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Milk tea with brown sugar pearls."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "rec2pEQYzUAhGx0cS",
+      "name": "King Jasmine Guava",
+      "slug": "king-jasmine-guava",
+      "before": {
+        "fld6cJn7bkETDWUKy": "king-jasmine-guava",
+        "fldEgGhc5iNKHLiMM": 9.9,
+        "fldIiPtCUkfBS3BC1": "King Jasmine Guava",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "258",
+        "fldN4zstqWe07gjSe": "52",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with red guava, milk and guava foam."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "king-jasmine-guava",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldIiPtCUkfBS3BC1": "King Jasmine Guava",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "258",
+        "fldN4zstqWe07gjSe": "52",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with red guava, milk and guava foam."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "orchardCentralBoard"
+    },
+    {
+      "id": "rec4Rx2Ctxg78cElF",
+      "name": "Triple Supreme Matcha Latte",
+      "slug": "triple-supreme-matcha-latte",
+      "before": {
+        "fld6cJn7bkETDWUKy": "triple-supreme-matcha-latte",
+        "fldEgGhc5iNKHLiMM": 10.7,
+        "fldIiPtCUkfBS3BC1": "Triple Supreme Matcha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "425",
+        "fldN4zstqWe07gjSe": "85",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Matcha and milk with matcha mochi and matcha foam."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "triple-supreme-matcha-latte",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldIiPtCUkfBS3BC1": "Triple Supreme Matcha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "425",
+        "fldN4zstqWe07gjSe": "85",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Matcha and milk with matcha mochi and matcha foam."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "rec7UUhtP39yTzXC7",
+      "name": "Roasted Oolong Milk Tea (Bottle)",
+      "slug": "roasted-oolong-milk-tea-bottle",
+      "before": {
+        "fld6cJn7bkETDWUKy": "roasted-oolong-milk-tea-bottle",
+        "fldEgGhc5iNKHLiMM": 12.3,
+        "fldIiPtCUkfBS3BC1": "Roasted Oolong Milk Tea (Bottle)",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "263",
+        "fldN4zstqWe07gjSe": "53",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Roasted oolong tea with milk, served in a bottle."
+      },
+      "updateFields": {},
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "roasted-oolong-milk-tea-bottle",
+        "fldEgGhc5iNKHLiMM": 12.3,
+        "fldIiPtCUkfBS3BC1": "Roasted Oolong Milk Tea (Bottle)",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "263",
+        "fldN4zstqWe07gjSe": "53",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Roasted oolong tea with milk, served in a bottle."
+      },
+      "regularPriceBasis": "delivery",
+      "largePriceBasis": null,
+      "sourceId": "originalDeliveryImport"
+    },
+    {
+      "id": "recAbLs00DqAXGxPd",
+      "name": "Cloud Jasmine Tea (Original)",
+      "slug": "cloud-jasmine-tea-original",
+      "before": {
+        "fld6cJn7bkETDWUKy": "cloud-jasmine-tea-original",
+        "fldEgGhc5iNKHLiMM": 6.3,
+        "fldIiPtCUkfBS3BC1": "Cloud Jasmine Tea (Original)",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "170",
+        "fldN4zstqWe07gjSe": "34",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine green tea topped with cheese foam."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 3.5
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "cloud-jasmine-tea-original",
+        "fldEgGhc5iNKHLiMM": 3.5,
+        "fldIiPtCUkfBS3BC1": "Cloud Jasmine Tea (Original)",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "170",
+        "fldN4zstqWe07gjSe": "34",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine green tea topped with cheese foam."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recBM3PtmlwdDzn4G",
+      "name": "King Jasmine Apple",
+      "slug": "king-jasmine-apple",
+      "before": {
+        "fld6cJn7bkETDWUKy": "king-jasmine-apple",
+        "fldEgGhc5iNKHLiMM": 9.9,
+        "fldIiPtCUkfBS3BC1": "King Jasmine Apple",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "214",
+        "fldN4zstqWe07gjSe": "43",
+        "fldg31a9rKincFfv8": "In Season",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with Fuji apple and milk."
+      },
+      "updateFields": {},
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "king-jasmine-apple",
+        "fldEgGhc5iNKHLiMM": 9.9,
+        "fldIiPtCUkfBS3BC1": "King Jasmine Apple",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "214",
+        "fldN4zstqWe07gjSe": "43",
+        "fldg31a9rKincFfv8": "In Season",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with Fuji apple and milk."
+      },
+      "regularPriceBasis": "delivery",
+      "largePriceBasis": null,
+      "sourceId": "originalDeliveryImport"
+    },
+    {
+      "id": "recJEw4lZg98j4mWb",
+      "name": "Crisp Grape Boom",
+      "slug": "crisp-grape-boom",
+      "before": {
+        "fld6NIafSQQyYJAkP": 11.9,
+        "fld6cJn7bkETDWUKy": "crisp-grape-boom",
+        "fldEgGhc5iNKHLiMM": 10.5,
+        "fldIiPtCUkfBS3BC1": "Crisp Grape Boom",
+        "fldJR3stkFoVh1ATp": "238",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "183",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Grapes blended with jasmine green tea."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.5
+      },
+      "effectiveFields": {
+        "fld6NIafSQQyYJAkP": 11.9,
+        "fld6cJn7bkETDWUKy": "crisp-grape-boom",
+        "fldEgGhc5iNKHLiMM": 6.5,
+        "fldIiPtCUkfBS3BC1": "Crisp Grape Boom",
+        "fldJR3stkFoVh1ATp": "238",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "183",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Grapes blended with jasmine green tea."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": "delivery",
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recUJkcB1JzKAqCfY",
+      "name": "Mango Grapefruit Boom",
+      "slug": "mango-grapefruit-boom",
+      "before": {
+        "fld6cJn7bkETDWUKy": "mango-grapefruit-boom",
+        "fldEgGhc5iNKHLiMM": 10.5,
+        "fldIiPtCUkfBS3BC1": "Mango Grapefruit Boom",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "190",
+        "fldN4zstqWe07gjSe": "38",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango and grapefruit pulp blended with green tea."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.5
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "mango-grapefruit-boom",
+        "fldEgGhc5iNKHLiMM": 6.5,
+        "fldIiPtCUkfBS3BC1": "Mango Grapefruit Boom",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "190",
+        "fldN4zstqWe07gjSe": "38",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango and grapefruit pulp blended with green tea."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recYRIhUcmzNa3nvT",
+      "name": "Guava Green Grape",
+      "slug": "guava-green-grape",
+      "before": {
+        "fld6cJn7bkETDWUKy": "guava-green-grape",
+        "fldEgGhc5iNKHLiMM": 11.5,
+        "fldIiPtCUkfBS3BC1": "Guava Green Grape",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "190",
+        "fldN4zstqWe07gjSe": "38",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Red guava and green grapes blended with jasmine tea."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 7.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "guava-green-grape",
+        "fldEgGhc5iNKHLiMM": 7.9,
+        "fldIiPtCUkfBS3BC1": "Guava Green Grape",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "190",
+        "fldN4zstqWe07gjSe": "38",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Red guava and green grapes blended with jasmine tea."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "orchardCentralBoard"
+    },
+    {
+      "id": "recdKo3c0ijV5zut5",
+      "name": "Coconut Mango Blue",
+      "slug": "coconut-mango-blue",
+      "before": {
+        "fld6cJn7bkETDWUKy": "coconut-mango-blue",
+        "fldEgGhc5iNKHLiMM": 9.7,
+        "fldIiPtCUkfBS3BC1": "Coconut Mango Blue",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "309",
+        "fldN4zstqWe07gjSe": "62",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango, coconut milk, coconut milk jelly and sago with spirulina and jasmine tea."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 5.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "coconut-mango-blue",
+        "fldEgGhc5iNKHLiMM": 5.9,
+        "fldIiPtCUkfBS3BC1": "Coconut Mango Blue",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "309",
+        "fldN4zstqWe07gjSe": "62",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango, coconut milk, coconut milk jelly and sago with spirulina and jasmine tea."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recdfmc3SsFs8ctUF",
+      "name": "Matcha Cloud Coconut Blue",
+      "slug": "matcha-cloud-coconut-blue",
+      "before": {
+        "fld6cJn7bkETDWUKy": "matcha-cloud-coconut-blue",
+        "fldEgGhc5iNKHLiMM": 10.7,
+        "fldIiPtCUkfBS3BC1": "Matcha Cloud Coconut Blue",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "319",
+        "fldN4zstqWe07gjSe": "64",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Coconut and blue spirulina topped with matcha foam."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "matcha-cloud-coconut-blue",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldIiPtCUkfBS3BC1": "Matcha Cloud Coconut Blue",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "319",
+        "fldN4zstqWe07gjSe": "64",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Coconut and blue spirulina topped with matcha foam."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "receIqIwHJlhZFPPk",
+      "name": "Cloud Crisp Grape",
+      "slug": "cloud-crisp-grape",
+      "before": {
+        "fld6NIafSQQyYJAkP": 12.5,
+        "fld6cJn7bkETDWUKy": "cloud-crisp-grape",
+        "fldEgGhc5iNKHLiMM": 10.9,
+        "fldIiPtCUkfBS3BC1": "Cloud Crisp Grape",
+        "fldJR3stkFoVh1ATp": "355",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "273",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Grape green tea topped with cheese foam."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.9
+      },
+      "effectiveFields": {
+        "fld6NIafSQQyYJAkP": 12.5,
+        "fld6cJn7bkETDWUKy": "cloud-crisp-grape",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldIiPtCUkfBS3BC1": "Cloud Crisp Grape",
+        "fldJR3stkFoVh1ATp": "355",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "273",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Grape green tea topped with cheese foam."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": "delivery",
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recfJSXX2Xe5LLpFt",
+      "name": "Supreme Brown Sugar Bobo Milk (Original)",
+      "slug": "supreme-brown-sugar-bobo-milk-original",
+      "before": {
+        "fld6cJn7bkETDWUKy": "supreme-brown-sugar-bobo-milk-original",
+        "fldEgGhc5iNKHLiMM": 9.5,
+        "fldIiPtCUkfBS3BC1": "Supreme Brown Sugar Bobo Milk (Original)",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "379",
+        "fldN4zstqWe07gjSe": "76",
+        "fldg31a9rKincFfv8": "Bobo Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Milk with brown sugar pearls."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 5.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "supreme-brown-sugar-bobo-milk-original",
+        "fldEgGhc5iNKHLiMM": 5.9,
+        "fldIiPtCUkfBS3BC1": "Supreme Brown Sugar Bobo Milk (Original)",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "379",
+        "fldN4zstqWe07gjSe": "76",
+        "fldg31a9rKincFfv8": "Bobo Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Milk with brown sugar pearls."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recgvL3453LupXIJy",
+      "name": "Kale Boost Tea",
+      "slug": "kale-boost-tea",
+      "before": {
+        "fld6cJn7bkETDWUKy": "kale-boost-tea",
+        "fldEgGhc5iNKHLiMM": 10.7,
+        "fldIiPtCUkfBS3BC1": "Kale Boost Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "185",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Kale, chia seeds, green grapes, apple and lemon blended with jasmine green tea."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "kale-boost-tea",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldIiPtCUkfBS3BC1": "Kale Boost Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "185",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Kale, chia seeds, green grapes, apple and lemon blended with jasmine green tea."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recnNlmCsXKE0LbgG",
+      "name": "Jasmine Milk Tea",
+      "slug": "jasmine-milk-tea-heytea",
+      "before": {
+        "fld6cJn7bkETDWUKy": "jasmine-milk-tea-heytea",
+        "fldEgGhc5iNKHLiMM": 7.3,
+        "fldIiPtCUkfBS3BC1": "Jasmine Milk Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "230",
+        "fldN4zstqWe07gjSe": "46",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine green tea with milk."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 4.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "jasmine-milk-tea-heytea",
+        "fldEgGhc5iNKHLiMM": 4.9,
+        "fldIiPtCUkfBS3BC1": "Jasmine Milk Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "230",
+        "fldN4zstqWe07gjSe": "46",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine green tea with milk."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recprCA92xHLthcKx",
+      "name": "Golden Oolong Yuzu",
+      "slug": "golden-oolong-yuzu",
+      "before": {
+        "fld6cJn7bkETDWUKy": "golden-oolong-yuzu",
+        "fldEgGhc5iNKHLiMM": 9.5,
+        "fldIiPtCUkfBS3BC1": "Golden Oolong Yuzu",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "26",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Golden oolong tea with yuzu."
+      },
+      "updateFields": {},
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "golden-oolong-yuzu",
+        "fldEgGhc5iNKHLiMM": 9.5,
+        "fldIiPtCUkfBS3BC1": "Golden Oolong Yuzu",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "26",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Golden oolong tea with yuzu."
+      },
+      "regularPriceBasis": "delivery",
+      "largePriceBasis": null,
+      "sourceId": "originalDeliveryImport"
+    },
+    {
+      "id": "recquUCbT1J1kekow",
+      "name": "Pistachio Cloud Magnolia",
+      "slug": "pistachio-cloud-magnolia",
+      "before": {
+        "fld6cJn7bkETDWUKy": "pistachio-cloud-magnolia",
+        "fldEgGhc5iNKHLiMM": 12.7,
+        "fldIiPtCUkfBS3BC1": "Pistachio Cloud Magnolia",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "365",
+        "fldN4zstqWe07gjSe": "73",
+        "fldg31a9rKincFfv8": "In Season",
+        "fldwvgRLJpK7r7PNu": "Magnolia tea and milk topped with pistachio foam."
+      },
+      "updateFields": {},
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "pistachio-cloud-magnolia",
+        "fldEgGhc5iNKHLiMM": 12.7,
+        "fldIiPtCUkfBS3BC1": "Pistachio Cloud Magnolia",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "365",
+        "fldN4zstqWe07gjSe": "73",
+        "fldg31a9rKincFfv8": "In Season",
+        "fldwvgRLJpK7r7PNu": "Magnolia tea and milk topped with pistachio foam."
+      },
+      "regularPriceBasis": "delivery",
+      "largePriceBasis": null,
+      "sourceId": "originalDeliveryImport"
+    },
+    {
+      "id": "rectsPH6YH9QfjRJt",
+      "name": "Cloud Matcha Latte",
+      "slug": "cloud-matcha-latte",
+      "before": {
+        "fld6cJn7bkETDWUKy": "cloud-matcha-latte",
+        "fldEgGhc5iNKHLiMM": 10.7,
+        "fldIiPtCUkfBS3BC1": "Cloud Matcha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "345",
+        "fldN4zstqWe07gjSe": "69",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Matcha and milk topped with cheese foam."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.9
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "cloud-matcha-latte",
+        "fldEgGhc5iNKHLiMM": 6.9,
+        "fldIiPtCUkfBS3BC1": "Cloud Matcha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "345",
+        "fldN4zstqWe07gjSe": "69",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Matcha and milk topped with cheese foam."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "rectvCTnGUbCQFWvW",
+      "name": "Pistachio Cloud Jasmine Coconut",
+      "slug": "pistachio-cloud-jasmine-coconut",
+      "before": {
+        "fld6cJn7bkETDWUKy": "pistachio-cloud-jasmine-coconut",
+        "fldEgGhc5iNKHLiMM": 11.5,
+        "fldIiPtCUkfBS3BC1": "Pistachio Cloud Jasmine Coconut",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "242",
+        "fldN4zstqWe07gjSe": "48",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Coconut water and jasmine tea topped with pistachio foam."
+      },
+      "updateFields": {},
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "pistachio-cloud-jasmine-coconut",
+        "fldEgGhc5iNKHLiMM": 11.5,
+        "fldIiPtCUkfBS3BC1": "Pistachio Cloud Jasmine Coconut",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "242",
+        "fldN4zstqWe07gjSe": "48",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Coconut water and jasmine tea topped with pistachio foam."
+      },
+      "regularPriceBasis": "delivery",
+      "largePriceBasis": null,
+      "sourceId": "originalDeliveryImport"
+    },
+    {
+      "id": "recvEOdWxzj09TcAj",
+      "name": "Black Milk Tea",
+      "slug": "black-milk-tea",
+      "before": {
+        "fld6cJn7bkETDWUKy": "black-milk-tea",
+        "fldEgGhc5iNKHLiMM": 7.3,
+        "fldIiPtCUkfBS3BC1": "Black Milk Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "230",
+        "fldN4zstqWe07gjSe": "46",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Black tea with milk."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 4.5
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "black-milk-tea",
+        "fldEgGhc5iNKHLiMM": 4.5,
+        "fldIiPtCUkfBS3BC1": "Black Milk Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "230",
+        "fldN4zstqWe07gjSe": "46",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Black tea with milk."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recwGqHMjb5sNbZuo",
+      "name": "Jasmine Tea",
+      "slug": "jasmine-tea",
+      "before": {
+        "fld6cJn7bkETDWUKy": "jasmine-tea",
+        "fldEgGhc5iNKHLiMM": 4.9,
+        "fldIiPtCUkfBS3BC1": "Jasmine Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "80",
+        "fldN4zstqWe07gjSe": "16",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Brewed jasmine green tea."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 2.7
+      },
+      "effectiveFields": {
+        "fld6cJn7bkETDWUKy": "jasmine-tea",
+        "fldEgGhc5iNKHLiMM": 2.7,
+        "fldIiPtCUkfBS3BC1": "Jasmine Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "80",
+        "fldN4zstqWe07gjSe": "16",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Brewed jasmine green tea."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": null,
+      "sourceId": "ionBoard"
+    },
+    {
+      "id": "recyuViZGQn3dOZrh",
+      "name": "Cloud Mango",
+      "slug": "cloud-mango",
+      "before": {
+        "fld6NIafSQQyYJAkP": 11.9,
+        "fld6cJn7bkETDWUKy": "cloud-mango",
+        "fldEgGhc5iNKHLiMM": 10.5,
+        "fldIiPtCUkfBS3BC1": "Cloud Mango",
+        "fldJR3stkFoVh1ATp": "341",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "262",
+        "fldN4zstqWe07gjSe": "52",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango jasmine green tea topped with cheese foam."
+      },
+      "updateFields": {
+        "fldEgGhc5iNKHLiMM": 6.5
+      },
+      "effectiveFields": {
+        "fld6NIafSQQyYJAkP": 11.9,
+        "fld6cJn7bkETDWUKy": "cloud-mango",
+        "fldEgGhc5iNKHLiMM": 6.5,
+        "fldIiPtCUkfBS3BC1": "Cloud Mango",
+        "fldJR3stkFoVh1ATp": "341",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recBiQ5IikNcHReWl",
+            "name": "HEYTEA"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "262",
+        "fldN4zstqWe07gjSe": "52",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango jasmine green tea topped with cheese foam."
+      },
+      "regularPriceBasis": "retail",
+      "largePriceBasis": "delivery",
+      "sourceId": "ionBoard"
+    }
+  ],
+  "verification": {
+    "status": "Reviewable manifest prepared before Airtable writes.",
+    "airtable": "All23 records read back exactly against previous fields plus18 permitted retail-price updates; all49 calorie fields,large prices,brand links,slugs and descriptions unchanged.",
+    "checks": "68 tests passed;npm run build:verify and explicit fail-on-error internal-link audit passed. No broken/noncanonical links.",
+    "builtPages": "26 pages checked;18 exact retail prices and8 correctly labelled delivery fallbacks;49 unchanged calorie cells;logo,links,canonical,Menu structured data and source suppression verified.",
+    "responsive": "390px mobile menu inspected;page width390px,356px table regions scroll794–819px internally.Desktop mixed-basis drink page visually inspected.Regular retail and large delivery labels clearly distinguished.",
+    "humanizer": "Final review completed after all copy edits:Prices (SGD),Regular (retail),Regular (delivery),Bottle (delivery),Large (delivery).Labels state price basis accurately;no source content,calorie explanation or unsupported official-price claims added."
+  }
+}

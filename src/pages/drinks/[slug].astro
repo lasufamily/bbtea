@@ -9,6 +9,7 @@ import { getDrinks, getBrands, getOutlets, getCoffeeOutlets, getJuiceOutlets } f
 import { menuLinksForBrands } from '../../lib/internalLinks';
 import { pathSegment } from '../../lib/url';
 import type { Drink } from '../../lib/types';
+import heyteaRetailPriceSlugs from '../../data/heytea-retail-price-slugs.json';
 
 export async function getStaticPaths() {
   const drinks = await getDrinks();
@@ -26,6 +27,7 @@ const { drink } = Astro.props;
 const isBoost = drink.brands.some(brand => brand.slug === 'boost');
 const isChapanda = drink.brands.some(brand => brand.slug === 'chapanda');
 const isHeytea = drink.brands.some(brand => brand.slug === 'heytea');
+const heyteaPriceBasis = heyteaRetailPriceSlugs.includes(drink.slug) ? 'retail' : 'delivery';
 const hasEstimatedCalories = drink.brands.some(brand => ['itea', 'each-a-cup'].includes(brand.slug));
 const allDrinks = await getDrinks();
 const relatedDrinks = allDrinks
@@ -34,8 +36,8 @@ const relatedDrinks = allDrinks
 const brandMenuLinks = menuLinksForBrands(drink.brands, 6);
 
 const priceRows = [
-  { label: drink.brands.some(brand => brand.slug === 'mr-coconut') && drink.name.startsWith('Hot ') ? 'Hot' : isHeytea ? (drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular') : 'Medium', value: drink.priceM },
-  { label: isBoost ? 'Original' : 'Large', value: drink.priceL },
+  { label: drink.brands.some(brand => brand.slug === 'mr-coconut') && drink.name.startsWith('Hot ') ? 'Hot' : isHeytea ? `${drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular'} (${heyteaPriceBasis})` : 'Medium', value: drink.priceM },
+  { label: isBoost ? 'Original' : isHeytea ? 'Large (delivery)' : 'Large', value: drink.priceL },
   { label: '1 litre', value: drink.priceOneLitre },
 ].filter(row => typeof row.value === 'number');
 
@@ -147,7 +149,7 @@ const jsonLd = {
             </div>
           )}
 
-          <table class="w-full text-sm text-left"><caption class="text-left font-semibold mb-3">{isChapanda || isHeytea ? 'Delivery prices (SGD)' : 'Listed prices (SGD)'}</caption><thead><tr><th scope="col" class="p-3 border-b">Size</th><th scope="col" class="p-3 border-b">Price</th></tr></thead><tbody>
+          <table class="w-full text-sm text-left"><caption class="text-left font-semibold mb-3">{isChapanda ? 'Delivery prices (SGD)' : isHeytea ? 'Prices (SGD)' : 'Listed prices (SGD)'}</caption><thead><tr><th scope="col" class="p-3 border-b">Size</th><th scope="col" class="p-3 border-b">Price</th></tr></thead><tbody>
             {priceRows.map(row => <tr><th scope="row" class="p-3 border-b">{row.label}</th><td class="p-3 border-b">${row.value?.toFixed(2)}</td></tr>)}
           </tbody></table>
           {priceRows.length === 0 && <p>Prices are not recorded for this drink. Check the brand's current menu.</p>}
