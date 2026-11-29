@@ -1,0 +1,1188 @@
+{
+  "requestId": "01a225b4-937b-7100-94f5-b5cfd11eb29c:heytea-menu",
+  "checkedDate": "2026-11-29",
+  "status": "Airtable verified; local build and page checks passed; production publication pending",
+  "brandPlan": {
+    "name": "HEYTEA",
+    "slug": "heytea",
+    "existingMatches": 0,
+    "checkedBrandRecords": 324
+  },
+  "sourceMenu": {
+    "url": "https://food.grab.com/sg/en/restaurant/heytea-vivocity-delivery/4-C2L2AKNYEENBVX",
+    "market": "Singapore",
+    "branch": "VivoCity",
+    "checkMethod": "Live browser menu read on 2026-11-29; shop shown closed, menu visible; no purchase or login.",
+    "priceBasis": "Displayed SGD delivery prices; counter prices not verified.",
+    "coverage": "23 unique drinks, three additional large prices; Staff Picks duplicates merged; eight optional toppings excluded; no hot variants shown.",
+    "publishedDate": null
+  },
+  "research": {
+    "official": "https://www.heytea.com/",
+    "officialRegions": "https://www.heytea.com/api/v1/regions",
+    "officialNutrition": "No applicable Singapore energy sheet found on official global website or Singapore ordering page. Official global site currently exposes DEFAULT and CN regions only. No calories or Nutri-Grades visible on ordering menu.",
+    "rejectedNutritionLeads": [
+      "https://hytae.com/heytea-singapore-menu/",
+      "https://theheytea.com/heytea-nutrition-calculator/",
+      "https://hey-teas.com/heytea-nutrition-facts/"
+    ],
+    "reasons": "Independent pages conflict and mix markets, per-cup and concentration values. US default Less Sugar recipe and unknown serving size do not establish Singapore values. Ingredient model used instead.",
+    "sizeEvidence": "https://sg.pricelisto.com/menu-prices/heytea-sg",
+    "sizeEvidenceDate": "2025-12-16",
+    "sizeLimit": "Historic Singapore grape and mango descriptions specify 500ml standard and650ml upsized; supports nominal size estimate, not proof of every2026 recipe.",
+    "sourceAttribution": "Sources and calculations retained in audit only."
+  },
+  "sources": {
+    "fruit": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf",
+      "date": "2015",
+      "kcalPer100g": {
+        "mango": 60,
+        "grape": 69,
+        "guava": 68,
+        "apple": 52,
+        "grapefruit": 42,
+        "lemon": 29
+      }
+    },
+    "nuts": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg12.pdf",
+      "date": "2015",
+      "kcalPer100g": {
+        "coconutMilk": 230,
+        "coconutWater": 19,
+        "chia": 486,
+        "pistachio": 562
+      }
+    },
+    "starch": {
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf",
+      "date": "2015",
+      "entry": "NDB20068 dry tapioca358kcal/100g; proxy for dry sago/mochi starch, hydration water carries no energy."
+    },
+    "milk": {
+      "url": "https://www.fatsecret.com.sg/calories-nutrition/farmhouse/fresh-milk/100ml",
+      "value": "65kcal/100ml; supplier proxy, not HEYTEA brand fact."
+    },
+    "toppings": {
+      "url": "https://mtalvernia.sg/education/whats-in-my-bubble-tea/",
+      "values": "Cheese foam160–200kcal/reference portion, midpoint180; pearls156; milk jelly uses pudding89 as proxy. Assumed fractional scoops are not measured HEYTEA portions."
+    },
+    "sugar": {
+      "url": "https://www.fao.org/4/y5022e/y5022e04.htm",
+      "value": "4kcal/g carbohydrate."
+    },
+    "minorProxies": "Matcha and spirulina3kcal/g central modelling approximations; kale49kcal/100g standard raw-food proxy; yuzu flesh uses lemon29kcal/100g and sweetener model. No claim of exact ingredient composition."
+  },
+  "method": {
+    "preparation": "Cold, standard sweetness, regular ice, included toppings counted once; optional extras excluded. Added sugar assumed15–30g, not inferred from Nutri-Grade; Jasmine Tea model assumes sweetened default20g, not unsweetened0kcal.",
+    "volumes": "Nominal regular500ml, large650ml including melted ice. Current sizes not directly published. Bottle500ml assumed from comparable regular serving; uncertainty especially high. Only three explicitly sold large variants populated.",
+    "formula": "Regular=sum(amount*kcalPerUnit);per100ml=regular/5;large=regular*1.3. Model proportional portions for large; actual topping scoop may be fixed.",
+    "rounding": "Whole kcal ROUND_HALF_UP from unrounded model totals.",
+    "uncertainty": "Per-drink0.65x–1.35x scenarios reflect portion/recipe variability, not statistical confidence intervals. Nominal volume±10% changes per100ml by about∓10%. Bottle could differ materially.",
+    "measuredCups": 0,
+    "sampleSize": "Not applicable: deterministic recipe model, no sampling/inferential claims.",
+    "statisticsValidation": "ARS experiment-agent validate workflow, inline review.11/11 fallacies checked: group/individual inference, selection, conditioning, base rates, regression, survival, multiple tests, causal direction not applicable. Model-choice sensitivity and serving transfer explicitly uncertain; no significance, causal or health claims."
+  },
+  "logo": {
+    "name": "HEYTEA",
+    "alt": "HEYTEA logo",
+    "url": "https://images.bbtea.sg/brands/heytea-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://photos.prnasia.com/prnh/20200511/2800047-1LOGO?lang=0",
+    "sourceImage": "https://photos.prnasia.com/media_files/static/2020/05/202005111705_d2ef6527.jpg",
+    "sha256": "7bced3bf29c182bcbf24f87276ea02f5897690cf4805dc28b9155c426633b39f",
+    "sourceDate": "2020-05-11",
+    "checkedDate": "2026-11-29",
+    "preparation": "520px source kept at native resolution centered on640px white canvas; no mark recreation; matches drinking-person mark in current official website."
+  },
+  "humanizerReview": {
+    "draft": "Ingredient descriptions from ordering menu.",
+    "antiAIReview": "Removed promotional adjectives, longevity claims, health claims and copied warning boilerplate; retained ingredient names.",
+    "final": "23 short factual descriptions, brand description, regular/bottle labels, delivery-price captions and alt text reviewed. No invented personal experience or certification."
+  },
+  "records": [
+    {
+      "name": "Guava Green Grape",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "guava",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": "0.68"
+        },
+        {
+          "ingredient": "grape",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": "0.69"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "189.60",
+      "regularSensitivityKcal": [
+        "123",
+        "256"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Guava Green Grape",
+        "fld6cJn7bkETDWUKy": "guava-green-grape",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Red guava and green grapes blended with jasmine tea.",
+        "fldEgGhc5iNKHLiMM": 11.5,
+        "fldN4zstqWe07gjSe": "38",
+        "fldLrw0evtwSf4IyM": "190",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recYRIhUcmzNa3nvT"
+    },
+    {
+      "name": "Coconut Mango Blue",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "mango",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": "0.60"
+        },
+        {
+          "ingredient": "coconutMilk",
+          "assumedAmount": 40,
+          "unit": "g",
+          "kcalPerUnit": "2.30"
+        },
+        {
+          "ingredient": "milkJelly",
+          "assumedAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerUnit": "89"
+        },
+        {
+          "ingredient": "dryStarch",
+          "assumedAmount": 12,
+          "unit": "g",
+          "kcalPerUnit": "3.58"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "spirulina",
+          "assumedAmount": 0.5,
+          "unit": "g",
+          "kcalPerUnit": "3"
+        }
+      ],
+      "unroundedRegularKcal": "308.96",
+      "regularSensitivityKcal": [
+        "201",
+        "417"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Coconut Mango Blue",
+        "fld6cJn7bkETDWUKy": "coconut-mango-blue",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango, coconut milk, coconut milk jelly and sago with spirulina and jasmine tea.",
+        "fldEgGhc5iNKHLiMM": 9.7,
+        "fldN4zstqWe07gjSe": "62",
+        "fldLrw0evtwSf4IyM": "309",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recdKo3c0ijV5zut5"
+    },
+    {
+      "name": "Crisp Grape Boom",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": 650,
+      "components": [
+        {
+          "ingredient": "grape",
+          "assumedAmount": 120,
+          "unit": "g",
+          "kcalPerUnit": "0.69"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "182.80",
+      "regularSensitivityKcal": [
+        "119",
+        "247"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Crisp Grape Boom",
+        "fld6cJn7bkETDWUKy": "crisp-grape-boom",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Grapes blended with jasmine green tea.",
+        "fldEgGhc5iNKHLiMM": 10.5,
+        "fldN4zstqWe07gjSe": "37",
+        "fldLrw0evtwSf4IyM": "183",
+        "fld6NIafSQQyYJAkP": 11.9,
+        "fldJR3stkFoVh1ATp": "238",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recJEw4lZg98j4mWb"
+    },
+    {
+      "name": "Cloud Crisp Grape",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": 650,
+      "components": [
+        {
+          "ingredient": "grape",
+          "assumedAmount": 120,
+          "unit": "g",
+          "kcalPerUnit": "0.69"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerUnit": "180"
+        }
+      ],
+      "unroundedRegularKcal": "272.80",
+      "regularSensitivityKcal": [
+        "177",
+        "368"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Cloud Crisp Grape",
+        "fld6cJn7bkETDWUKy": "cloud-crisp-grape",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Grape green tea topped with cheese foam.",
+        "fldEgGhc5iNKHLiMM": 10.9,
+        "fldN4zstqWe07gjSe": "55",
+        "fldLrw0evtwSf4IyM": "273",
+        "fld6NIafSQQyYJAkP": 12.5,
+        "fldJR3stkFoVh1ATp": "355",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "receIqIwHJlhZFPPk"
+    },
+    {
+      "name": "Mango Grapefruit Boom",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "mango",
+          "assumedAmount": 100,
+          "unit": "g",
+          "kcalPerUnit": "0.60"
+        },
+        {
+          "ingredient": "grapefruit",
+          "assumedAmount": 40,
+          "unit": "g",
+          "kcalPerUnit": "0.42"
+        },
+        {
+          "ingredient": "milk",
+          "assumedAmount": 20,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "189.80",
+      "regularSensitivityKcal": [
+        "123",
+        "256"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Mango Grapefruit Boom",
+        "fld6cJn7bkETDWUKy": "mango-grapefruit-boom",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango and grapefruit pulp blended with green tea.",
+        "fldEgGhc5iNKHLiMM": 10.5,
+        "fldN4zstqWe07gjSe": "38",
+        "fldLrw0evtwSf4IyM": "190",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recUJkcB1JzKAqCfY"
+    },
+    {
+      "name": "Coconut Mango Boom",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "mango",
+          "assumedAmount": 100,
+          "unit": "g",
+          "kcalPerUnit": "0.60"
+        },
+        {
+          "ingredient": "coconutMilk",
+          "assumedAmount": 50,
+          "unit": "g",
+          "kcalPerUnit": "2.30"
+        },
+        {
+          "ingredient": "dryStarch",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": "3.58"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "308.70",
+      "regularSensitivityKcal": [
+        "201",
+        "417"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Coconut Mango Boom",
+        "fld6cJn7bkETDWUKy": "coconut-mango-boom",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango and coconut milk with sago.",
+        "fldEgGhc5iNKHLiMM": 9.7,
+        "fldN4zstqWe07gjSe": "62",
+        "fldLrw0evtwSf4IyM": "309",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "rec0eVWWySrpgVEJz"
+    },
+    {
+      "name": "Cloud Mango",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": 650,
+      "components": [
+        {
+          "ingredient": "mango",
+          "assumedAmount": 120,
+          "unit": "g",
+          "kcalPerUnit": "0.60"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerUnit": "180"
+        }
+      ],
+      "unroundedRegularKcal": "262.00",
+      "regularSensitivityKcal": [
+        "170",
+        "354"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Cloud Mango",
+        "fld6cJn7bkETDWUKy": "cloud-mango",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Mango jasmine green tea topped with cheese foam.",
+        "fldEgGhc5iNKHLiMM": 10.5,
+        "fldN4zstqWe07gjSe": "52",
+        "fldLrw0evtwSf4IyM": "262",
+        "fld6NIafSQQyYJAkP": 11.9,
+        "fldJR3stkFoVh1ATp": "341",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recyuViZGQn3dOZrh"
+    },
+    {
+      "name": "Kale Boost Tea",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "kale",
+          "assumedAmount": 30,
+          "unit": "g",
+          "kcalPerUnit": "0.49"
+        },
+        {
+          "ingredient": "chia",
+          "assumedAmount": 5,
+          "unit": "g",
+          "kcalPerUnit": "4.86"
+        },
+        {
+          "ingredient": "grape",
+          "assumedAmount": 60,
+          "unit": "g",
+          "kcalPerUnit": "0.69"
+        },
+        {
+          "ingredient": "apple",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": "0.52"
+        },
+        {
+          "ingredient": "lemon",
+          "assumedAmount": 10,
+          "unit": "g",
+          "kcalPerUnit": "0.29"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "184.90",
+      "regularSensitivityKcal": [
+        "120",
+        "250"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Kale Boost Tea",
+        "fld6cJn7bkETDWUKy": "kale-boost-tea",
+        "fldg31a9rKincFfv8": "Superfood Tea / Fruit Tea",
+        "fldwvgRLJpK7r7PNu": "Kale, chia seeds, green grapes, apple and lemon blended with jasmine green tea.",
+        "fldEgGhc5iNKHLiMM": 10.7,
+        "fldN4zstqWe07gjSe": "37",
+        "fldLrw0evtwSf4IyM": "185",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recgvL3453LupXIJy"
+    },
+    {
+      "name": "Golden Oolong Yuzu",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "lemon",
+          "assumedAmount": 40,
+          "unit": "g",
+          "kcalPerUnit": "0.29"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 30,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "131.60",
+      "regularSensitivityKcal": [
+        "86",
+        "178"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Golden Oolong Yuzu",
+        "fld6cJn7bkETDWUKy": "golden-oolong-yuzu",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Golden oolong tea with yuzu.",
+        "fldEgGhc5iNKHLiMM": 9.5,
+        "fldN4zstqWe07gjSe": "26",
+        "fldLrw0evtwSf4IyM": "132",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recprCA92xHLthcKx"
+    },
+    {
+      "name": "King Jasmine Guava",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "guava",
+          "assumedAmount": 80,
+          "unit": "g",
+          "kcalPerUnit": "0.68"
+        },
+        {
+          "ingredient": "milk",
+          "assumedAmount": 80,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.4,
+          "unit": "reference scoop",
+          "kcalPerUnit": "180"
+        }
+      ],
+      "unroundedRegularKcal": "258.40",
+      "regularSensitivityKcal": [
+        "168",
+        "349"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "King Jasmine Guava",
+        "fld6cJn7bkETDWUKy": "king-jasmine-guava",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with red guava, milk and guava foam.",
+        "fldEgGhc5iNKHLiMM": 9.9,
+        "fldN4zstqWe07gjSe": "52",
+        "fldLrw0evtwSf4IyM": "258",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "rec2pEQYzUAhGx0cS"
+    },
+    {
+      "name": "Pistachio Cloud Jasmine Coconut",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "coconutWater",
+          "assumedAmount": 250,
+          "unit": "ml",
+          "kcalPerUnit": "0.19"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerUnit": "180"
+        },
+        {
+          "ingredient": "pistachio",
+          "assumedAmount": 8,
+          "unit": "g",
+          "kcalPerUnit": "5.62"
+        }
+      ],
+      "unroundedRegularKcal": "242.46",
+      "regularSensitivityKcal": [
+        "158",
+        "327"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Pistachio Cloud Jasmine Coconut",
+        "fld6cJn7bkETDWUKy": "pistachio-cloud-jasmine-coconut",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Coconut water and jasmine tea topped with pistachio foam.",
+        "fldEgGhc5iNKHLiMM": 11.5,
+        "fldN4zstqWe07gjSe": "48",
+        "fldLrw0evtwSf4IyM": "242",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "rectvCTnGUbCQFWvW"
+    },
+    {
+      "name": "Jasmine Milk Tea",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 200,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "230.00",
+      "regularSensitivityKcal": [
+        "150",
+        "311"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jasmine Milk Tea",
+        "fld6cJn7bkETDWUKy": "jasmine-milk-tea-heytea",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine green tea with milk.",
+        "fldEgGhc5iNKHLiMM": 7.3,
+        "fldN4zstqWe07gjSe": "46",
+        "fldLrw0evtwSf4IyM": "230",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recnNlmCsXKE0LbgG"
+    },
+    {
+      "name": "Black Milk Tea",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 200,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "230.00",
+      "regularSensitivityKcal": [
+        "150",
+        "311"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Black Milk Tea",
+        "fld6cJn7bkETDWUKy": "black-milk-tea",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Black tea with milk.",
+        "fldEgGhc5iNKHLiMM": 7.3,
+        "fldN4zstqWe07gjSe": "46",
+        "fldLrw0evtwSf4IyM": "230",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recvEOdWxzj09TcAj"
+    },
+    {
+      "name": "Cloud Jasmine Tea (Original)",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerUnit": "180"
+        }
+      ],
+      "unroundedRegularKcal": "170.0",
+      "regularSensitivityKcal": [
+        "111",
+        "230"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Cloud Jasmine Tea (Original)",
+        "fld6cJn7bkETDWUKy": "cloud-jasmine-tea-original",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Jasmine green tea topped with cheese foam.",
+        "fldEgGhc5iNKHLiMM": 6.3,
+        "fldN4zstqWe07gjSe": "34",
+        "fldLrw0evtwSf4IyM": "170",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recAbLs00DqAXGxPd"
+    },
+    {
+      "name": "Jasmine Tea",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "80",
+      "regularSensitivityKcal": [
+        "52",
+        "108"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jasmine Tea",
+        "fld6cJn7bkETDWUKy": "jasmine-tea",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Brewed jasmine green tea.",
+        "fldEgGhc5iNKHLiMM": 4.9,
+        "fldN4zstqWe07gjSe": "16",
+        "fldLrw0evtwSf4IyM": "80",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recwGqHMjb5sNbZuo"
+    },
+    {
+      "name": "Roasted Oolong Milk Tea (Bottle)",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 250,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "262.50",
+      "regularSensitivityKcal": [
+        "171",
+        "354"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Roasted Oolong Milk Tea (Bottle)",
+        "fld6cJn7bkETDWUKy": "roasted-oolong-milk-tea-bottle",
+        "fldg31a9rKincFfv8": "Teamix / Tea",
+        "fldwvgRLJpK7r7PNu": "Roasted oolong tea with milk, served in a bottle.",
+        "fldEgGhc5iNKHLiMM": 12.3,
+        "fldN4zstqWe07gjSe": "53",
+        "fldLrw0evtwSf4IyM": "263",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "rec7UUhtP39yTzXC7"
+    },
+    {
+      "name": "Matcha Cloud Coconut Blue",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "coconutMilk",
+          "assumedAmount": 60,
+          "unit": "g",
+          "kcalPerUnit": "2.30"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerUnit": "180"
+        },
+        {
+          "ingredient": "matcha",
+          "assumedAmount": 3,
+          "unit": "g",
+          "kcalPerUnit": "3"
+        },
+        {
+          "ingredient": "spirulina",
+          "assumedAmount": 0.5,
+          "unit": "g",
+          "kcalPerUnit": "3"
+        }
+      ],
+      "unroundedRegularKcal": "318.50",
+      "regularSensitivityKcal": [
+        "207",
+        "430"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Matcha Cloud Coconut Blue",
+        "fld6cJn7bkETDWUKy": "matcha-cloud-coconut-blue",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Coconut and blue spirulina topped with matcha foam.",
+        "fldEgGhc5iNKHLiMM": 10.7,
+        "fldN4zstqWe07gjSe": "64",
+        "fldLrw0evtwSf4IyM": "319",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recdfmc3SsFs8ctUF"
+    },
+    {
+      "name": "Triple Supreme Matcha Latte",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 30,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "matcha",
+          "assumedAmount": 6,
+          "unit": "g",
+          "kcalPerUnit": "3"
+        },
+        {
+          "ingredient": "dryStarch",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": "3.58"
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerUnit": "180"
+        }
+      ],
+      "unroundedRegularKcal": "424.70",
+      "regularSensitivityKcal": [
+        "276",
+        "573"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Triple Supreme Matcha Latte",
+        "fld6cJn7bkETDWUKy": "triple-supreme-matcha-latte",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Matcha and milk with matcha mochi and matcha foam.",
+        "fldEgGhc5iNKHLiMM": 10.7,
+        "fldN4zstqWe07gjSe": "85",
+        "fldLrw0evtwSf4IyM": "425",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "rec4Rx2Ctxg78cElF"
+    },
+    {
+      "name": "Cloud Matcha Latte",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 220,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "matcha",
+          "assumedAmount": 4,
+          "unit": "g",
+          "kcalPerUnit": "3"
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerUnit": "180"
+        }
+      ],
+      "unroundedRegularKcal": "345.00",
+      "regularSensitivityKcal": [
+        "224",
+        "466"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Cloud Matcha Latte",
+        "fld6cJn7bkETDWUKy": "cloud-matcha-latte",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fldwvgRLJpK7r7PNu": "Matcha and milk topped with cheese foam.",
+        "fldEgGhc5iNKHLiMM": 10.7,
+        "fldN4zstqWe07gjSe": "69",
+        "fldLrw0evtwSf4IyM": "345",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "rectsPH6YH9QfjRJt"
+    },
+    {
+      "name": "Supreme Brown Sugar Bobo Milk (Original)",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 250,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 15,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "pearls",
+          "assumedAmount": 1,
+          "unit": "reference scoop",
+          "kcalPerUnit": "156"
+        }
+      ],
+      "unroundedRegularKcal": "378.50",
+      "regularSensitivityKcal": [
+        "246",
+        "511"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Supreme Brown Sugar Bobo Milk (Original)",
+        "fld6cJn7bkETDWUKy": "supreme-brown-sugar-bobo-milk-original",
+        "fldg31a9rKincFfv8": "Bobo Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Milk with brown sugar pearls.",
+        "fldEgGhc5iNKHLiMM": 9.5,
+        "fldN4zstqWe07gjSe": "76",
+        "fldLrw0evtwSf4IyM": "379",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recfJSXX2Xe5LLpFt"
+    },
+    {
+      "name": "Supreme Brown Sugar Bobo Milk Tea",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 200,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 20,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "pearls",
+          "assumedAmount": 1,
+          "unit": "reference scoop",
+          "kcalPerUnit": "156"
+        }
+      ],
+      "unroundedRegularKcal": "366.00",
+      "regularSensitivityKcal": [
+        "238",
+        "494"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Supreme Brown Sugar Bobo Milk Tea",
+        "fld6cJn7bkETDWUKy": "supreme-brown-sugar-bobo-milk-tea",
+        "fldg31a9rKincFfv8": "Bobo Milk Tea",
+        "fldwvgRLJpK7r7PNu": "Milk tea with brown sugar pearls.",
+        "fldEgGhc5iNKHLiMM": 9.9,
+        "fldN4zstqWe07gjSe": "73",
+        "fldLrw0evtwSf4IyM": "366",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "rec1mPfZRENUi47yx"
+    },
+    {
+      "name": "King Jasmine Apple",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "apple",
+          "assumedAmount": 120,
+          "unit": "g",
+          "kcalPerUnit": "0.52"
+        },
+        {
+          "ingredient": "milk",
+          "assumedAmount": 80,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        }
+      ],
+      "unroundedRegularKcal": "214.40",
+      "regularSensitivityKcal": [
+        "139",
+        "289"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "King Jasmine Apple",
+        "fld6cJn7bkETDWUKy": "king-jasmine-apple",
+        "fldg31a9rKincFfv8": "In Season",
+        "fldwvgRLJpK7r7PNu": "Jasmine tea with Fuji apple and milk.",
+        "fldEgGhc5iNKHLiMM": 9.9,
+        "fldN4zstqWe07gjSe": "43",
+        "fldLrw0evtwSf4IyM": "214",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recBM3PtmlwdDzn4G"
+    },
+    {
+      "name": "Pistachio Cloud Magnolia",
+      "basis": "estimated ingredient model",
+      "assumedRegularMl": 500,
+      "largeMl": null,
+      "components": [
+        {
+          "ingredient": "milk",
+          "assumedAmount": 200,
+          "unit": "ml",
+          "kcalPerUnit": "0.65"
+        },
+        {
+          "ingredient": "sugar",
+          "assumedAmount": 25,
+          "unit": "g",
+          "kcalPerUnit": "4"
+        },
+        {
+          "ingredient": "pistachio",
+          "assumedAmount": 8,
+          "unit": "g",
+          "kcalPerUnit": "5.62"
+        },
+        {
+          "ingredient": "cheeseFoam",
+          "assumedAmount": 0.5,
+          "unit": "reference scoop",
+          "kcalPerUnit": "180"
+        }
+      ],
+      "unroundedRegularKcal": "364.96",
+      "regularSensitivityKcal": [
+        "237",
+        "493"
+      ],
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Pistachio Cloud Magnolia",
+        "fld6cJn7bkETDWUKy": "pistachio-cloud-magnolia",
+        "fldg31a9rKincFfv8": "In Season",
+        "fldwvgRLJpK7r7PNu": "Magnolia tea and milk topped with pistachio foam.",
+        "fldEgGhc5iNKHLiMM": 12.7,
+        "fldN4zstqWe07gjSe": "73",
+        "fldLrw0evtwSf4IyM": "365",
+        "fldKQg2dBe7PPeP06": [
+          "recBiQ5IikNcHReWl"
+        ]
+      },
+      "recordId": "recquUCbT1J1kekow"
+    }
+  ],
+  "excluded": [
+    "Staff Picks repeated drinks",
+    "Eight separately sold optional topping portions"
+  ],
+  "verification": {
+    "airtable": "23 exact records and linked brand IDs read back;624 existing slugs checked;one collision receives heytea suffix.",
+    "arithmetic": "Independent Fraction recomputation matched all49 numeric calorie fields;20 unsupported L sizes left blank.",
+    "logo": "Public R2 bytes match recovery copy sha256.",
+    "checks": "68 tests passed; npm run build:verify and explicit fail-on-error link audit passed. No broken or non-canonical links. Existing weak-inlink warnings are unrelated.",
+    "builtPages": "26 pages checked:23 drink pages, brand menu, menu hub and brand profile. Exact49 calorie cells and26 prices, logo, links, canonical and Menu schema verified. Menu contains no product source links/text or estimate labels.",
+    "responsive": "1280px desktop and390px mobile inspected. Logo loads and has no clipping/distortion; menu hub card inspected. Page width equals viewport;five focusable table regions scroll internally747–753px within356px mobile containers.",
+    "humanizer": "Final pre-push review completed on all23 ingredient descriptions, brand text, delivery-price captions, serving labels and logo alt; no promotional benefits, unsupported claims or copied boilerplate. No copy changes after this review."
+  },
+  "brandId": "recBiQ5IikNcHReWl",
+  "menuRecordId": "recS0vjgcKUaUcWm3"
+}

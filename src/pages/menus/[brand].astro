@@ -39,6 +39,7 @@ const logo = menuLogo?.url ?? brand.logo;
 const logoAlt = menuLogo?.alt ?? `${brand.name} logo`;
 const drinks = await getDrinksByBrand(brand.slug);
 const isBoost = brand.slug === 'boost';
+const isHeytea = brand.slug === 'heytea';
 const hasEstimatedCalories = ['itea', 'each-a-cup'].includes(brand.slug);
 
 const groupedDrinks = Array.from(
@@ -71,7 +72,7 @@ const menuDescription = (drink: Drink) => extraLargePrice(drink)
 
 const retailPriceParts = (drink: Drink) => (
   [
-    typeof drink.priceM === 'number' ? `${brand.slug === 'mr-coconut' && drink.name.startsWith('Hot ') ? 'Hot' : 'M'} $${drink.priceM.toFixed(2)}` : undefined,
+    typeof drink.priceM === 'number' ? `${brand.slug === 'mr-coconut' && drink.name.startsWith('Hot ') ? 'Hot' : isHeytea ? (drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular') : 'M'} $${drink.priceM.toFixed(2)}` : undefined,
     typeof drink.priceL === 'number' ? `${isBoost ? 'Original' : 'L'} $${drink.priceL.toFixed(2)}` : undefined,
     extraLargePrice(drink) ? `XL $${Number(extraLargePrice(drink)).toFixed(2)}` : undefined,
     typeof drink.priceOneLitre === 'number' ? `1L $${drink.priceOneLitre.toFixed(2)}` : undefined,
@@ -182,9 +183,9 @@ const jsonLd = {
           <table class="w-full text-left text-sm"><caption class="sr-only">{brand.name}: {group.category} prices and nutrition</caption>
             <thead class="bg-[var(--color-cream-100)]"><tr>
               <th scope="col" class="p-4">Drink</th>
-              <th scope="col" class="p-4">{brand.slug === 'chapanda' ? 'Delivery prices (SGD)' : 'Listed prices (SGD)'}</th>
+              <th scope="col" class="p-4">{['chapanda', 'heytea'].includes(brand.slug) ? 'Delivery prices (SGD)' : 'Listed prices (SGD)'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml'}</th>
-              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : 'Calories per M cup'}</th>
+              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : 'Calories per L cup'}</th>
               {hasEstimatedCalories && group.drinks.some(drink => typeof drink.priceOneLitre === 'number') && <th scope="col" class="p-4">Estimated calories per 1 litre</th>}
               <th scope="col" class="p-4">Nutri-Grade</th>

@@ -118,5 +118,15 @@
     "sourcePage": "https://www.scape.sg/visit-scape/directory/chapanda/",
     "sourceImage": "https://www.scape.sg/app/uploads/2025/06/Frame-457.jpg",
     "sha256": "27e9e3e9abd191657757916cf65beee4e5a2394ae418cc6fd21009e2ebcd76b3"
+  },
+  "heytea": {
+    "name": "HEYTEA",
+    "alt": "HEYTEA logo",
+    "url": "https://images.bbtea.sg/brands/heytea-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://photos.prnasia.com/prnh/20200511/2800047-1LOGO?lang=0",
+    "sourceImage": "https://photos.prnasia.com/media_files/static/2020/05/202005111705_d2ef6527.jpg",
+    "sha256": "7bced3bf29c182bcbf24f87276ea02f5897690cf4805dc28b9155c426633b39f"
   }
 }
