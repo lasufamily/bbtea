@@ -1,0 +1,618 @@
+{
+  "requestId": "01a22be4-7417-7ce2-86e3-5137f95e260c:naisnow-menu",
+  "checkedDate": "2026-11-30",
+  "brandId": "recUNzfVybPJgsIuQ",
+  "brandSlug": "naisnow-tea-formerly-naixue",
+  "sources": {
+    "official": "https://www.naisnow.com/menu",
+    "officialSingapore": "https://www.instagram.com/naisnow.sg/",
+    "heeren": "https://www.foodpanda.sg/restaurant/jiat/naisnow-the-heeren-jiat",
+    "retail": "https://burpple.com/f/Im7atgXf",
+    "singaporeGrape": "https://www.lemon8-app.com/@big.explorer/7642132267782963728?region=sg",
+    "singaporeMatcha": "https://imginn.com/p/DeJ3VIVCcw1/",
+    "matchaPromotion": "https://ma.to/event/move-for-matcha-step-challenge-2026-10-23",
+    "foreignGrapeComparator": "https://postmates.com/store/naisnow-%E5%A5%88%E9%9B%AA-cupertino/KhzcEhNkW6-PbR8DknAJUg/23a77117-5792-54c8-a0b2-bb23deda150a/0379a62a-1156-4ddb-a09a-7e1dc45d5dfb/f90ab97e-65bf-4ebc-982f-2d786ece6aa1",
+    "foreignMatchaComparator": "https://menuradar.net/place/rgNVwgnA8opz9NzPgEf08h/menu/",
+    "fruit": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf",
+    "milk": "https://payment.fairprice.com.sg/product/meiji-fresh-milk-regular-450ml-12678599",
+    "yogurt": "https://home.fage/yogurts/south-korea/fage-total-5-plain",
+    "sugar": "https://www.fao.org/4/x0242e/x0242e02.htm",
+    "cream": "https://www.anchordairy.com/pacific/en/products/cream-custard/anchor-whipping-cream.html",
+    "logo": "https://ir.naixue.com/media/otsf5dvj/%E5%A5%88%E9%9B%AA%E7%9A%84%E8%8C%B62026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E4%B8%9A%E7%BB%A9%E5%8F%91%E5%B8%83%E4%BC%9A.pdf"
+  },
+  "research": {
+    "availability": "13 Heeren ordering items plus Super Grape corroborated by global menu and Singapore May launch coverage; two Matcha in Motion drinks in Singapore October6 review and October10-25 promotion. No claim of real-time outlet stock. Jewel closed per owner previous request and current redirects; its indexed menu excluded. Global-only Matcha Coconut/Cinnamon Highland/Mango Sago and historical Jewel-only items excluded. No bakery/toppings imported as drinks.",
+    "retail": "Official global menu has no applicable Singapore prices; official Instagram not publicly accessible. Searched Singapore retail board images, recent local publications, Burpple and launch coverage. Only two traceable regular retail cup prices found, May2026 Heeren Burpple. Last evidenced retail, not guaranteed current. BOGO promotion not converted into regular prices. 14 other items retail blank; missing alternative sizes blank. Delivery, foreign, old2019 Nayuki prices excluded.",
+    "nutrition": "No matching official Singapore nutrition sheet/calculator or credible same-preparation measured totals found after official, Singapore nutrition/calorie and third-party search. China menu figures and overseas recipes cannot establish SG nutrition. All16 energy values are models, never official. No Nutri-Grade or certification inferred.",
+    "dates": "Check30Nov2026; Heeren indexed menu crawled2months ago; Burpple May22-24 2026 launch context; Singapore matcha review6Oct2026; promotion10-25Oct2026; logo report27Aug2026. Global menu country applicability limited to corroboration."
+  },
+  "method": {
+    "preparation": "Model of regular iced default with included foam/toppings. Generic tea uses regular sweetened preparation (25g sugar); coffee latte/Americano no added sugar. Daily Green fruit-sweetened with no added sugar assumed. Sugar/fruit/foam quantities are assumptions, not published recipes. Orange energy proxies tangerine in citrus coffee.",
+    "volume": "Heeren explicitly500ml green bottles; berry/orange500ml M and650ml L; lemon650ml L only. Other milk/matcha/jasmine/grape standard cups modelled500ml; iced coffee modelled400ml. These are estimated nominal volumes, not brand facts. M field stores standard serving when no named size supported. Only independently evidenced L sizes exposed; no unsupported L added for grape or milk tea.",
+    "calculation": "Sum ingredient quantity times kcal per g/ml; per100ml from raw reference energy divided by nominal ml times100, rounded whole to avoid false precision. Cup totals rounded half up from raw portions. Berry/orange L scale entire recipe1.3. Ice/water zero; cups denote nominal volume, not measured beverage mass.",
+    "energyPerUnit": {
+      "apple": 0.52,
+      "kale": 0.35,
+      "lemon": 0.29,
+      "tea": 0.004,
+      "avocado": 1.6,
+      "yogurt": 0.93,
+      "coconutMilk": 1.7,
+      "oatBoba": 1.2,
+      "chia": 4.86,
+      "sugar": 4,
+      "strawberry": 0.32,
+      "blueberry": 0.57,
+      "grape": 0.69,
+      "milk": 0.7,
+      "raspberry": 0.52,
+      "cheeseFoam": 2.5,
+      "orange": 0.47,
+      "lime": 0.3,
+      "coffee": 0.01,
+      "matcha": 3.24
+    },
+    "ingredientEvidence": "USDA generic fruit values; milk140kcal/200ml from product nutrition; FAGE yogurt93kcal/100g as whole-milk-yogurt proxy (supplier unknown). Coconut milk1.7, oat popping boba1.2, blended cheese foam2.5, matcha3.24, tea0.004, coffee0.01 are composition proxies, not measured target products. Foam proxy reflects diluted cream/milk/cheese; coconut dilution and oat-boba recipe especially uncertain.",
+    "uncertainty": "Illustrative65%-135% reference energy sensitivity, not confidence interval. Unknown portions, sweetener, foam and coconut milk can exceed it; \u00b110% volume changes concentration inversely. Large scaling assumes same recipe concentration.",
+    "sampleSize": "0 target cups measured; no statistical sampling, test, p-value or CI applicable.",
+    "arsValidation": "Inline validate:11/11 fallacies reviewed. Simpson/ecological/Berkson/collider/base-rate/regression-to-mean/survivorship/multiple-testing/causality/reverse-causality not applicable to deterministic ingredient arithmetic. Forking-path risk addressed by explicit assumptions and sensitivity, not data selection. Status ANALYZED; arithmetic independently rerun."
+  },
+  "humanizerReview": {
+    "draft": "Short ingredient descriptions and product names, neutral categories, logo alt.",
+    "antiAiPass": "Removed promotional health language, functional/meal-replacement claims and unnecessary qualifiers; kept factual ingredient summaries.",
+    "final": "All names, descriptions, labels, metadata and alt reviewed before writes; no invented experiences or certifications."
+  },
+  "logo": {
+    "sourcePage": 1,
+    "sourceDate": "2026-08-27",
+    "method": "Faithful high-resolution rendering and crop of complete official logo, contained on white640px square. Tiny100px favicon rejected.",
+    "url": "https://images.bbtea.sg/brands/naisnow-tea-logo.webp"
+  },
+  "items": [
+    {
+      "name": "Daily Green Bottle",
+      "slug": "daily-green-bottle-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "apple": 180,
+        "kale": 30,
+        "lemon": 20,
+        "tea": 200
+      },
+      "rawReferenceKcal": "110.700",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Daily Green Bottle",
+        "fldg31a9rKincFfv8": "Healthy Green",
+        "fld6cJn7bkETDWUKy": "daily-green-bottle-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Kale, apple and lemon blended with jasmine tea.",
+        "fldN4zstqWe07gjSe": "22",
+        "fldLrw0evtwSf4IyM": "111"
+      },
+      "sensitivityKcal": [
+        72,
+        149
+      ],
+      "recordId": "rece6L0MG5gLbGQTa"
+    },
+    {
+      "name": "Super Avocado",
+      "slug": "super-avocado-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "avocado": 90,
+        "yogurt": 100,
+        "coconutMilk": 40,
+        "oatBoba": 30,
+        "chia": 5,
+        "kale": 10,
+        "tea": 100,
+        "sugar": 15
+      },
+      "rawReferenceKcal": "429.200",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Burpple Heeren May 2026 listed per-cup retail; promotion kept separate",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Super Avocado",
+        "fldg31a9rKincFfv8": "Healthy Green",
+        "fld6cJn7bkETDWUKy": "super-avocado-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Avocado and yogurt with coconut milk, oat popping boba, chia seeds and kale.",
+        "fldN4zstqWe07gjSe": "86",
+        "fldLrw0evtwSf4IyM": "429",
+        "fldEgGhc5iNKHLiMM": 6.9
+      },
+      "sensitivityKcal": [
+        279,
+        579
+      ],
+      "recordId": "recdndaclip70rdq7"
+    },
+    {
+      "name": "Strawberry Pro Bottle",
+      "slug": "strawberry-pro-bottle-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "strawberry": 120,
+        "yogurt": 180,
+        "oatBoba": 30,
+        "sugar": 15
+      },
+      "rawReferenceKcal": "301.80",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Burpple Heeren May 2026 listed per-cup retail; promotion kept separate",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry Pro Bottle",
+        "fldg31a9rKincFfv8": "Healthy Green",
+        "fld6cJn7bkETDWUKy": "strawberry-pro-bottle-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Strawberry yogurt smoothie with oat popping boba.",
+        "fldN4zstqWe07gjSe": "60",
+        "fldLrw0evtwSf4IyM": "302",
+        "fldEgGhc5iNKHLiMM": 6.5
+      },
+      "sensitivityKcal": [
+        196,
+        407
+      ],
+      "recordId": "recDxzqIprsCwW8qG"
+    },
+    {
+      "name": "Blueberry Pro Bottle",
+      "slug": "blueberry-pro-bottle-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "blueberry": 70,
+        "grape": 60,
+        "yogurt": 120,
+        "milk": 80,
+        "sugar": 15
+      },
+      "rawReferenceKcal": "308.90",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Blueberry Pro Bottle",
+        "fldg31a9rKincFfv8": "Healthy Green",
+        "fld6cJn7bkETDWUKy": "blueberry-pro-bottle-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Blueberry and grape smoothie with yogurt and milk.",
+        "fldN4zstqWe07gjSe": "62",
+        "fldLrw0evtwSf4IyM": "309"
+      },
+      "sensitivityKcal": [
+        201,
+        417
+      ],
+      "recordId": "rectljSNCf9cW1L3Z"
+    },
+    {
+      "name": "Super Berry Cheese Cloud",
+      "slug": "super-berry-cheese-cloud-naisnow-tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "strawberry": 70,
+        "blueberry": 40,
+        "raspberry": 30,
+        "tea": 180,
+        "cheeseFoam": 40,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "261.520",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Super Berry Cheese Cloud",
+        "fldg31a9rKincFfv8": "Fresh Fruit",
+        "fld6cJn7bkETDWUKy": "super-berry-cheese-cloud-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Berry tea smoothie with cheese foam.",
+        "fldN4zstqWe07gjSe": "52",
+        "fldLrw0evtwSf4IyM": "262",
+        "fldJR3stkFoVh1ATp": "340"
+      },
+      "sensitivityKcal": [
+        170,
+        353
+      ],
+      "recordId": "recYEkts2yoT7iWr8"
+    },
+    {
+      "name": "Super Orange",
+      "slug": "super-orange-naisnow-tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "orange": 180,
+        "lemon": 15,
+        "lime": 10,
+        "tea": 180,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "192.670",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Super Orange",
+        "fldg31a9rKincFfv8": "Fresh Fruit",
+        "fld6cJn7bkETDWUKy": "super-orange-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Orange, lemon and lime shaken with jasmine tea.",
+        "fldN4zstqWe07gjSe": "39",
+        "fldLrw0evtwSf4IyM": "193",
+        "fldJR3stkFoVh1ATp": "250"
+      },
+      "sensitivityKcal": [
+        125,
+        260
+      ],
+      "recordId": "recUw6biTbVDprTeL"
+    },
+    {
+      "name": "Super Lemon",
+      "slug": "super-lemon-naisnow-tea",
+      "sizes": [
+        "L"
+      ],
+      "referenceMl": 650,
+      "estimatedPortions": {
+        "lemon": 60,
+        "tea": 350,
+        "sugar": 40
+      },
+      "rawReferenceKcal": "178.800",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Super Lemon",
+        "fldg31a9rKincFfv8": "Fresh Fruit",
+        "fld6cJn7bkETDWUKy": "super-lemon-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Black tea shaken with hand-punched lemon.",
+        "fldN4zstqWe07gjSe": "28",
+        "fldJR3stkFoVh1ATp": "179"
+      },
+      "sensitivityKcal": [
+        116,
+        241
+      ],
+      "recordId": "recKkKWpA8G7WB7y7"
+    },
+    {
+      "name": "Super Grape",
+      "slug": "super-grape-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "grape": 150,
+        "tea": 180,
+        "cheeseFoam": 40,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "304.220",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Super Grape",
+        "fldg31a9rKincFfv8": "Fresh Fruit",
+        "fld6cJn7bkETDWUKy": "super-grape-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Grape tea with cheese foam.",
+        "fldN4zstqWe07gjSe": "61",
+        "fldLrw0evtwSf4IyM": "304"
+      },
+      "sensitivityKcal": [
+        198,
+        411
+      ],
+      "recordId": "recGIQfdRewjyjeuN"
+    },
+    {
+      "name": "White Snow",
+      "slug": "white-snow-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "tea": 200,
+        "milk": 150,
+        "cheeseFoam": 40,
+        "matcha": 1,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "309.040",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "White Snow",
+        "fldg31a9rKincFfv8": "Milk Tea",
+        "fld6cJn7bkETDWUKy": "white-snow-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine milk tea with cheese foam and matcha powder.",
+        "fldN4zstqWe07gjSe": "62",
+        "fldLrw0evtwSf4IyM": "309"
+      },
+      "sensitivityKcal": [
+        201,
+        417
+      ],
+      "recordId": "recZXMiAftts8Taix"
+    },
+    {
+      "name": "Pink Snow",
+      "slug": "pink-snow-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "tea": 180,
+        "milk": 150,
+        "cheeseFoam": 40,
+        "strawberry": 60,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "324.920",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Pink Snow",
+        "fldg31a9rKincFfv8": "Milk Tea",
+        "fld6cJn7bkETDWUKy": "pink-snow-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Strawberry jasmine milk tea with strawberry cheese foam.",
+        "fldN4zstqWe07gjSe": "65",
+        "fldLrw0evtwSf4IyM": "325"
+      },
+      "sensitivityKcal": [
+        211,
+        439
+      ],
+      "recordId": "recJFH7qxBkHwHWnM"
+    },
+    {
+      "name": "Jasmine Tea",
+      "slug": "jasmine-tea-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "tea": 350,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "101.400",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Jasmine Tea",
+        "fldg31a9rKincFfv8": "Classic Tea",
+        "fld6cJn7bkETDWUKy": "jasmine-tea-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Jasmine tea.",
+        "fldN4zstqWe07gjSe": "20",
+        "fldLrw0evtwSf4IyM": "101"
+      },
+      "sensitivityKcal": [
+        66,
+        137
+      ],
+      "recordId": "rechhAdpzcQkn6Er9"
+    },
+    {
+      "name": "Super Tangerine Americano",
+      "slug": "super-tangerine-americano-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 400,
+      "estimatedPortions": {
+        "orange": 150,
+        "coffee": 150,
+        "sugar": 20
+      },
+      "rawReferenceKcal": "152.00",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Super Tangerine Americano",
+        "fldg31a9rKincFfv8": "Classic Coffee",
+        "fld6cJn7bkETDWUKy": "super-tangerine-americano-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Americano with tangerine and orange.",
+        "fldN4zstqWe07gjSe": "38",
+        "fldLrw0evtwSf4IyM": "152"
+      },
+      "sensitivityKcal": [
+        99,
+        205
+      ],
+      "recordId": "rec8JGwsyPZXyh9t7"
+    },
+    {
+      "name": "Americano",
+      "slug": "americano-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 400,
+      "estimatedPortions": {
+        "coffee": 300
+      },
+      "rawReferenceKcal": "3.00",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Americano",
+        "fldg31a9rKincFfv8": "Classic Coffee",
+        "fld6cJn7bkETDWUKy": "americano-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Espresso with water.",
+        "fldN4zstqWe07gjSe": "1",
+        "fldLrw0evtwSf4IyM": "3"
+      },
+      "sensitivityKcal": [
+        2,
+        4
+      ],
+      "recordId": "rece1q80QOspZo9rE"
+    },
+    {
+      "name": "Cafe Latte",
+      "slug": "cafe-latte-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 400,
+      "estimatedPortions": {
+        "coffee": 40,
+        "milk": 250
+      },
+      "rawReferenceKcal": "175.40",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Cafe Latte",
+        "fldg31a9rKincFfv8": "Classic Coffee",
+        "fld6cJn7bkETDWUKy": "cafe-latte-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Espresso with milk.",
+        "fldN4zstqWe07gjSe": "44",
+        "fldLrw0evtwSf4IyM": "175"
+      },
+      "sensitivityKcal": [
+        114,
+        237
+      ],
+      "recordId": "recvIBuBDFKmcOjOP"
+    },
+    {
+      "name": "Velvet Matcha Layered Latte",
+      "slug": "velvet-matcha-layered-latte-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "matcha": 4,
+        "milk": 250,
+        "sugar": 20
+      },
+      "rawReferenceKcal": "267.96",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Velvet Matcha Layered Latte",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fld6cJn7bkETDWUKy": "velvet-matcha-layered-latte-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Matcha latte.",
+        "fldN4zstqWe07gjSe": "54",
+        "fldLrw0evtwSf4IyM": "268"
+      },
+      "sensitivityKcal": [
+        174,
+        362
+      ],
+      "recordId": "recTqh7wt1JFk4jhQ"
+    },
+    {
+      "name": "Strawberry Matcha Snow",
+      "slug": "strawberry-matcha-snow-naisnow-tea",
+      "sizes": [
+        "M"
+      ],
+      "referenceMl": 500,
+      "estimatedPortions": {
+        "matcha": 4,
+        "milk": 180,
+        "strawberry": 80,
+        "cheeseFoam": 40,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "364.56",
+      "energyBasis": "estimated ingredient reconstruction",
+      "retailPriceBasis": "Unavailable after official and third-party retail search; no delivery fallback",
+      "fields": {
+        "fldIiPtCUkfBS3BC1": "Strawberry Matcha Snow",
+        "fldg31a9rKincFfv8": "Matcha",
+        "fld6cJn7bkETDWUKy": "strawberry-matcha-snow-naisnow-tea",
+        "fldKQg2dBe7PPeP06": [
+          "recUNzfVybPJgsIuQ"
+        ],
+        "fldwvgRLJpK7r7PNu": "Matcha and strawberry milk drink.",
+        "fldN4zstqWe07gjSe": "73",
+        "fldLrw0evtwSf4IyM": "365"
+      },
+      "sensitivityKcal": [
+        237,
+        492
+      ],
+      "recordId": "recusJemfkPmUXDE5"
+    }
+  ],
+  "airtableReadback": "16 exact matches, brand links and numeric cells verified",
+  "menuRecordId": "rec7DBDZiW0WvsRUE",
+  "checks": {
+    "tests": "68 passed; 0 failed",
+    "logo": "Public R2 download SHA256 matches local recovery copy",
+    "build": "npm run build:verify passed",
+    "links": "4736 pages; 0 broken internal links; 0 non-canonical links/references",
+    "localPages": "20 pages verified; every imported drink, prices/calories, brand/menu/outlet links, canonical, Menu JSON-LD, no source notes; logo and horizontal table scrolling at1440/390px",
+    "humanizer": "Final review completed for every new description, category, name, logo alt and inherited menu/drink metadata before commit"
+  }
+}

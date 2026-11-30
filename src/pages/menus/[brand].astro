@@ -12,6 +12,7 @@ import heyteaLargeCupSlugs from '../../data/heytea-large-cup-slugs.json';
 import mollyTeaServings from '../../data/molly-tea-servings.json';
 import wanpoServings from '../../data/wanpo-tea-shop-servings.json';
 import caiCaServings from '../../data/cai-ca-servings.json';
+import naisnowServings from '../../data/naisnow-tea-servings.json';
 
 export async function getStaticPaths() {
   const [brands, drinks] = await Promise.all([getBrands(), getDrinks()]);
@@ -48,6 +49,7 @@ const isMollyTea = brand.slug === 'molly-tea';
 const isChicha = brand.slug === 'chicha-san-chen';
 const isWanpo = brand.slug === 'wanpo-tea-shop';
 const isCaiCa = brand.slug === 'cai-ca';
+const isNaisnow = brand.slug === 'naisnow-tea-formerly-naixue';
 const hasEstimatedCalories = ['itea', 'each-a-cup'].includes(brand.slug);
 
 const groupedDrinks = Array.from(
@@ -88,7 +90,14 @@ const regularPriceLabel = (drink: Drink) => {
   return serving;
 };
 
-const retailPriceParts = (drink: Drink) => isWanpo
+const retailPriceParts = (drink: Drink) => isNaisnow
+  ? (naisnowServings[drink.slug as keyof typeof naisnowServings]?.sizes ?? []).map(size => {
+      const serving = naisnowServings[drink.slug as keyof typeof naisnowServings];
+      const label = serving.sizes.length === 1 ? serving.servingLabel : size;
+      const price = size === 'M' ? drink.priceM : drink.priceL;
+      return `${label} ${typeof price === 'number' ? `$${price.toFixed(2)}` : '-'}`;
+    })
+  : isWanpo
   ? (wanpoServings[drink.slug as keyof typeof wanpoServings]?.sizes ?? []).map(size => {
       const price = size === 'M' ? drink.priceM : drink.priceL;
       return `${size} ${typeof price === 'number' ? `$${price.toFixed(2)}` : '-'}`;

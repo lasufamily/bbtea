@@ -168,5 +168,15 @@
     "sourcePage": "https://www.capitaland.com/sg/en/shop/malls/stores/cai-ca.html",
     "sourceImage": "https://www.capitaland.com/content/dam/capitaland/bugis/bugis-junction/BJ_cai-ca%20900x900_Key%20Logo.jpg",
     "sha256": "36fed157862cbd4aef8f6dfe61f4176be970e0027a56034e03dcca4c3e6041ec"
+  },
+  "naisnow-tea-formerly-naixue": {
+    "name": "Naisnow Tea (Formerly Naixue)",
+    "alt": "Naisnow Tea logo",
+    "url": "https://images.bbtea.sg/brands/naisnow-tea-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://ir.naixue.com/media/otsf5dvj/%E5%A5%88%E9%9B%AA%E7%9A%84%E8%8C%B62026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E4%B8%9A%E7%BB%A9%E5%8F%91%E5%B8%83%E4%BC%9A.pdf",
+    "sourceImage": "https://ir.naixue.com/media/otsf5dvj/%E5%A5%88%E9%9B%AA%E7%9A%84%E8%8C%B62026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E4%B8%9A%E7%BB%A9%E5%8F%91%E5%B8%83%E4%BC%9A.pdf#page=1",
+    "sha256": "338f414376acb4bbbd927ce11ca09c68b82ca39bb68daa179a3ea84ed5f98f1e"
   }
 }

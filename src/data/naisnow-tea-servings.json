@@ -1,0 +1,100 @@
+{
+  "daily-green-bottle-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Bottle"
+  },
+  "super-avocado-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Bottle"
+  },
+  "strawberry-pro-bottle-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Bottle"
+  },
+  "blueberry-pro-bottle-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Bottle"
+  },
+  "super-berry-cheese-cloud-naisnow-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "servingLabel": "M"
+  },
+  "super-orange-naisnow-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "servingLabel": "M"
+  },
+  "super-lemon-naisnow-tea": {
+    "sizes": [
+      "L"
+    ],
+    "servingLabel": "L"
+  },
+  "super-grape-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Regular"
+  },
+  "white-snow-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Regular"
+  },
+  "pink-snow-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Regular"
+  },
+  "jasmine-tea-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Regular"
+  },
+  "super-tangerine-americano-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Regular"
+  },
+  "americano-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Regular"
+  },
+  "cafe-latte-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Regular"
+  },
+  "velvet-matcha-layered-latte-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Regular"
+  },
+  "strawberry-matcha-snow-naisnow-tea": {
+    "sizes": [
+      "M"
+    ],
+    "servingLabel": "Regular"
+  }
+}
