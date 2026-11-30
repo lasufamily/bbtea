@@ -16,6 +16,7 @@ export async function getStaticPaths() {
 
 interface Props { outlet: Outlet }
 const { outlet } = Astro.props;
+const isNaisnowOrchard = outlet.slug === 'naisnow-tea-formerly-naixue-orchard';
 
 // Related outlets: same town or same brand (excluding self)
 const allOutlets    = await getOutlets();
@@ -55,7 +56,7 @@ const priceLabel: Record<string, string> = { '$': 'Budget', '$$': 'Mid-range', '
 ---
 
 <Layout
-  title={`${outlet.name} — ${outlet.brandName} in ${outlet.town} | BBTea.sg`}
+  title={isNaisnowOrchard ? `${outlet.name} | BBTea.sg` : `${outlet.name} — ${outlet.brandName} in ${outlet.town} | BBTea.sg`}
   description={`${outlet.name} is a ${outlet.brandName} bubble tea shop located at ${outlet.mall ?? outlet.address}, ${outlet.town}. ${outlet.popularDrinks?.slice(0,2).join(', ') ?? ''}`}
   image={outlet.image}
   type="article"
@@ -390,5 +391,5 @@ const priceLabel: Record<string, string> = { '$': 'Budget', '$$': 'Mid-range', '
     )}
   </article>
 
-  <ListingSources name={outlet.name} brandSlug={outlet.brandSlug} nearestMrt={outlet.nearestMrt} mall={outlet.mall} />
+  {!isNaisnowOrchard && <ListingSources name={outlet.name} brandSlug={outlet.brandSlug} nearestMrt={outlet.nearestMrt} mall={outlet.mall} />}
 </Layout>

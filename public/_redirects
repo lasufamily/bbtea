@@ -27,6 +27,10 @@ https://www.bbtea.sg/*  https://bbtea.sg/:splat  301
 /astro.config.mjs  /404.html  404
 /cdn-cgi/l/email-protection  /404.html  404
 /index.html  /  301
+/bubble-tea-shops/naixue-jewel-changi-airport  /bubble-tea-shops/naisnow-tea-formerly-naixue-orchard/  301
+/bubble-tea-shops/naixue-jewel-changi-airport/  /bubble-tea-shops/naisnow-tea-formerly-naixue-orchard/  301
+/brands/naixue  /brands/naisnow-tea-formerly-naixue/  301
+/brands/naixue/  /brands/naisnow-tea-formerly-naixue/  301
 /oldindex.xhtml  /  301
 /blog  /blog/  301
 /menu  /menus/  301
