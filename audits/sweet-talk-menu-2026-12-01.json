@@ -1,0 +1,4149 @@
+{
+  "requestId": "01a2313c-40b6-7513-93d7-ffa1ea347fbb:sweet-talk-menu",
+  "checkedDate": "2026-12-01",
+  "brandId": "recSe2H2mjhDp94NM",
+  "brandSlug": "sweet-talk",
+  "sources": {
+    "currentMenu": "https://www.foodpanda.sg/restaurant/hsle/sweet-talk-tampines",
+    "officialUnavailable": [
+      "https://sweettalk.com.sg/",
+      "https://www.sweettalk.com.sg/",
+      "https://www.instagram.com/sweettalksg/"
+    ],
+    "historicalRetail": "https://eatbook.sg/sweet-talk/",
+    "retailConflict": "https://wanderlog.com/place/details/8732317",
+    "guideRejected": "https://sgmyfoodie.com/sweet-talk-menu-singapore/",
+    "milk": "https://www.fairprice.com.sg/product/fairprice-uht-milk-full-cream-12-x-1l-ctn-12704504",
+    "creamer": "https://www.nestle-family.com/en/products/nestle-coffee-mate-original",
+    "syrup": "https://monin.us/products/strawberry-syrup",
+    "yogurt": "https://home.fage/yogurts/fage-total-5",
+    "oreo": "https://www.oreo.com/products/oreo-cookie",
+    "milo": "https://www.nestleprofessional.com.sg/sites/default/files/2023-12/NIP%20%28Std%29%20-%20Updated.pdf",
+    "sugar": "https://www.fao.org/4/x0242e/x0242e02.htm",
+    "fruitReference": "https://www.myfooddata.com/fruits/mango.php",
+    "dryTapioca": "https://www.dytseydaertas.com/en/nutrition/tapioca",
+    "logo": "https://www.behance.net/gallery/113998869/Sweet-Talk-Brand-Identity"
+  },
+  "research": {
+    "availability": "Live Tampines vendor menu read 1 Dec 2026; retailer menu as coverage, not a guarantee of every outlet stock. 133 category listings, 14 standalone desserts/snack excluded, two repeated beverage names deduplicated. No seasonal items inferred from old menus.",
+    "retail": "Official site returned404; Instagram unavailable. Searched official ordering, retail menu boards, local publications, recent reviews, mall sources and menu guides. Eatbook 18Oct2023 regular prices and upsize50c too old to assert current; Hougang May2025 review reports1.80 board versus2 charged, demonstrates outlet variance. Guide title2025 but images uploadedOct2024 show closed Signature outlet and delivery-style figures with no retail basis. All current delivery prices excluded; all regular retail fields blank. No retail numeric price supported at check date.",
+    "nutrition": "No matching official Singapore nutrition sheet/calculator or credible same-drink/preparation published totals found. Search noise from unrelated US Sweet Talk restaurants/cannabis rejected. Ingredient reconstruction used rather than unsupported direct totals; Nutri-Grade/Healthier Choice left absent.",
+    "size": "Current public page hides size options behind location restriction. Only default serving exposed as Regular; no unsupported large option created from old2023 upsize evidence. Nominal500ml model inferred from standard sealed bubble tea cup photos; not published brand volume. Sensitivity450-700ml changes concentration inversely. M field stores default serving, not a confirmed named Medium size."
+  },
+  "method": {
+    "preparation": "Standard iced/default sweetened drink; free pearls included only when category/product explicitly says free pearls. Model portions are assumptions, not the brand recipe. Most plain flavour Classics base ambiguous; creamer+syrup central model and uncertainty documented. No unsupported ingredient descriptions copied to site.",
+    "energyPerUnit": {
+      "tea": 0.004,
+      "coffee": 0.01,
+      "sugar": 4,
+      "syrup": 3,
+      "creamer": 5.46,
+      "milk": 0.652,
+      "yogurt": 0.93,
+      "oreo": 4.705882352941177,
+      "milo": 4.1,
+      "dryTapioca": 3.58,
+      "honey": 3.04,
+      "mango": 0.6,
+      "banana": 0.89,
+      "avocado": 1.6,
+      "watermelon": 0.3,
+      "dragonFruit": 0.57,
+      "grapefruit": 0.42,
+      "lemon": 0.29,
+      "chia": 4.86,
+      "cookedTaro": 1.42,
+      "sweetPotato": 0.9,
+      "sweetRedBean": 2,
+      "grassJelly": 0.4,
+      "aiyu": 0.4,
+      "pudding": 1.2,
+      "coconutJelly": 1,
+      "coconutFlesh": 3.54,
+      "coconutWater": 0.19,
+      "vanillaIceCream": 2.07,
+      "crumbs": 4.7,
+      "matcha": 3.24
+    },
+    "units": "g for solids, ml for milk/tea/coffee/syrup/coconut water; energy kcal per unit. Dry tapioca20g approximates50-60g cooked plus retained syrup not separately assumed unless base sugar.",
+    "evidence": "Milk163kcal/250ml; creamer546kcal/100g; syrup90kcal/30ml; FAGE93kcal/100g; Oreo160kcal/34g; Singapore MILO123kcal/30g from official sheet page1. Supplier brands are energy comparators, not claims of Sweet Talk suppliers. Generic fruit, coconut, jelly, pudding, ice cream and topping energy coefficients are approximate composition proxies, with substantial uncertainty; do not describe them as measured target values. Syrup stands in for sweetened flavour powder when recipe unknown.",
+    "calculation": "Sum quantity*energy, round cup half up to whole kcal; divide raw cup by nominal500ml*100, round whole kcal. No L scaling without current size support.",
+    "sensitivity": "Each cup65%-140% of central ingredients is an illustrative portion/recipe sensitivity, not confidence interval or guaranteed bound; unknown coconut/creamer/sweetness may exceed it. Nominal reference volume450-700ml gives per100ml between raw/7 and raw/4.5.",
+    "sampleSize": "Zero target drinks measured; deterministic model, no sampling, p-values or inferential confidence intervals.",
+    "arsValidation": "ANALYZED. All11 fallacies reviewed: grouping, ecological, selection/collider, base rate, regression, survival, multiple-testing and causal claims not applicable; model-choice risk disclosed with explicit portions and sensitivity. Arithmetic must be independently rerun before delivery."
+  },
+  "humanizerReview": {
+    "draft": "Official product names with consistent capitalization; no marketing descriptions copied. Regular serving label and Sweet Talk logo alt.",
+    "antiAiPass": "Removed sales/health adjectives and contradictory autogenerated descriptions. Corrected Smoothier typo; retained real flavour names.",
+    "final": "Names, category labels, inherited metadata, Regular label and alt reviewed; no invented facts, experiences, certification or official calorie claim."
+  },
+  "logo": {
+    "url": "https://images.bbtea.sg/brands/sweet-talk-logo.webp",
+    "method": "Faithful crop of complete original cherry logo from designer comparison, matching active Tampines product cups; no reconstruction. White square640px losslessWebP. Original source2800px wide; full mark crop1025x530, resized down.",
+    "sha256": "775ddf79d8b6cfa3656c943141d713760323f61ea212cce0adc7748f6f120031",
+    "publicVerified": true
+  },
+  "excluded": [
+    {
+      "id": "15225717",
+      "name": "Matcha Red Bean 抹茶红豆",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15225719",
+      "name": "Penang Chendol 槟城浆罗",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15225722",
+      "name": "Fresh Mango Sago 新鲜芒果西米露",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15225750",
+      "name": "Fresh Honeydew Sago 新鲜哈密瓜米露",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15225978",
+      "name": "Mango Pomelo Sago 杨枝甘露",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15226028",
+      "name": "Taro Grass Jelly 仙草芋圆",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15226058",
+      "name": "Jelly with Ai Yu & Pudding 双黄Q果",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15226059",
+      "name": "Black & White Fresh Taro 黑白鲜芋",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15226060",
+      "name": "Signature Fresh Taro 招牌芋鲜",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15226061",
+      "name": "Grass Jelly with Pearl 仙草黑丸",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15226062",
+      "name": "Rainbow Bean Curd 彩虹豆花",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15226063",
+      "name": "Ai Yu with Jelly 爱玉Q果",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "15226064",
+      "name": "Pudding with Jelly 布丁Q果",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    },
+    {
+      "id": "101335012",
+      "name": "Tea Egg",
+      "reason": "Standalone dessert or snack outside beverage scope."
+    }
+  ],
+  "items": [
+    {
+      "name": "Ice Blended Peach Red Tea",
+      "slug": "ice-blended-peach-red-tea-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225964",
+      "duplicateSourceIds": [],
+      "sourceName": "Ice Blended Peach Red Tea 水蜜桃红茶沙冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "176.000",
+      "caloriesPer100ml": "35",
+      "caloriesM": "176",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "114",
+        "246"
+      ],
+      "notes": [],
+      "recordId": "reclZJx2sUer4Zq7O"
+    },
+    {
+      "name": "Chia Seeds Red Tea",
+      "slug": "chia-seeds-red-tea-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225965",
+      "duplicateSourceIds": [],
+      "sourceName": "Chia Seeds Red Tea 奇亚籽红茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "chia": 8
+      },
+      "rawReferenceKcal": "139.880",
+      "caloriesPer100ml": "28",
+      "caloriesM": "140",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "91",
+        "196"
+      ],
+      "notes": [],
+      "recordId": "recn7IUHzeP1wFaEJ"
+    },
+    {
+      "name": "Fresh Iced Watermelon",
+      "slug": "fresh-iced-watermelon-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225967",
+      "duplicateSourceIds": [],
+      "sourceName": "Fresh Iced Watermelon 鲜西瓜冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "watermelon": 250,
+        "sugar": 15
+      },
+      "rawReferenceKcal": "135.0",
+      "caloriesPer100ml": "27",
+      "caloriesM": "135",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "88",
+        "189"
+      ],
+      "notes": [],
+      "recordId": "recXJWYXA2GIpHgqJ"
+    },
+    {
+      "name": "Fresh Iced Red Bean",
+      "slug": "fresh-iced-red-bean-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225968",
+      "duplicateSourceIds": [],
+      "sourceName": "Fresh Iced Red Bean 鲜红豆冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "sweetRedBean": 80,
+        "milk": 100,
+        "sugar": 15
+      },
+      "rawReferenceKcal": "285.200",
+      "caloriesPer100ml": "57",
+      "caloriesM": "285",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "185",
+        "399"
+      ],
+      "notes": [],
+      "recordId": "recv43lWuzGer3kpc"
+    },
+    {
+      "name": "Fresh Taro Milkshake",
+      "slug": "fresh-taro-milkshake-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225970",
+      "duplicateSourceIds": [],
+      "sourceName": "Fresh Taro Milkshake 鲜芋奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "cookedTaro": 70
+      },
+      "rawReferenceKcal": "402.100",
+      "caloriesPer100ml": "80",
+      "caloriesM": "402",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "261",
+        "563"
+      ],
+      "notes": [],
+      "recordId": "recdWZ0sxmYfI0UCH"
+    },
+    {
+      "name": "Fresh Mango Milkshake",
+      "slug": "fresh-mango-milkshake-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225971",
+      "duplicateSourceIds": [],
+      "sourceName": "Fresh Mango Milkshake 鲜芒果奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "mango": 100
+      },
+      "rawReferenceKcal": "362.700",
+      "caloriesPer100ml": "73",
+      "caloriesM": "363",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "236",
+        "508"
+      ],
+      "notes": [],
+      "recordId": "recU6XFeHc54bdP6b"
+    },
+    {
+      "name": "Fresh Mango Passion Fruit Yogurt",
+      "slug": "fresh-mango-passion-fruit-yogurt-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225977",
+      "duplicateSourceIds": [],
+      "sourceName": "Fresh Mango Passion Fruit Yogurt 鲜芒果百香乳酸",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 100,
+        "sugar": 20,
+        "syrup": 25,
+        "mango": 100
+      },
+      "rawReferenceKcal": "308.00",
+      "caloriesPer100ml": "62",
+      "caloriesM": "308",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "200",
+        "431"
+      ],
+      "notes": [],
+      "recordId": "recUGNJ9Dde0ord61"
+    },
+    {
+      "name": "White Pearl Milk Tea",
+      "slug": "white-pearl-milk-tea-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225983",
+      "duplicateSourceIds": [],
+      "sourceName": "White Pearl Milk Tea 白珍珠奶茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "coconutJelly": 60
+      },
+      "rawReferenceKcal": "297.500",
+      "caloriesPer100ml": "60",
+      "caloriesM": "298",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "193",
+        "417"
+      ],
+      "notes": [
+        "White pearl proxy is sweetened konjac/jelly, not dry tapioca."
+      ],
+      "recordId": "recFpXeaOV4F3TkPJ"
+    },
+    {
+      "name": "Grapefruit Red Tea",
+      "slug": "grapefruit-red-tea-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225990",
+      "duplicateSourceIds": [],
+      "sourceName": "Grapefruit Red Tea 西柚红茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "grapefruit": 80
+      },
+      "rawReferenceKcal": "134.600",
+      "caloriesPer100ml": "27",
+      "caloriesM": "135",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "87",
+        "188"
+      ],
+      "notes": [],
+      "recordId": "recuTjVtkHDUQkB6C"
+    },
+    {
+      "name": "Lime Iced Jelly",
+      "slug": "lime-iced-jelly-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15225998",
+      "duplicateSourceIds": [],
+      "sourceName": "Lime Iced Jelly 柠檬爱玉冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "aiyu": 100,
+        "syrup": 25,
+        "lemon": 20,
+        "sugar": 10
+      },
+      "rawReferenceKcal": "160.80",
+      "caloriesPer100ml": "32",
+      "caloriesM": "161",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "105",
+        "225"
+      ],
+      "notes": [],
+      "recordId": "rec2OedwOTdUkGTUv"
+    },
+    {
+      "name": "Passion Fruit Iced Jelly with Aloe Vera",
+      "slug": "passion-fruit-iced-jelly-with-aloe-vera-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15226009",
+      "duplicateSourceIds": [],
+      "sourceName": "Passion Fruit Iced  Jelly with Aloe Vera 百香爱玉芦荟冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "aiyu": 100,
+        "syrup": 25,
+        "lemon": 20,
+        "sugar": 10,
+        "coconutJelly": 50
+      },
+      "rawReferenceKcal": "210.80",
+      "caloriesPer100ml": "42",
+      "caloriesM": "211",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "137",
+        "295"
+      ],
+      "notes": [
+        "Sweetened aloe proxy: 1 kcal/g."
+      ],
+      "recordId": "recalUaXqLyEqzMk1"
+    },
+    {
+      "name": "Grass Jelly Milk Tea",
+      "slug": "grass-jelly-milk-tea-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15226010",
+      "duplicateSourceIds": [],
+      "sourceName": "Grass Jelly Milk Tea 仙草奶茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "grassJelly": 70
+      },
+      "rawReferenceKcal": "265.500",
+      "caloriesPer100ml": "53",
+      "caloriesM": "266",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "173",
+        "372"
+      ],
+      "notes": [],
+      "recordId": "rec8JKgGQUWBTvkoq"
+    },
+    {
+      "name": "Green Apple Chia Seeds Green Tea",
+      "slug": "green-apple-chia-seeds-green-tea-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15226011",
+      "duplicateSourceIds": [],
+      "sourceName": "Green Apple Chia Seeds Green Tea 青苹果奇亚籽绿茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "chia": 8,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "214.880",
+      "caloriesPer100ml": "43",
+      "caloriesM": "215",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "140",
+        "301"
+      ],
+      "notes": [],
+      "recordId": "reckeJL06JpGGnYVW"
+    },
+    {
+      "name": "Passion Fruit Chia Seeds Red Tea",
+      "slug": "passion-fruit-chia-seeds-red-tea-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15226012",
+      "duplicateSourceIds": [],
+      "sourceName": "Passion Fruit Chia Seeds Red Tea 百香奇亚籽红茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "chia": 8,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "214.880",
+      "caloriesPer100ml": "43",
+      "caloriesM": "215",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "140",
+        "301"
+      ],
+      "notes": [],
+      "recordId": "recFXxJC7fIW4hUUk"
+    },
+    {
+      "name": "Honey Green Tea with Aloe Vera",
+      "slug": "honey-green-tea-with-aloe-vera-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15226013",
+      "duplicateSourceIds": [],
+      "sourceName": "Honey Green Tea with Aloe Vera 蜂蜜芦荟绿茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "coconutJelly": 50,
+        "honey": 35
+      },
+      "rawReferenceKcal": "157.400",
+      "caloriesPer100ml": "31",
+      "caloriesM": "157",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "102",
+        "220"
+      ],
+      "notes": [
+        "Sweetened aloe proxy: 1 kcal/g."
+      ],
+      "recordId": "recnk77jNV8Nz09GT"
+    },
+    {
+      "name": "Peppermint with Grass Jelly",
+      "slug": "peppermint-with-grass-jelly-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15226025",
+      "duplicateSourceIds": [],
+      "sourceName": "Peppermint with Grass Jelly 薄荷仙草水",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 2.9,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "sugar": 25,
+        "grassJelly": 70
+      },
+      "rawReferenceKcal": "128.0",
+      "caloriesPer100ml": "26",
+      "caloriesM": "128",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "83",
+        "179"
+      ],
+      "notes": [],
+      "recordId": "rec24NDQyqFAJrCX1"
+    },
+    {
+      "name": "Fresh Dragon Fruit Juice",
+      "slug": "fresh-dragon-fruit-juice-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15226026",
+      "duplicateSourceIds": [],
+      "sourceName": "Fresh Dragon Fruit Juice 新鲜火龙果汁",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "dragonFruit": 200,
+        "sugar": 15
+      },
+      "rawReferenceKcal": "174.00",
+      "caloriesPer100ml": "35",
+      "caloriesM": "174",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "113",
+        "244"
+      ],
+      "notes": [],
+      "recordId": "recVACz7iHKmqrCVZ"
+    },
+    {
+      "name": "Fresh Banana Milkshake",
+      "slug": "fresh-banana-milkshake-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "15226027",
+      "duplicateSourceIds": [],
+      "sourceName": "Fresh Banana Milkshake 鲜香蕉奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "banana": 100
+      },
+      "rawReferenceKcal": "391.700",
+      "caloriesPer100ml": "78",
+      "caloriesM": "392",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "255",
+        "548"
+      ],
+      "notes": [],
+      "recordId": "recVVu2OqY5bpJQ1r"
+    },
+    {
+      "name": "Bandung",
+      "slug": "bandung-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "98935565",
+      "duplicateSourceIds": [],
+      "sourceName": "BANDUNG 玫瑰露",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 2,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 100,
+        "syrup": 30
+      },
+      "rawReferenceKcal": "155.200",
+      "caloriesPer100ml": "31",
+      "caloriesM": "155",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "101",
+        "217"
+      ],
+      "notes": [],
+      "recordId": "rec02CZQqHAevFgmE"
+    },
+    {
+      "name": "Grass Jelly",
+      "slug": "grass-jelly-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "98936136",
+      "duplicateSourceIds": [],
+      "sourceName": "Grass jelly 仙草水",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 2,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "sugar": 25,
+        "grassJelly": 70
+      },
+      "rawReferenceKcal": "128.0",
+      "caloriesPer100ml": "26",
+      "caloriesM": "128",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "83",
+        "179"
+      ],
+      "notes": [],
+      "recordId": "recHFwfxXphOwLoen"
+    },
+    {
+      "name": "Chestnut",
+      "slug": "chestnut-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "98936625",
+      "duplicateSourceIds": [],
+      "sourceName": "Chestnut     马蹄水",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 2,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "sugar": 25
+      },
+      "rawReferenceKcal": "100",
+      "caloriesPer100ml": "20",
+      "caloriesM": "100",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "65",
+        "140"
+      ],
+      "notes": [
+        "Dilute sweetened traditional drink model; minor solids not quantified."
+      ],
+      "recordId": "rec0xDSrGbTtGXo26"
+    },
+    {
+      "name": "Lime",
+      "slug": "lime-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "98936638",
+      "duplicateSourceIds": [],
+      "sourceName": "Lime 酸柑水",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 2,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "lemon": 30,
+        "sugar": 30
+      },
+      "rawReferenceKcal": "128.70",
+      "caloriesPer100ml": "26",
+      "caloriesM": "129",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "84",
+        "180"
+      ],
+      "notes": [],
+      "recordId": "rec6bZgiRVAaAUPAG"
+    },
+    {
+      "name": "Blueberry Yogurt Smoothie",
+      "slug": "blueberry-yogurt-smoothie-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744553",
+      "duplicateSourceIds": [],
+      "sourceName": "Blueberry Yogurt Smoothie蓝莓酸奶冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 7,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 150,
+        "sugar": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "294.50",
+      "caloriesPer100ml": "59",
+      "caloriesM": "295",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "191",
+        "412"
+      ],
+      "notes": [],
+      "recordId": "recntzAUVbjOnZgux"
+    },
+    {
+      "name": "Strawberry Yogurt Smoothie",
+      "slug": "strawberry-yogurt-smoothie-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744626",
+      "duplicateSourceIds": [],
+      "sourceName": "Strawberry Yogurt Smoothie草莓酸奶冰沙",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 7,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 150,
+        "sugar": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "294.50",
+      "caloriesPer100ml": "59",
+      "caloriesM": "295",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "191",
+        "412"
+      ],
+      "notes": [],
+      "recordId": "recV6bqR6tO6vJo7p"
+    },
+    {
+      "name": "Yogurt Smoothie",
+      "slug": "yogurt-smoothie-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744627",
+      "duplicateSourceIds": [],
+      "sourceName": "Yogurt Smoothie 原味酸奶冰沙",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 7,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 150,
+        "sugar": 20
+      },
+      "rawReferenceKcal": "219.50",
+      "caloriesPer100ml": "44",
+      "caloriesM": "220",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "143",
+        "307"
+      ],
+      "notes": [],
+      "recordId": "recBxdtC6H0M0ZlR7"
+    },
+    {
+      "name": "Peach Yogurt Smoothie",
+      "slug": "peach-yogurt-smoothie-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744628",
+      "duplicateSourceIds": [],
+      "sourceName": "Peach Yogurt Smoothier 蜜桃酸奶冰沙",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 7,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 150,
+        "sugar": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "294.50",
+      "caloriesPer100ml": "59",
+      "caloriesM": "295",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "191",
+        "412"
+      ],
+      "notes": [],
+      "recordId": "rec9L9pbSmuxuODZ0"
+    },
+    {
+      "name": "Avocado Yogurt Smoothie",
+      "slug": "avocado-yogurt-smoothie-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744629",
+      "duplicateSourceIds": [],
+      "sourceName": "Avocado Yogurt Smoothie 新鲜鳄梨果酸奶冰沙",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 150,
+        "sugar": 20,
+        "avocado": 90
+      },
+      "rawReferenceKcal": "363.50",
+      "caloriesPer100ml": "73",
+      "caloriesM": "364",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "236",
+        "509"
+      ],
+      "notes": [],
+      "recordId": "rec1nAfDgURQUU3IQ"
+    },
+    {
+      "name": "Mango Yogurt Smoothie",
+      "slug": "mango-yogurt-smoothie-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744630",
+      "duplicateSourceIds": [],
+      "sourceName": "Mango Yogurt Smoothie 新鲜芒果酸奶冰沙",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 150,
+        "sugar": 20,
+        "mango": 100
+      },
+      "rawReferenceKcal": "279.50",
+      "caloriesPer100ml": "56",
+      "caloriesM": "280",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "182",
+        "391"
+      ],
+      "notes": [],
+      "recordId": "rece1hOLstKK7lVXC"
+    },
+    {
+      "name": "Dragon Fruit Yogurt Smoothie",
+      "slug": "dragon-fruit-yogurt-smoothie-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744631",
+      "duplicateSourceIds": [],
+      "sourceName": "Dragon Fruit Yogurt Smoothie新鲜火龙果酸奶冰沙",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 150,
+        "sugar": 20,
+        "dragonFruit": 100
+      },
+      "rawReferenceKcal": "276.50",
+      "caloriesPer100ml": "55",
+      "caloriesM": "277",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "180",
+        "387"
+      ],
+      "notes": [],
+      "recordId": "recglVmfQ3ScAdizf"
+    },
+    {
+      "name": "Banana Yogurt Smoothie",
+      "slug": "banana-yogurt-smoothie-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744632",
+      "duplicateSourceIds": [],
+      "sourceName": "Banana Yogurt Smoothie新鲜香蕉酸奶冰沙",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 150,
+        "sugar": 20,
+        "banana": 100
+      },
+      "rawReferenceKcal": "308.50",
+      "caloriesPer100ml": "62",
+      "caloriesM": "309",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "201",
+        "432"
+      ],
+      "notes": [],
+      "recordId": "rec5vxqJvSGnzBMGC"
+    },
+    {
+      "name": "Yogurt Drink",
+      "slug": "yogurt-drink-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744633",
+      "duplicateSourceIds": [],
+      "sourceName": "Yogurt Drink 原味乳酸",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.4,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 100,
+        "sugar": 20
+      },
+      "rawReferenceKcal": "173.00",
+      "caloriesPer100ml": "35",
+      "caloriesM": "173",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "112",
+        "242"
+      ],
+      "notes": [],
+      "recordId": "recE1NRkzWJ5PPA9l"
+    },
+    {
+      "name": "Blueberry Yogurt Drink",
+      "slug": "blueberry-yogurt-drink-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744639",
+      "duplicateSourceIds": [],
+      "sourceName": "Blueberry Yogurt Drink 蓝莓乳酸",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.4,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 100,
+        "sugar": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "248.00",
+      "caloriesPer100ml": "50",
+      "caloriesM": "248",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "161",
+        "347"
+      ],
+      "notes": [],
+      "recordId": "recYE58yuaniv96IQ"
+    },
+    {
+      "name": "Peach Yogurt Drink",
+      "slug": "peach-yogurt-drink-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744636",
+      "duplicateSourceIds": [],
+      "sourceName": "Peach Yogurt Drink 蜜桃乳酸",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.4,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 100,
+        "sugar": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "248.00",
+      "caloriesPer100ml": "50",
+      "caloriesM": "248",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "161",
+        "347"
+      ],
+      "notes": [],
+      "recordId": "recBH8btG2NG0LDXz"
+    },
+    {
+      "name": "Strawberry Yogurt Drink",
+      "slug": "strawberry-yogurt-drink-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "87744641",
+      "duplicateSourceIds": [],
+      "sourceName": "Strawberry Yogurt Drink 草莓乳酸",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.4,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 100,
+        "sugar": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "248.00",
+      "caloriesPer100ml": "50",
+      "caloriesM": "248",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "161",
+        "347"
+      ],
+      "notes": [],
+      "recordId": "recfzFD2n25ZonHjK"
+    },
+    {
+      "name": "Bird's Nest Drink",
+      "slug": "bird-s-nest-drink-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "100936610",
+      "duplicateSourceIds": [],
+      "sourceName": "Bird's Nest Drink",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 2.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "sugar": 25
+      },
+      "rawReferenceKcal": "100",
+      "caloriesPer100ml": "20",
+      "caloriesM": "100",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "65",
+        "140"
+      ],
+      "notes": [
+        "Dilute sweetened traditional drink model; minor solids not quantified."
+      ],
+      "recordId": "recgk8MLZ3e2bdAbN"
+    },
+    {
+      "name": "Pudding Milk Tea",
+      "slug": "pudding-milk-tea-sweet-talk",
+      "category": "New Releases",
+      "sourceProductId": "101335016",
+      "duplicateSourceIds": [
+        "101335017"
+      ],
+      "sourceName": "Pudding Milk Tea布丁奶茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "pudding": 70
+      },
+      "rawReferenceKcal": "321.500",
+      "caloriesPer100ml": "64",
+      "caloriesM": "322",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "209",
+        "450"
+      ],
+      "notes": [],
+      "recordId": "recyWvBMGjHAdpsbd"
+    },
+    {
+      "name": "Milk Tea",
+      "slug": "milk-tea-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15281353",
+      "duplicateSourceIds": [],
+      "sourceName": "Milk Tea 奶茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "creamer": 20,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "281.800",
+      "caloriesPer100ml": "56",
+      "caloriesM": "282",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "183",
+        "395"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy."
+      ],
+      "recordId": "recqFZSqqtBvbBFXV"
+    },
+    {
+      "name": "Red Tea",
+      "slug": "red-tea-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15281354",
+      "duplicateSourceIds": [],
+      "sourceName": "Red Tea 红茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "172.600",
+      "caloriesPer100ml": "35",
+      "caloriesM": "173",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "112",
+        "242"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy."
+      ],
+      "recordId": "recmmI2bm1I9qrp2Y"
+    },
+    {
+      "name": "Green Tea",
+      "slug": "green-tea-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15281352",
+      "duplicateSourceIds": [],
+      "sourceName": "Green Tea 绿茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "172.600",
+      "caloriesPer100ml": "35",
+      "caloriesM": "173",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "112",
+        "242"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy."
+      ],
+      "recordId": "recqEjrqVF7naokut"
+    },
+    {
+      "name": "Banana",
+      "slug": "banana-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225099",
+      "duplicateSourceIds": [],
+      "sourceName": "Banana 香蕉",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recJ4RdFjfAjUXv9b"
+    },
+    {
+      "name": "Blueberry",
+      "slug": "blueberry-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225100",
+      "duplicateSourceIds": [],
+      "sourceName": "Blueberry 蓝莓",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 25,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "316.800",
+      "caloriesPer100ml": "63",
+      "caloriesM": "317",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "206",
+        "444"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recCkn1wyl97bn3hF"
+    },
+    {
+      "name": "Blue Coral",
+      "slug": "blue-coral-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225101",
+      "duplicateSourceIds": [],
+      "sourceName": "Blue Coral 蓝珊瑚",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recztbhkyTXKieV0M"
+    },
+    {
+      "name": "Champagne Grape",
+      "slug": "champagne-grape-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225102",
+      "duplicateSourceIds": [],
+      "sourceName": "Champagne Grape 香槟葡萄",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recdC9lP9v56pIEOd"
+    },
+    {
+      "name": "Chocolate",
+      "slug": "chocolate-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225103",
+      "duplicateSourceIds": [],
+      "sourceName": "Chocolate 巧克力",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 20,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "301.800",
+      "caloriesPer100ml": "60",
+      "caloriesM": "302",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "196",
+        "423"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recLzAXCsGdL2He7O"
+    },
+    {
+      "name": "Coffee",
+      "slug": "coffee-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225105",
+      "duplicateSourceIds": [],
+      "sourceName": "Coffee 咖啡",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20,
+        "coffee": 60
+      },
+      "rawReferenceKcal": "287.400",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "187",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recvii6fZd2c1hLzJ"
+    },
+    {
+      "name": "Green Apple",
+      "slug": "green-apple-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225106",
+      "duplicateSourceIds": [],
+      "sourceName": "Green Apple 青苹果",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 25,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "316.800",
+      "caloriesPer100ml": "63",
+      "caloriesM": "317",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "206",
+        "444"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "rectoz1iBjmvX3LON"
+    },
+    {
+      "name": "Honey",
+      "slug": "honey-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225110",
+      "duplicateSourceIds": [],
+      "sourceName": "Honey 蜂蜜",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "creamer": 20,
+        "honey": 35,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "288.200",
+      "caloriesPer100ml": "58",
+      "caloriesM": "288",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "187",
+        "403"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "rechMQOIRx0O8yrGj"
+    },
+    {
+      "name": "Honeydew",
+      "slug": "honeydew-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225112",
+      "duplicateSourceIds": [],
+      "sourceName": "Honeydew 哈密瓜",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recH4U6ao8tKE7ysK"
+    },
+    {
+      "name": "Lychee",
+      "slug": "lychee-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225117",
+      "duplicateSourceIds": [],
+      "sourceName": "Lychee 荔枝",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recijJUDLRcsPtrwg"
+    },
+    {
+      "name": "Mango",
+      "slug": "mango-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225119",
+      "duplicateSourceIds": [],
+      "sourceName": "Mango 芒果",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recGx4tBwec6LseRe"
+    },
+    {
+      "name": "Passion Fruit",
+      "slug": "passion-fruit-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225120",
+      "duplicateSourceIds": [],
+      "sourceName": "Passion Fruit 百香果",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 25,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "316.800",
+      "caloriesPer100ml": "63",
+      "caloriesM": "317",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "206",
+        "444"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "rec7C2VsUasb6bxfH"
+    },
+    {
+      "name": "Mint",
+      "slug": "mint-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225123",
+      "duplicateSourceIds": [],
+      "sourceName": "Mint 薄荷",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recQDyPMxxbrKgdfL"
+    },
+    {
+      "name": "Sour Plum",
+      "slug": "sour-plum-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225124",
+      "duplicateSourceIds": [],
+      "sourceName": "Sour Plum 酸梅",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recnAiuiFJwngQUas"
+    },
+    {
+      "name": "Strawberry",
+      "slug": "strawberry-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225125",
+      "duplicateSourceIds": [],
+      "sourceName": "Strawberry 草莓",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 25,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "316.800",
+      "caloriesPer100ml": "63",
+      "caloriesM": "317",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "206",
+        "444"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "rec47qY9BX3iV8y62"
+    },
+    {
+      "name": "Taro",
+      "slug": "taro-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225128",
+      "duplicateSourceIds": [],
+      "sourceName": "Taro 香芋",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recHCy67V03rabLFD"
+    },
+    {
+      "name": "Vanilla",
+      "slug": "vanilla-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225129",
+      "duplicateSourceIds": [],
+      "sourceName": "Vanilla 香草",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recCh7qHdFnT7oI6R"
+    },
+    {
+      "name": "Watermelon",
+      "slug": "watermelon-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "15225130",
+      "duplicateSourceIds": [],
+      "sourceName": "Watermelon 西瓜",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recLhUtTkDIjOP61B"
+    },
+    {
+      "name": "Almond",
+      "slug": "almond-sweet-talk",
+      "category": "Classics",
+      "sourceProductId": "101411991",
+      "duplicateSourceIds": [],
+      "sourceName": "Almond",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "286.800",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "186",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recvMjxY52YaczA7J"
+    },
+    {
+      "name": "Brown Sugar",
+      "slug": "brown-sugar-sweet-talk",
+      "category": "Premium Flavours",
+      "sourceProductId": "15225131",
+      "duplicateSourceIds": [],
+      "sourceName": "Brown Sugar 黑糖",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 20,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "301.800",
+      "caloriesPer100ml": "60",
+      "caloriesM": "302",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "196",
+        "423"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recbyRA0ppZtyI4WK"
+    },
+    {
+      "name": "Caramel",
+      "slug": "caramel-sweet-talk",
+      "category": "Premium Flavours",
+      "sourceProductId": "15225132",
+      "duplicateSourceIds": [],
+      "sourceName": "Caramel 焦糖",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 20,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "301.800",
+      "caloriesPer100ml": "60",
+      "caloriesM": "302",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "196",
+        "423"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "rec1JwZMS5jLPvFeq"
+    },
+    {
+      "name": "Hazelnut",
+      "slug": "hazelnut-sweet-talk",
+      "category": "Premium Flavours",
+      "sourceProductId": "15225133",
+      "duplicateSourceIds": [],
+      "sourceName": "Hazelnut 榛子",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 20,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "301.800",
+      "caloriesPer100ml": "60",
+      "caloriesM": "302",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "196",
+        "423"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "recfs27cBIBDNM5hJ"
+    },
+    {
+      "name": "Cappuccino",
+      "slug": "cappuccino-sweet-talk",
+      "category": "Premium Flavours",
+      "sourceProductId": "15225146",
+      "duplicateSourceIds": [],
+      "sourceName": "Cappuccino 卡布奇诺",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 15,
+        "creamer": 20,
+        "syrup": 15,
+        "dryTapioca": 20,
+        "coffee": 60
+      },
+      "rawReferenceKcal": "287.400",
+      "caloriesPer100ml": "57",
+      "caloriesM": "287",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "187",
+        "402"
+      ],
+      "notes": [
+        "Free pearls included: assumed 20g dry equivalent; cooking water adds mass, not energy.",
+        "Base/portion not published: creamer and syrup model for named flavour; not an assertion of actual recipe."
+      ],
+      "recordId": "rec3uIDwqEzfYl2Oi"
+    },
+    {
+      "name": "Ice Blended Milk Tea",
+      "slug": "ice-blended-milk-tea-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225689",
+      "duplicateSourceIds": [],
+      "sourceName": "Ice Blended Milk Tea 奶茶沙冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "237.500",
+      "caloriesPer100ml": "48",
+      "caloriesM": "238",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "154",
+        "333"
+      ],
+      "notes": [],
+      "recordId": "recSYyk1dIgyuBfA1"
+    },
+    {
+      "name": "Ice Blended Green Tea",
+      "slug": "ice-blended-green-tea-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225695",
+      "duplicateSourceIds": [],
+      "sourceName": "Ice Blended Green Tea 绿茶沙冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "101.000",
+      "caloriesPer100ml": "20",
+      "caloriesM": "101",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "66",
+        "141"
+      ],
+      "notes": [],
+      "recordId": "rec3F2o4Fe6Hcc3Ba"
+    },
+    {
+      "name": "Ice Blended Red Tea",
+      "slug": "ice-blended-red-tea-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225696",
+      "duplicateSourceIds": [],
+      "sourceName": "Ice Blended Red Tea 红茶沙冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25
+      },
+      "rawReferenceKcal": "101.000",
+      "caloriesPer100ml": "20",
+      "caloriesM": "101",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "66",
+        "141"
+      ],
+      "notes": [],
+      "recordId": "recoudt0nzguWuKZz"
+    },
+    {
+      "name": "Brown Sugar Jelly Milk Tea",
+      "slug": "brown-sugar-jelly-milk-tea-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225703",
+      "duplicateSourceIds": [],
+      "sourceName": "Brown Sugar Jelly Milk Tea 黑糖Q果奶茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.2,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "syrup": 20,
+        "coconutJelly": 60
+      },
+      "rawReferenceKcal": "357.500",
+      "caloriesPer100ml": "72",
+      "caloriesM": "358",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "232",
+        "501"
+      ],
+      "notes": [],
+      "recordId": "recFvATH0YLfhCX2D"
+    },
+    {
+      "name": "Hazelnut Chocolate Milkshake",
+      "slug": "hazelnut-chocolate-milkshake-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225704",
+      "duplicateSourceIds": [],
+      "sourceName": "Hazelnut Chocolate Milkshake 榛子巧克力奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "syrup": 20
+      },
+      "rawReferenceKcal": "362.700",
+      "caloriesPer100ml": "73",
+      "caloriesM": "363",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "236",
+        "508"
+      ],
+      "notes": [],
+      "recordId": "recCyu7Op7zhyXDHI"
+    },
+    {
+      "name": "Hazelnut Coffee Milkshake",
+      "slug": "hazelnut-coffee-milkshake-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225713",
+      "duplicateSourceIds": [],
+      "sourceName": "Hazelnut Coffee Milkshake 榛子咖啡奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "syrup": 20,
+        "coffee": 60
+      },
+      "rawReferenceKcal": "363.300",
+      "caloriesPer100ml": "73",
+      "caloriesM": "363",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "236",
+        "509"
+      ],
+      "notes": [],
+      "recordId": "recJYKfnzpuuuJsAY"
+    },
+    {
+      "name": "Caramel Chocolate Milkshake",
+      "slug": "caramel-chocolate-milkshake-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225714",
+      "duplicateSourceIds": [],
+      "sourceName": "Caramel Chocolate Milkshake 焦糖巧克力奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "syrup": 20
+      },
+      "rawReferenceKcal": "362.700",
+      "caloriesPer100ml": "73",
+      "caloriesM": "363",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "236",
+        "508"
+      ],
+      "notes": [],
+      "recordId": "rec5m4YGCyiPeH97m"
+    },
+    {
+      "name": "Caramel Coffee Milkshake",
+      "slug": "caramel-coffee-milkshake-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225715",
+      "duplicateSourceIds": [],
+      "sourceName": "Caramel Coffee Milkshake 焦糖咖啡 奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "syrup": 20,
+        "coffee": 60
+      },
+      "rawReferenceKcal": "363.300",
+      "caloriesPer100ml": "73",
+      "caloriesM": "363",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "236",
+        "509"
+      ],
+      "notes": [],
+      "recordId": "recCx17ApDWIAWkmY"
+    },
+    {
+      "name": "Double Chocolate Milkshake",
+      "slug": "double-chocolate-milkshake-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225716",
+      "duplicateSourceIds": [],
+      "sourceName": "Double Chocolate Milkshake 双倍巧克力",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "syrup": 30
+      },
+      "rawReferenceKcal": "392.700",
+      "caloriesPer100ml": "79",
+      "caloriesM": "393",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "255",
+        "550"
+      ],
+      "notes": [],
+      "recordId": "recDoqoX44Yk4i6Bh"
+    },
+    {
+      "name": "Avocado Milkshake & Gula Melaka",
+      "slug": "avocado-milkshake-gula-melaka-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "15225802",
+      "duplicateSourceIds": [],
+      "sourceName": "Avocado Milkshake & Gula Melaka 鲜鳄梨果奶昔椰糖",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 6.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "syrup": 20,
+        "avocado": 90
+      },
+      "rawReferenceKcal": "506.700",
+      "caloriesPer100ml": "101",
+      "caloriesM": "507",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "329",
+        "709"
+      ],
+      "notes": [],
+      "recordId": "recPohApdh31b9BA7"
+    },
+    {
+      "name": "Avocado Milkshake & Chocolate",
+      "slug": "avocado-milkshake-chocolate-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "98936176",
+      "duplicateSourceIds": [],
+      "sourceName": "Avocado milkshake & chocolate巧克力鳄梨果奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 6.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "syrup": 20,
+        "avocado": 90
+      },
+      "rawReferenceKcal": "506.700",
+      "caloriesPer100ml": "101",
+      "caloriesM": "507",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "329",
+        "709"
+      ],
+      "notes": [],
+      "recordId": "recFlsn4RTuerP5e6"
+    },
+    {
+      "name": "Avocado Milkshake",
+      "slug": "avocado-milkshake-sweet-talk",
+      "category": "Special Recommendations",
+      "sourceProductId": "98936949",
+      "duplicateSourceIds": [],
+      "sourceName": "Avocado milkshake鳄梨果奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "avocado": 90
+      },
+      "rawReferenceKcal": "446.700",
+      "caloriesPer100ml": "89",
+      "caloriesM": "447",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "290",
+        "625"
+      ],
+      "notes": [],
+      "recordId": "reczOwb0mMcb6kgT3"
+    },
+    {
+      "name": "Oreo Crush",
+      "slug": "oreo-crush-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225803",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Crush 奥利奥碎饼",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 100,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "314.447058823529425",
+      "caloriesPer100ml": "63",
+      "caloriesM": "314",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "204",
+        "440"
+      ],
+      "notes": [],
+      "recordId": "recmp3gWdTbKmOm9g"
+    },
+    {
+      "name": "Oreo Milkshake",
+      "slug": "oreo-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225804",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Milkshake 奥利奥奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "491.947058823529425",
+      "caloriesPer100ml": "98",
+      "caloriesM": "492",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "320",
+        "689"
+      ],
+      "notes": [],
+      "recordId": "recPq929zLih7yP3y"
+    },
+    {
+      "name": "Oreo Coffee",
+      "slug": "oreo-coffee-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225805",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Coffee 奥利奥咖啡",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 100,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "coffee": 60
+      },
+      "rawReferenceKcal": "315.047058823529425",
+      "caloriesPer100ml": "63",
+      "caloriesM": "315",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "205",
+        "441"
+      ],
+      "notes": [],
+      "recordId": "recaarJbKmRzAiG5v"
+    },
+    {
+      "name": "Oreo Coffee Milkshake",
+      "slug": "oreo-coffee-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225808",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Coffee Milkshake 奥利奥咖啡奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "coffee": 60
+      },
+      "rawReferenceKcal": "492.547058823529425",
+      "caloriesPer100ml": "99",
+      "caloriesM": "493",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "320",
+        "690"
+      ],
+      "notes": [],
+      "recordId": "recWphYDw44oUETQg"
+    },
+    {
+      "name": "Oreo Vanilla",
+      "slug": "oreo-vanilla-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225810",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Vanilla 奥利奥香草",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 100,
+        "sugar": 15,
+        "oreo": 25,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "359.447058823529425",
+      "caloriesPer100ml": "72",
+      "caloriesM": "359",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "234",
+        "503"
+      ],
+      "notes": [],
+      "recordId": "recVVXlIoawjliKG6"
+    },
+    {
+      "name": "Oreo Vanilla Milkshake",
+      "slug": "oreo-vanilla-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225811",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Vanilla Milkshake 奥利奥香草奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "536.947058823529425",
+      "caloriesPer100ml": "107",
+      "caloriesM": "537",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "349",
+        "752"
+      ],
+      "notes": [],
+      "recordId": "recA3gv9xpsw5qzlS"
+    },
+    {
+      "name": "Oreo Banana",
+      "slug": "oreo-banana-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225812",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Banana 奥利奥香蕉",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 100,
+        "sugar": 15,
+        "oreo": 25,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "359.447058823529425",
+      "caloriesPer100ml": "72",
+      "caloriesM": "359",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "234",
+        "503"
+      ],
+      "notes": [],
+      "recordId": "reciJZtxqkJS8JRJ3"
+    },
+    {
+      "name": "Oreo Banana Milkshake",
+      "slug": "oreo-banana-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225851",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Banana Milkshake 奥利奥香蕉奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "536.947058823529425",
+      "caloriesPer100ml": "107",
+      "caloriesM": "537",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "349",
+        "752"
+      ],
+      "notes": [],
+      "recordId": "rec2gaIUYPoltSPLP"
+    },
+    {
+      "name": "Oreo Peppermint",
+      "slug": "oreo-peppermint-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225852",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Peppermint 奥利奥薄荷",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 100,
+        "sugar": 15,
+        "oreo": 25,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "359.447058823529425",
+      "caloriesPer100ml": "72",
+      "caloriesM": "359",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "234",
+        "503"
+      ],
+      "notes": [],
+      "recordId": "recjj5b9uCIUUU8BT"
+    },
+    {
+      "name": "Oreo Peppermint Milkshake",
+      "slug": "oreo-peppermint-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225853",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Peppermint Milkshake 奥利奥薄荷奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "syrup": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "536.947058823529425",
+      "caloriesPer100ml": "107",
+      "caloriesM": "537",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "349",
+        "752"
+      ],
+      "notes": [],
+      "recordId": "recCbvtyThOx65srf"
+    },
+    {
+      "name": "Oreo Blueberry",
+      "slug": "oreo-blueberry-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225854",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Blueberry 奥利奥蓝莓",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 100,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "389.447058823529425",
+      "caloriesPer100ml": "78",
+      "caloriesM": "389",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "253",
+        "545"
+      ],
+      "notes": [],
+      "recordId": "recOusQtgtjlRQ2jo"
+    },
+    {
+      "name": "Oreo Blueberry Milkshake",
+      "slug": "oreo-blueberry-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225855",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Blueberry Milkshake 奥利奥蓝莓奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "566.947058823529425",
+      "caloriesPer100ml": "113",
+      "caloriesM": "567",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "369",
+        "794"
+      ],
+      "notes": [],
+      "recordId": "recp1X9wVXmzk3sca"
+    },
+    {
+      "name": "Oreo Chocolate",
+      "slug": "oreo-chocolate-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225856",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Chocolate 奥利奥巧克力",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 100,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "syrup": 20
+      },
+      "rawReferenceKcal": "374.447058823529425",
+      "caloriesPer100ml": "75",
+      "caloriesM": "374",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "243",
+        "524"
+      ],
+      "notes": [],
+      "recordId": "recUu6sSdsoIrs7HG"
+    },
+    {
+      "name": "Oreo Chocolate Milkshake",
+      "slug": "oreo-chocolate-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225877",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Chocolate Milkshake 奥利奥巧克力奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "syrup": 20
+      },
+      "rawReferenceKcal": "551.947058823529425",
+      "caloriesPer100ml": "110",
+      "caloriesM": "552",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "359",
+        "773"
+      ],
+      "notes": [],
+      "recordId": "recGoMLVO4tRSs3ux"
+    },
+    {
+      "name": "Oreo Strawberry",
+      "slug": "oreo-strawberry-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225878",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Strawberry 奥利奥草莓",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 100,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "389.447058823529425",
+      "caloriesPer100ml": "78",
+      "caloriesM": "389",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "253",
+        "545"
+      ],
+      "notes": [],
+      "recordId": "rec1ZUpBDBxFArYBh"
+    },
+    {
+      "name": "Oreo Strawberry Milkshake",
+      "slug": "oreo-strawberry-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225879",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Strawberry Milkshake 奥利奥草莓奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "566.947058823529425",
+      "caloriesPer100ml": "113",
+      "caloriesM": "567",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "369",
+        "794"
+      ],
+      "notes": [],
+      "recordId": "rec6PhKjaKr2LqMrf"
+    },
+    {
+      "name": "Oreo Caramel Milkshake",
+      "slug": "oreo-caramel-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225880",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Caramel Milkshake 奥利奥焦糖奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "syrup": 20
+      },
+      "rawReferenceKcal": "551.947058823529425",
+      "caloriesPer100ml": "110",
+      "caloriesM": "552",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "359",
+        "773"
+      ],
+      "notes": [],
+      "recordId": "recUW2cJUyIeKuGVe"
+    },
+    {
+      "name": "Oreo Milo Milkshake",
+      "slug": "oreo-milo-milkshake-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225898",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Milo Milkshake 奥利奥美禄奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "oreo": 25,
+        "dryTapioca": 20,
+        "milo": 40
+      },
+      "rawReferenceKcal": "655.947058823529425",
+      "caloriesPer100ml": "131",
+      "caloriesM": "656",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "426",
+        "918"
+      ],
+      "notes": [],
+      "recordId": "reclZy7KsbMM3XFFx"
+    },
+    {
+      "name": "Iced Milo",
+      "slug": "iced-milo-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225961",
+      "duplicateSourceIds": [],
+      "sourceName": "Iced Milo 冰美禄",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 3.9,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milo": 40,
+        "milk": 100,
+        "sugar": 15
+      },
+      "rawReferenceKcal": "289.200",
+      "caloriesPer100ml": "58",
+      "caloriesM": "289",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "188",
+        "405"
+      ],
+      "notes": [],
+      "recordId": "recM00NYBh1eOHzOn"
+    },
+    {
+      "name": "Ice Blended Milo",
+      "slug": "ice-blended-milo-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225962",
+      "duplicateSourceIds": [],
+      "sourceName": "Ice Blended Milo 美禄沙冰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milo": 40,
+        "milk": 100,
+        "sugar": 15
+      },
+      "rawReferenceKcal": "289.200",
+      "caloriesPer100ml": "58",
+      "caloriesM": "289",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "188",
+        "405"
+      ],
+      "notes": [],
+      "recordId": "reccMXR55uUnWJ4F9"
+    },
+    {
+      "name": "Milo Dinosaur",
+      "slug": "milo-dinosaur-sweet-talk",
+      "category": "Oreo & Milo Series",
+      "sourceProductId": "15225963",
+      "duplicateSourceIds": [],
+      "sourceName": "Milo Dinosaur 美禄恐龙",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 4.6,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milo": 55,
+        "milk": 100,
+        "sugar": 15
+      },
+      "rawReferenceKcal": "350.700",
+      "caloriesPer100ml": "70",
+      "caloriesM": "351",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "228",
+        "491"
+      ],
+      "notes": [],
+      "recordId": "recfaxQ571NdQbOF2"
+    },
+    {
+      "name": "Caramel Pudding Milkshake",
+      "slug": "caramel-pudding-milkshake-sweet-talk",
+      "category": "Pudding Series",
+      "sourceProductId": "16951932",
+      "duplicateSourceIds": [],
+      "sourceName": "Caramel Pudding Milkshake 焦糖布丁奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "syrup": 20,
+        "pudding": 70
+      },
+      "rawReferenceKcal": "446.700",
+      "caloriesPer100ml": "89",
+      "caloriesM": "447",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "290",
+        "625"
+      ],
+      "notes": [],
+      "recordId": "recnTF4A827qsIUUc"
+    },
+    {
+      "name": "Matcha Pudding Milkshake",
+      "slug": "matcha-pudding-milkshake-sweet-talk",
+      "category": "Pudding Series",
+      "sourceProductId": "16951933",
+      "duplicateSourceIds": [],
+      "sourceName": "Matcha Pudding Milkshake 抹茶布丁奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "matcha": 3,
+        "pudding": 70
+      },
+      "rawReferenceKcal": "396.420",
+      "caloriesPer100ml": "79",
+      "caloriesM": "396",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "258",
+        "555"
+      ],
+      "notes": [],
+      "recordId": "recAUXabwccj4Lmcx"
+    },
+    {
+      "name": "Strawberry Pudding Milkshake",
+      "slug": "strawberry-pudding-milkshake-sweet-talk",
+      "category": "Pudding Series",
+      "sourceProductId": "16951934",
+      "duplicateSourceIds": [],
+      "sourceName": "Strawberry Pudding Milkshake 草莓布丁奶昔",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 150,
+        "vanillaIceCream": 70,
+        "sugar": 15,
+        "pudding": 70,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "461.700",
+      "caloriesPer100ml": "92",
+      "caloriesM": "462",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "300",
+        "646"
+      ],
+      "notes": [],
+      "recordId": "recUSCdaVlWJgIDSg"
+    },
+    {
+      "name": "Brown Sugar Cappuccino Pudding",
+      "slug": "brown-sugar-cappuccino-pudding-sweet-talk",
+      "category": "Pudding Series",
+      "sourceProductId": "16951935",
+      "duplicateSourceIds": [],
+      "sourceName": "Brown Sugar Cappuccino Pudding 黑糖卡布奇诺布丁",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.8,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "coffee": 80,
+        "creamer": 20,
+        "syrup": 25,
+        "pudding": 70
+      },
+      "rawReferenceKcal": "269.00",
+      "caloriesPer100ml": "54",
+      "caloriesM": "269",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "175",
+        "377"
+      ],
+      "notes": [
+        "Cup photograph confirms drink with pudding; no standalone dessert import."
+      ],
+      "recordId": "recVO4Tb3bxrYedLU"
+    },
+    {
+      "name": "Taro Pudding Fresh Milk",
+      "slug": "taro-pudding-fresh-milk-sweet-talk",
+      "category": "Pudding Series",
+      "sourceProductId": "101335014",
+      "duplicateSourceIds": [
+        "87744058"
+      ],
+      "sourceName": "Taro Pudding Fresh Milk芋香布丁鲜奶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.7,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 250,
+        "sugar": 20,
+        "pudding": 70,
+        "cookedTaro": 70
+      },
+      "rawReferenceKcal": "426.400",
+      "caloriesPer100ml": "85",
+      "caloriesM": "426",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "277",
+        "597"
+      ],
+      "notes": [],
+      "recordId": "recKgkSyNmqKFswXn"
+    },
+    {
+      "name": "Golden Coco",
+      "slug": "golden-coco-sweet-talk",
+      "category": "Coco Series",
+      "sourceProductId": "16951723",
+      "duplicateSourceIds": [],
+      "sourceName": "Golden Coco 黄金香椰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 6.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "coconutWater": 180,
+        "coconutFlesh": 35,
+        "vanillaIceCream": 60,
+        "sugar": 15,
+        "crumbs": 15
+      },
+      "rawReferenceKcal": "412.80",
+      "caloriesPer100ml": "83",
+      "caloriesM": "413",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "268",
+        "578"
+      ],
+      "notes": [
+        "Coconut shake model from drink photos; nonsensical meat/ribs delivery descriptions rejected."
+      ],
+      "recordId": "recOBKyv0MTOTi0K6"
+    },
+    {
+      "name": "Pearly Coco",
+      "slug": "pearly-coco-sweet-talk",
+      "category": "Coco Series",
+      "sourceProductId": "16951724",
+      "duplicateSourceIds": [],
+      "sourceName": "Pearly Coco 珍珠香椰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 7.1,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "coconutWater": 180,
+        "coconutFlesh": 35,
+        "vanillaIceCream": 60,
+        "sugar": 15,
+        "dryTapioca": 20
+      },
+      "rawReferenceKcal": "413.90",
+      "caloriesPer100ml": "83",
+      "caloriesM": "414",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "269",
+        "579"
+      ],
+      "notes": [
+        "Coconut shake model from drink photos; nonsensical meat/ribs delivery descriptions rejected."
+      ],
+      "recordId": "rec5D7KUsjvZxVOru"
+    },
+    {
+      "name": "Red Bean Coco",
+      "slug": "red-bean-coco-sweet-talk",
+      "category": "Coco Series",
+      "sourceProductId": "16951725",
+      "duplicateSourceIds": [],
+      "sourceName": "Red Bean Coco 红豆香椰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 7.1,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "coconutWater": 180,
+        "coconutFlesh": 35,
+        "vanillaIceCream": 60,
+        "sugar": 15,
+        "sweetRedBean": 60
+      },
+      "rawReferenceKcal": "462.30",
+      "caloriesPer100ml": "92",
+      "caloriesM": "462",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "300",
+        "647"
+      ],
+      "notes": [
+        "Coconut shake model from drink photos; nonsensical meat/ribs delivery descriptions rejected."
+      ],
+      "recordId": "recWc2HpsHeaNYZeC"
+    },
+    {
+      "name": "Mango Coco",
+      "slug": "mango-coco-sweet-talk",
+      "category": "Coco Series",
+      "sourceProductId": "16951726",
+      "duplicateSourceIds": [],
+      "sourceName": "Mango Coco 芒果香椰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 7.4,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "coconutWater": 180,
+        "coconutFlesh": 35,
+        "vanillaIceCream": 60,
+        "sugar": 15,
+        "mango": 100
+      },
+      "rawReferenceKcal": "402.30",
+      "caloriesPer100ml": "80",
+      "caloriesM": "402",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "261",
+        "563"
+      ],
+      "notes": [
+        "Coconut shake model from drink photos; nonsensical meat/ribs delivery descriptions rejected."
+      ],
+      "recordId": "rechdFpHnHoRn9575"
+    },
+    {
+      "name": "Silky Coco",
+      "slug": "silky-coco-sweet-talk",
+      "category": "Coco Series",
+      "sourceProductId": "16951727",
+      "duplicateSourceIds": [],
+      "sourceName": "Silky Coco Q冻香椰",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 6.3,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "coconutWater": 180,
+        "coconutFlesh": 35,
+        "vanillaIceCream": 60,
+        "sugar": 15,
+        "coconutJelly": 60
+      },
+      "rawReferenceKcal": "402.30",
+      "caloriesPer100ml": "80",
+      "caloriesM": "402",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "261",
+        "563"
+      ],
+      "notes": [
+        "Coconut shake model from drink photos; nonsensical meat/ribs delivery descriptions rejected."
+      ],
+      "recordId": "rec08i3VSGQ7ie1hS"
+    },
+    {
+      "name": "Ice Lemon Plum Tea",
+      "slug": "ice-lemon-plum-tea-sweet-talk",
+      "category": "Fresh Lemon Series",
+      "sourceProductId": "87744078",
+      "duplicateSourceIds": [],
+      "sourceName": "Ice lemon plum tea 话梅冰柠茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "lemon": 30
+      },
+      "rawReferenceKcal": "109.700",
+      "caloriesPer100ml": "22",
+      "caloriesM": "110",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "71",
+        "154"
+      ],
+      "notes": [],
+      "recordId": "rec29FrXjIhwgn5qb"
+    },
+    {
+      "name": "Lemon Red Tea with Jelly",
+      "slug": "lemon-red-tea-with-jelly-sweet-talk",
+      "category": "Fresh Lemon Series",
+      "sourceProductId": "87744358",
+      "duplicateSourceIds": [],
+      "sourceName": "Lemon Red Tea W Jelly 柠檬爱玉红茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "aiyu": 70,
+        "lemon": 30
+      },
+      "rawReferenceKcal": "137.700",
+      "caloriesPer100ml": "28",
+      "caloriesM": "138",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "90",
+        "193"
+      ],
+      "notes": [],
+      "recordId": "reclR4zBL531hMCeT"
+    },
+    {
+      "name": "Peach Lemon Tea",
+      "slug": "peach-lemon-tea-sweet-talk",
+      "category": "Fresh Lemon Series",
+      "sourceProductId": "87744415",
+      "duplicateSourceIds": [],
+      "sourceName": "Peach Lemon Tea 蜜桃柠檬茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "lemon": 30,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "184.700",
+      "caloriesPer100ml": "37",
+      "caloriesM": "185",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "120",
+        "259"
+      ],
+      "notes": [],
+      "recordId": "recaKSre2vAgXOoOQ"
+    },
+    {
+      "name": "Passion Lemon Tea with Grapefruit",
+      "slug": "passion-lemon-tea-with-grapefruit-sweet-talk",
+      "category": "Fresh Lemon Series",
+      "sourceProductId": "87744467",
+      "duplicateSourceIds": [],
+      "sourceName": "Passion Lemon Tea W Grapefruit 百香西柚柠檬茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "tea": 250,
+        "sugar": 25,
+        "lemon": 30,
+        "grapefruit": 80,
+        "syrup": 25
+      },
+      "rawReferenceKcal": "218.300",
+      "caloriesPer100ml": "44",
+      "caloriesM": "218",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "142",
+        "306"
+      ],
+      "notes": [],
+      "recordId": "recp2q6q7eUTZpFSQ"
+    },
+    {
+      "name": "Yogurt Lemon Tea with Chia Seed",
+      "slug": "yogurt-lemon-tea-with-chia-seed-sweet-talk",
+      "category": "Fresh Lemon Series",
+      "sourceProductId": "87744446",
+      "duplicateSourceIds": [],
+      "sourceName": "Yogurt Lemon Tea W Chia seed 奇亚籽乳酸柠檬茶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "yogurt": 100,
+        "sugar": 20,
+        "chia": 8,
+        "lemon": 30
+      },
+      "rawReferenceKcal": "220.58",
+      "caloriesPer100ml": "44",
+      "caloriesM": "221",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "143",
+        "309"
+      ],
+      "notes": [],
+      "recordId": "recwe2Ekmsn2LY3Qj"
+    },
+    {
+      "name": "Oreo Chocolate Fresh Milk",
+      "slug": "oreo-chocolate-fresh-milk-sweet-talk",
+      "category": "Fresh Milk Series",
+      "sourceProductId": "15225992",
+      "duplicateSourceIds": [],
+      "sourceName": "Oreo Chocolate Fresh Milk 奥利奥巧克力鲜奶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.7,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 250,
+        "sugar": 20,
+        "oreo": 25,
+        "syrup": 20
+      },
+      "rawReferenceKcal": "420.647058823529425",
+      "caloriesPer100ml": "84",
+      "caloriesM": "421",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "273",
+        "589"
+      ],
+      "notes": [],
+      "recordId": "recIFFIXFoe7OQiR5"
+    },
+    {
+      "name": "Matcha Fresh Milk",
+      "slug": "matcha-fresh-milk-sweet-talk",
+      "category": "Fresh Milk Series",
+      "sourceProductId": "15225993",
+      "duplicateSourceIds": [],
+      "sourceName": "Matcha Fresh Milk 抹茶鲜奶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.7,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 250,
+        "sugar": 20,
+        "matcha": 3
+      },
+      "rawReferenceKcal": "252.720",
+      "caloriesPer100ml": "51",
+      "caloriesM": "253",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "164",
+        "354"
+      ],
+      "notes": [],
+      "recordId": "reccRSexzTjvh6eOI"
+    },
+    {
+      "name": "Mango Pudding Fresh Milk",
+      "slug": "mango-pudding-fresh-milk-sweet-talk",
+      "category": "Fresh Milk Series",
+      "sourceProductId": "15225994",
+      "duplicateSourceIds": [],
+      "sourceName": "Mango Pudding Fresh Milk 芒果布丁鲜奶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 6.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 250,
+        "sugar": 20,
+        "pudding": 70,
+        "mango": 100
+      },
+      "rawReferenceKcal": "387.000",
+      "caloriesPer100ml": "77",
+      "caloriesM": "387",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "252",
+        "542"
+      ],
+      "notes": [],
+      "recordId": "rec0rTlyEUNPjlF6e"
+    },
+    {
+      "name": "Purple Sweet Potatoes Fresh Milk",
+      "slug": "purple-sweet-potatoes-fresh-milk-sweet-talk",
+      "category": "Fresh Milk Series",
+      "sourceProductId": "15225996",
+      "duplicateSourceIds": [],
+      "sourceName": "Purple Sweet Potatoes Fresh Milk 紫薯鲜奶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.7,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 250,
+        "sugar": 20,
+        "sweetPotato": 80
+      },
+      "rawReferenceKcal": "315.000",
+      "caloriesPer100ml": "63",
+      "caloriesM": "315",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "205",
+        "441"
+      ],
+      "notes": [],
+      "recordId": "recxRJzEsP7DE2VsB"
+    },
+    {
+      "name": "Strawberry Fresh Milk",
+      "slug": "strawberry-fresh-milk-sweet-talk",
+      "category": "Fresh Milk Series",
+      "sourceProductId": "87740901",
+      "duplicateSourceIds": [],
+      "sourceName": "strawberry fresh milk 草莓椰冻鲜奶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 6.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 250,
+        "sugar": 20,
+        "syrup": 25,
+        "coconutJelly": 60
+      },
+      "rawReferenceKcal": "378.000",
+      "caloriesPer100ml": "76",
+      "caloriesM": "378",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "246",
+        "529"
+      ],
+      "notes": [
+        "Chinese product name specifies coconut jelly."
+      ],
+      "recordId": "recid50c5gymitZXG"
+    },
+    {
+      "name": "Brown Sugar Pudding Fresh Milk",
+      "slug": "brown-sugar-pudding-fresh-milk-sweet-talk",
+      "category": "Fresh Milk Series",
+      "sourceProductId": "15225991",
+      "duplicateSourceIds": [],
+      "sourceName": "Brown Sugar pudding Fresh Milk 黑糖布丁鲜奶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 6.5,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 250,
+        "sugar": 20,
+        "syrup": 20,
+        "pudding": 70
+      },
+      "rawReferenceKcal": "387.000",
+      "caloriesPer100ml": "77",
+      "caloriesM": "387",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "252",
+        "542"
+      ],
+      "notes": [],
+      "recordId": "recOCLLbWMnEFueQZ"
+    },
+    {
+      "name": "Brown Sugar Jelly Fresh Milk",
+      "slug": "brown-sugar-jelly-fresh-milk-sweet-talk",
+      "category": "Fresh Milk Series",
+      "sourceProductId": "101335028",
+      "duplicateSourceIds": [],
+      "sourceName": "Brown Sugar Jelly Fresh Milk黑糖Q果鲜奶",
+      "sizes": [
+        "M"
+      ],
+      "servingLabel": "Regular",
+      "referenceMl": 500,
+      "priceM": null,
+      "priceL": null,
+      "deliveryPriceExcluded": 5.7,
+      "calorieBasis": "estimated",
+      "estimatedPortions": {
+        "milk": 250,
+        "sugar": 20,
+        "syrup": 20,
+        "coconutJelly": 60
+      },
+      "rawReferenceKcal": "363.000",
+      "caloriesPer100ml": "73",
+      "caloriesM": "363",
+      "caloriesL": null,
+      "sensitivityCupKcal": [
+        "236",
+        "508"
+      ],
+      "notes": [],
+      "recordId": "recUJlHkvwCgq6C5c"
+    }
+  ],
+  "verification": {
+    "airtable": "117 records read back; exact names, slugs, categories, calories and correct linked brand verified; no prices, nutrition grades or certifications invented.",
+    "calories": "Independent Decimal sums and half-up rounding checked for all117 entries.",
+    "checks": "68 tests passed; build:verify passed; strict internal-link audit4854 pages,0 broken/noncanonical links.",
+    "builtPages": "All117 drink pages and menu numeric cells checked; unavailable prices ASCII hyphens; no Offer for blank price; menu source/estimate notes absent; hub/brand links and R2 logo verified.",
+    "responsive": "Desktop1440px and mobile390px visually inspected; page width equals viewport;9 focusable table regions scroll internally. Logo loaded at both widths without crop/distortion.",
+    "humanizerFinal": "Final review complete: product names, category labels, inherited headings/metadata, Regular label and logo alt remain factual and clear; no promotional descriptions imported.",
+    "graphify": "AST update completed."
+  },
+  "menuRecordId": "reclytSwLmqKoqjcu"
+}

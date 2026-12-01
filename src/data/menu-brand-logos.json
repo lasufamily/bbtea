@@ -178,5 +178,15 @@
     "sourcePage": "https://ir.naixue.com/media/otsf5dvj/%E5%A5%88%E9%9B%AA%E7%9A%84%E8%8C%B62026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E4%B8%9A%E7%BB%A9%E5%8F%91%E5%B8%83%E4%BC%9A.pdf",
     "sourceImage": "https://ir.naixue.com/media/otsf5dvj/%E5%A5%88%E9%9B%AA%E7%9A%84%E8%8C%B62026%E5%B9%B4%E4%B8%AD%E6%9C%9F%E4%B8%9A%E7%BB%A9%E5%8F%91%E5%B8%83%E4%BC%9A.pdf#page=1",
     "sha256": "338f414376acb4bbbd927ce11ca09c68b82ca39bb68daa179a3ea84ed5f98f1e"
+  },
+  "sweet-talk": {
+    "name": "Sweet Talk",
+    "alt": "Sweet Talk logo",
+    "url": "https://images.bbtea.sg/brands/sweet-talk-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.behance.net/gallery/113998869/Sweet-Talk-Brand-Identity",
+    "sourceImage": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_opt_1/73cc77113998869.60335716654f5.png",
+    "sha256": "775ddf79d8b6cfa3656c943141d713760323f61ea212cce0adc7748f6f120031"
   }
 }
