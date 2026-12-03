@@ -13,6 +13,7 @@ import mollyTeaServings from '../../data/molly-tea-servings.json';
 import wanpoServings from '../../data/wanpo-tea-shop-servings.json';
 import caiCaServings from '../../data/cai-ca-servings.json';
 import naisnowServings from '../../data/naisnow-tea-servings.json';
+import kenanganServings from '../../data/kenangan-coffee-servings.json';
 
 export async function getStaticPaths() {
   const [brands, drinks] = await Promise.all([getBrands(), getDrinks()]);
@@ -50,6 +51,7 @@ const isChicha = brand.slug === 'chicha-san-chen';
 const isWanpo = brand.slug === 'wanpo-tea-shop';
 const isCaiCa = brand.slug === 'cai-ca';
 const isNaisnow = brand.slug === 'naisnow-tea-formerly-naixue';
+const isKenangan = brand.slug === 'kenangan-coffee';
 const isSweetTalk = brand.slug === 'sweet-talk';
 const hasEstimatedCalories = ['itea', 'each-a-cup'].includes(brand.slug);
 
@@ -92,7 +94,12 @@ const regularPriceLabel = (drink: Drink) => {
   return serving;
 };
 
-const retailPriceParts = (drink: Drink) => isNaisnow
+const retailPriceParts = (drink: Drink) => isKenangan
+  ? (kenanganServings[drink.slug as keyof typeof kenanganServings]?.labels ?? ['Regular']).map((label, index) => {
+      const price = index === 0 ? drink.priceM : drink.priceL;
+      return `${label} ${typeof price === 'number' ? `$${price.toFixed(2)}` : '-'}`;
+    })
+  : isNaisnow
   ? (naisnowServings[drink.slug as keyof typeof naisnowServings]?.sizes ?? []).map(size => {
       const serving = naisnowServings[drink.slug as keyof typeof naisnowServings];
       const label = serving.sizes.length === 1 ? serving.servingLabel : size;
@@ -134,7 +141,7 @@ const jsonLd = {
       '@type': 'MenuItem',
       name: drink.name,
       description: drink.description,
-      ...(drink.priceM && {
+      ...(drink.priceM && !(isKenangan && kenanganServings[drink.slug as keyof typeof kenanganServings]?.startingPrice) && {
         offers: {
           '@type': 'Offer',
           priceCurrency: 'SGD',
@@ -188,7 +195,7 @@ const jsonLd = {
           </p>
           <div class="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1">
             <span class="text-sm text-[var(--color-stone-500)]">
-              {drinks.length} drink{drinks.length !== 1 ? 's' : ''}
+              {drinks.length} {isKenangan ? 'drink options' : `drink${drinks.length !== 1 ? 's' : ''}`}
             </span>
             <span class="text-sm text-[var(--color-stone-500)]">
               {groupedDrinks.length} categor{groupedDrinks.length === 1 ? 'y' : 'ies'}
@@ -197,7 +204,7 @@ const jsonLd = {
               View brand profile
             </a>
           </div>
-          {!isMollyTea && !isChicha && !isWanpo && !isCaiCa && <div class="pt-3">
+          {!isKenangan && !isMollyTea && !isChicha && !isWanpo && !isCaiCa && <div class="pt-3">
             <PreferredSource compact />
           </div>}
         </div>
@@ -226,8 +233,8 @@ const jsonLd = {
               <th scope="col" class="p-4">Drink</th>
               <th scope="col" class="p-4">{brand.slug === 'chapanda' ? 'Delivery prices (SGD)' : isHeytea ? 'Prices (SGD)' : 'Listed prices (SGD)'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml'}</th>
-              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : (isMollyTea || isChicha || isCaiCa || isSweetTalk) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup'}</th>
-              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : 'Calories per L cup'}</th>
+              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : (isKenangan || isMollyTea || isChicha || isCaiCa || isSweetTalk) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup'}</th>
+              <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : isKenangan ? 'Calories per large serving' : 'Calories per L cup'}</th>
               {hasEstimatedCalories && group.drinks.some(drink => typeof drink.priceOneLitre === 'number') && <th scope="col" class="p-4">Estimated calories per 1 litre</th>}
               <th scope="col" class="p-4">Nutri-Grade</th>
               <th scope="col" class="p-4">Healthier Choice Type</th>

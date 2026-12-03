@@ -188,5 +188,15 @@
     "sourcePage": "https://www.behance.net/gallery/113998869/Sweet-Talk-Brand-Identity",
     "sourceImage": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_opt_1/73cc77113998869.60335716654f5.png",
     "sha256": "775ddf79d8b6cfa3656c943141d713760323f61ea212cce0adc7748f6f120031"
+  },
+  "kenangan-coffee": {
+    "name": "Kenangan Coffee",
+    "alt": "Kenangan Coffee logo",
+    "url": "https://images.bbtea.sg/brands/kenangan-coffee-heart-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://kenanganglobal.com/sg/menu",
+    "sourceImage": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/brand-logo.png",
+    "sha256": "f461bd609c1d0c07111a7266dc09970e446a47f9838d4177f9d5381efd6ded1b"
   }
 }

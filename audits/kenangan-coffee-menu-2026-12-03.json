@@ -1,0 +1,4097 @@
+{
+  "requestId": "01a23c83-af53-7942-aedb-c7592bd5b0bd:kenangan-coffee-menu",
+  "checkedDate": "2026-12-03",
+  "brandId": "recHfkNVPGeGgnEuy",
+  "brandSlug": "kenangan-coffee",
+  "sources": {
+    "officialMenu": "https://kenanganglobal.com/sg/menu",
+    "officialMenuData": "https://kenanganglobal.com/_site-data/menu/sg",
+    "preparations": "https://www.kenangancoffee.sg/our-menu-1",
+    "board": "https://tampinesmall.com/media/food/kenangan-coffee-tampines-mall-29118",
+    "boardImage": "https://assets.shopy.page/tampinesmall/shop_images/kenangan-coffee-tampines-mall_kenangan-coffee-tampines-mall_2ab98b48_processed.jpg",
+    "boardDate": "2025-07-26",
+    "retailCrosscheck": "https://makancentral.com/shop/kenangan-coffee-raffles-city",
+    "guide": "https://www.idntimes.com/food/dining-guide/daftar-menu-dan-harga-kopi-kenangan-singapura-00-mk1yf-lknn64",
+    "guideDate": "2026-11-16",
+    "milk": "https://www.hpb.gov.sg/docs/default-source/pdf/english---industry-guidance-document-%28april-2022%29.pdf",
+    "cream": "https://www.anchorfoodprofessionals.com/nz/en/our-products/cream/anchor-fresh-cream.html",
+    "condensed": "https://www.eaglebrand.com/product/sweetened-condensed-milk/",
+    "fruit": "https://monin.us/products/strawberry-fruit-puree",
+    "chocolate": "https://monin.us/products/dark-chocolate-sauce-1",
+    "comparatorRejected": "https://www.fatsecret.co.id/kalori-gizi/kopi-kenangan",
+    "logo": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/brand-logo.png"
+  },
+  "coverage": {
+    "currentDistinctDrinks": 50,
+    "records": 103,
+    "excluded": "Food, beans, merchandise and bundles excluded. Cold brew category absent from live official data; no old cold brews or discontinued frappes imported. Duplicate Tiramiss-u listings deduplicated by official ID."
+  },
+  "priceResearch": "Official Singapore site explicitly publishes lowest store retail prices, not delivery prices. Board and Raffles City trace hot S and iced S preparations. Old R/L board prices and conflicting 16 Nov guide ranges not reliable current exact prices: omitted. The current minimum is retained with a From label where its size is unspecified; no fixed-price structured-data offer. No size premium inferred. Availability can vary by outlet; S/R/L carried only for matching board-supported beverages.",
+  "nutritionResearch": "Official live menu nutrition fields all null; no matching Singapore nutrition sheet/calculator found after official, brand-site and third-party searches. Indonesian bottled products, India recipes and Malaysian unsourced estimates rejected as matching Singapore data. All cup values except plain water are ingredient models, not measurements.",
+  "method": {
+    "energyPerUnit": {
+      "milk": 0.64,
+      "coffee": 0.02,
+      "tea": 0.004,
+      "sugar": 4,
+      "cream": 3.52,
+      "condensed": 3.3333333333333335,
+      "syrup": 3.2,
+      "chocolate": 3.3333333333333335,
+      "fruit": 3.3333333333333335,
+      "avocado": 1.6,
+      "sesame": 5.7,
+      "pistachio": 5.6,
+      "matcha": 3.2,
+      "biscuit": 4.7,
+      "creamCheese": 3.4,
+      "water": 0
+    },
+    "units": "g for solids, ml for liquids; kcal per unit. HPB milk64/100ml; Anchor cream352/100ml; Eagle condensed130/39g; Monin fruit100/30ml, chocolate50/15ml. Suppliers are comparators, not claims about Kenangan suppliers. Generic syrup/sesame/pistachio/avocado/matcha/biscuit/cream-cheese/coffee/tea coefficients are rounded food-composition proxies, not brand measurements.",
+    "preparation": "Standard sweetness, dairy milk, included cream where modelled. Assumed ingredient portions at base volume shown per record; no exact recipes claimed. Tea/water and ice fill remaining cup capacity. Ratios scale linearly only within this explicit model; real recipes can differ by size. New products use nominal355ml; no claim that this is a published size.",
+    "volume": "Photographed Singapore board: hot S8oz R12oz L16oz; iced S12oz R16oz L20oz. Nominal237/355/473/591ml (rounded US fl oz). Shot30ml and bottle500ml are modelling assumptions. Bottle volume omitted from public headings. Not universal bubble tea480/700ml.",
+    "rounding": "Sum unrounded ingredient quantities*energy; cup totals round half up to whole kcal. Per100ml uses unrounded base total then rounds whole kcal. Do not recalculate cup values from rounded per100ml.",
+    "uncertainty": "70%-140% ingredient-energy sensitivity per serving, illustrative rather than confidence interval or guaranteed bound. Unknown supplier, dairy blend, sugar and topping portions may exceed it; nominal volumes for unspecified preparations may differ by25%.",
+    "sampleSize": "Zero target drinks measured; deterministic recipe reconstruction; no p values, statistical tests or inferential confidence intervals.",
+    "arsValidation": "ANALYZED. All11 statistical fallacy types reviewed. No grouping, population inference, conditioning, diagnostic tests, longitudinal comparison, attrition, significance selection or causality claims: not applicable. Model-choice risk applies and is recorded as portions plus sensitivity. Arithmetic independently checked before delivery."
+  },
+  "humanizerReview": {
+    "draft": "Official product names plus factual Small/Hot/Iced distinctions, serving labels and Kenangan Coffee logo alt; descriptions left absent rather than inventing recipes.",
+    "antiAiPass": "No promotional superlatives, unsupported health claims, invented experiences or attribution text. From retained for unspecified minimum prices.",
+    "final": "Names, categories, inherited page metadata, price labels, calorie headings and logo alt reviewed; no calorie estimate labels or explanations in public pages."
+  },
+  "records": [
+    {
+      "officialId": 4362,
+      "officialName": "Single Origin Flat White",
+      "slug": "kenangan-coffee-single-origin-flat-white",
+      "fields": {
+        "Drink Name": "Single Origin Flat White",
+        "Slug": "kenangan-coffee-single-origin-flat-white",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Kenangan Juwara Single Origin",
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "116",
+        "Retail Price (M)": 5.7
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "coffee": 30
+      },
+      "rawBaseKcal": 115.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          81,
+          162
+        ],
+        null
+      ],
+      "recordId": "recp9Ld2u2OaZ9ai8"
+    },
+    {
+      "officialId": 4359,
+      "officialName": "Single Origin Americano",
+      "slug": "kenangan-coffee-single-origin-americano",
+      "fields": {
+        "Drink Name": "Single Origin Americano",
+        "Slug": "kenangan-coffee-single-origin-americano",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Kenangan Juwara Single Origin",
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1",
+        "Retail Price (M)": 5.2
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "coffee": 60
+      },
+      "rawBaseKcal": 1.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          1,
+          2
+        ],
+        null
+      ],
+      "recordId": "recRZBZfP3jAJ4TdE"
+    },
+    {
+      "officialId": 4361,
+      "officialName": "Single Origin Shaken Espresso",
+      "slug": "kenangan-coffee-single-origin-shaken-espresso",
+      "fields": {
+        "Drink Name": "Single Origin Shaken Espresso",
+        "Slug": "kenangan-coffee-single-origin-shaken-espresso",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Kenangan Juwara Single Origin",
+        "Calories per 100ml (kcal)": "17",
+        "Calories per M cup (kcal)": "61",
+        "Retail Price (M)": 6.4
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "coffee": 60,
+        "sugar": 15
+      },
+      "rawBaseKcal": 61.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          43,
+          86
+        ],
+        null
+      ],
+      "recordId": "reclhvovCqodh2D7d"
+    },
+    {
+      "officialId": 4639,
+      "officialName": "Tiramisu Latte",
+      "slug": "kenangan-coffee-tiramisu-latte",
+      "fields": {
+        "Drink Name": "Tiramisu Latte",
+        "Slug": "kenangan-coffee-tiramisu-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "76",
+        "Calories per M cup (kcal)": "270",
+        "Retail Price (M)": 6.4
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 15,
+        "cream": 25,
+        "biscuit": 8
+      },
+      "rawBaseKcal": 270.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          189,
+          378
+        ],
+        null
+      ],
+      "recordId": "recxtdEe3K83x0Iot"
+    },
+    {
+      "officialId": 4412,
+      "officialName": "Korean Black Sesame Latte",
+      "slug": "kenangan-coffee-korean-black-sesame-latte",
+      "fields": {
+        "Drink Name": "Korean Black Sesame Latte",
+        "Slug": "kenangan-coffee-korean-black-sesame-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "68",
+        "Calories per M cup (kcal)": "242",
+        "Retail Price (M)": 5.9
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "sesame": 15,
+        "sugar": 15
+      },
+      "rawBaseKcal": 242.1,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          169,
+          339
+        ],
+        null
+      ],
+      "recordId": "recEmnG5GVxgXRJWn"
+    },
+    {
+      "officialId": 4086,
+      "officialName": "Espresso",
+      "slug": "kenangan-coffee-espresso",
+      "fields": {
+        "Drink Name": "Espresso",
+        "Slug": "kenangan-coffee-espresso",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "2",
+        "Calories per M cup (kcal)": "1",
+        "Retail Price (M)": 2.9
+      },
+      "volumesMl": [
+        30,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 30,
+      "assumedIngredients": {
+        "coffee": 30
+      },
+      "rawBaseKcal": 0.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting retail price; single espresso",
+      "sensitivityKcal": [
+        [
+          0,
+          1
+        ],
+        null
+      ],
+      "recordId": "recySVnBKlMJ1XhCJ"
+    },
+    {
+      "officialId": 4087,
+      "officialName": "Latte",
+      "slug": "kenangan-coffee-small-hot-latte",
+      "fields": {
+        "Drink Name": "Small Hot Latte",
+        "Slug": "kenangan-coffee-small-hot-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "49",
+        "Calories per M cup (kcal)": "116",
+        "Retail Price (M)": 4.5
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 180,
+        "coffee": 30
+      },
+      "rawBaseKcal": 115.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          81,
+          162
+        ],
+        null
+      ],
+      "recordId": "recUUYvmx1Ia8isQY"
+    },
+    {
+      "officialId": 4087,
+      "officialName": "Latte",
+      "slug": "kenangan-coffee-hot-latte",
+      "fields": {
+        "Drink Name": "Hot Latte",
+        "Slug": "kenangan-coffee-hot-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "49",
+        "Calories per M cup (kcal)": "173",
+        "Calories per L cup (kcal)": "231"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 180,
+        "coffee": 30
+      },
+      "rawBaseKcal": 115.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          121,
+          243
+        ],
+        [
+          162,
+          324
+        ]
+      ],
+      "recordId": "rec0YY8GQohKptzle"
+    },
+    {
+      "officialId": 4087,
+      "officialName": "Latte",
+      "slug": "kenangan-coffee-small-iced-latte",
+      "fields": {
+        "Drink Name": "Small Iced Latte",
+        "Slug": "kenangan-coffee-small-iced-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "116"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "coffee": 30
+      },
+      "rawBaseKcal": 115.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          81,
+          162
+        ],
+        null
+      ],
+      "recordId": "recPWacRHY2rzAOqu"
+    },
+    {
+      "officialId": 4087,
+      "officialName": "Latte",
+      "slug": "kenangan-coffee-iced-latte",
+      "fields": {
+        "Drink Name": "Iced Latte",
+        "Slug": "kenangan-coffee-iced-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "154",
+        "Calories per L cup (kcal)": "193"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "coffee": 30
+      },
+      "rawBaseKcal": 115.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          108,
+          216
+        ],
+        [
+          135,
+          270
+        ]
+      ],
+      "recordId": "reckwp9togWnMDut0"
+    },
+    {
+      "officialId": 4088,
+      "officialName": "Cappuccino",
+      "slug": "kenangan-coffee-small-hot-cappuccino",
+      "fields": {
+        "Drink Name": "Small Hot Cappuccino",
+        "Slug": "kenangan-coffee-small-hot-cappuccino",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "38",
+        "Calories per M cup (kcal)": "90",
+        "Retail Price (M)": 4.5
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 140,
+        "coffee": 30
+      },
+      "rawBaseKcal": 90.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          63,
+          126
+        ],
+        null
+      ],
+      "recordId": "rec02tOW8QjO5wD2D"
+    },
+    {
+      "officialId": 4088,
+      "officialName": "Cappuccino",
+      "slug": "kenangan-coffee-hot-cappuccino",
+      "fields": {
+        "Drink Name": "Hot Cappuccino",
+        "Slug": "kenangan-coffee-hot-cappuccino",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "38",
+        "Calories per M cup (kcal)": "135",
+        "Calories per L cup (kcal)": "180"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 140,
+        "coffee": 30
+      },
+      "rawBaseKcal": 90.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          95,
+          189
+        ],
+        [
+          126,
+          252
+        ]
+      ],
+      "recordId": "reclwEh5IyA5IRyrb"
+    },
+    {
+      "officialId": 4088,
+      "officialName": "Cappuccino",
+      "slug": "kenangan-coffee-small-iced-cappuccino",
+      "fields": {
+        "Drink Name": "Small Iced Cappuccino",
+        "Slug": "kenangan-coffee-small-iced-cappuccino",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "25",
+        "Calories per M cup (kcal)": "90"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 140,
+        "coffee": 30
+      },
+      "rawBaseKcal": 90.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          63,
+          126
+        ],
+        null
+      ],
+      "recordId": "recDMHtb5zbKXPUm6"
+    },
+    {
+      "officialId": 4088,
+      "officialName": "Cappuccino",
+      "slug": "kenangan-coffee-iced-cappuccino",
+      "fields": {
+        "Drink Name": "Iced Cappuccino",
+        "Slug": "kenangan-coffee-iced-cappuccino",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "25",
+        "Calories per M cup (kcal)": "120",
+        "Calories per L cup (kcal)": "150"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 140,
+        "coffee": 30
+      },
+      "rawBaseKcal": 90.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          84,
+          168
+        ],
+        [
+          105,
+          210
+        ]
+      ],
+      "recordId": "reciKUp1R8LPvaBvt"
+    },
+    {
+      "officialId": 4089,
+      "officialName": "Kenangan Latte",
+      "slug": "kenangan-coffee-small-hot-kenangan-latte",
+      "fields": {
+        "Drink Name": "Small Hot Kenangan Latte",
+        "Slug": "kenangan-coffee-small-hot-kenangan-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "66",
+        "Calories per M cup (kcal)": "157",
+        "Retail Price (M)": 4.9
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "sugar": 15
+      },
+      "rawBaseKcal": 156.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          110,
+          219
+        ],
+        null
+      ],
+      "recordId": "recHGNAFfIleHnaPu"
+    },
+    {
+      "officialId": 4089,
+      "officialName": "Kenangan Latte",
+      "slug": "kenangan-coffee-hot-kenangan-latte",
+      "fields": {
+        "Drink Name": "Hot Kenangan Latte",
+        "Slug": "kenangan-coffee-hot-kenangan-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "66",
+        "Calories per M cup (kcal)": "235",
+        "Calories per L cup (kcal)": "313"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "sugar": 15
+      },
+      "rawBaseKcal": 156.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          164,
+          328
+        ],
+        [
+          219,
+          438
+        ]
+      ],
+      "recordId": "rec5FVEOOQzOAeIrY"
+    },
+    {
+      "officialId": 4089,
+      "officialName": "Kenangan Latte",
+      "slug": "kenangan-coffee-small-iced-kenangan-latte",
+      "fields": {
+        "Drink Name": "Small Iced Kenangan Latte",
+        "Slug": "kenangan-coffee-small-iced-kenangan-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "44",
+        "Calories per M cup (kcal)": "157"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "sugar": 15
+      },
+      "rawBaseKcal": 156.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          110,
+          219
+        ],
+        null
+      ],
+      "recordId": "rec06fEj4O7m5izLd"
+    },
+    {
+      "officialId": 4089,
+      "officialName": "Kenangan Latte",
+      "slug": "kenangan-coffee-iced-kenangan-latte",
+      "fields": {
+        "Drink Name": "Iced Kenangan Latte",
+        "Slug": "kenangan-coffee-iced-kenangan-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "44",
+        "Calories per M cup (kcal)": "209",
+        "Calories per L cup (kcal)": "261"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "sugar": 15
+      },
+      "rawBaseKcal": 156.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          146,
+          292
+        ],
+        [
+          182,
+          365
+        ]
+      ],
+      "recordId": "recqOyGvR5FQJGfTH"
+    },
+    {
+      "officialId": 4090,
+      "officialName": "Americano",
+      "slug": "kenangan-coffee-small-hot-americano",
+      "fields": {
+        "Drink Name": "Small Hot Americano",
+        "Slug": "kenangan-coffee-small-hot-americano",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "1",
+        "Calories per M cup (kcal)": "1",
+        "Retail Price (M)": 3.9
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "coffee": 60
+      },
+      "rawBaseKcal": 1.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          1,
+          2
+        ],
+        null
+      ],
+      "recordId": "rec4LRcaIS6mxH6wM"
+    },
+    {
+      "officialId": 4090,
+      "officialName": "Americano",
+      "slug": "kenangan-coffee-hot-americano",
+      "fields": {
+        "Drink Name": "Hot Americano",
+        "Slug": "kenangan-coffee-hot-americano",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "1",
+        "Calories per M cup (kcal)": "2",
+        "Calories per L cup (kcal)": "2"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "coffee": 60
+      },
+      "rawBaseKcal": 1.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "recordId": "recmALCgMs9ty36wa"
+    },
+    {
+      "officialId": 4090,
+      "officialName": "Americano",
+      "slug": "kenangan-coffee-small-iced-americano",
+      "fields": {
+        "Drink Name": "Small Iced Americano",
+        "Slug": "kenangan-coffee-small-iced-americano",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "coffee": 60
+      },
+      "rawBaseKcal": 1.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          1,
+          2
+        ],
+        null
+      ],
+      "recordId": "recVL5NrkI5SKzUyd"
+    },
+    {
+      "officialId": 4090,
+      "officialName": "Americano",
+      "slug": "kenangan-coffee-iced-americano",
+      "fields": {
+        "Drink Name": "Iced Americano",
+        "Slug": "kenangan-coffee-iced-americano",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "2",
+        "Calories per L cup (kcal)": "2"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "coffee": 60
+      },
+      "rawBaseKcal": 1.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "recordId": "recXECCmDqCqIv2b0"
+    },
+    {
+      "officialId": 4091,
+      "officialName": "Creamy Latte",
+      "slug": "kenangan-coffee-small-hot-creamy-latte",
+      "fields": {
+        "Drink Name": "Small Hot Creamy Latte",
+        "Slug": "kenangan-coffee-small-hot-creamy-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "78",
+        "Calories per M cup (kcal)": "185",
+        "Retail Price (M)": 4.9
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "cream": 25
+      },
+      "rawBaseKcal": 184.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          129,
+          258
+        ],
+        null
+      ],
+      "recordId": "recps580YLFEwJ9ju"
+    },
+    {
+      "officialId": 4091,
+      "officialName": "Creamy Latte",
+      "slug": "kenangan-coffee-hot-creamy-latte",
+      "fields": {
+        "Drink Name": "Hot Creamy Latte",
+        "Slug": "kenangan-coffee-hot-creamy-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "78",
+        "Calories per M cup (kcal)": "277",
+        "Calories per L cup (kcal)": "368"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "cream": 25
+      },
+      "rawBaseKcal": 184.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          194,
+          387
+        ],
+        [
+          258,
+          516
+        ]
+      ],
+      "recordId": "rechptZFJ1C7GI3CD"
+    },
+    {
+      "officialId": 4091,
+      "officialName": "Creamy Latte",
+      "slug": "kenangan-coffee-small-iced-creamy-latte",
+      "fields": {
+        "Drink Name": "Small Iced Creamy Latte",
+        "Slug": "kenangan-coffee-small-iced-creamy-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "52",
+        "Calories per M cup (kcal)": "185"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "cream": 25
+      },
+      "rawBaseKcal": 184.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          129,
+          258
+        ],
+        null
+      ],
+      "recordId": "recqGzCz2QQZZNwXL"
+    },
+    {
+      "officialId": 4091,
+      "officialName": "Creamy Latte",
+      "slug": "kenangan-coffee-iced-creamy-latte",
+      "fields": {
+        "Drink Name": "Iced Creamy Latte",
+        "Slug": "kenangan-coffee-iced-creamy-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "52",
+        "Calories per M cup (kcal)": "246",
+        "Calories per L cup (kcal)": "307"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "cream": 25
+      },
+      "rawBaseKcal": 184.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          172,
+          344
+        ],
+        [
+          215,
+          430
+        ]
+      ],
+      "recordId": "rec4uxmE811tgKsZa"
+    },
+    {
+      "officialId": 4092,
+      "officialName": "Creamy Aren Latte",
+      "slug": "kenangan-coffee-small-hot-creamy-aren-latte",
+      "fields": {
+        "Drink Name": "Small Hot Creamy Aren Latte",
+        "Slug": "kenangan-coffee-small-hot-creamy-aren-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "103",
+        "Calories per M cup (kcal)": "245",
+        "Retail Price (M)": 4.9
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "cream": 25,
+        "sugar": 15
+      },
+      "rawBaseKcal": 244.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          171,
+          342
+        ],
+        null
+      ],
+      "recordId": "recC9eJNuMtS751hO"
+    },
+    {
+      "officialId": 4092,
+      "officialName": "Creamy Aren Latte",
+      "slug": "kenangan-coffee-hot-creamy-aren-latte",
+      "fields": {
+        "Drink Name": "Hot Creamy Aren Latte",
+        "Slug": "kenangan-coffee-hot-creamy-aren-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "103",
+        "Calories per M cup (kcal)": "366",
+        "Calories per L cup (kcal)": "488"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "cream": 25,
+        "sugar": 15
+      },
+      "rawBaseKcal": 244.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          256,
+          513
+        ],
+        [
+          342,
+          683
+        ]
+      ],
+      "recordId": "recijRATmV99NTN6L"
+    },
+    {
+      "officialId": 4092,
+      "officialName": "Creamy Aren Latte",
+      "slug": "kenangan-coffee-small-iced-creamy-aren-latte",
+      "fields": {
+        "Drink Name": "Small Iced Creamy Aren Latte",
+        "Slug": "kenangan-coffee-small-iced-creamy-aren-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "69",
+        "Calories per M cup (kcal)": "245"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "cream": 25,
+        "sugar": 15
+      },
+      "rawBaseKcal": 244.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          171,
+          342
+        ],
+        null
+      ],
+      "recordId": "recSyjicRfWGwLiGL"
+    },
+    {
+      "officialId": 4092,
+      "officialName": "Creamy Aren Latte",
+      "slug": "kenangan-coffee-iced-creamy-aren-latte",
+      "fields": {
+        "Drink Name": "Iced Creamy Aren Latte",
+        "Slug": "kenangan-coffee-iced-creamy-aren-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "69",
+        "Calories per M cup (kcal)": "326",
+        "Calories per L cup (kcal)": "407"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "cream": 25,
+        "sugar": 15
+      },
+      "rawBaseKcal": 244.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          228,
+          456
+        ],
+        [
+          285,
+          570
+        ]
+      ],
+      "recordId": "rec05fE8pL8L0ASit"
+    },
+    {
+      "officialId": 4093,
+      "officialName": "Caramel Latte",
+      "slug": "kenangan-coffee-small-hot-caramel-latte",
+      "fields": {
+        "Drink Name": "Small Hot Caramel Latte",
+        "Slug": "kenangan-coffee-small-hot-caramel-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "68",
+        "Calories per M cup (kcal)": "161",
+        "Retail Price (M)": 4.9
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          112,
+          225
+        ],
+        null
+      ],
+      "recordId": "rec5i6Aral7TqW8jG"
+    },
+    {
+      "officialId": 4093,
+      "officialName": "Caramel Latte",
+      "slug": "kenangan-coffee-hot-caramel-latte",
+      "fields": {
+        "Drink Name": "Hot Caramel Latte",
+        "Slug": "kenangan-coffee-hot-caramel-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "68",
+        "Calories per M cup (kcal)": "241",
+        "Calories per L cup (kcal)": "321"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          168,
+          337
+        ],
+        [
+          224,
+          449
+        ]
+      ],
+      "recordId": "recaoKgs1ghjUtnGH"
+    },
+    {
+      "officialId": 4093,
+      "officialName": "Caramel Latte",
+      "slug": "kenangan-coffee-small-iced-caramel-latte",
+      "fields": {
+        "Drink Name": "Small Iced Caramel Latte",
+        "Slug": "kenangan-coffee-small-iced-caramel-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "161"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          112,
+          225
+        ],
+        null
+      ],
+      "recordId": "recGon9KQSAEWnJfr"
+    },
+    {
+      "officialId": 4093,
+      "officialName": "Caramel Latte",
+      "slug": "kenangan-coffee-iced-caramel-latte",
+      "fields": {
+        "Drink Name": "Iced Caramel Latte",
+        "Slug": "kenangan-coffee-iced-caramel-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "214",
+        "Calories per L cup (kcal)": "267"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          150,
+          300
+        ],
+        [
+          187,
+          374
+        ]
+      ],
+      "recordId": "rec0pWo9tYeEAtyn3"
+    },
+    {
+      "officialId": 4094,
+      "officialName": "Vanilla Latte",
+      "slug": "kenangan-coffee-small-hot-vanilla-latte",
+      "fields": {
+        "Drink Name": "Small Hot Vanilla Latte",
+        "Slug": "kenangan-coffee-small-hot-vanilla-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "68",
+        "Calories per M cup (kcal)": "161",
+        "Retail Price (M)": 4.9
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          112,
+          225
+        ],
+        null
+      ],
+      "recordId": "recN4Mw8Fg1JuvQQv"
+    },
+    {
+      "officialId": 4094,
+      "officialName": "Vanilla Latte",
+      "slug": "kenangan-coffee-hot-vanilla-latte",
+      "fields": {
+        "Drink Name": "Hot Vanilla Latte",
+        "Slug": "kenangan-coffee-hot-vanilla-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "68",
+        "Calories per M cup (kcal)": "241",
+        "Calories per L cup (kcal)": "321"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          168,
+          337
+        ],
+        [
+          224,
+          449
+        ]
+      ],
+      "recordId": "recq1Ksq2A8WKlkMG"
+    },
+    {
+      "officialId": 4094,
+      "officialName": "Vanilla Latte",
+      "slug": "kenangan-coffee-small-iced-vanilla-latte",
+      "fields": {
+        "Drink Name": "Small Iced Vanilla Latte",
+        "Slug": "kenangan-coffee-small-iced-vanilla-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "161"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          112,
+          225
+        ],
+        null
+      ],
+      "recordId": "reckBp5HyEbh4LBIV"
+    },
+    {
+      "officialId": 4094,
+      "officialName": "Vanilla Latte",
+      "slug": "kenangan-coffee-iced-vanilla-latte",
+      "fields": {
+        "Drink Name": "Iced Vanilla Latte",
+        "Slug": "kenangan-coffee-iced-vanilla-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "214",
+        "Calories per L cup (kcal)": "267"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          150,
+          300
+        ],
+        [
+          187,
+          374
+        ]
+      ],
+      "recordId": "recFu2SHuaMMsLR8G"
+    },
+    {
+      "officialId": 4095,
+      "officialName": "Hazelnut Latte",
+      "slug": "kenangan-coffee-small-hot-hazelnut-latte",
+      "fields": {
+        "Drink Name": "Small Hot Hazelnut Latte",
+        "Slug": "kenangan-coffee-small-hot-hazelnut-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "68",
+        "Calories per M cup (kcal)": "161",
+        "Retail Price (M)": 4.9
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          112,
+          225
+        ],
+        null
+      ],
+      "recordId": "recKtWn4jRr6AB1lx"
+    },
+    {
+      "officialId": 4095,
+      "officialName": "Hazelnut Latte",
+      "slug": "kenangan-coffee-hot-hazelnut-latte",
+      "fields": {
+        "Drink Name": "Hot Hazelnut Latte",
+        "Slug": "kenangan-coffee-hot-hazelnut-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "68",
+        "Calories per M cup (kcal)": "241",
+        "Calories per L cup (kcal)": "321"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          168,
+          337
+        ],
+        [
+          224,
+          449
+        ]
+      ],
+      "recordId": "recc5Dr66Io5h5wsh"
+    },
+    {
+      "officialId": 4095,
+      "officialName": "Hazelnut Latte",
+      "slug": "kenangan-coffee-small-iced-hazelnut-latte",
+      "fields": {
+        "Drink Name": "Small Iced Hazelnut Latte",
+        "Slug": "kenangan-coffee-small-iced-hazelnut-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "161"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          112,
+          225
+        ],
+        null
+      ],
+      "recordId": "recvVPQKCqYa2O3lB"
+    },
+    {
+      "officialId": 4095,
+      "officialName": "Hazelnut Latte",
+      "slug": "kenangan-coffee-iced-hazelnut-latte",
+      "fields": {
+        "Drink Name": "Iced Hazelnut Latte",
+        "Slug": "kenangan-coffee-iced-hazelnut-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "214",
+        "Calories per L cup (kcal)": "267"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20
+      },
+      "rawBaseKcal": 160.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          150,
+          300
+        ],
+        [
+          187,
+          374
+        ]
+      ],
+      "recordId": "rec1WiMIQkBLzrv0N"
+    },
+    {
+      "officialId": 4096,
+      "officialName": "Salted Caramel Macchiato",
+      "slug": "kenangan-coffee-small-hot-salted-caramel-macchiato",
+      "fields": {
+        "Drink Name": "Small Hot Salted Caramel Macchiato",
+        "Slug": "kenangan-coffee-small-hot-salted-caramel-macchiato",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "90",
+        "Calories per M cup (kcal)": "213",
+        "Retail Price (M)": 5.5
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20,
+        "cream": 15
+      },
+      "rawBaseKcal": 213.4,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          149,
+          299
+        ],
+        null
+      ],
+      "recordId": "reclkRburcaefbgZf"
+    },
+    {
+      "officialId": 4096,
+      "officialName": "Salted Caramel Macchiato",
+      "slug": "kenangan-coffee-hot-salted-caramel-macchiato",
+      "fields": {
+        "Drink Name": "Hot Salted Caramel Macchiato",
+        "Slug": "kenangan-coffee-hot-salted-caramel-macchiato",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "90",
+        "Calories per M cup (kcal)": "320",
+        "Calories per L cup (kcal)": "426"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20,
+        "cream": 15
+      },
+      "rawBaseKcal": 213.4,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          224,
+          448
+        ],
+        [
+          298,
+          596
+        ]
+      ],
+      "recordId": "recEPKnleCacVuJXF"
+    },
+    {
+      "officialId": 4096,
+      "officialName": "Salted Caramel Macchiato",
+      "slug": "kenangan-coffee-small-iced-salted-caramel-macchiato",
+      "fields": {
+        "Drink Name": "Small Iced Salted Caramel Macchiato",
+        "Slug": "kenangan-coffee-small-iced-salted-caramel-macchiato",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "60",
+        "Calories per M cup (kcal)": "213"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20,
+        "cream": 15
+      },
+      "rawBaseKcal": 213.4,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          149,
+          299
+        ],
+        null
+      ],
+      "recordId": "recohnC4LnJQMCT1A"
+    },
+    {
+      "officialId": 4096,
+      "officialName": "Salted Caramel Macchiato",
+      "slug": "kenangan-coffee-iced-salted-caramel-macchiato",
+      "fields": {
+        "Drink Name": "Iced Salted Caramel Macchiato",
+        "Slug": "kenangan-coffee-iced-salted-caramel-macchiato",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "60",
+        "Calories per M cup (kcal)": "284",
+        "Calories per L cup (kcal)": "355"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 20,
+        "cream": 15
+      },
+      "rawBaseKcal": 213.4,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          199,
+          398
+        ],
+        [
+          249,
+          497
+        ]
+      ],
+      "recordId": "recB56mvV0jk84E6B"
+    },
+    {
+      "officialId": 4097,
+      "officialName": "Mocha",
+      "slug": "kenangan-coffee-small-hot-mocha",
+      "fields": {
+        "Drink Name": "Small Hot Mocha",
+        "Slug": "kenangan-coffee-small-hot-mocha",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "93",
+        "Calories per M cup (kcal)": "220",
+        "Retail Price (M)": 6
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 130,
+        "coffee": 30,
+        "chocolate": 25,
+        "cream": 15
+      },
+      "rawBaseKcal": 219.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          154,
+          308
+        ],
+        null
+      ],
+      "recordId": "recD3oG42PddqTxJR"
+    },
+    {
+      "officialId": 4097,
+      "officialName": "Mocha",
+      "slug": "kenangan-coffee-hot-mocha",
+      "fields": {
+        "Drink Name": "Hot Mocha",
+        "Slug": "kenangan-coffee-hot-mocha",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "93",
+        "Calories per M cup (kcal)": "329",
+        "Calories per L cup (kcal)": "439"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 130,
+        "coffee": 30,
+        "chocolate": 25,
+        "cream": 15
+      },
+      "rawBaseKcal": 219.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          231,
+          461
+        ],
+        [
+          307,
+          615
+        ]
+      ],
+      "recordId": "recXgnwbdnbBcd1Yy"
+    },
+    {
+      "officialId": 4097,
+      "officialName": "Mocha",
+      "slug": "kenangan-coffee-small-iced-mocha",
+      "fields": {
+        "Drink Name": "Small Iced Mocha",
+        "Slug": "kenangan-coffee-small-iced-mocha",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "62",
+        "Calories per M cup (kcal)": "220"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 130,
+        "coffee": 30,
+        "chocolate": 25,
+        "cream": 15
+      },
+      "rawBaseKcal": 219.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          154,
+          308
+        ],
+        null
+      ],
+      "recordId": "recTW4J83PuwmtTwk"
+    },
+    {
+      "officialId": 4097,
+      "officialName": "Mocha",
+      "slug": "kenangan-coffee-iced-mocha",
+      "fields": {
+        "Drink Name": "Iced Mocha",
+        "Slug": "kenangan-coffee-iced-mocha",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "62",
+        "Calories per M cup (kcal)": "293",
+        "Calories per L cup (kcal)": "366"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 130,
+        "coffee": 30,
+        "chocolate": 25,
+        "cream": 15
+      },
+      "rawBaseKcal": 219.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          205,
+          410
+        ],
+        [
+          256,
+          513
+        ]
+      ],
+      "recordId": "recMGAjM0FPSoj6ui"
+    },
+    {
+      "officialId": 4098,
+      "officialName": "Avocado Coffee",
+      "slug": "kenangan-coffee-small-avocado-coffee",
+      "fields": {
+        "Drink Name": "Small Avocado Coffee",
+        "Slug": "kenangan-coffee-small-avocado-coffee",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "72",
+        "Calories per M cup (kcal)": "256",
+        "Retail Price (M)": 6.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 120,
+        "coffee": 30,
+        "avocado": 70,
+        "condensed": 20
+      },
+      "rawBaseKcal": 256.06666666666666,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to iced S on photographed board",
+      "sensitivityKcal": [
+        [
+          179,
+          358
+        ],
+        null
+      ],
+      "recordId": "recFYsMZ1GG8tMt8F"
+    },
+    {
+      "officialId": 4098,
+      "officialName": "Avocado Coffee",
+      "slug": "kenangan-coffee-avocado-coffee",
+      "fields": {
+        "Drink Name": "Avocado Coffee",
+        "Slug": "kenangan-coffee-avocado-coffee",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "72",
+        "Calories per M cup (kcal)": "341",
+        "Calories per L cup (kcal)": "426"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 120,
+        "coffee": 30,
+        "avocado": 70,
+        "condensed": 20
+      },
+      "rawBaseKcal": 256.06666666666666,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          239,
+          478
+        ],
+        [
+          298,
+          597
+        ]
+      ],
+      "recordId": "recI6xFgKTWz2GU1V"
+    },
+    {
+      "officialId": 4099,
+      "officialName": "Pistachio Macchiato",
+      "slug": "kenangan-coffee-pistachio-macchiato",
+      "fields": {
+        "Drink Name": "Pistachio Macchiato",
+        "Slug": "kenangan-coffee-pistachio-macchiato",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "64",
+        "Calories per M cup (kcal)": "229",
+        "Retail Price (M)": 6.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "pistachio": 15,
+        "sugar": 12
+      },
+      "rawBaseKcal": 228.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          160,
+          320
+        ],
+        null
+      ],
+      "recordId": "recUJivZRd0ANO4bK"
+    },
+    {
+      "officialId": 4103,
+      "officialName": "D Spanish Latte",
+      "slug": "kenangan-coffee-small-hot-d-spanish-latte",
+      "fields": {
+        "Drink Name": "Small Hot D Spanish Latte",
+        "Slug": "kenangan-coffee-small-hot-d-spanish-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "76",
+        "Calories per M cup (kcal)": "180",
+        "Retail Price (M)": 4.9
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "condensed": 25
+      },
+      "rawBaseKcal": 179.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          126,
+          252
+        ],
+        null
+      ],
+      "recordId": "recqjJUcMAlmaFLmf"
+    },
+    {
+      "officialId": 4103,
+      "officialName": "D Spanish Latte",
+      "slug": "kenangan-coffee-hot-d-spanish-latte",
+      "fields": {
+        "Drink Name": "Hot D Spanish Latte",
+        "Slug": "kenangan-coffee-hot-d-spanish-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "76",
+        "Calories per M cup (kcal)": "270",
+        "Calories per L cup (kcal)": "359"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "condensed": 25
+      },
+      "rawBaseKcal": 179.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          189,
+          377
+        ],
+        [
+          251,
+          503
+        ]
+      ],
+      "recordId": "recEh2v7Y2MVz6tXm"
+    },
+    {
+      "officialId": 4103,
+      "officialName": "D Spanish Latte",
+      "slug": "kenangan-coffee-small-iced-d-spanish-latte",
+      "fields": {
+        "Drink Name": "Small Iced D Spanish Latte",
+        "Slug": "kenangan-coffee-small-iced-d-spanish-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "51",
+        "Calories per M cup (kcal)": "180"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "condensed": 25
+      },
+      "rawBaseKcal": 179.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          126,
+          252
+        ],
+        null
+      ],
+      "recordId": "recADtn496608F4zU"
+    },
+    {
+      "officialId": 4103,
+      "officialName": "D Spanish Latte",
+      "slug": "kenangan-coffee-iced-d-spanish-latte",
+      "fields": {
+        "Drink Name": "Iced D Spanish Latte",
+        "Slug": "kenangan-coffee-iced-d-spanish-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Coffee",
+        "Calories per 100ml (kcal)": "51",
+        "Calories per M cup (kcal)": "240",
+        "Calories per L cup (kcal)": "300"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "condensed": 25
+      },
+      "rawBaseKcal": 179.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          168,
+          336
+        ],
+        [
+          210,
+          419
+        ]
+      ],
+      "recordId": "recKofOuXQSAr9fSF"
+    },
+    {
+      "officialId": 4641,
+      "officialName": "Matcha-misu Latte",
+      "slug": "kenangan-coffee-matcha-misu-latte",
+      "fields": {
+        "Drink Name": "Matcha-misu Latte",
+        "Slug": "kenangan-coffee-matcha-misu-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "82",
+        "Calories per M cup (kcal)": "291",
+        "Retail Price (M)": 6.4
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "matcha": 3,
+        "sugar": 15,
+        "cream": 25,
+        "biscuit": 8
+      },
+      "rawBaseKcal": 291.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          204,
+          408
+        ],
+        null
+      ],
+      "recordId": "recfvzjPxnoYChNK5"
+    },
+    {
+      "officialId": 4478,
+      "officialName": "Matcha Creamy Latte",
+      "slug": "kenangan-coffee-matcha-creamy-latte",
+      "fields": {
+        "Drink Name": "Matcha Creamy Latte",
+        "Slug": "kenangan-coffee-matcha-creamy-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "71",
+        "Calories per M cup (kcal)": "254",
+        "Retail Price (M)": 5.4
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "matcha": 3,
+        "cream": 25,
+        "sugar": 15
+      },
+      "rawBaseKcal": 253.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          178,
+          355
+        ],
+        null
+      ],
+      "recordId": "recGbvu51vOCCF9e2"
+    },
+    {
+      "officialId": 4481,
+      "officialName": "Matcha Pistachio Latte",
+      "slug": "kenangan-coffee-matcha-pistachio-latte",
+      "fields": {
+        "Drink Name": "Matcha Pistachio Latte",
+        "Slug": "kenangan-coffee-matcha-pistachio-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "70",
+        "Calories per M cup (kcal)": "250",
+        "Retail Price (M)": 6.4
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "matcha": 3,
+        "pistachio": 15,
+        "sugar": 15
+      },
+      "rawBaseKcal": 249.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          175,
+          349
+        ],
+        null
+      ],
+      "recordId": "rec3NmvMeVItvDlD9"
+    },
+    {
+      "officialId": 4479,
+      "officialName": "Matcha Chocolate Latte",
+      "slug": "kenangan-coffee-matcha-chocolate-latte",
+      "fields": {
+        "Drink Name": "Matcha Chocolate Latte",
+        "Slug": "kenangan-coffee-matcha-chocolate-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "64",
+        "Calories per M cup (kcal)": "229",
+        "Retail Price (M)": 5.9
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "matcha": 3,
+        "chocolate": 25,
+        "sugar": 10
+      },
+      "rawBaseKcal": 228.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          160,
+          321
+        ],
+        null
+      ],
+      "recordId": "recWCGUS7FhjGzIuX"
+    },
+    {
+      "officialId": 4413,
+      "officialName": "Korean Black Sesame Milk",
+      "slug": "kenangan-coffee-korean-black-sesame-milk",
+      "fields": {
+        "Drink Name": "Korean Black Sesame Milk",
+        "Slug": "kenangan-coffee-korean-black-sesame-milk",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "73",
+        "Calories per M cup (kcal)": "261",
+        "Retail Price (M)": 5.4
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "sesame": 15,
+        "sugar": 15
+      },
+      "rawBaseKcal": 260.7,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          182,
+          365
+        ],
+        null
+      ],
+      "recordId": "recQ1mmjn6iqXoeoP"
+    },
+    {
+      "officialId": 4075,
+      "officialName": "Matcha Strawberry Latte",
+      "slug": "kenangan-coffee-matcha-strawberry-latte",
+      "fields": {
+        "Drink Name": "Matcha Strawberry Latte",
+        "Slug": "kenangan-coffee-matcha-strawberry-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "53",
+        "Calories per M cup (kcal)": "189",
+        "Retail Price (M)": 5.9
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "matcha": 3,
+        "fruit": 25
+      },
+      "rawBaseKcal": 188.93333333333334,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          132,
+          265
+        ],
+        null
+      ],
+      "recordId": "recHPOFRix58igqg2"
+    },
+    {
+      "officialId": 4076,
+      "officialName": "Matcha Latte",
+      "slug": "kenangan-coffee-small-hot-matcha-latte",
+      "fields": {
+        "Drink Name": "Small Hot Matcha Latte",
+        "Slug": "kenangan-coffee-small-hot-matcha-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "78",
+        "Calories per M cup (kcal)": "185",
+        "Retail Price (M)": 5.4
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 180,
+        "matcha": 3,
+        "sugar": 15
+      },
+      "rawBaseKcal": 184.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          129,
+          259
+        ],
+        null
+      ],
+      "recordId": "recOd0KxHDo3xxlHJ"
+    },
+    {
+      "officialId": 4076,
+      "officialName": "Matcha Latte",
+      "slug": "kenangan-coffee-hot-matcha-latte",
+      "fields": {
+        "Drink Name": "Hot Matcha Latte",
+        "Slug": "kenangan-coffee-hot-matcha-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "78",
+        "Calories per M cup (kcal)": "277",
+        "Calories per L cup (kcal)": "369"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 180,
+        "matcha": 3,
+        "sugar": 15
+      },
+      "rawBaseKcal": 184.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          194,
+          388
+        ],
+        [
+          258,
+          516
+        ]
+      ],
+      "recordId": "recDVc2llmpdfRzor"
+    },
+    {
+      "officialId": 4076,
+      "officialName": "Matcha Latte",
+      "slug": "kenangan-coffee-small-iced-matcha-latte",
+      "fields": {
+        "Drink Name": "Small Iced Matcha Latte",
+        "Slug": "kenangan-coffee-small-iced-matcha-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "52",
+        "Calories per M cup (kcal)": "185"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "matcha": 3,
+        "sugar": 15
+      },
+      "rawBaseKcal": 184.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          129,
+          259
+        ],
+        null
+      ],
+      "recordId": "rec7YeEDtrL24HbXR"
+    },
+    {
+      "officialId": 4076,
+      "officialName": "Matcha Latte",
+      "slug": "kenangan-coffee-iced-matcha-latte",
+      "fields": {
+        "Drink Name": "Iced Matcha Latte",
+        "Slug": "kenangan-coffee-iced-matcha-latte",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "52",
+        "Calories per M cup (kcal)": "246",
+        "Calories per L cup (kcal)": "308"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "matcha": 3,
+        "sugar": 15
+      },
+      "rawBaseKcal": 184.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          172,
+          345
+        ],
+        [
+          215,
+          431
+        ]
+      ],
+      "recordId": "recNlVI2cGt9Mr9SU"
+    },
+    {
+      "officialId": 4071,
+      "officialName": "Chocolate",
+      "slug": "kenangan-coffee-small-hot-chocolate",
+      "fields": {
+        "Drink Name": "Small Hot Chocolate",
+        "Slug": "kenangan-coffee-small-hot-chocolate",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "91",
+        "Calories per M cup (kcal)": "215",
+        "Retail Price (M)": 5.5
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 180,
+        "chocolate": 30
+      },
+      "rawBaseKcal": 215.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official current starting retail price matched to hot S by photographed board / Raffles City listing",
+      "sensitivityKcal": [
+        [
+          151,
+          301
+        ],
+        null
+      ],
+      "recordId": "recMkzbC6QFTVAE9e"
+    },
+    {
+      "officialId": 4071,
+      "officialName": "Chocolate",
+      "slug": "kenangan-coffee-hot-chocolate",
+      "fields": {
+        "Drink Name": "Hot Chocolate",
+        "Slug": "kenangan-coffee-hot-chocolate",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "91",
+        "Calories per M cup (kcal)": "322",
+        "Calories per L cup (kcal)": "429"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "milk": 180,
+        "chocolate": 30
+      },
+      "rawBaseKcal": 215.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          226,
+          451
+        ],
+        [
+          301,
+          601
+        ]
+      ],
+      "recordId": "recbhO4UXCXfYY0mv"
+    },
+    {
+      "officialId": 4071,
+      "officialName": "Chocolate",
+      "slug": "kenangan-coffee-small-iced-chocolate",
+      "fields": {
+        "Drink Name": "Small Iced Chocolate",
+        "Slug": "kenangan-coffee-small-iced-chocolate",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "61",
+        "Calories per M cup (kcal)": "215"
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "chocolate": 30
+      },
+      "rawBaseKcal": 215.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          151,
+          301
+        ],
+        null
+      ],
+      "recordId": "recp9JhWaR5nXd91K"
+    },
+    {
+      "officialId": 4071,
+      "officialName": "Chocolate",
+      "slug": "kenangan-coffee-iced-chocolate",
+      "fields": {
+        "Drink Name": "Iced Chocolate",
+        "Slug": "kenangan-coffee-iced-chocolate",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "61",
+        "Calories per M cup (kcal)": "287",
+        "Calories per L cup (kcal)": "358"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "chocolate": 30
+      },
+      "rawBaseKcal": 215.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          201,
+          401
+        ],
+        [
+          251,
+          502
+        ]
+      ],
+      "recordId": "recGfdDmPgaVeYXux"
+    },
+    {
+      "officialId": 4072,
+      "officialName": "Avocado Milk",
+      "slug": "kenangan-coffee-small-avocado-milk",
+      "fields": {
+        "Drink Name": "Small Avocado Milk",
+        "Slug": "kenangan-coffee-small-avocado-milk",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "77",
+        "Calories per M cup (kcal)": "275",
+        "Retail Price (M)": 6.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "avocado": 70,
+        "condensed": 20
+      },
+      "rawBaseKcal": 274.6666666666667,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to iced S on photographed board",
+      "sensitivityKcal": [
+        [
+          192,
+          385
+        ],
+        null
+      ],
+      "recordId": "recENbuoF1MpYEhTU"
+    },
+    {
+      "officialId": 4072,
+      "officialName": "Avocado Milk",
+      "slug": "kenangan-coffee-avocado-milk",
+      "fields": {
+        "Drink Name": "Avocado Milk",
+        "Slug": "kenangan-coffee-avocado-milk",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "77",
+        "Calories per M cup (kcal)": "366",
+        "Calories per L cup (kcal)": "457"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "avocado": 70,
+        "condensed": 20
+      },
+      "rawBaseKcal": 274.6666666666667,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          256,
+          512
+        ],
+        [
+          320,
+          640
+        ]
+      ],
+      "recordId": "recKf9iuDtOJZlK6w"
+    },
+    {
+      "officialId": 4073,
+      "officialName": "Pistachio Milk",
+      "slug": "kenangan-coffee-pistachio-milk",
+      "fields": {
+        "Drink Name": "Pistachio Milk",
+        "Slug": "kenangan-coffee-pistachio-milk",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "73",
+        "Calories per M cup (kcal)": "259",
+        "Retail Price (M)": 6
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "pistachio": 15,
+        "sugar": 15
+      },
+      "rawBaseKcal": 259.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          181,
+          363
+        ],
+        null
+      ],
+      "recordId": "recQD0I9iUdoOrRzI"
+    },
+    {
+      "officialId": 4074,
+      "officialName": "Pistachio Chocolate",
+      "slug": "kenangan-coffee-pistachio-chocolate",
+      "fields": {
+        "Drink Name": "Pistachio Chocolate",
+        "Slug": "kenangan-coffee-pistachio-chocolate",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "74",
+        "Calories per M cup (kcal)": "263",
+        "Retail Price (M)": 6.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "pistachio": 15,
+        "chocolate": 25
+      },
+      "rawBaseKcal": 263.33333333333337,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          184,
+          369
+        ],
+        null
+      ],
+      "recordId": "rect0mwx7G80Aa3qO"
+    },
+    {
+      "officialId": 3514,
+      "officialName": "Bottled Water",
+      "slug": "kenangan-coffee-bottled-water",
+      "fields": {
+        "Drink Name": "Bottled Water",
+        "Slug": "kenangan-coffee-bottled-water",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Non-Coffee",
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "0",
+        "Retail Price (M)": 2
+      },
+      "volumesMl": [
+        500,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 500,
+      "assumedIngredients": {
+        "water": 500
+      },
+      "rawBaseKcal": 0,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official bottled-water retail price",
+      "sensitivityKcal": [
+        [
+          0,
+          0
+        ],
+        null
+      ],
+      "recordId": "rec3xMGdviuOEOLiO"
+    },
+    {
+      "officialId": 4640,
+      "officialName": "Tea-ramisu",
+      "slug": "kenangan-coffee-tea-ramisu",
+      "fields": {
+        "Drink Name": "Tea-ramisu",
+        "Slug": "kenangan-coffee-tea-ramisu",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "53",
+        "Calories per M cup (kcal)": "186",
+        "Retail Price (M)": 5.4
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "tea": 200,
+        "sugar": 15,
+        "cream": 25,
+        "biscuit": 8
+      },
+      "rawBaseKcal": 186.4,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          130,
+          261
+        ],
+        null
+      ],
+      "recordId": "reclfBlgf5prSVtnd"
+    },
+    {
+      "officialId": 4637,
+      "officialName": "Sparkling Apple Berry",
+      "slug": "kenangan-coffee-sparkling-apple-berry",
+      "fields": {
+        "Drink Name": "Sparkling Apple Berry",
+        "Slug": "kenangan-coffee-sparkling-apple-berry",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "117",
+        "Retail Price (M)": 5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "fruit": 35
+      },
+      "rawBaseKcal": 116.66666666666667,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          82,
+          163
+        ],
+        null
+      ],
+      "recordId": "recITFWMLgksHqdLE"
+    },
+    {
+      "officialId": 4638,
+      "officialName": "Sparkling Apple Lemonade",
+      "slug": "kenangan-coffee-sparkling-apple-lemonade",
+      "fields": {
+        "Drink Name": "Sparkling Apple Lemonade",
+        "Slug": "kenangan-coffee-sparkling-apple-lemonade",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "117",
+        "Retail Price (M)": 5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "fruit": 35
+      },
+      "rawBaseKcal": 116.66666666666667,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          82,
+          163
+        ],
+        null
+      ],
+      "recordId": "recVlEYzCP7Sti5Vk"
+    },
+    {
+      "officialId": 3535,
+      "officialName": "Sparkling Strawberry Lemon Tea",
+      "slug": "kenangan-coffee-small-sparkling-strawberry-lemon-tea",
+      "fields": {
+        "Drink Name": "Small Sparkling Strawberry Lemon Tea",
+        "Slug": "kenangan-coffee-small-sparkling-strawberry-lemon-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "117",
+        "Retail Price (M)": 5.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "tea": 200,
+        "fruit": 35
+      },
+      "rawBaseKcal": 117.46666666666667,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to iced S on photographed board",
+      "sensitivityKcal": [
+        [
+          82,
+          164
+        ],
+        null
+      ],
+      "recordId": "recVDIUmyQKznRGiG"
+    },
+    {
+      "officialId": 3535,
+      "officialName": "Sparkling Strawberry Lemon Tea",
+      "slug": "kenangan-coffee-sparkling-strawberry-lemon-tea",
+      "fields": {
+        "Drink Name": "Sparkling Strawberry Lemon Tea",
+        "Slug": "kenangan-coffee-sparkling-strawberry-lemon-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "157",
+        "Calories per L cup (kcal)": "196"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "tea": 200,
+        "fruit": 35
+      },
+      "rawBaseKcal": 117.46666666666667,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          110,
+          219
+        ],
+        [
+          137,
+          274
+        ]
+      ],
+      "recordId": "recd7lsy136IfOiFz"
+    },
+    {
+      "officialId": 3536,
+      "officialName": "Sparkling Passion Fruit Lemon Tea",
+      "slug": "kenangan-coffee-small-sparkling-passion-fruit-lemon-tea",
+      "fields": {
+        "Drink Name": "Small Sparkling Passion Fruit Lemon Tea",
+        "Slug": "kenangan-coffee-small-sparkling-passion-fruit-lemon-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "117",
+        "Retail Price (M)": 5.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "tea": 200,
+        "fruit": 35
+      },
+      "rawBaseKcal": 117.46666666666667,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to iced S on photographed board",
+      "sensitivityKcal": [
+        [
+          82,
+          164
+        ],
+        null
+      ],
+      "recordId": "recKHnRmy6wzCPcD1"
+    },
+    {
+      "officialId": 3536,
+      "officialName": "Sparkling Passion Fruit Lemon Tea",
+      "slug": "kenangan-coffee-sparkling-passion-fruit-lemon-tea",
+      "fields": {
+        "Drink Name": "Sparkling Passion Fruit Lemon Tea",
+        "Slug": "kenangan-coffee-sparkling-passion-fruit-lemon-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "157",
+        "Calories per L cup (kcal)": "196"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "tea": 200,
+        "fruit": 35
+      },
+      "rawBaseKcal": 117.46666666666667,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          110,
+          219
+        ],
+        [
+          137,
+          274
+        ]
+      ],
+      "recordId": "recwuzqwLBGGPKuEa"
+    },
+    {
+      "officialId": 3031,
+      "officialName": "Ice Shaken Strawberry Tea",
+      "slug": "kenangan-coffee-small-ice-shaken-strawberry-tea",
+      "fields": {
+        "Drink Name": "Small Ice Shaken Strawberry Tea",
+        "Slug": "kenangan-coffee-small-ice-shaken-strawberry-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "28",
+        "Calories per M cup (kcal)": "101",
+        "Retail Price (M)": 4.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "tea": 200,
+        "fruit": 30
+      },
+      "rawBaseKcal": 100.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to iced S on photographed board",
+      "sensitivityKcal": [
+        [
+          71,
+          141
+        ],
+        null
+      ],
+      "recordId": "rec7Pj8jnqJXYT5CD"
+    },
+    {
+      "officialId": 3031,
+      "officialName": "Ice Shaken Strawberry Tea",
+      "slug": "kenangan-coffee-ice-shaken-strawberry-tea",
+      "fields": {
+        "Drink Name": "Ice Shaken Strawberry Tea",
+        "Slug": "kenangan-coffee-ice-shaken-strawberry-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "28",
+        "Calories per M cup (kcal)": "134",
+        "Calories per L cup (kcal)": "168"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "tea": 200,
+        "fruit": 30
+      },
+      "rawBaseKcal": 100.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          94,
+          188
+        ],
+        [
+          117,
+          235
+        ]
+      ],
+      "recordId": "recgoj3A978WzteiO"
+    },
+    {
+      "officialId": 3032,
+      "officialName": "Ice Shaken Passion Fruit Tea",
+      "slug": "kenangan-coffee-small-ice-shaken-passion-fruit-tea",
+      "fields": {
+        "Drink Name": "Small Ice Shaken Passion Fruit Tea",
+        "Slug": "kenangan-coffee-small-ice-shaken-passion-fruit-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "28",
+        "Calories per M cup (kcal)": "101",
+        "Retail Price (M)": 4.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "tea": 200,
+        "fruit": 30
+      },
+      "rawBaseKcal": 100.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to iced S on photographed board",
+      "sensitivityKcal": [
+        [
+          71,
+          141
+        ],
+        null
+      ],
+      "recordId": "recXggztzjikHSIwP"
+    },
+    {
+      "officialId": 3032,
+      "officialName": "Ice Shaken Passion Fruit Tea",
+      "slug": "kenangan-coffee-ice-shaken-passion-fruit-tea",
+      "fields": {
+        "Drink Name": "Ice Shaken Passion Fruit Tea",
+        "Slug": "kenangan-coffee-ice-shaken-passion-fruit-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "28",
+        "Calories per M cup (kcal)": "134",
+        "Calories per L cup (kcal)": "168"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "tea": 200,
+        "fruit": 30
+      },
+      "rawBaseKcal": 100.8,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          94,
+          188
+        ],
+        [
+          117,
+          235
+        ]
+      ],
+      "recordId": "recuytiwIO9Yunu86"
+    },
+    {
+      "officialId": 3033,
+      "officialName": "Green Tea",
+      "slug": "kenangan-coffee-small-hot-green-tea",
+      "fields": {
+        "Drink Name": "Small Hot Green Tea",
+        "Slug": "kenangan-coffee-small-hot-green-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1",
+        "Retail Price (M)": 4
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "tea": 230
+      },
+      "rawBaseKcal": 0.92,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to hot S on photographed board",
+      "sensitivityKcal": [
+        [
+          1,
+          1
+        ],
+        null
+      ],
+      "recordId": "recGOcvmHTPSuHUxv"
+    },
+    {
+      "officialId": 3033,
+      "officialName": "Green Tea",
+      "slug": "kenangan-coffee-hot-green-tea",
+      "fields": {
+        "Drink Name": "Hot Green Tea",
+        "Slug": "kenangan-coffee-hot-green-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1",
+        "Calories per L cup (kcal)": "2"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "tea": 230
+      },
+      "rawBaseKcal": 0.92,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "recordId": "recxmkYHnNRI1yfKD"
+    },
+    {
+      "officialId": 3034,
+      "officialName": "Chamomile Tea",
+      "slug": "kenangan-coffee-small-hot-chamomile-tea",
+      "fields": {
+        "Drink Name": "Small Hot Chamomile Tea",
+        "Slug": "kenangan-coffee-small-hot-chamomile-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1",
+        "Retail Price (M)": 4
+      },
+      "volumesMl": [
+        237,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "tea": 230
+      },
+      "rawBaseKcal": 0.92,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to hot S on photographed board",
+      "sensitivityKcal": [
+        [
+          1,
+          1
+        ],
+        null
+      ],
+      "recordId": "recPMEDSh78rXGXyL"
+    },
+    {
+      "officialId": 3034,
+      "officialName": "Chamomile Tea",
+      "slug": "kenangan-coffee-hot-chamomile-tea",
+      "fields": {
+        "Drink Name": "Hot Chamomile Tea",
+        "Slug": "kenangan-coffee-hot-chamomile-tea",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Tea Series",
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1",
+        "Calories per L cup (kcal)": "2"
+      },
+      "volumesMl": [
+        355,
+        473
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 237,
+      "assumedIngredients": {
+        "tea": 230
+      },
+      "rawBaseKcal": 0.92,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "recordId": "recUtwSWD2RM3TkgV"
+    },
+    {
+      "officialId": 4643,
+      "officialName": "Tiramisu Latte Frappe",
+      "slug": "kenangan-coffee-tiramisu-latte-frappe",
+      "fields": {
+        "Drink Name": "Tiramisu Latte Frappe",
+        "Slug": "kenangan-coffee-tiramisu-latte-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "95",
+        "Calories per M cup (kcal)": "339",
+        "Retail Price (M)": 7.9
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 25,
+        "cream": 30,
+        "biscuit": 12
+      },
+      "rawBaseKcal": 338.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          237,
+          474
+        ],
+        null
+      ],
+      "recordId": "recAyAq8UxguvQKBf"
+    },
+    {
+      "officialId": 4483,
+      "officialName": "Matcha Frappe",
+      "slug": "kenangan-coffee-matcha-frappe",
+      "fields": {
+        "Drink Name": "Matcha Frappe",
+        "Slug": "kenangan-coffee-matcha-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "83",
+        "Calories per M cup (kcal)": "294",
+        "Retail Price (M)": 7.4
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "matcha": 3,
+        "sugar": 25,
+        "cream": 25
+      },
+      "rawBaseKcal": 293.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          206,
+          411
+        ],
+        null
+      ],
+      "recordId": "recpTYQ8rHA2z1fpC"
+    },
+    {
+      "officialId": 4077,
+      "officialName": "Kenangan Latte Frappe",
+      "slug": "kenangan-coffee-small-kenangan-latte-frappe",
+      "fields": {
+        "Drink Name": "Small Kenangan Latte Frappe",
+        "Slug": "kenangan-coffee-small-kenangan-latte-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "80",
+        "Calories per M cup (kcal)": "285",
+        "Retail Price (M)": 6.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "sugar": 25,
+        "cream": 25
+      },
+      "rawBaseKcal": 284.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to iced S on photographed board",
+      "sensitivityKcal": [
+        [
+          199,
+          398
+        ],
+        null
+      ],
+      "recordId": "recplealqe2CBCMa0"
+    },
+    {
+      "officialId": 4077,
+      "officialName": "Kenangan Latte Frappe",
+      "slug": "kenangan-coffee-kenangan-latte-frappe",
+      "fields": {
+        "Drink Name": "Kenangan Latte Frappe",
+        "Slug": "kenangan-coffee-kenangan-latte-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "80",
+        "Calories per M cup (kcal)": "379",
+        "Calories per L cup (kcal)": "474"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "sugar": 25,
+        "cream": 25
+      },
+      "rawBaseKcal": 284.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          265,
+          531
+        ],
+        [
+          332,
+          663
+        ]
+      ],
+      "recordId": "recVAoOsnx8G9C410"
+    },
+    {
+      "officialId": 4078,
+      "officialName": "Salted Caramel Macchiato Frappe",
+      "slug": "kenangan-coffee-small-salted-caramel-macchiato-frappe",
+      "fields": {
+        "Drink Name": "Small Salted Caramel Macchiato Frappe",
+        "Slug": "kenangan-coffee-small-salted-caramel-macchiato-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "79",
+        "Calories per M cup (kcal)": "281",
+        "Retail Price (M)": 6.9
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 30,
+        "cream": 25
+      },
+      "rawBaseKcal": 280.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to iced S on photographed board",
+      "sensitivityKcal": [
+        [
+          196,
+          393
+        ],
+        null
+      ],
+      "recordId": "rechZIUTSlULKfxjc"
+    },
+    {
+      "officialId": 4078,
+      "officialName": "Salted Caramel Macchiato Frappe",
+      "slug": "kenangan-coffee-salted-caramel-macchiato-frappe",
+      "fields": {
+        "Drink Name": "Salted Caramel Macchiato Frappe",
+        "Slug": "kenangan-coffee-salted-caramel-macchiato-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "79",
+        "Calories per M cup (kcal)": "374",
+        "Calories per L cup (kcal)": "467"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 30,
+        "syrup": 30,
+        "cream": 25
+      },
+      "rawBaseKcal": 280.6,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          262,
+          523
+        ],
+        [
+          327,
+          654
+        ]
+      ],
+      "recordId": "recfyZ71QyB7jnr36"
+    },
+    {
+      "officialId": 4079,
+      "officialName": "Salted Caramel Cream Frappe",
+      "slug": "kenangan-coffee-salted-caramel-cream-frappe",
+      "fields": {
+        "Drink Name": "Salted Caramel Cream Frappe",
+        "Slug": "kenangan-coffee-salted-caramel-cream-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "84",
+        "Calories per M cup (kcal)": "299",
+        "Retail Price (M)": 7.4
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 180,
+        "syrup": 30,
+        "cream": 25
+      },
+      "rawBaseKcal": 299.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          209,
+          419
+        ],
+        null
+      ],
+      "recordId": "rech9vydd2N2OoxVF"
+    },
+    {
+      "officialId": 4080,
+      "officialName": "Espresso Cream Frappe",
+      "slug": "kenangan-coffee-espresso-cream-frappe",
+      "fields": {
+        "Drink Name": "Espresso Cream Frappe",
+        "Slug": "kenangan-coffee-espresso-cream-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "75",
+        "Calories per M cup (kcal)": "265",
+        "Retail Price (M)": 6.5
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "coffee": 60,
+        "sugar": 20,
+        "cream": 25
+      },
+      "rawBaseKcal": 265.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          186,
+          371
+        ],
+        null
+      ],
+      "recordId": "recxN02bUN9tyILUR"
+    },
+    {
+      "officialId": 4081,
+      "officialName": "Strawberry Cheesecake Frappe",
+      "slug": "kenangan-coffee-strawberry-cheesecake-frappe",
+      "fields": {
+        "Drink Name": "Strawberry Cheesecake Frappe",
+        "Slug": "kenangan-coffee-strawberry-cheesecake-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "115",
+        "Calories per M cup (kcal)": "409",
+        "Retail Price (M)": 6.9
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 130,
+        "fruit": 30,
+        "creamCheese": 25,
+        "biscuit": 15,
+        "cream": 20
+      },
+      "rawBaseKcal": 409.1,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          286,
+          573
+        ],
+        null
+      ],
+      "recordId": "recd38b8fiEhxAPtG"
+    },
+    {
+      "officialId": 4082,
+      "officialName": "Avocado Milk Frappe",
+      "slug": "kenangan-coffee-avocado-milk-frappe",
+      "fields": {
+        "Drink Name": "Avocado Milk Frappe",
+        "Slug": "kenangan-coffee-avocado-milk-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "102",
+        "Calories per M cup (kcal)": "362",
+        "Retail Price (M)": 6.9
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Assumed nominal regular serving; official starting-price size unspecified",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 150,
+        "avocado": 70,
+        "condensed": 25,
+        "cream": 20
+      },
+      "rawBaseKcal": 361.73333333333335,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official minimum retail price across stores; exact size/preparation not specified",
+      "sensitivityKcal": [
+        [
+          253,
+          506
+        ],
+        null
+      ],
+      "recordId": "recd29GRMlSSvEUa6"
+    },
+    {
+      "officialId": 4110,
+      "officialName": "Avocado Coffee Frappe",
+      "slug": "kenangan-coffee-small-avocado-coffee-frappe",
+      "fields": {
+        "Drink Name": "Small Avocado Coffee Frappe",
+        "Slug": "kenangan-coffee-small-avocado-coffee-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "98",
+        "Calories per M cup (kcal)": "350",
+        "Retail Price (M)": 6.9
+      },
+      "volumesMl": [
+        355,
+        null
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 130,
+        "coffee": 30,
+        "avocado": 70,
+        "condensed": 25,
+        "cream": 20
+      },
+      "rawBaseKcal": 349.53333333333336,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "Official starting price matched to iced S on photographed board",
+      "sensitivityKcal": [
+        [
+          245,
+          489
+        ],
+        null
+      ],
+      "recordId": "recwnJPV6hKVh2jgk"
+    },
+    {
+      "officialId": 4110,
+      "officialName": "Avocado Coffee Frappe",
+      "slug": "kenangan-coffee-avocado-coffee-frappe",
+      "fields": {
+        "Drink Name": "Avocado Coffee Frappe",
+        "Slug": "kenangan-coffee-avocado-coffee-frappe",
+        "Brands": [
+          "recHfkNVPGeGgnEuy"
+        ],
+        "Category": "Frappe",
+        "Calories per 100ml (kcal)": "98",
+        "Calories per M cup (kcal)": "466",
+        "Calories per L cup (kcal)": "582"
+      },
+      "volumesMl": [
+        473,
+        591
+      ],
+      "volumeBasis": "Menu board ounce sizes",
+      "recipeBaseMl": 355,
+      "assumedIngredients": {
+        "milk": 130,
+        "coffee": 30,
+        "avocado": 70,
+        "condensed": 25,
+        "cream": 20
+      },
+      "rawBaseKcal": 349.53333333333336,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "priceBasis": "No verified current retail price for this size; currency field blank",
+      "sensitivityKcal": [
+        [
+          326,
+          652
+        ],
+        [
+          407,
+          815
+        ]
+      ],
+      "recordId": "recVlUTTNsXSov4lp"
+    }
+  ],
+  "verification": {
+    "airtableReadback": "All 103 records and written fields matched; brand links and unique slugs verified",
+    "menuRecordId": "recUXj0IBoMTUwEs5",
+    "tests": "68 passed",
+    "builtPages": "106 pages checked: menu, 103 drinks, hub and brand; prices, calories, canonicals, links and Menu schema matched",
+    "responsive": "1440px and 390px: page width matches viewport; 5 tables keyboard focusable and scroll inside their regions; R2 logo loaded",
+    "humanizer": "Final pass completed after drink-options label change; no source notes, calorie explanations or unsupported recipe descriptions added"
+  },
+  "logo": {
+    "name": "Kenangan Coffee",
+    "alt": "Kenangan Coffee logo",
+    "url": "https://images.bbtea.sg/brands/kenangan-coffee-heart-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://kenanganglobal.com/sg/menu",
+    "sourceImage": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/brand-logo.png",
+    "sha256": "f461bd609c1d0c07111a7266dc09970e446a47f9838d4177f9d5381efd6ded1b"
+  },
+  "gaps": {
+    "entriesWithoutExactSizePrice": 53,
+    "largePricesMissing": 39,
+    "startingPricesWithUnspecifiedSize": 23,
+    "nutrition": "No official Singapore calories, Nutri-Grades or Healthier Choice certifications found; recipe estimates used; labels absent"
+  }
+}

@@ -1,0 +1,659 @@
+{
+  "kenangan-coffee-single-origin-flat-white": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-single-origin-americano": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-single-origin-shaken-espresso": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-tiramisu-latte": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-korean-black-sesame-latte": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-espresso": {
+    "labels": [
+      "Shot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-latte": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-latte": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-latte": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-latte": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-cappuccino": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-cappuccino": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-cappuccino": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-cappuccino": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-kenangan-latte": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-kenangan-latte": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-kenangan-latte": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-kenangan-latte": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-americano": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-americano": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-americano": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-americano": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-creamy-latte": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-creamy-latte": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-creamy-latte": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-creamy-latte": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-creamy-aren-latte": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-creamy-aren-latte": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-creamy-aren-latte": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-creamy-aren-latte": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-caramel-latte": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-caramel-latte": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-caramel-latte": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-caramel-latte": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-vanilla-latte": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-vanilla-latte": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-vanilla-latte": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-vanilla-latte": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-hazelnut-latte": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-hazelnut-latte": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-hazelnut-latte": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-hazelnut-latte": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-salted-caramel-macchiato": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-salted-caramel-macchiato": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-salted-caramel-macchiato": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-salted-caramel-macchiato": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-mocha": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-mocha": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-mocha": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-mocha": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-avocado-coffee": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-avocado-coffee": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-pistachio-macchiato": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-small-hot-d-spanish-latte": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-d-spanish-latte": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-d-spanish-latte": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-d-spanish-latte": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-matcha-misu-latte": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-matcha-creamy-latte": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-matcha-pistachio-latte": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-matcha-chocolate-latte": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-korean-black-sesame-milk": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-matcha-strawberry-latte": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-small-hot-matcha-latte": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-matcha-latte": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-matcha-latte": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-matcha-latte": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-chocolate": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-chocolate": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-iced-chocolate": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-iced-chocolate": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-avocado-milk": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-avocado-milk": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-pistachio-milk": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-pistachio-chocolate": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-bottled-water": {
+    "labels": [
+      "Bottle"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-tea-ramisu": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-sparkling-apple-berry": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-sparkling-apple-lemonade": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-small-sparkling-strawberry-lemon-tea": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-sparkling-strawberry-lemon-tea": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-sparkling-passion-fruit-lemon-tea": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-sparkling-passion-fruit-lemon-tea": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-ice-shaken-strawberry-tea": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-ice-shaken-strawberry-tea": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-ice-shaken-passion-fruit-tea": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-ice-shaken-passion-fruit-tea": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-green-tea": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-green-tea": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-hot-chamomile-tea": {
+    "labels": [
+      "Small hot"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-hot-chamomile-tea": {
+    "labels": [
+      "Regular hot",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-tiramisu-latte-frappe": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-matcha-frappe": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-small-kenangan-latte-frappe": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-kenangan-latte-frappe": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-small-salted-caramel-macchiato-frappe": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-salted-caramel-macchiato-frappe": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-salted-caramel-cream-frappe": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-espresso-cream-frappe": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-strawberry-cheesecake-frappe": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-avocado-milk-frappe": {
+    "labels": [
+      "From"
+    ],
+    "startingPrice": true
+  },
+  "kenangan-coffee-small-avocado-coffee-frappe": {
+    "labels": [
+      "Small iced"
+    ],
+    "startingPrice": false
+  },
+  "kenangan-coffee-avocado-coffee-frappe": {
+    "labels": [
+      "Regular iced",
+      "Large"
+    ],
+    "startingPrice": false
+  }
+}
