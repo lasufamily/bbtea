@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as servings from '../src/lib/drinkServings.ts';
+import { readFile } from 'node:fs/promises';
 
 const drink = (slug, values = {}) => ({
   id: slug, slug, name: slug, brands: [{ slug: 'kenangan-coffee' }],
@@ -44,4 +45,15 @@ test('unpaired small cups and other brands are retained', () => {
   assert.equal(typeof servings.combineKenanganSizes, 'function');
   const input = [drink('kenangan-coffee-small-orphan'), drink('small-latte', { brands: [{ slug: 'other' }] })];
   assert.deepEqual(servings.combineKenanganSizes(input), input);
+});
+
+test('small-cup static redirects precede wildcard rules in the deployment file', async () => {
+  const redirects = await readFile(new URL('../public/_redirects', import.meta.url), 'utf8');
+  const lines = redirects.split('\n').filter(line => line.trim() && !line.startsWith('#'));
+  const firstDynamic = lines.findIndex(line => line.split(/\s+/)[0].includes('*'));
+  for (const [index, line] of lines.entries()) {
+    if (line.startsWith('/drinks/kenangan-coffee-small-')) {
+      assert.ok(index < firstDynamic, `Static size redirect follows a wildcard rule: ${line}`);
+    }
+  }
 });

@@ -48,8 +48,14 @@
   "display": "Small, regular and large prices share the drink row. Separate small, regular and large calorie columns. Hot and iced preparations remain distinct.",
   "humanizerReview": "Final pass: Calories per small serving, Calories per regular serving, Small hot and Small iced are direct factual labels; no promotional or invented copy.",
   "verification": {
-    "tests": "71 passed, including grouping, zero/missing values and preparation isolation",
+    "tests": "72 passed, including size grouping and static redirect order",
     "built": "67 pages passed; 64 menu rows, no standalone small rows, eight-column menu, unchanged calorie values and grouped prices verified",
     "humanizer": "Final review completed for added small/regular serving headings and size labels; original factual names preserved"
+  },
+  "routingCorrection": {
+    "observed": "Only the first three new redirect pairs were applied when the static rules followed existing wildcard rules; later paths served cached old pages or returned404 on the deployment alias.",
+    "change": "Moved only the new Kenangan static redirect block before existing wildcard rules, preserving all original rules and their relative order.",
+    "reference": "https://developers.cloudflare.com/workers/static-assets/redirects/",
+    "regressionTest": "Static small-cup rules must precede wildcard rules."
   }
 }
