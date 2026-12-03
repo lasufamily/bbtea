@@ -51,9 +51,12 @@ const relatedDrinks = allDrinks
   .slice(0, 4);
 const brandMenuLinks = menuLinksForBrands(drink.brands, 6);
 
-const priceRows = isKenangan ? (kenanganServing?.labels ?? ['Regular']).map((label, index) => ({
+const priceRows = isKenangan ? [
+  ...(drink.smallServingLabel ? [{ label: drink.smallServingLabel, value: drink.priceSmall }] : []),
+  ...(kenanganServing?.labels ?? ['Regular']).map((label, index) => ({
   label, value: index === 0 ? drink.priceM : drink.priceL,
-})) : isNaisnow ? (naisnowServing?.sizes ?? []).map(size => ({
+})),
+] : isNaisnow ? (naisnowServing?.sizes ?? []).map(size => ({
   label: naisnowServing.sizes.length === 1 ? naisnowServing.servingLabel : size === 'M' ? 'Medium' : 'Large',
   value: size === 'M' ? drink.priceM : drink.priceL,
 })) : [
@@ -68,7 +71,8 @@ const priceRows = isKenangan ? (kenanganServing?.labels ?? ['Regular']).map((lab
 const brandNames = drink.brands.map(brand => brand.name).join(', ');
 const nutritionRows = [
   { label: hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml', value: drink.caloriesPer100ml ? `${drink.caloriesPer100ml} kcal` : undefined },
-  { label: hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : (isKenangan || isMollyTea || isChicha || isCaiCa || isSweetTalk) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup', value: drink.caloriesM ? `${drink.caloriesM} kcal` : undefined },
+  ...(isKenangan ? [{ label: 'Calories per small serving', value: drink.caloriesSmall ? `${drink.caloriesSmall} kcal` : undefined }] : []),
+  { label: hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isKenangan ? 'Calories per regular serving' : (isMollyTea || isChicha || isCaiCa || isSweetTalk) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup', value: drink.caloriesM ? `${drink.caloriesM} kcal` : undefined },
   { label: hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : isKenangan ? 'Calories per large serving' : 'Calories per L cup', value: drink.caloriesL ? `${drink.caloriesL} kcal` : undefined },
   ...(!drink.caloriesM && !drink.caloriesL && !drink.caloriesPer100ml && drink.calories
     ? [{ label: 'Calories (serving not specified)', value: `${drink.calories} kcal` }] : []),

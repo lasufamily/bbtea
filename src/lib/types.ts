@@ -163,6 +163,9 @@ export interface Drink {
   categorySlug?: string;
   brands: DrinkBrand[];
   description?: string;
+  priceSmall?: number;
+  caloriesSmall?: string;
+  smallServingLabel?: string;
   priceM?: number;
   priceL?: number;
   priceOneLitre?: number;

@@ -1,0 +1,47 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import * as servings from '../src/lib/drinkServings.ts';
+
+const drink = (slug, values = {}) => ({
+  id: slug, slug, name: slug, brands: [{ slug: 'kenangan-coffee' }],
+  healthierChoice: false, published: true, ...values,
+});
+
+test('small Kenangan cups become sizes of the existing drink without changing its other values', () => {
+  assert.equal(typeof servings.combineKenanganSizes, 'function');
+  const regular = drink('kenangan-coffee-avocado-coffee', { name: 'Avocado Coffee', caloriesM: '341', caloriesL: '426', caloriesPer100ml: '72' });
+  const small = drink('kenangan-coffee-small-avocado-coffee', { priceM: 6.5, caloriesM: '256' });
+  const result = servings.combineKenanganSizes([small, regular]);
+  assert.equal(result.length, 1);
+  assert.equal(result[0].name, 'Avocado Coffee');
+  assert.equal(result[0].priceSmall, 6.5);
+  assert.equal(result[0].smallServingLabel, 'Small iced');
+  assert.equal(result[0].caloriesSmall, '256');
+  assert.equal(result[0].caloriesM, '341');
+  assert.equal(result[0].caloriesL, '426');
+  assert.equal(result[0].priceM, undefined);
+  assert.equal(result[0].priceL, undefined);
+  assert.equal(regular.priceSmall, undefined, 'Source data must not be mutated');
+});
+
+test('merging sizes keeps hot and iced recipes separate and preserves zero or missing values', () => {
+  assert.equal(typeof servings.combineKenanganSizes, 'function');
+  const result = servings.combineKenanganSizes([
+    drink('kenangan-coffee-hot-latte'),
+    drink('kenangan-coffee-iced-latte'),
+    drink('kenangan-coffee-small-hot-latte', { name: 'Small Hot Latte', priceM: 0, caloriesM: '0' }),
+    drink('kenangan-coffee-small-iced-latte', { name: 'Small Iced Latte' }),
+  ]);
+  assert.equal(result.length, 2);
+  assert.equal(result[0].smallServingLabel, 'Small hot');
+  assert.equal(result[0].priceSmall, 0);
+  assert.equal(result[0].caloriesSmall, '0');
+  assert.equal(result[1].smallServingLabel, 'Small iced');
+  assert.equal(result[1].priceSmall, undefined);
+});
+
+test('unpaired small cups and other brands are retained', () => {
+  assert.equal(typeof servings.combineKenanganSizes, 'function');
+  const input = [drink('kenangan-coffee-small-orphan'), drink('small-latte', { brands: [{ slug: 'other' }] })];
+  assert.deepEqual(servings.combineKenanganSizes(input), input);
+});

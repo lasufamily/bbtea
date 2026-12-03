@@ -15,6 +15,7 @@ import { getTownsFromOutlets } from './towns.ts';
 import { getStationsFromOutlets } from './stations.ts';
 import { pathSegment } from './url.ts';
 import { cleanDrinkDescription } from './editorial.ts';
+import { combineKenanganSizes } from './drinkServings.ts';
 
 // ─────────────────────────────────────────
 // Config
@@ -982,10 +983,10 @@ async function _fetchDrinks(): Promise<Drink[]> {
 
   const brandMap = new Map(brands.map(brand => [brand.id, brand]));
 
-  return records
+  return combineKenanganSizes(records
     .filter(r => r.fields['Drink Name'] && r.fields['Slug'])
     .map(record => mapDrink(record, brandMap))
-    .filter(drink => drink.published)
+    .filter(drink => drink.published))
     .sort((a, b) => a.name.localeCompare(b.name));
 }
 

@@ -9,6 +9,7 @@ const { drink } = Astro.props;
 const caloriePrefix = drink.brands.some(brand => ['itea', 'each-a-cup'].includes(brand.slug)) ? 'Est. ' : '';
 
 const priceParts = [
+  typeof drink.priceSmall === 'number' ? `${drink.smallServingLabel ?? 'Small'} $${drink.priceSmall.toFixed(2)}` : undefined,
   typeof drink.priceM === 'number' ? `M $${drink.priceM.toFixed(2)}` : undefined,
   typeof drink.priceL === 'number' ? `L $${drink.priceL.toFixed(2)}` : undefined,
   typeof drink.priceOneLitre === 'number' ? `1L $${drink.priceOneLitre.toFixed(2)}` : undefined,
