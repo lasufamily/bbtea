@@ -1,0 +1,266 @@
+{
+  "huggs-coffee-hot-cafe-latte": {
+    "label": "Tall hot",
+    "smallLabel": "Short hot"
+  },
+  "huggs-coffee-iced-cafe-latte": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-cappuccino": {
+    "label": "Tall hot",
+    "smallLabel": "Short hot"
+  },
+  "huggs-coffee-iced-cappuccino": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-melbourne-oat-latte": {
+    "label": "Tall hot",
+    "smallLabel": "Short hot"
+  },
+  "huggs-coffee-iced-melbourne-oat-latte": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-colombian-decaf-latte": {
+    "label": "Tall hot",
+    "smallLabel": "Short hot"
+  },
+  "huggs-coffee-iced-colombian-decaf-latte": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-flat-white": {
+    "label": "Tall hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-flat-white": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-mocha": {
+    "label": "Tall hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-mocha": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-americano": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-americano": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-espresso": {
+    "label": "Shot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-cold-brew": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-the-retro": {
+    "label": "Tall hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-the-retro": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-latte-gula": {
+    "label": "Tall hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-latte-gula": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-matcha-latte": {
+    "label": "Tall hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-matcha-latte": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-hoji-cino": {
+    "label": "Tall hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-hoji-cino": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-turmeric-oat-latte": {
+    "label": "Tall hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-turmeric-oat-latte": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-sicilian-lemon-honey": {
+    "label": "Tall hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-sicilian-lemon-honey": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-french-hot-chocolate": {
+    "label": "Tall hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-french-chocolate": {
+    "label": "Tall iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-masala-tea": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-masala-tea": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-cardamom-tea": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-cardamom-tea": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-ginger-tea": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-ginger-tea": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-thai-milk-tea": {
+    "label": "Iced (16oz)",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-peach-green-tea": {
+    "label": "Iced (16oz)",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-watermelon-mint-tea": {
+    "label": "Iced (16oz)",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-earl-grey": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-english-breakfast": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-peppermint": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-chamomile": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-kopi": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-kopi": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-kopi-c": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-kopi-c": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-kopi-o": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-kopi-o": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-oat-kopi-c": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-oat-kopi-c": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-teh": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-teh": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-teh-c": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-teh-c": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-teh-o": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-teh-o": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-oat-teh-c": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-oat-teh-c": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-oat-masala-tea": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-iced-oat-masala-tea": {
+    "label": "Iced",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-oat-cortado": {
+    "label": "Hot (8oz)",
+    "smallLabel": null
+  },
+  "huggs-coffee-hot-green-tea": {
+    "label": "Hot",
+    "smallLabel": null
+  },
+  "huggs-coffee-collagen-matcha": {
+    "label": "Regular",
+    "smallLabel": null
+  },
+  "huggs-coffee-collagen-hoji-cino": {
+    "label": "Regular",
+    "smallLabel": null
+  },
+  "huggs-coffee-collagen-french-chocolate": {
+    "label": "Regular",
+    "smallLabel": null
+  }
+}

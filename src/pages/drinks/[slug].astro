@@ -14,6 +14,7 @@ import mollyTeaServings from '../../data/molly-tea-servings.json';
 import wanpoServings from '../../data/wanpo-tea-shop-servings.json';
 import caiCaServings from '../../data/cai-ca-servings.json';
 import naisnowServings from '../../data/naisnow-tea-servings.json';
+import huggsServings from '../../data/huggs-coffee-servings.json' with { type: 'json' };
 import kenanganServings from '../../data/kenangan-coffee-servings.json';
 
 export async function getStaticPaths() {
@@ -37,6 +38,8 @@ const isChicha = drink.brands.some(brand => brand.slug === 'chicha-san-chen');
 const isWanpo = drink.brands.some(brand => brand.slug === 'wanpo-tea-shop');
 const isCaiCa = drink.brands.some(brand => brand.slug === 'cai-ca');
 const isNaisnow = drink.brands.some(brand => brand.slug === 'naisnow-tea-formerly-naixue');
+const isHuggs = drink.brands.some(brand => brand.slug === 'huggs-coffee');
+const huggsServing = huggsServings[drink.slug as keyof typeof huggsServings];
 const isKenangan = drink.brands.some(brand => brand.slug === 'kenangan-coffee');
 const kenanganServing = kenanganServings[drink.slug as keyof typeof kenanganServings];
 const isSweetTalk = drink.brands.some(brand => brand.slug === 'sweet-talk');
@@ -51,7 +54,10 @@ const relatedDrinks = allDrinks
   .slice(0, 4);
 const brandMenuLinks = menuLinksForBrands(drink.brands, 6);
 
-const priceRows = isKenangan ? [
+const priceRows = isHuggs ? [
+  ...(drink.smallServingLabel ? [{ label: drink.smallServingLabel, value: drink.priceSmall }] : []),
+  { label: huggsServing?.label ?? 'Regular', value: drink.priceM },
+] : isKenangan ? [
   ...(drink.smallServingLabel ? [{ label: drink.smallServingLabel, value: drink.priceSmall }] : []),
   ...(kenanganServing?.labels ?? ['Regular']).map((label, index) => ({
   label, value: index === 0 ? drink.priceM : drink.priceL,
@@ -71,9 +77,9 @@ const priceRows = isKenangan ? [
 const brandNames = drink.brands.map(brand => brand.name).join(', ');
 const nutritionRows = [
   { label: hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml', value: drink.caloriesPer100ml ? `${drink.caloriesPer100ml} kcal` : undefined },
-  ...(isKenangan ? [{ label: 'Calories per small serving', value: drink.caloriesSmall ? `${drink.caloriesSmall} kcal` : undefined }] : []),
-  { label: hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isKenangan ? 'Calories per regular serving' : (isMollyTea || isChicha || isCaiCa || isSweetTalk) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup', value: drink.caloriesM ? `${drink.caloriesM} kcal` : undefined },
-  { label: hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : isKenangan ? 'Calories per large serving' : 'Calories per L cup', value: drink.caloriesL ? `${drink.caloriesL} kcal` : undefined },
+  ...((isKenangan || isHuggs) ? [{ label: isHuggs ? 'Calories per Short serving' : 'Calories per small serving', value: drink.caloriesSmall ? `${drink.caloriesSmall} kcal` : undefined }] : []),
+  { label: hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isHuggs ? `Calories per ${huggsServing?.label.toLowerCase() ?? 'regular serving'}` : isKenangan ? 'Calories per regular serving' : (isMollyTea || isChicha || isCaiCa || isSweetTalk) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup', value: drink.caloriesM ? `${drink.caloriesM} kcal` : undefined },
+  ...(!isHuggs ? [{ label: hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : isKenangan ? 'Calories per large serving' : 'Calories per L cup', value: drink.caloriesL ? `${drink.caloriesL} kcal` : undefined }] : []),
   ...(!drink.caloriesM && !drink.caloriesL && !drink.caloriesPer100ml && drink.calories
     ? [{ label: 'Calories (serving not specified)', value: `${drink.calories} kcal` }] : []),
   ...(hasEstimatedCalories && typeof drink.priceOneLitre === 'number' && drink.caloriesPer100ml
@@ -186,7 +192,7 @@ const jsonLd = {
             <thead><tr><th scope="col" class="p-3 border-b">Details</th><th scope="col" class="p-3 border-b">Listed value</th></tr></thead>
             <tbody>{nutritionRows.map(row => <tr><th scope="row" class="p-3 border-b">{row.label}</th><td class="p-3 border-b">{row.value ?? 'Not listed'}</td></tr>)}</tbody>
           </table>
-          <p class="text-sm text-[var(--color-stone-600)]">Confirm current prices and availability with the shop.{!isKenangan && !isChapanda && !isHeytea && !isMollyTea && !isChicha && !isWanpo && !isCaiCa && !isNaisnow && ' Calories and nutrition labels apply to the listed serving; size, sugar level and toppings can change the values.'}</p>
+          <p class="text-sm text-[var(--color-stone-600)]">Confirm current prices and availability with the shop.{!isHuggs && !isKenangan && !isChapanda && !isHeytea && !isMollyTea && !isChicha && !isWanpo && !isCaiCa && !isNaisnow && ' Calories and nutrition labels apply to the listed serving; size, sugar level and toppings can change the values.'}</p>
           <MrCoconutNutritionNote show={drink.brands.some(brand => brand.slug === 'mr-coconut')} />
           <PlayMadeNutritionNote show={drink.brands.some(brand => brand.slug === 'playmade')} />
           <BoostNutritionNote show={isBoost} />

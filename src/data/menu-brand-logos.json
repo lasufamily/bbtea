@@ -198,5 +198,15 @@
     "sourcePage": "https://kenanganglobal.com/sg/menu",
     "sourceImage": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/brand-logo.png",
     "sha256": "f461bd609c1d0c07111a7266dc09970e446a47f9838d4177f9d5381efd6ded1b"
+  },
+  "huggs-coffee": {
+    "name": "Huggs Coffee",
+    "alt": "Huggs Coffee logo",
+    "url": "https://images.bbtea.sg/brands/huggs-coffee-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://huggscoffee.com/pages/menu",
+    "sourceImage": "https://huggscoffee.com/cdn/shop/files/HUGGS_LOGO_FA-03.png?v=1723632307",
+    "sha256": "c3e2275d435fc06b32777d2d74ee1a57b1a9547ee86b69075d04f6e97a783337"
   }
 }

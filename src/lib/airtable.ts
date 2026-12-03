@@ -15,6 +15,7 @@ import { getTownsFromOutlets } from './towns.ts';
 import { getStationsFromOutlets } from './stations.ts';
 import { pathSegment } from './url.ts';
 import { cleanDrinkDescription } from './editorial.ts';
+import huggsServings from '../data/huggs-coffee-servings.json' with { type: 'json' };
 import { combineKenanganSizes } from './drinkServings.ts';
 
 // ─────────────────────────────────────────
@@ -960,6 +961,9 @@ export function mapDrink(r: AirtableRecord<AirtableDrinkFields>, brandMap: Map<s
         logo: brand.logo,
       })),
     description: cleanDrinkDescription(normalizeText(f['Description'])),
+    priceSmall: f['Retail Price (S)'],
+    caloriesSmall: normalizeText(f['Calories per S cup (kcal)']),
+    smallServingLabel: huggsServings[f['Slug'] as keyof typeof huggsServings]?.smallLabel ?? undefined,
     priceM:      f['Retail Price (M)'] ?? f['Price (M)'],
     priceL:      f['Retail Price (L)'] ?? f['Price (L)'],
     priceOneLitre: f['Retail Price (1 litre)'],

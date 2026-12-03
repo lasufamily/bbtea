@@ -1,0 +1,2206 @@
+{
+  "requestId": "4ff0fca7-5298-4af9-8922-63fed60b5ff4",
+  "checkedDate": "2026-12-04",
+  "brandId": "reczHm0tTW1fNezt8",
+  "brandSlug": "huggs-coffee",
+  "sources": {
+    "officialMenu": "https://huggscoffee.com/pages/menu",
+    "boardImage": "https://huggscoffee.com/cdn/shop/files/HGS_Menu.png?v=1768269867&width=3190",
+    "boardDocumentDate": "Not stated; CDN version is not a publication date",
+    "pickup": "https://order.huggscoffee.com/Category",
+    "thirdPartyRetailSearch": "https://18taiseng.com/shop/huggs-coffee",
+    "thirdPartyNutritionRejected": "https://sgmenus.org/huggs-coffee-menu/",
+    "condensed": "https://www.eaglebrand.com/product/sweetened-condensed-milk/",
+    "oat": "https://shop.oatside.com/products/barista-blend",
+    "milk": "https://www.hpb.gov.sg/docs/default-source/pdf/english---industry-guidance-document-%28april-2022%29.pdf",
+    "chocolate": "https://monin.us/products/dark-chocolate-sauce-1",
+    "logo": "https://huggscoffee.com/cdn/shop/files/HUGGS_LOGO_FA-03.png?v=1723632307"
+  },
+  "coverage": {
+    "drinksAndPreparations": 66,
+    "excluded": "Food, beans, bundles, extras, unavailable collagen black sesame and seasonal sago drinks. Oat M Latte is the pickup alias for Melbourne Oat Latte. Board English Tea variants listed separately; Green Tea and Oat Cortado from pickup. No standalone size items."
+  },
+  "priceResearch": "Official board preferred over conflicting CCP pickup: Cold Brew6.50 vs5.50, fruit teas5.50 vs6.50. Board Short/Tall and Ice-Tall +0.50 used for Classic/Specialty except Espresso and already cold Cold Brew. Tea/Sumatra explicit hot/iced prices take precedence. Americano hot5.00 has unspecified size; no invented Short price. Board does not show exact volumes. Pickup clearly marked Pick-up at Changi City Point; used for the five absent available drinks only. Prices may vary by outlet. No delivery prices imported. Third-party mall search corroborates hot/iced pricing but direct page unavailable. No publication date claimed.",
+  "nutritionResearch": "No official calorie sheet/calculator found in official menu, ordering pages or targeted searches. Unsourced third-party generic12oz latte120kcal not matched to recipe; rejected. Nutri-Grade copied only from matching board defaults; not used to calculate calories; no Healthier Choice claims.",
+  "method": {
+    "energyPerUnit": {
+      "milk": 0.64,
+      "oat": 0.65,
+      "coffee": 0.02,
+      "tea": 0.004,
+      "sugar": 4,
+      "condensed": 3.3333333333333335,
+      "evaporated": 1.34,
+      "chocolate": 3.3333333333333335,
+      "gula": 3.8,
+      "honey": 3.04,
+      "matcha": 3.2,
+      "hojicha": 3.2,
+      "spice": 3,
+      "lemon": 0.22,
+      "watermelon": 0.3,
+      "peachSyrup": 3.2,
+      "collagen": 4,
+      "sesame": 5.7
+    },
+    "units": "kcal per g solids/ml liquids; supplier products are comparators, not Huggs supplier claims. Milk64/100ml; condensed130/39g; chocolate50/15ml. Oatside page labels65 kJ inconsistently with macro energy (~64kcal); use65kcal/100ml as a rounded macro-consistent proxy, not an official energy quote. Other coefficients are rounded composition proxies.",
+    "volumes": "Short237ml, Tall hot355ml, Tall iced473ml nominal assumptions; official16oz for fruit/Thai tea and8oz Cortado. Espresso30ml assumed. Ice/water fills remaining cup. Calorie concentration uses full nominal cup volume including ice; physical liquid concentration can differ.",
+    "recipe": "Default dairy or named oat; no optional syrup, extra shots, honey or alternative milk. Short milk160ml vs Tall250ml (Cappuccino scaled proportionately). Iced dairy/oat80% of hot portions with unchanged coffee/sweetener. Other drinks retain modelled ingredient quantities across preparations. Collagen5g and other listed quantities are assumptions, never exact recipes.",
+    "rounding": "Cup sums rounded whole kcal half up; per100ml computed from unrounded cup sum, rounded whole. Short stored separately; no averaging recipes.",
+    "uncertainty": "70%-140% energy sensitivity for unknown portions/ingredients; illustrative sensitivity, not confidence bounds. Nominal unspecified volumes may vary25%.",
+    "sampleSize": "Zero target drinks measured; no inferential statistics or confidence intervals.",
+    "arsValidation": "ANALYZED;11/11 fallacy categories checked. Group reversals, ecological inference, Berkson, collider, base rate, regression to mean, survivorship, look-elsewhere, causal and p-value inference not applicable; model-choice/forking-path uncertainty applies and recorded via portions and sensitivity. Arithmetic independently verified before publication."
+  },
+  "humanizerReview": {
+    "draft": "Official names with factual Hot/Iced qualifiers and serving labels; no invented descriptions.",
+    "final": "Names, categories, labels, headings, inherited metadata and logo alt checked for promotional wording, unsupported claims and AI patterns; none retained. No sourcing or estimation explanation on delivered menu/drink pages."
+  },
+  "records": [
+    {
+      "fields": {
+        "Drink Name": "Hot Cafe Latte",
+        "Slug": "huggs-coffee-hot-cafe-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 6,
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "161",
+        "Nutri-Grade": "C",
+        "Retail Price (S)": 5.5,
+        "Calories per S cup (kcal)": "104"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 250,
+        "coffee": 60
+      },
+      "smallAssumedIngredients": {
+        "milk": 160.0,
+        "coffee": 60
+      },
+      "smallVolumeMl": 237,
+      "rawKcal": 161.2,
+      "smallRawKcal": 103.60000000000001,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        113,
+        226
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "reclOgnR0XKDz6xSw"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Cafe Latte",
+        "Slug": "huggs-coffee-iced-cafe-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 6.5,
+        "Calories per 100ml (kcal)": "27",
+        "Calories per M cup (kcal)": "129",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 200.0,
+        "coffee": 60
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 129.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        90,
+        181
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recRgZKDMyrpTKKW1"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Cappuccino",
+        "Slug": "huggs-coffee-hot-cappuccino",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 6,
+        "Calories per 100ml (kcal)": "40",
+        "Calories per M cup (kcal)": "142",
+        "Nutri-Grade": "C",
+        "Retail Price (S)": 5.5,
+        "Calories per S cup (kcal)": "91"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 220,
+        "coffee": 60
+      },
+      "smallAssumedIngredients": {
+        "milk": 140.8,
+        "coffee": 60
+      },
+      "smallVolumeMl": 237,
+      "rawKcal": 142.0,
+      "smallRawKcal": 91.31200000000001,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        99,
+        199
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recYfIY2SJLJ4HK9y"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Cappuccino",
+        "Slug": "huggs-coffee-iced-cappuccino",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 6.5,
+        "Calories per 100ml (kcal)": "24",
+        "Calories per M cup (kcal)": "114",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 176.0,
+        "coffee": 60
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 113.84,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        80,
+        159
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recNqTf750HLxw3HI"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Melbourne Oat Latte",
+        "Slug": "huggs-coffee-hot-melbourne-oat-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 6,
+        "Calories per 100ml (kcal)": "46",
+        "Calories per M cup (kcal)": "164",
+        "Retail Price (S)": 5.5,
+        "Calories per S cup (kcal)": "105"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "oat": 250,
+        "coffee": 60
+      },
+      "smallAssumedIngredients": {
+        "oat": 160.0,
+        "coffee": 60
+      },
+      "smallVolumeMl": 237,
+      "rawKcal": 163.7,
+      "smallRawKcal": 105.2,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        115,
+        229
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recOobFrxbP4Sv9LC"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Melbourne Oat Latte",
+        "Slug": "huggs-coffee-iced-melbourne-oat-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 6.5,
+        "Calories per 100ml (kcal)": "28",
+        "Calories per M cup (kcal)": "131"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "oat": 200.0,
+        "coffee": 60
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 131.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        92,
+        184
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recdIVVMMr8XWLmoC"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Colombian Decaf Latte",
+        "Slug": "huggs-coffee-hot-colombian-decaf-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 7,
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "161",
+        "Retail Price (S)": 6.5,
+        "Calories per S cup (kcal)": "104"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 250,
+        "coffee": 60
+      },
+      "smallAssumedIngredients": {
+        "milk": 160.0,
+        "coffee": 60
+      },
+      "smallVolumeMl": 237,
+      "rawKcal": 161.2,
+      "smallRawKcal": 103.60000000000001,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        113,
+        226
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recZrWSd2KQeMMJKJ"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Colombian Decaf Latte",
+        "Slug": "huggs-coffee-iced-colombian-decaf-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 7.5,
+        "Calories per 100ml (kcal)": "27",
+        "Calories per M cup (kcal)": "129"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 200.0,
+        "coffee": 60
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 129.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        90,
+        181
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recJqbiwK9RosQr1X"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Flat White",
+        "Slug": "huggs-coffee-hot-flat-white",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 5.5,
+        "Calories per 100ml (kcal)": "36",
+        "Calories per M cup (kcal)": "129",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 200,
+        "coffee": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 128.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        90,
+        180
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "reclTTvhyxy6ChbAc"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Flat White",
+        "Slug": "huggs-coffee-iced-flat-white",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 6.0,
+        "Calories per 100ml (kcal)": "22",
+        "Calories per M cup (kcal)": "103",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 160.0,
+        "coffee": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 103.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        72,
+        144
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recFmPq6cpxhomNbJ"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Mocha",
+        "Slug": "huggs-coffee-hot-mocha",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 6.5,
+        "Calories per 100ml (kcal)": "68",
+        "Calories per M cup (kcal)": "242",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 220,
+        "coffee": 60,
+        "chocolate": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 242.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        169,
+        339
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recGynvPGBaSON2pm"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Mocha",
+        "Slug": "huggs-coffee-iced-mocha",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 7.0,
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "214",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 176.0,
+        "coffee": 60,
+        "chocolate": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 213.84,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        150,
+        299
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recod7zwbyZjRC65Y"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Americano",
+        "Slug": "huggs-coffee-hot-americano",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 5,
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 60
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 1.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        1,
+        2
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recEDPOeELERq5B5V"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Americano",
+        "Slug": "huggs-coffee-iced-americano",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 5.5,
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 60
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 1.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        1,
+        2
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "reciszEvgm8SvKLVH"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Espresso",
+        "Slug": "huggs-coffee-hot-espresso",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 4,
+        "Calories per 100ml (kcal)": "2",
+        "Calories per M cup (kcal)": "1"
+      },
+      "preparation": "hot",
+      "volumeMl": 30,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 0.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        0,
+        1
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recIdJeb7F7aA2A81"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Cold Brew",
+        "Slug": "huggs-coffee-iced-cold-brew",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 6.5,
+        "Calories per 100ml (kcal)": "2",
+        "Calories per M cup (kcal)": "7"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 355
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 7.1000000000000005,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        5,
+        10
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recINcOWQecmMIUnW"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot The Retro",
+        "Slug": "huggs-coffee-hot-the-retro",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 5.5,
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "118",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 60,
+        "condensed": 35
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 117.86666666666667,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        83,
+        165
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recOPeZ0EhFIaiTyy"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced The Retro",
+        "Slug": "huggs-coffee-iced-the-retro",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 6.0,
+        "Calories per 100ml (kcal)": "25",
+        "Calories per M cup (kcal)": "118",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 60,
+        "condensed": 35
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 117.86666666666667,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        83,
+        165
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recuGnHE2LIH0suFJ"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Latte Gula",
+        "Slug": "huggs-coffee-hot-latte-gula",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 6.5,
+        "Calories per 100ml (kcal)": "69",
+        "Calories per M cup (kcal)": "243",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 60,
+        "milk": 230,
+        "gula": 25
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 243.4,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        170,
+        341
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rec2gJEI2Fk9mirwA"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Latte Gula",
+        "Slug": "huggs-coffee-iced-latte-gula",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 7.0,
+        "Calories per 100ml (kcal)": "45",
+        "Calories per M cup (kcal)": "214",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 60,
+        "milk": 184.0,
+        "gula": 25
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 213.96,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        150,
+        300
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recJtCaq0hxtPIUu4"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Matcha Latte",
+        "Slug": "huggs-coffee-hot-matcha-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 7,
+        "Calories per 100ml (kcal)": "70",
+        "Calories per M cup (kcal)": "250",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 250,
+        "matcha": 3,
+        "sugar": 20
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 249.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        175,
+        349
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recqFnryTrkDHE8EN"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Matcha Latte",
+        "Slug": "huggs-coffee-iced-matcha-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 7.5,
+        "Calories per 100ml (kcal)": "46",
+        "Calories per M cup (kcal)": "218",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 200.0,
+        "matcha": 3,
+        "sugar": 20
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 217.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        152,
+        305
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recvC0FGWYEhytFIV"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Hoji-Cino",
+        "Slug": "huggs-coffee-hot-hoji-cino",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 7,
+        "Calories per 100ml (kcal)": "70",
+        "Calories per M cup (kcal)": "250",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 250,
+        "hojicha": 3,
+        "sugar": 20
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 249.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        175,
+        349
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rechFngWFP9IdX2t9"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Hoji-Cino",
+        "Slug": "huggs-coffee-iced-hoji-cino",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 7.5,
+        "Calories per 100ml (kcal)": "46",
+        "Calories per M cup (kcal)": "218",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 200.0,
+        "hojicha": 3,
+        "sugar": 20
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 217.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        152,
+        305
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recKYtSLsZrCFsjhL"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Turmeric Oat Latte",
+        "Slug": "huggs-coffee-hot-turmeric-oat-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 6.5,
+        "Calories per 100ml (kcal)": "65",
+        "Calories per M cup (kcal)": "232",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "oat": 250,
+        "spice": 3,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 231.5,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        162,
+        324
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recqSpwBTTLbH2d2j"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Turmeric Oat Latte",
+        "Slug": "huggs-coffee-iced-turmeric-oat-latte",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 7.0,
+        "Calories per 100ml (kcal)": "42",
+        "Calories per M cup (kcal)": "199",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "oat": 200.0,
+        "spice": 3,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 199.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        139,
+        279
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recRQ51PDDCtH30dY"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Sicilian Lemon Honey",
+        "Slug": "huggs-coffee-hot-sicilian-lemon-honey",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 4.5,
+        "Calories per 100ml (kcal)": "36",
+        "Calories per M cup (kcal)": "128",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "lemon": 30,
+        "honey": 40
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 128.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        90,
+        179
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recr1rpaUGi3Dawpm"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Sicilian Lemon Honey",
+        "Slug": "huggs-coffee-iced-sicilian-lemon-honey",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 5.0,
+        "Calories per 100ml (kcal)": "27",
+        "Calories per M cup (kcal)": "128",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "lemon": 30,
+        "honey": 40
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 128.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        90,
+        179
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recLpBl5PzivGaD74"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot French Hot Chocolate",
+        "Slug": "huggs-coffee-hot-french-hot-chocolate",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 6.5,
+        "Calories per 100ml (kcal)": "83",
+        "Calories per M cup (kcal)": "293",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 250,
+        "chocolate": 40
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 293.33333333333337,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        205,
+        411
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recr562S4Ny5f84Nm"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced French Chocolate",
+        "Slug": "huggs-coffee-iced-french-chocolate",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 7.0,
+        "Calories per 100ml (kcal)": "55",
+        "Calories per M cup (kcal)": "261",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 200.0,
+        "chocolate": 40
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 261.33333333333337,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        183,
+        366
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recCFi1LjcViqJgUE"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Masala Tea",
+        "Slug": "huggs-coffee-hot-masala-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 3.6,
+        "Calories per 100ml (kcal)": "30",
+        "Calories per M cup (kcal)": "107",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 260,
+        "condensed": 30,
+        "spice": 2
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 107.04,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        75,
+        150
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rec7I2e6mbHXItlCa"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Masala Tea",
+        "Slug": "huggs-coffee-iced-masala-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 4.8,
+        "Calories per 100ml (kcal)": "23",
+        "Calories per M cup (kcal)": "107",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 260,
+        "condensed": 30,
+        "spice": 2
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 107.04,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        75,
+        150
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recn5aItcQTmhAbkz"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Cardamom Tea",
+        "Slug": "huggs-coffee-hot-cardamom-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 3.6,
+        "Calories per 100ml (kcal)": "30",
+        "Calories per M cup (kcal)": "107",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 260,
+        "condensed": 30,
+        "spice": 2
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 107.04,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        75,
+        150
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recHv2qAQYgoSkELG"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Cardamom Tea",
+        "Slug": "huggs-coffee-iced-cardamom-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 4.8,
+        "Calories per 100ml (kcal)": "23",
+        "Calories per M cup (kcal)": "107",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 260,
+        "condensed": 30,
+        "spice": 2
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 107.04,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        75,
+        150
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recEwhARv9104Ocf2"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Ginger Tea",
+        "Slug": "huggs-coffee-hot-ginger-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 3.6,
+        "Calories per 100ml (kcal)": "30",
+        "Calories per M cup (kcal)": "107",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 260,
+        "condensed": 30,
+        "spice": 2
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 107.04,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        75,
+        150
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recdlrF2vv5NnVXBh"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Ginger Tea",
+        "Slug": "huggs-coffee-iced-ginger-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 4.8,
+        "Calories per 100ml (kcal)": "23",
+        "Calories per M cup (kcal)": "107",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 260,
+        "condensed": 30,
+        "spice": 2
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 107.04,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        75,
+        150
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recYIw1ks2MkG10fA"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Thai Milk Tea",
+        "Slug": "huggs-coffee-iced-thai-milk-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 5,
+        "Calories per 100ml (kcal)": "50",
+        "Calories per M cup (kcal)": "235",
+        "Nutri-Grade": "D"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 300,
+        "condensed": 40,
+        "evaporated": 30,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 234.73333333333335,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        164,
+        329
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "reckYoJeMQdagXBe0"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Peach Green Tea",
+        "Slug": "huggs-coffee-iced-peach-green-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 5.5,
+        "Calories per 100ml (kcal)": "21",
+        "Calories per M cup (kcal)": "97"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 300,
+        "peachSyrup": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 97.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        68,
+        136
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recgmbCgirLbumZA0"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Watermelon Mint Tea",
+        "Slug": "huggs-coffee-iced-watermelon-mint-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 5.5,
+        "Calories per 100ml (kcal)": "22",
+        "Calories per M cup (kcal)": "106"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 200,
+        "watermelon": 150,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 105.8,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        74,
+        148
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recEzfoI7I4ewDXBG"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Earl Grey",
+        "Slug": "huggs-coffee-hot-earl-grey",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 4,
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 355
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 1.42,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        1,
+        2
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recL6fO2eVxtsN1ye"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot English Breakfast",
+        "Slug": "huggs-coffee-hot-english-breakfast",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 4,
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 355
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 1.42,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        1,
+        2
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recb9EOEdxoRTOMd7"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Peppermint",
+        "Slug": "huggs-coffee-hot-peppermint",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 4,
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 355
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 1.42,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        1,
+        2
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recVI4SfPh8ttV06g"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Chamomile",
+        "Slug": "huggs-coffee-hot-chamomile",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 4,
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 355
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 1.42,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        1,
+        2
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recRhE3923bmZLU9v"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Kopi",
+        "Slug": "huggs-coffee-hot-kopi",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 2.8,
+        "Calories per 100ml (kcal)": "30",
+        "Calories per M cup (kcal)": "105",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 250,
+        "condensed": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 105.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        74,
+        147
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rec3XH2A6t9vAXkxa"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Kopi",
+        "Slug": "huggs-coffee-iced-kopi",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 4.0,
+        "Calories per 100ml (kcal)": "22",
+        "Calories per M cup (kcal)": "105",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 250,
+        "condensed": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 105.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        74,
+        147
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recYO1KNEJkWykJiD"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Kopi C",
+        "Slug": "huggs-coffee-hot-kopi-c",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 3,
+        "Calories per 100ml (kcal)": "33",
+        "Calories per M cup (kcal)": "119",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 250,
+        "evaporated": 40,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 118.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        83,
+        166
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "reclyOhtkiH2E8r3c"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Kopi C",
+        "Slug": "huggs-coffee-iced-kopi-c",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 4.2,
+        "Calories per 100ml (kcal)": "25",
+        "Calories per M cup (kcal)": "119",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 250,
+        "evaporated": 40,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 118.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        83,
+        166
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rec6sh2Z9PzqpzdUE"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Kopi O",
+        "Slug": "huggs-coffee-hot-kopi-o",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 2.6,
+        "Calories per 100ml (kcal)": "22",
+        "Calories per M cup (kcal)": "78",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 300,
+        "sugar": 18
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 78.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        55,
+        109
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rec8vCV71AC6jngzT"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Kopi O",
+        "Slug": "huggs-coffee-iced-kopi-o",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 3.8,
+        "Calories per 100ml (kcal)": "16",
+        "Calories per M cup (kcal)": "78",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 300,
+        "sugar": 18
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 78.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        55,
+        109
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recL5c3VWICbl68mI"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Oat Kopi C",
+        "Slug": "huggs-coffee-hot-oat-kopi-c",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 3,
+        "Calories per 100ml (kcal)": "29",
+        "Calories per M cup (kcal)": "104"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 250,
+        "oat": 60,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 104.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        73,
+        146
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recf4cC1mGESkBPi3"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Oat Kopi C",
+        "Slug": "huggs-coffee-iced-oat-kopi-c",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 4.2,
+        "Calories per 100ml (kcal)": "22",
+        "Calories per M cup (kcal)": "104"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 250,
+        "oat": 60,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 104.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        73,
+        146
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recnUkLyaFnhRzoIY"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Teh",
+        "Slug": "huggs-coffee-hot-teh",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 2.8,
+        "Calories per 100ml (kcal)": "28",
+        "Calories per M cup (kcal)": "101",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 250,
+        "condensed": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 101.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        71,
+        141
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recrXjn3EwghFPgrT"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Teh",
+        "Slug": "huggs-coffee-iced-teh",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 4.0,
+        "Calories per 100ml (kcal)": "21",
+        "Calories per M cup (kcal)": "101",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 250,
+        "condensed": 30
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 101.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        71,
+        141
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recUlAyiXNXUBZRcV"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Teh C",
+        "Slug": "huggs-coffee-hot-teh-c",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 3,
+        "Calories per 100ml (kcal)": "32",
+        "Calories per M cup (kcal)": "115",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 250,
+        "evaporated": 40,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 114.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        80,
+        160
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recn9s8mur1aLfwg1"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Teh C",
+        "Slug": "huggs-coffee-iced-teh-c",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 4.2,
+        "Calories per 100ml (kcal)": "24",
+        "Calories per M cup (kcal)": "115",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 250,
+        "evaporated": 40,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 114.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        80,
+        160
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rec4MsxwnJOFRMtVW"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Teh O",
+        "Slug": "huggs-coffee-hot-teh-o",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 2.6,
+        "Calories per 100ml (kcal)": "21",
+        "Calories per M cup (kcal)": "73",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 300,
+        "sugar": 18
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 73.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        51,
+        102
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recyk3jDFLc8RfhrD"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Teh O",
+        "Slug": "huggs-coffee-iced-teh-o",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 3.8,
+        "Calories per 100ml (kcal)": "15",
+        "Calories per M cup (kcal)": "73",
+        "Nutri-Grade": "C"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 300,
+        "sugar": 18
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 73.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        51,
+        102
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recILgkVLch4mmDN1"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Oat Teh C",
+        "Slug": "huggs-coffee-hot-oat-teh-c",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 3,
+        "Calories per 100ml (kcal)": "28",
+        "Calories per M cup (kcal)": "100"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 250,
+        "oat": 60,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 100.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        70,
+        140
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recLJfShZmx8u67UV"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Oat Teh C",
+        "Slug": "huggs-coffee-iced-oat-teh-c",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 4.2,
+        "Calories per 100ml (kcal)": "21",
+        "Calories per M cup (kcal)": "100"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 250,
+        "oat": 60,
+        "sugar": 15
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 100.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        70,
+        140
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rec9pOcUZ5kTB0HyM"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Oat Masala Tea",
+        "Slug": "huggs-coffee-hot-oat-masala-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 3.6,
+        "Calories per 100ml (kcal)": "30",
+        "Calories per M cup (kcal)": "106"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 250,
+        "oat": 60,
+        "sugar": 15,
+        "spice": 2
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 106.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        74,
+        148
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recyUuPVmnChejdSl"
+    },
+    {
+      "fields": {
+        "Drink Name": "Iced Oat Masala Tea",
+        "Slug": "huggs-coffee-iced-oat-masala-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Sumatra",
+        "Retail Price (M)": 4.8,
+        "Calories per 100ml (kcal)": "22",
+        "Calories per M cup (kcal)": "106"
+      },
+      "preparation": "iced",
+      "volumeMl": 473,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 250,
+        "oat": 60,
+        "sugar": 15,
+        "spice": 2
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 106.0,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        74,
+        148
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recuv2hGDZWngARJU"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Oat Cortado",
+        "Slug": "huggs-coffee-hot-oat-cortado",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Classic",
+        "Retail Price (M)": 5.5,
+        "Calories per 100ml (kcal)": "44",
+        "Calories per M cup (kcal)": "105"
+      },
+      "preparation": "hot",
+      "volumeMl": 237,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "coffee": 60,
+        "oat": 160
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 105.2,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        74,
+        147
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recphvGKgwQtctChg"
+    },
+    {
+      "fields": {
+        "Drink Name": "Hot Green Tea",
+        "Slug": "huggs-coffee-hot-green-tea",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Tea",
+        "Retail Price (M)": 4,
+        "Calories per 100ml (kcal)": "0",
+        "Calories per M cup (kcal)": "1"
+      },
+      "preparation": "hot",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "tea": 355
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 1.42,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        1,
+        2
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recZVsfUeZ4TvPrRr"
+    },
+    {
+      "fields": {
+        "Drink Name": "Collagen Matcha",
+        "Slug": "huggs-coffee-collagen-matcha",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 8.5,
+        "Calories per 100ml (kcal)": "76",
+        "Calories per M cup (kcal)": "270"
+      },
+      "preparation": "unspecified",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 250,
+        "matcha": 3,
+        "sugar": 20,
+        "collagen": 5
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 269.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        189,
+        377
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rec4w1NwIwDCGfOaZ"
+    },
+    {
+      "fields": {
+        "Drink Name": "Collagen Hoji-Cino",
+        "Slug": "huggs-coffee-collagen-hoji-cino",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 8.5,
+        "Calories per 100ml (kcal)": "76",
+        "Calories per M cup (kcal)": "270"
+      },
+      "preparation": "unspecified",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 250,
+        "hojicha": 3,
+        "sugar": 20,
+        "collagen": 5
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 269.6,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        189,
+        377
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "rect5bHVMvSSLm9bO"
+    },
+    {
+      "fields": {
+        "Drink Name": "Collagen French Chocolate",
+        "Slug": "huggs-coffee-collagen-french-chocolate",
+        "Brands": [
+          "reczHm0tTW1fNezt8"
+        ],
+        "Category": "Specialty",
+        "Retail Price (M)": 8.5,
+        "Calories per 100ml (kcal)": "88",
+        "Calories per M cup (kcal)": "313"
+      },
+      "preparation": "unspecified",
+      "volumeMl": 355,
+      "volumeBasis": "Official 16oz for Thai/fruit teas and 8oz for Oat Cortado; other Short237/Tall hot355/Tall iced473ml are nominal modelling assumptions, not published Huggs volumes.",
+      "assumedIngredients": {
+        "milk": 250,
+        "chocolate": 40,
+        "collagen": 5
+      },
+      "smallAssumedIngredients": null,
+      "smallVolumeMl": null,
+      "rawKcal": 313.33333333333337,
+      "smallRawKcal": null,
+      "calorieBasis": "estimated ingredient reconstruction",
+      "sensitivityKcal": [
+        219,
+        439
+      ],
+      "priceBasis": "Official website menu board; pickup menu used only for products absent from board.",
+      "recordId": "recMy90wvagZ3yLEu"
+    }
+  ],
+  "schemaExtension": {
+    "Retail Price (S)": "fldj0jLKorwojUPZG",
+    "Calories per S cup (kcal)": "fld62teYGZl5vtgyt",
+    "mapping": "Short uses S; Tall or single regular serving uses M; L unused because no third size established. One record per drink/preparation."
+  },
+  "verification": {
+    "airtable": "66 records read back; every written field and brand link matched manifest; no duplicate slugs",
+    "local": "72 tests passed; build:verify passed; strict link audit0 broken/noncanonical URLs;66 drink pages plus menu/hub validated; calorie arithmetic independently recalculated with Decimal half-up",
+    "layout": "1440px desktop and390px mobile: logo loaded,66 rows, no page overflow; all4 menu regions keyboard focusable and horizontally scrollable",
+    "logo": "Public R2 HTTP200; downloaded SHA256 matches recovery copy;640x640 lossless WebP visually inspected",
+    "humanizerFinalReview": "Reviewed final names, Short/Tall/Hot/Iced/Regular/Shot labels, calorie headings, logo alt and inherited metadata. Factual wording; no unsupported nutrition claims, promotional phrases, source notes or estimate explanations on public menu/drink pages."
+  }
+}

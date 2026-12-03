@@ -375,11 +375,13 @@ export interface AirtableDrinkFields {
   'Description'?: string;
   'Price (M)'?: number;
   'Price (L)'?: number;
+  'Retail Price (S)'?: number;
   'Retail Price (M)'?: number;
   'Retail Price (L)'?: number;
   'Retail Price (1 litre)'?: number;
   'Calories (kcal)'?: string;
   'Calories per 100ml (kcal)'?: string;
+  'Calories per S cup (kcal)'?: string;
   'Calories per M cup (kcal)'?: string;
   'Calories per L cup (kcal)'?: string;
   'Nutri-Grade'?: string;
