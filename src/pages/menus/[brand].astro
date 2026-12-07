@@ -1,5 +1,8 @@
 ---
 import Layout from '../../components/Layout.astro';
+import MenuPhotos from '../../components/MenuPhotos.astro';
+import menuPhotos from '../../data/menu-photos.json';
+import type { MenuPhoto } from '../../lib/menuPhotos';
 import PreferredSource from '../../components/PreferredSource.astro';
 import { getBrands, getDrinks, getDrinksByBrand } from '../../lib/airtable';
 import { pathSegment } from '../../lib/url';
@@ -273,5 +276,7 @@ const jsonLd = {
       </section>
     ))}
   </section>
+
+  <MenuPhotos brand={brand.name} brandSlug={brand.slug} photos={(menuPhotos as Record<string, MenuPhoto[]>)[brand.slug] ?? []} />
 
 </Layout>

@@ -7,6 +7,7 @@
 
 ## Menu headings and owner photographs
 
+- Use the installed `add-menu-photo` skill when the owner attaches real store-menu photographs for a brand. Reuse `docs/menu-photos.md`, `src/data/menu-photos.json` and the shared `MenuPhotos.astro` component. Display one photograph on its own, and use the carousel when a year's section contains multiple photographs. Serve full and preview WebP files from R2 with descriptive filenames and factual alt text.
 - Apply this structure to every brand menu at `/menus/{brand-slug}/`: one H1 `{Brand} Menu`, an H2 `{Brand} Calories and Prices` above all drink tables, and an H3 for each drink category within that section. Keep drink names as table links. The `/menus/` listing is a separate hub.
 - When the owner supplies real store-menu photographs, add them after all drink tables in a separate section with an H2 `{Brand} Menu Photos {Year}`. Use the actual year photographed; never advance the year automatically. Group photographs by year when photographs from multiple years are retained. Add outlet H3 headings only when useful for grouping multiple photographs.
 - Render a photo section only when real photographs are available. Do not publish empty headings, placeholders, stock photographs or generated menu boards. Preserve the owner's original images and use readable, enlarged versions with responsive previews.

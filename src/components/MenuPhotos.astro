@@ -1,0 +1,101 @@
+---
+import { groupMenuPhotos, type MenuPhoto } from '../lib/menuPhotos';
+
+interface Props {
+  brand: string;
+  brandSlug: string;
+  photos: MenuPhoto[];
+}
+
+const { brand, brandSlug, photos } = Astro.props;
+const groups = groupMenuPhotos(photos);
+const dateText = (date: string) => new Intl.DateTimeFormat('en-SG', {
+  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
+}).format(new Date(`${date}T00:00:00Z`));
+---
+
+{groups.map(group => {
+  const id = `menu-photos-${brandSlug}-${group.year}`;
+  const multiple = group.photos.length > 1;
+  return (
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 space-y-6" aria-labelledby={`${id}-heading`} data-pagefind-body>
+      <h2 id={`${id}-heading`} class="text-3xl font-display font-bold text-[var(--color-stone-900)]">{brand} Menu Photos {group.year}</h2>
+      <menu-photo-carousel role="region" aria-label={`${brand} menu photos from ${group.year}`} aria-roledescription={multiple ? 'carousel' : undefined}>
+        <div id={id} class:list={['photo-track', { 'photo-track-multiple': multiple }]} tabindex={multiple ? '0' : undefined} aria-label={multiple ? 'Menu photographs; scroll to browse' : undefined}>
+          {group.photos.map((photo, index) => (
+            <figure class="photo-slide" role={multiple ? 'group' : undefined} aria-roledescription={multiple ? 'slide' : undefined} aria-label={multiple ? `${index + 1} of ${group.photos.length}` : undefined}>
+              <a href={photo.url} target="_blank" rel="noopener" aria-label={`Enlarge ${photo.alt} (opens in a new tab)`}>
+                <img src={photo.previewUrl} alt={photo.alt} width={photo.previewWidth} height={photo.previewHeight} loading="lazy" decoding="async" />
+              </a>
+              <figcaption class="pt-3 text-sm text-[var(--color-stone-600)]">
+                {photo.outlet && <span>{photo.outlet} · </span>}
+                {photo.takenOn ? <time datetime={photo.takenOn}>{dateText(photo.takenOn)}</time> : <span>{photo.year}</span>}
+                <a href={photo.url} target="_blank" rel="noopener" class="ml-3 underline">View full-size photo<span class="sr-only"> (opens in a new tab)</span></a>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+        {multiple && <div class="photo-controls mt-4 flex items-center gap-4" hidden>
+          <button type="button" data-direction="-1" aria-label="Previous menu photo" aria-controls={id} disabled>Previous</button>
+          <span class="text-sm text-[var(--color-stone-600)]" role="status" aria-live="polite" aria-atomic="true">Photo 1 of {group.photos.length}</span>
+          <button type="button" data-direction="1" aria-label="Next menu photo" aria-controls={id}>Next</button>
+        </div>}
+      </menu-photo-carousel>
+    </section>
+  );
+})}
+
+<style>
+  menu-photo-carousel { display: block; min-width: 0; }
+  .photo-track { min-width: 0; }
+  .photo-track-multiple { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; }
+  .photo-slide { position: relative; flex: 0 0 100%; min-width: 0; margin: 0; scroll-snap-align: start; }
+  .photo-slide > a { display: block; border: 1px solid var(--color-stone-200); border-radius: .5rem; background: var(--color-cream-100); }
+  .photo-slide img { display: block; width: 100%; height: auto; max-height: 75vh; object-fit: contain; }
+  .photo-controls[hidden] { display: none; }
+  .photo-controls button { border: 1px solid var(--color-stone-200); border-radius: .375rem; padding: .625rem 1rem; font-size: .875rem; color: var(--color-stone-900); background: white; }
+  .photo-controls button:disabled { opacity: .4; cursor: default; }
+  .photo-controls button:focus-visible, .photo-track:focus-visible, .photo-slide a:focus-visible { outline: 2px solid var(--color-forest-700); outline-offset: 3px; }
+</style>
+
+<script>
+  class MenuPhotoCarousel extends HTMLElement {
+    connectedCallback() {
+      if (this.dataset.ready) return;
+      this.dataset.ready = 'true';
+      const track = this.querySelector<HTMLElement>('.photo-track-multiple');
+      const controls = this.querySelector<HTMLElement>('.photo-controls');
+      if (!track || !controls) return;
+      const slides = [...track.querySelectorAll<HTMLElement>('.photo-slide')];
+      const previous = controls.querySelector<HTMLButtonElement>('[data-direction="-1"]')!;
+      const next = controls.querySelector<HTMLButtonElement>('[data-direction="1"]')!;
+      const status = controls.querySelector<HTMLElement>('[role="status"]')!;
+      const position = () => slides.reduce((best, slide, index) =>
+        Math.abs(slide.getBoundingClientRect().left - track.getBoundingClientRect().left) < Math.abs(slides[best].getBoundingClientRect().left - track.getBoundingClientRect().left) ? index : best, 0);
+      const update = () => {
+        const current = position();
+        previous.disabled = current === 0;
+        next.disabled = current === slides.length - 1;
+        const text = `Photo ${current + 1} of ${slides.length}`;
+        if (status.textContent !== text) status.textContent = text;
+      };
+      const move = (index: number) => {
+        const target = slides[Math.max(0, Math.min(slides.length - 1, index))];
+        track.scrollTo({ left: track.scrollLeft + target.getBoundingClientRect().left - track.getBoundingClientRect().left,
+          behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      };
+      previous.addEventListener('click', () => move(position() - 1));
+      next.addEventListener('click', () => move(position() + 1));
+      track.addEventListener('scroll', update, { passive: true });
+      track.addEventListener('keydown', event => {
+        if (event.target !== track) return;
+        const current = position();
+        const targets: Record<string, number> = { ArrowLeft: current - 1, ArrowRight: current + 1, Home: 0, End: slides.length - 1 };
+        if (event.key in targets) { event.preventDefault(); move(targets[event.key]); }
+      });
+      controls.hidden = false;
+      update();
+    }
+  }
+  if (!customElements.get('menu-photo-carousel')) customElements.define('menu-photo-carousel', MenuPhotoCarousel);
+</script>
