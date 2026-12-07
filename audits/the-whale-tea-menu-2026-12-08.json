@@ -1,0 +1,1947 @@
+{
+  "requestId": "01a25159-521f-7d81-b9ec-c7093fa5c527:the-whale-tea-menu",
+  "checkedDate": "2026-12-08",
+  "brandId": "recpEXqvGxcUMVAxW",
+  "brandSlug": "the-whale-tea",
+  "sources": {
+    "officialMenu": "https://thewhaletea.com.sg/wp-content/uploads/2026/07/62-x-36cm_Whale-Tea-Screen-Menu-Vectorized.pdf",
+    "menu": "https://thewhaletea.com.sg/menu/",
+    "longJinBoard": "https://makansouth.com/shop/the-whale-tea-sg-100-am-mall",
+    "pistachio": "https://thewhaletea.com.sg/tea/pistachio-jin-guan-yin/",
+    "lowFatMilk": "https://www.hpb.gov.sg/docs/default-source/pdf/english---industry-guidance-document-%28april-2022%29.pdf",
+    "milk": "https://www.fairprice.com.sg/product/fairprice-uht-milk-full-cream-12-x-1l-ctn-12704504",
+    "creamer": "https://www.nestle-family.com/en/products/nestle-coffee-mate-original"
+  },
+  "research": {
+    "retail": "Official Singapore in-store screen menu linked from current site; PDF upload July2026, no printed date. Retail price basis; no delivery prices. Long Jin board from 100AM has unknown photo date and outlet-specific prices; no plain Imperial price found after official/third-party searches. Menu guides with approximate old prices and copied delivery prices rejected.",
+    "nutrition": "Official menu, profiles and Singapore nutrition/calorie searches found grades but no matching published kcal or volumes; no credible matching third-party measured calorie totals found. Overseas recipes, Nutri-Grade sugar and unsupported menu-site figures not used as kcal. Ingredient models used throughout.",
+    "reconciliation": "PDF multiple tea choices are individual preparations. PDF repeats Pistachio Camellia twice: official profile and home page identify second Jin Guan Yin. PDF Brown Sugar Latte and Milk Tea list Classic/Roasted/Earl Grey: three variants each. Green Tea BiLuoChun retained from PDF, distinct from plain Osmanthus. Three current Long Jin profiles added. Optional cheese foam and toppings not standalone drinks. Gardenia Floral Tea current profile is distinct from Flower Bloom with peach gum; included with blank retail prices and inferred same-series R/L serving support."
+  },
+  "method": {
+    "preparation": "Standard iced sweetened preparation with included toppings; Long Jin uses midpoint 12.5g sugar for official 0-25% recommendation. No optional toppings. Exact brand portions unavailable.",
+    "nominalMl": {
+      "M": 500,
+      "L": 700
+    },
+    "volumeBasis": "Assumed nominal reference volumes from relative regular/large sealed cups in official menu images; not published brand facts. Sensitivity R450-600ml and L600-800ml affects per100ml and size scaling. M Airtable field means Regular.",
+    "energyPerUnit": {
+      "tea": 0.004,
+      "sugar": 4,
+      "lowFatMilk": 0.49,
+      "milk": 0.652,
+      "creamer": 5.46,
+      "dryTapioca": 3.58,
+      "honey": 3.04,
+      "avocado": 1.6,
+      "mango": 0.6,
+      "peach": 0.39,
+      "grapefruit": 0.42,
+      "passionfruit": 0.97,
+      "lemon": 0.29,
+      "tomato": 0.18,
+      "pistachio": 5.6,
+      "cheeseFoam": 2.5,
+      "jelly": 0.6,
+      "plumPreserve": 2,
+      "citronPreserve": 2.5,
+      "cookedPeachGum": 0.2,
+      "riceWine": 1.2
+    },
+    "units": "g solids/preserves/foam; ml tea/milk; kcal per unit. Dry tapioca20g models roughly50-60g cooked pearls. Fruit coefficients and jelly/preserves/foam/rice-wine are generic food composition proxies; not measurements of brand ingredients. Hawthorn uses sweetened fruit-preserve proxy. Rice wine alcohol/residual carbohydrate especially uncertain.",
+    "sourceCoefficients": "HPB low-fat milk49kcal/100ml; FairPrice milk163kcal/250ml; Nestle creamer546kcal/100g. Sugar4kcal/g. Other coefficients generic composition proxies inherited from prior audited ingredient models; supplier brands not asserted. Plain tea .4kcal/100ml. Honey304, pistachio560, avocado160 kcal/100g reference values.",
+    "arithmetic": "Sum quantity*coefficient at nominal500ml; per100ml raw/5; L raw*1.4. Round half up to whole kcal. No directly published target kcal overwritten.",
+    "uncertainty": "65%-140% ingredient portion sensitivity stored per drink at500ml; illustrative scenario, not CI or guaranteed bound. Milk/creamer substitutions, ice displacement, fermented rice wine recipe and topping portions can exceed it.",
+    "sampleSize": "Zero drinks measured; deterministic recipe models, no inferential sample size or CI.",
+    "arsValidation": "ANALYZED. 11/11 fallacy types reviewed: aggregation/ecological, selection/collider, base rate, regression, attrition, multiple testing and causality inapplicable to these deterministic ingredient models; model choice and volume uncertainty disclosed. Independently rerun arithmetic before publishing."
+  },
+  "humanizerReview": {
+    "draft": "Concise official names and category labels; no copied marketing or mismatched flavour descriptions.",
+    "antiAiPass": "Corrected Clasic/Eark/Osmanthum spelling, expanded tea alternatives, replaced health-claim category with Peach Gum Tea; retained product name Hawthorn Slimming Tea without endorsing claim.",
+    "final": "Reviewed all names, warnings, size headings, metadata and The Whale Tea logo alt. No invented experiences, nutrition claims or certifications."
+  },
+  "records": [
+    {
+      "name": "Flaming Brown Sugar",
+      "slug": "flaming-brown-sugar-the-whale-tea",
+      "category": "Brown Sugar Series",
+      "prices": {
+        "L": 7.8
+      },
+      "sizes": [
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "milk": 250,
+        "sugar": 30,
+        "dryTapioca": 22,
+        "cheeseFoam": 35
+      },
+      "raw500mlKcal": "449.260",
+      "basis": "estimated",
+      "caloriesPer100ml": "90",
+      "caloriesM": null,
+      "caloriesL": "629",
+      "sensitivity500mlKcal": [
+        "292",
+        "629"
+      ]
+    },
+    {
+      "name": "Brown Sugar Boba Milk",
+      "slug": "brown-sugar-boba-milk-the-whale-tea",
+      "category": "Brown Sugar Series",
+      "prices": {
+        "M": 5.8,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "milk": 250,
+        "sugar": 30,
+        "dryTapioca": 22
+      },
+      "raw500mlKcal": "361.760",
+      "basis": "estimated",
+      "caloriesPer100ml": "72",
+      "caloriesM": "362",
+      "caloriesL": "506",
+      "sensitivity500mlKcal": [
+        "235",
+        "506"
+      ]
+    },
+    {
+      "name": "Brown Sugar Classic Latte",
+      "slug": "brown-sugar-classic-latte-the-whale-tea",
+      "category": "Brown Sugar Series",
+      "prices": {
+        "M": 6.1,
+        "L": 7.5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "milk": 200,
+        "sugar": 30,
+        "dryTapioca": 22
+      },
+      "raw500mlKcal": "330.040",
+      "basis": "estimated",
+      "caloriesPer100ml": "66",
+      "caloriesM": "330",
+      "caloriesL": "462",
+      "sensitivity500mlKcal": [
+        "215",
+        "462"
+      ]
+    },
+    {
+      "name": "Brown Sugar Classic Milk Tea",
+      "slug": "brown-sugar-classic-milk-tea-the-whale-tea",
+      "category": "Brown Sugar Series",
+      "prices": {
+        "M": 5.8,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "D",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "creamer": 30,
+        "sugar": 30,
+        "dryTapioca": 22
+      },
+      "raw500mlKcal": "363.560",
+      "basis": "estimated",
+      "caloriesPer100ml": "73",
+      "caloriesM": "364",
+      "caloriesL": "509",
+      "sensitivity500mlKcal": [
+        "236",
+        "509"
+      ]
+    },
+    {
+      "name": "Brown Sugar Roasted Oolong Latte",
+      "slug": "brown-sugar-roasted-oolong-latte-the-whale-tea",
+      "category": "Brown Sugar Series",
+      "prices": {
+        "M": 6.1,
+        "L": 7.5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "milk": 200,
+        "sugar": 30,
+        "dryTapioca": 22
+      },
+      "raw500mlKcal": "330.040",
+      "basis": "estimated",
+      "caloriesPer100ml": "66",
+      "caloriesM": "330",
+      "caloriesL": "462",
+      "sensitivity500mlKcal": [
+        "215",
+        "462"
+      ]
+    },
+    {
+      "name": "Brown Sugar Roasted Oolong Milk Tea",
+      "slug": "brown-sugar-roasted-oolong-milk-tea-the-whale-tea",
+      "category": "Brown Sugar Series",
+      "prices": {
+        "M": 5.8,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "D",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "creamer": 30,
+        "sugar": 30,
+        "dryTapioca": 22
+      },
+      "raw500mlKcal": "363.560",
+      "basis": "estimated",
+      "caloriesPer100ml": "73",
+      "caloriesM": "364",
+      "caloriesL": "509",
+      "sensitivity500mlKcal": [
+        "236",
+        "509"
+      ]
+    },
+    {
+      "name": "Brown Sugar Earl Grey Latte",
+      "slug": "brown-sugar-earl-grey-latte-the-whale-tea",
+      "category": "Brown Sugar Series",
+      "prices": {
+        "M": 6.1,
+        "L": 7.5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "milk": 200,
+        "sugar": 30,
+        "dryTapioca": 22
+      },
+      "raw500mlKcal": "330.040",
+      "basis": "estimated",
+      "caloriesPer100ml": "66",
+      "caloriesM": "330",
+      "caloriesL": "462",
+      "sensitivity500mlKcal": [
+        "215",
+        "462"
+      ]
+    },
+    {
+      "name": "Brown Sugar Earl Grey Milk Tea",
+      "slug": "brown-sugar-earl-grey-milk-tea-the-whale-tea",
+      "category": "Brown Sugar Series",
+      "prices": {
+        "M": 5.8,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "D",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "creamer": 30,
+        "sugar": 30,
+        "dryTapioca": 22
+      },
+      "raw500mlKcal": "363.560",
+      "basis": "estimated",
+      "caloriesPer100ml": "73",
+      "caloriesM": "364",
+      "caloriesL": "509",
+      "sensitivity500mlKcal": [
+        "236",
+        "509"
+      ]
+    },
+    {
+      "name": "Brown Sugar Avocado",
+      "slug": "brown-sugar-avocado-the-whale-tea",
+      "category": "Brown Sugar Series",
+      "prices": {
+        "M": 5.8,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "avocado": 90,
+        "milk": 150,
+        "sugar": 30
+      },
+      "raw500mlKcal": "361.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "72",
+      "caloriesM": "362",
+      "caloriesL": "507",
+      "sensitivity500mlKcal": [
+        "235",
+        "507"
+      ]
+    },
+    {
+      "name": "Perfect Grapefruit Tea",
+      "slug": "perfect-grapefruit-tea-the-whale-tea",
+      "category": "Fruit Tea Series",
+      "prices": {
+        "L": 5.9
+      },
+      "sizes": [
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "grapefruit": 100,
+        "sugar": 30
+      },
+      "raw500mlKcal": "163.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "33",
+      "caloriesM": null,
+      "caloriesL": "228",
+      "sensitivity500mlKcal": [
+        "106",
+        "228"
+      ]
+    },
+    {
+      "name": "Perfect Passionfruit Tea",
+      "slug": "perfect-passionfruit-tea-the-whale-tea",
+      "category": "Fruit Tea Series",
+      "prices": {
+        "L": 5.9
+      },
+      "sizes": [
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "passionfruit": 60,
+        "sugar": 30
+      },
+      "raw500mlKcal": "179.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "36",
+      "caloriesM": null,
+      "caloriesL": "251",
+      "sensitivity500mlKcal": [
+        "117",
+        "251"
+      ]
+    },
+    {
+      "name": "Perfect Avocado",
+      "slug": "perfect-avocado-the-whale-tea",
+      "category": "Fruit Tea Series",
+      "prices": {
+        "M": 8.2,
+        "L": 9.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "avocado": 120,
+        "milk": 150,
+        "sugar": 25
+      },
+      "raw500mlKcal": "389.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "78",
+      "caloriesM": "390",
+      "caloriesL": "546",
+      "sensitivity500mlKcal": [
+        "253",
+        "546"
+      ]
+    },
+    {
+      "name": "Fresh Peach Oolong",
+      "slug": "fresh-peach-oolong-the-whale-tea",
+      "category": "Fruit Tea Series",
+      "prices": {
+        "M": 4.9,
+        "L": 6.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "peach": 100,
+        "sugar": 30
+      },
+      "raw500mlKcal": "160.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "32",
+      "caloriesM": "160",
+      "caloriesL": "224",
+      "sensitivity500mlKcal": [
+        "104",
+        "224"
+      ]
+    },
+    {
+      "name": "Snowy Peach Oolong",
+      "slug": "snowy-peach-oolong-the-whale-tea",
+      "category": "Fruit Tea Series",
+      "prices": {
+        "M": 5.2,
+        "L": 6.5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "peach": 100,
+        "sugar": 30,
+        "cheeseFoam": 30
+      },
+      "raw500mlKcal": "235.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "47",
+      "caloriesM": "235",
+      "caloriesL": "329",
+      "sensitivity500mlKcal": [
+        "153",
+        "329"
+      ]
+    },
+    {
+      "name": "Fresh Mango Tea",
+      "slug": "fresh-mango-tea-the-whale-tea",
+      "category": "Fruit Tea Series",
+      "prices": {
+        "M": 4.8,
+        "L": 6.1
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "mango": 100,
+        "sugar": 30
+      },
+      "raw500mlKcal": "181.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "36",
+      "caloriesM": "181",
+      "caloriesL": "254",
+      "sensitivity500mlKcal": [
+        "118",
+        "254"
+      ]
+    },
+    {
+      "name": "Camellia Oolong Rose",
+      "slug": "camellia-oolong-rose-the-whale-tea",
+      "category": "Camellia Series",
+      "prices": {
+        "M": 5.5,
+        "L": 6.8
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "sugar": 25,
+        "jelly": 50
+      },
+      "raw500mlKcal": "131.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "26",
+      "caloriesM": "131",
+      "caloriesL": "184",
+      "sensitivity500mlKcal": [
+        "85",
+        "184"
+      ]
+    },
+    {
+      "name": "Camellia Oolong Tea",
+      "slug": "camellia-oolong-tea-the-whale-tea",
+      "category": "Camellia Series",
+      "prices": {
+        "M": 5.2,
+        "L": 6.4
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 25
+      },
+      "raw500mlKcal": "101.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "20",
+      "caloriesM": "101",
+      "caloriesL": "142",
+      "sensitivity500mlKcal": [
+        "66",
+        "142"
+      ]
+    },
+    {
+      "name": "Gardenia Flower Bloom",
+      "slug": "gardenia-flower-bloom-the-whale-tea",
+      "category": "Gardenia Series",
+      "prices": {
+        "M": 5.5,
+        "L": 6.7
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "sugar": 25,
+        "jelly": 60,
+        "cookedPeachGum": 30
+      },
+      "raw500mlKcal": "143.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "29",
+      "caloriesM": "143",
+      "caloriesL": "200",
+      "sensitivity500mlKcal": [
+        "93",
+        "200"
+      ]
+    },
+    {
+      "name": "Wild Gardenia Latte",
+      "slug": "wild-gardenia-latte-the-whale-tea",
+      "category": "Gardenia Series",
+      "prices": {
+        "M": 5.5,
+        "L": 6.7
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 200,
+        "lowFatMilk": 200,
+        "sugar": 25,
+        "jelly": 60
+      },
+      "raw500mlKcal": "234.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "47",
+      "caloriesM": "235",
+      "caloriesL": "329",
+      "sensitivity500mlKcal": [
+        "153",
+        "329"
+      ]
+    },
+    {
+      "name": "Premium Jin Guan Yin Latte",
+      "slug": "premium-jin-guan-yin-latte-the-whale-tea",
+      "category": "Low Fat Fresh Milk Tea",
+      "prices": {
+        "M": 5.5,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "lowFatMilk": 200,
+        "sugar": 25
+      },
+      "raw500mlKcal": "198.880",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "199",
+      "caloriesL": "278",
+      "sensitivity500mlKcal": [
+        "129",
+        "278"
+      ]
+    },
+    {
+      "name": "White Peach Oolong Latte",
+      "slug": "white-peach-oolong-latte-the-whale-tea",
+      "category": "Low Fat Fresh Milk Tea",
+      "prices": {
+        "M": 5.5,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "lowFatMilk": 200,
+        "sugar": 25
+      },
+      "raw500mlKcal": "198.880",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "199",
+      "caloriesL": "278",
+      "sensitivity500mlKcal": [
+        "129",
+        "278"
+      ]
+    },
+    {
+      "name": "Camellia Oolong Latte",
+      "slug": "camellia-oolong-latte-the-whale-tea",
+      "category": "Low Fat Fresh Milk Tea",
+      "prices": {
+        "M": 5.5,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "lowFatMilk": 200,
+        "sugar": 25
+      },
+      "raw500mlKcal": "198.880",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "199",
+      "caloriesL": "278",
+      "sensitivity500mlKcal": [
+        "129",
+        "278"
+      ]
+    },
+    {
+      "name": "Premium Dong Ding Latte",
+      "slug": "premium-dong-ding-latte-the-whale-tea",
+      "category": "Low Fat Fresh Milk Tea",
+      "prices": {
+        "M": 5.5,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "lowFatMilk": 200,
+        "sugar": 25
+      },
+      "raw500mlKcal": "198.880",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "199",
+      "caloriesL": "278",
+      "sensitivity500mlKcal": [
+        "129",
+        "278"
+      ]
+    },
+    {
+      "name": "Signature Classic Latte",
+      "slug": "signature-classic-latte-the-whale-tea",
+      "category": "Low Fat Fresh Milk Tea",
+      "prices": {
+        "M": 4.7,
+        "L": 6.1
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "lowFatMilk": 200,
+        "sugar": 25
+      },
+      "raw500mlKcal": "198.880",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "199",
+      "caloriesL": "278",
+      "sensitivity500mlKcal": [
+        "129",
+        "278"
+      ]
+    },
+    {
+      "name": "Royal Earl Grey Latte",
+      "slug": "royal-earl-grey-latte-the-whale-tea",
+      "category": "Low Fat Fresh Milk Tea",
+      "prices": {
+        "M": 4.7,
+        "L": 6.1
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "lowFatMilk": 200,
+        "sugar": 25
+      },
+      "raw500mlKcal": "198.880",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "199",
+      "caloriesL": "278",
+      "sensitivity500mlKcal": [
+        "129",
+        "278"
+      ]
+    },
+    {
+      "name": "Jasmine Green Tea Latte",
+      "slug": "jasmine-green-tea-latte-the-whale-tea",
+      "category": "Low Fat Fresh Milk Tea",
+      "prices": {
+        "M": 4.7,
+        "L": 6.1
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "lowFatMilk": 200,
+        "sugar": 25
+      },
+      "raw500mlKcal": "198.880",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "199",
+      "caloriesL": "278",
+      "sensitivity500mlKcal": [
+        "129",
+        "278"
+      ]
+    },
+    {
+      "name": "Roasted Oolong Latte",
+      "slug": "roasted-oolong-latte-the-whale-tea",
+      "category": "Low Fat Fresh Milk Tea",
+      "prices": {
+        "M": 4.7,
+        "L": 6.1
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "lowFatMilk": 200,
+        "sugar": 25
+      },
+      "raw500mlKcal": "198.880",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "199",
+      "caloriesL": "278",
+      "sensitivity500mlKcal": [
+        "129",
+        "278"
+      ]
+    },
+    {
+      "name": "Tie Guan Yin Latte",
+      "slug": "tie-guan-yin-latte-the-whale-tea",
+      "category": "Low Fat Fresh Milk Tea",
+      "prices": {
+        "M": 4.7,
+        "L": 6.1
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 220,
+        "lowFatMilk": 200,
+        "sugar": 25
+      },
+      "raw500mlKcal": "198.880",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "199",
+      "caloriesL": "278",
+      "sensitivity500mlKcal": [
+        "129",
+        "278"
+      ]
+    },
+    {
+      "name": "Classic Pearl Milk Tea",
+      "slug": "classic-pearl-milk-tea-the-whale-tea",
+      "category": "Pearl Milk Tea",
+      "prices": {
+        "M": 4.8,
+        "L": 6.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "dryTapioca": 20
+      },
+      "raw500mlKcal": "309.100",
+      "basis": "estimated",
+      "caloriesPer100ml": "62",
+      "caloriesM": "309",
+      "caloriesL": "433",
+      "sensitivity500mlKcal": [
+        "201",
+        "433"
+      ]
+    },
+    {
+      "name": "Earl Grey Pearl Milk Tea",
+      "slug": "earl-grey-pearl-milk-tea-the-whale-tea",
+      "category": "Pearl Milk Tea",
+      "prices": {
+        "M": 4.8,
+        "L": 6.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "dryTapioca": 20
+      },
+      "raw500mlKcal": "309.100",
+      "basis": "estimated",
+      "caloriesPer100ml": "62",
+      "caloriesM": "309",
+      "caloriesL": "433",
+      "sensitivity500mlKcal": [
+        "201",
+        "433"
+      ]
+    },
+    {
+      "name": "Charcoal Roasted Pearl Milk Tea",
+      "slug": "charcoal-roasted-pearl-milk-tea-the-whale-tea",
+      "category": "Pearl Milk Tea",
+      "prices": {
+        "M": 4.8,
+        "L": 6.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "dryTapioca": 20
+      },
+      "raw500mlKcal": "309.100",
+      "basis": "estimated",
+      "caloriesPer100ml": "62",
+      "caloriesM": "309",
+      "caloriesL": "433",
+      "sensitivity500mlKcal": [
+        "201",
+        "433"
+      ]
+    },
+    {
+      "name": "Premium Dong Ding Oolong",
+      "slug": "premium-dong-ding-oolong-the-whale-tea",
+      "category": "Award Tea",
+      "prices": {
+        "M": 3.6,
+        "L": 4.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 25
+      },
+      "raw500mlKcal": "101.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "20",
+      "caloriesM": "101",
+      "caloriesL": "142",
+      "sensitivity500mlKcal": [
+        "66",
+        "142"
+      ]
+    },
+    {
+      "name": "Golden Jin Xuan",
+      "slug": "golden-jin-xuan-the-whale-tea",
+      "category": "Award Tea",
+      "prices": {
+        "M": 3.6,
+        "L": 4.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 25
+      },
+      "raw500mlKcal": "101.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "20",
+      "caloriesM": "101",
+      "caloriesL": "142",
+      "sensitivity500mlKcal": [
+        "66",
+        "142"
+      ]
+    },
+    {
+      "name": "Four Seasons Green Tea",
+      "slug": "four-seasons-green-tea-the-whale-tea",
+      "category": "Award Tea",
+      "prices": {
+        "M": 3.6,
+        "L": 4.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 25
+      },
+      "raw500mlKcal": "101.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "20",
+      "caloriesM": "101",
+      "caloriesL": "142",
+      "sensitivity500mlKcal": [
+        "66",
+        "142"
+      ]
+    },
+    {
+      "name": "Tie Guan Yin",
+      "slug": "tie-guan-yin-the-whale-tea",
+      "category": "Award Tea",
+      "prices": {
+        "M": 3.6,
+        "L": 4.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 25
+      },
+      "raw500mlKcal": "101.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "20",
+      "caloriesM": "101",
+      "caloriesL": "142",
+      "sensitivity500mlKcal": [
+        "66",
+        "142"
+      ]
+    },
+    {
+      "name": "Jasmine Green Tea",
+      "slug": "jasmine-green-tea-the-whale-tea",
+      "category": "Award Tea",
+      "prices": {
+        "M": 3.6,
+        "L": 4.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 25
+      },
+      "raw500mlKcal": "101.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "20",
+      "caloriesM": "101",
+      "caloriesL": "142",
+      "sensitivity500mlKcal": [
+        "66",
+        "142"
+      ]
+    },
+    {
+      "name": "Osmanthus Green Tea",
+      "slug": "osmanthus-green-tea-the-whale-tea",
+      "category": "Award Tea",
+      "prices": {
+        "M": 3.6,
+        "L": 4.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 25
+      },
+      "raw500mlKcal": "101.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "20",
+      "caloriesM": "101",
+      "caloriesL": "142",
+      "sensitivity500mlKcal": [
+        "66",
+        "142"
+      ]
+    },
+    {
+      "name": "Korean Citron Juice",
+      "slug": "korean-citron-juice-the-whale-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 3.6,
+        "L": 4.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "citronPreserve": 60
+      },
+      "raw500mlKcal": "150.0",
+      "basis": "estimated",
+      "caloriesPer100ml": "30",
+      "caloriesM": "150",
+      "caloriesL": "210",
+      "sensitivity500mlKcal": [
+        "98",
+        "210"
+      ]
+    },
+    {
+      "name": "Korean Citron Mint",
+      "slug": "korean-citron-mint-the-whale-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 5.5,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "citronPreserve": 60,
+        "sugar": 10
+      },
+      "raw500mlKcal": "190.0",
+      "basis": "estimated",
+      "caloriesPer100ml": "38",
+      "caloriesM": "190",
+      "caloriesL": "266",
+      "sensitivity500mlKcal": [
+        "124",
+        "266"
+      ]
+    },
+    {
+      "name": "Korean Citron Lemon",
+      "slug": "korean-citron-lemon-the-whale-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 4.7,
+        "L": 6.1
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "citronPreserve": 60,
+        "lemon": 40,
+        "sugar": 10
+      },
+      "raw500mlKcal": "201.60",
+      "basis": "estimated",
+      "caloriesPer100ml": "40",
+      "caloriesM": "202",
+      "caloriesL": "282",
+      "sensitivity500mlKcal": [
+        "131",
+        "282"
+      ]
+    },
+    {
+      "name": "Dark Plum Flower Tea",
+      "slug": "dark-plum-flower-tea-the-whale-tea",
+      "category": "Dark Plum Flower Tea Series",
+      "prices": {
+        "M": 4.6,
+        "L": 5.8
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "plumPreserve": 50,
+        "sugar": 20
+      },
+      "raw500mlKcal": "181.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "36",
+      "caloriesM": "181",
+      "caloriesL": "254",
+      "sensitivity500mlKcal": [
+        "118",
+        "254"
+      ]
+    },
+    {
+      "name": "Dark Plum Flower Mint Tea",
+      "slug": "dark-plum-flower-mint-tea-the-whale-tea",
+      "category": "Dark Plum Flower Tea Series",
+      "prices": {
+        "M": 5.7,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "plumPreserve": 50,
+        "sugar": 20
+      },
+      "raw500mlKcal": "181.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "36",
+      "caloriesM": "181",
+      "caloriesL": "254",
+      "sensitivity500mlKcal": [
+        "118",
+        "254"
+      ]
+    },
+    {
+      "name": "Dark Plum Tomato Tea",
+      "slug": "dark-plum-tomato-tea-the-whale-tea",
+      "category": "Dark Plum Flower Tea Series",
+      "prices": {
+        "M": 5.7,
+        "L": 6.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "plumPreserve": 50,
+        "tomato": 80,
+        "sugar": 20
+      },
+      "raw500mlKcal": "195.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "39",
+      "caloriesM": "195",
+      "caloriesL": "274",
+      "sensitivity500mlKcal": [
+        "127",
+        "274"
+      ]
+    },
+    {
+      "name": "Passion Fruit Lava",
+      "slug": "passion-fruit-lava-the-whale-tea",
+      "category": "Peach Gum Tea",
+      "prices": {
+        "L": 6.6
+      },
+      "sizes": [
+        "L"
+      ],
+      "grade": "C",
+      "description": "With peach gum. The brand advises against this drink during pregnancy and for children under 3.",
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "passionfruit": 60,
+        "sugar": 25,
+        "cookedPeachGum": 60
+      },
+      "raw500mlKcal": "171.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "34",
+      "caloriesM": null,
+      "caloriesL": "240",
+      "sensitivity500mlKcal": [
+        "111",
+        "240"
+      ]
+    },
+    {
+      "name": "Grapefruit Lava",
+      "slug": "grapefruit-lava-the-whale-tea",
+      "category": "Peach Gum Tea",
+      "prices": {
+        "L": 6.6
+      },
+      "sizes": [
+        "L"
+      ],
+      "grade": "B",
+      "description": "With peach gum. The brand advises against this drink during pregnancy and for children under 3.",
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "grapefruit": 100,
+        "sugar": 25,
+        "cookedPeachGum": 60
+      },
+      "raw500mlKcal": "155.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "31",
+      "caloriesM": null,
+      "caloriesL": "217",
+      "sensitivity500mlKcal": [
+        "101",
+        "217"
+      ]
+    },
+    {
+      "name": "Hawthorn Slimming Tea",
+      "slug": "hawthorn-slimming-tea-the-whale-tea",
+      "category": "Peach Gum Tea",
+      "prices": {
+        "L": 6.6
+      },
+      "sizes": [
+        "L"
+      ],
+      "grade": "C",
+      "description": "With peach gum. The brand advises against this drink during pregnancy and for children under 3.",
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "plumPreserve": 60,
+        "sugar": 25,
+        "cookedPeachGum": 60
+      },
+      "raw500mlKcal": "233.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "47",
+      "caloriesM": null,
+      "caloriesL": "326",
+      "sensitivity500mlKcal": [
+        "152",
+        "326"
+      ]
+    },
+    {
+      "name": "Pistachio Camellia Oolong",
+      "slug": "pistachio-camellia-oolong-the-whale-tea",
+      "category": "Pistachio Series",
+      "prices": {
+        "M": 7.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf p1; official Pistachio Jin Guan Yin profile resolves duplicated PDF name",
+      "recipeAt500ml": {
+        "tea": 200,
+        "milk": 180,
+        "pistachio": 25,
+        "sugar": 25
+      },
+      "raw500mlKcal": "358.160",
+      "basis": "estimated",
+      "caloriesPer100ml": "72",
+      "caloriesM": "358",
+      "caloriesL": null,
+      "sensitivity500mlKcal": [
+        "233",
+        "501"
+      ]
+    },
+    {
+      "name": "Pistachio Jin Guan Yin",
+      "slug": "pistachio-jin-guan-yin-the-whale-tea",
+      "category": "Pistachio Series",
+      "prices": {
+        "M": 7.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf p1; official Pistachio Jin Guan Yin profile resolves duplicated PDF name",
+      "recipeAt500ml": {
+        "tea": 200,
+        "milk": 180,
+        "pistachio": 25,
+        "sugar": 25
+      },
+      "raw500mlKcal": "358.160",
+      "basis": "estimated",
+      "caloriesPer100ml": "72",
+      "caloriesM": "358",
+      "caloriesL": null,
+      "sensitivity500mlKcal": [
+        "233",
+        "501"
+      ]
+    },
+    {
+      "name": "Osmanthus Honey Green Tea",
+      "slug": "osmanthus-honey-green-tea-the-whale-tea",
+      "category": "Osmanthus Green Tea Series",
+      "prices": {
+        "M": 4,
+        "L": 5.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "honey": 35
+      },
+      "raw500mlKcal": "107.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "22",
+      "caloriesM": "108",
+      "caloriesL": "151",
+      "sensitivity500mlKcal": [
+        "70",
+        "151"
+      ]
+    },
+    {
+      "name": "Osmanthus Honey Fresh Lemon",
+      "slug": "osmanthus-honey-fresh-lemon-the-whale-tea",
+      "category": "Osmanthus Green Tea Series",
+      "prices": {
+        "M": 4.9,
+        "L": 6.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "honey": 35,
+        "lemon": 40
+      },
+      "raw500mlKcal": "119.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "24",
+      "caloriesM": "119",
+      "caloriesL": "167",
+      "sensitivity500mlKcal": [
+        "77",
+        "167"
+      ]
+    },
+    {
+      "name": "Osmanthus Honey Fresh Grapefruit",
+      "slug": "osmanthus-honey-fresh-grapefruit-the-whale-tea",
+      "category": "Osmanthus Green Tea Series",
+      "prices": {
+        "M": 4.9,
+        "L": 6.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "B",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 300,
+        "honey": 35,
+        "grapefruit": 100
+      },
+      "raw500mlKcal": "149.600",
+      "basis": "estimated",
+      "caloriesPer100ml": "30",
+      "caloriesM": "150",
+      "caloriesL": "209",
+      "sensitivity500mlKcal": [
+        "97",
+        "209"
+      ]
+    },
+    {
+      "name": "Lychee BiLuoChun",
+      "slug": "lychee-biluochun-the-whale-tea",
+      "category": "Fermented Rice Wine",
+      "prices": {
+        "M": 8.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "grade": "C",
+      "description": "Tea with fermented rice wine. The brand advises against this drink during pregnancy and for children under 3.",
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "riceWine": 150
+      },
+      "raw500mlKcal": "181.000",
+      "basis": "estimated",
+      "caloriesPer100ml": "36",
+      "caloriesM": "181",
+      "caloriesL": null,
+      "sensitivity500mlKcal": [
+        "118",
+        "253"
+      ]
+    },
+    {
+      "name": "Orchid BiLuoChun",
+      "slug": "orchid-biluochun-the-whale-tea",
+      "category": "Fermented Rice Wine",
+      "prices": {
+        "M": 7.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "grade": "C",
+      "description": "Tea with fermented rice wine. The brand advises against this drink during pregnancy and for children under 3.",
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "riceWine": 150
+      },
+      "raw500mlKcal": "181.000",
+      "basis": "estimated",
+      "caloriesPer100ml": "36",
+      "caloriesM": "181",
+      "caloriesL": null,
+      "sensitivity500mlKcal": [
+        "118",
+        "253"
+      ]
+    },
+    {
+      "name": "Green Tea BiLuoChun",
+      "slug": "green-tea-biluochun-the-whale-tea",
+      "category": "Fermented Rice Wine",
+      "prices": {
+        "M": 7.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "grade": "C",
+      "description": "Tea with fermented rice wine. The brand advises against this drink during pregnancy and for children under 3.",
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 250,
+        "riceWine": 150
+      },
+      "raw500mlKcal": "181.000",
+      "basis": "estimated",
+      "caloriesPer100ml": "36",
+      "caloriesM": "181",
+      "caloriesL": null,
+      "sensitivity500mlKcal": [
+        "118",
+        "253"
+      ]
+    },
+    {
+      "name": "Honey Dong Ding Oolong Tea",
+      "slug": "honey-dong-ding-oolong-tea-the-whale-tea",
+      "category": "Honey Series",
+      "prices": {
+        "M": 4.3,
+        "L": 5.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "honey": 35
+      },
+      "raw500mlKcal": "107.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "22",
+      "caloriesM": "108",
+      "caloriesL": "151",
+      "sensitivity500mlKcal": [
+        "70",
+        "151"
+      ]
+    },
+    {
+      "name": "Honey Golden Jin Xuan",
+      "slug": "honey-golden-jin-xuan-the-whale-tea",
+      "category": "Honey Series",
+      "prices": {
+        "M": 4.3,
+        "L": 5.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "honey": 35
+      },
+      "raw500mlKcal": "107.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "22",
+      "caloriesM": "108",
+      "caloriesL": "151",
+      "sensitivity500mlKcal": [
+        "70",
+        "151"
+      ]
+    },
+    {
+      "name": "Honey Four Seasons Green Tea",
+      "slug": "honey-four-seasons-green-tea-the-whale-tea",
+      "category": "Honey Series",
+      "prices": {
+        "M": 4.3,
+        "L": 5.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "honey": 35
+      },
+      "raw500mlKcal": "107.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "22",
+      "caloriesM": "108",
+      "caloriesL": "151",
+      "sensitivity500mlKcal": [
+        "70",
+        "151"
+      ]
+    },
+    {
+      "name": "Honey Tie Guan Yin",
+      "slug": "honey-tie-guan-yin-the-whale-tea",
+      "category": "Honey Series",
+      "prices": {
+        "M": 4.3,
+        "L": 5.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "honey": 35
+      },
+      "raw500mlKcal": "107.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "22",
+      "caloriesM": "108",
+      "caloriesL": "151",
+      "sensitivity500mlKcal": [
+        "70",
+        "151"
+      ]
+    },
+    {
+      "name": "Honey Jasmine Green Tea",
+      "slug": "honey-jasmine-green-tea-the-whale-tea",
+      "category": "Honey Series",
+      "prices": {
+        "M": 4.3,
+        "L": 5.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": "C",
+      "description": null,
+      "source": "official-menu.pdf, page 1",
+      "recipeAt500ml": {
+        "tea": 350,
+        "honey": 35
+      },
+      "raw500mlKcal": "107.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "22",
+      "caloriesM": "108",
+      "caloriesL": "151",
+      "sensitivity500mlKcal": [
+        "70",
+        "151"
+      ]
+    },
+    {
+      "name": "Imperial Long Jin",
+      "slug": "imperial-long-jin-the-whale-tea",
+      "category": "Long Jin Series",
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": null,
+      "description": null,
+      "source": "official tea profile; no verified retail price",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 12.5
+      },
+      "raw500mlKcal": "51.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "10",
+      "caloriesM": "51",
+      "caloriesL": "72",
+      "sensitivity500mlKcal": [
+        "33",
+        "72"
+      ]
+    },
+    {
+      "name": "Long Jin Wan Shou Ju",
+      "slug": "long-jin-wan-shou-ju-the-whale-tea",
+      "category": "Long Jin Series",
+      "prices": {
+        "M": 5.9,
+        "L": 7.3
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": null,
+      "description": null,
+      "source": "100AM photographed Long Jin board; photo date unknown; current official profile confirms drink",
+      "recipeAt500ml": {
+        "tea": 300,
+        "sugar": 12.5,
+        "jelly": 60
+      },
+      "raw500mlKcal": "87.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "17",
+      "caloriesM": "87",
+      "caloriesL": "122",
+      "sensitivity500mlKcal": [
+        "57",
+        "122"
+      ]
+    },
+    {
+      "name": "Latte Long Jin",
+      "slug": "latte-long-jin-the-whale-tea",
+      "category": "Long Jin Series",
+      "prices": {
+        "M": 6.9,
+        "L": 8.3
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": null,
+      "description": null,
+      "source": "100AM photographed Long Jin board; photo date unknown; current official profile confirms included jelly",
+      "recipeAt500ml": {
+        "tea": 200,
+        "lowFatMilk": 200,
+        "sugar": 12.5,
+        "jelly": 60
+      },
+      "raw500mlKcal": "184.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "185",
+      "caloriesL": "259",
+      "sensitivity500mlKcal": [
+        "120",
+        "259"
+      ]
+    },
+    {
+      "name": "Gardenia Floral Tea",
+      "slug": "gardenia-floral-tea-the-whale-tea",
+      "category": "Gardenia Series",
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "grade": null,
+      "description": null,
+      "source": "current official Gardenia Floral Tea profile; distinct from Flower Bloom with peach gum; sizes inferred from same series; retail prices unverified",
+      "recipeAt500ml": {
+        "tea": 300,
+        "sugar": 25,
+        "jelly": 60
+      },
+      "raw500mlKcal": "137.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "27",
+      "caloriesM": "137",
+      "caloriesL": "192",
+      "sensitivity500mlKcal": [
+        "89",
+        "192"
+      ]
+    }
+  ],
+  "logo": {
+    "url": "https://images.bbtea.sg/brands/the-whale-tea-logo.webp",
+    "source": "Official menu PDF page1 vector lockup, rendered6000px wide; full logo isolated with complete emblem, wordmark and tagline; neutral original background retained; sharp downsample into640 square losslessWebP. No artwork recreated.",
+    "checkedDate": "2026-12-08",
+    "sha256": "5b36c9838b877e370d39cb5a5ebbbc02dc6d60cbc8eb25629687aef4ed3861d8"
+  },
+  "deliveryChecks": {
+    "airtable": "63 drinks read back; names, prices, grade, calorie fields and exact brand link compared; no duplicate brand/name/slug; one Menus record created.",
+    "tests": "72 passed",
+    "build": "npm run build:verify passed; 5079 pages indexed; existing sparse-inlink warnings retained",
+    "linkAudit": "node scripts/internal-link-audit.mjs --fail-on-error passed",
+    "builtPages": "66 pages verified against manifest; every price, calorie, grouped size, missing hyphen, menu source exclusion and internal link checked; calorie arithmetic independently recomputed.",
+    "responsive": "1280 desktop and390 mobile visually checked; mobile document390px, table regions356px with keyboard tabindex0 and inner horizontal scrolling; logo loaded from R2.",
+    "humanizerFinal": "All63 product names,15 category names, six factual brand advisory descriptions, inherited menu/drink metadata, Regular/Large labels, calorie headings and logo alt reviewed. No generic marketing copy or unsupported certification added. No copy changed after review."
+  }
+}

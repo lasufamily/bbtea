@@ -218,5 +218,15 @@
     "sourcePage": "https://ilovetaimei.com/menu/",
     "sourceImage": "https://ilovetaimei.com/wp-content/uploads/2026/05/ILOVETAIMEI_logo_Space-10-1.png",
     "sha256": "214474dd7525e2a7ac67daf0e3a6e2d532b393982a9659442442435bd507d0a0"
+  },
+  "the-whale-tea": {
+    "name": "The Whale Tea",
+    "alt": "The Whale Tea logo",
+    "url": "https://images.bbtea.sg/brands/the-whale-tea-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://thewhaletea.com.sg/menu/",
+    "sourceImage": "https://thewhaletea.com.sg/wp-content/uploads/2026/07/62-x-36cm_Whale-Tea-Screen-Menu-Vectorized.pdf",
+    "sha256": "5b36c9838b877e370d39cb5a5ebbbc02dc6d60cbc8eb25629687aef4ed3861d8"
   }
 }

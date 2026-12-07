@@ -1,0 +1,369 @@
+{
+  "flaming-brown-sugar-the-whale-tea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "brown-sugar-boba-milk-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "brown-sugar-classic-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "brown-sugar-classic-milk-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "brown-sugar-roasted-oolong-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "brown-sugar-roasted-oolong-milk-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "brown-sugar-earl-grey-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "brown-sugar-earl-grey-milk-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "brown-sugar-avocado-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "perfect-grapefruit-tea-the-whale-tea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "perfect-passionfruit-tea-the-whale-tea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "perfect-avocado-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "fresh-peach-oolong-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "snowy-peach-oolong-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "fresh-mango-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "camellia-oolong-rose-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "camellia-oolong-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "gardenia-flower-bloom-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "wild-gardenia-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "premium-jin-guan-yin-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "white-peach-oolong-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "camellia-oolong-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "premium-dong-ding-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "signature-classic-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "royal-earl-grey-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "jasmine-green-tea-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "roasted-oolong-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "tie-guan-yin-latte-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "classic-pearl-milk-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "earl-grey-pearl-milk-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "charcoal-roasted-pearl-milk-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "premium-dong-ding-oolong-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "golden-jin-xuan-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "four-seasons-green-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "tie-guan-yin-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "jasmine-green-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "osmanthus-green-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "korean-citron-juice-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "korean-citron-mint-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "korean-citron-lemon-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "dark-plum-flower-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "dark-plum-flower-mint-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "dark-plum-tomato-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "passion-fruit-lava-the-whale-tea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "grapefruit-lava-the-whale-tea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "hawthorn-slimming-tea-the-whale-tea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "pistachio-camellia-oolong-the-whale-tea": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "pistachio-jin-guan-yin-the-whale-tea": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "osmanthus-honey-green-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "osmanthus-honey-fresh-lemon-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "osmanthus-honey-fresh-grapefruit-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "lychee-biluochun-the-whale-tea": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "orchid-biluochun-the-whale-tea": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "green-tea-biluochun-the-whale-tea": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "honey-dong-ding-oolong-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-golden-jin-xuan-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-four-seasons-green-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-tie-guan-yin-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-jasmine-green-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "imperial-long-jin-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "long-jin-wan-shou-ju-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "latte-long-jin-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "gardenia-floral-tea-the-whale-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  }
+}
