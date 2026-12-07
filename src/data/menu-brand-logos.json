@@ -238,5 +238,15 @@
     "sourcePage": "https://rbtea.com.sg/rb-tea-menu",
     "sourceImage": "https://rbtea.com.sg/wp-content/uploads/2021/08/rnbtea-logo.png",
     "sha256": "ac90dd26ecc24b446b8364c862dd55871bf31781f726fdead72229231aaef47e"
+  },
+  "tomoro-coffee": {
+    "name": "TOMORO COFFEE",
+    "alt": "TOMORO Coffee logo",
+    "url": "https://images.bbtea.sg/brands/tomoro-coffee-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.capitaland.com/sg/en/shop/malls/stores/tomoro-coffee.html",
+    "sourceImage": "https://www.capitaland.com/content/dam/capitaland-sites/singapore/shop/malls/sengkanggrandmall/tenants/tomoro-coffee/SKGM%20Tomoro%20Coffee%20Logo_Orange%20982x818.jpg",
+    "sha256": "7fadb71e0f2b4798246baa0840f12aaccd57a74a901e5147135e9a1d320d414f"
   }
 }

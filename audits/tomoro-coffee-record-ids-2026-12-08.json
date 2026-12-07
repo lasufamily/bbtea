@@ -1,0 +1,1688 @@
+{
+  "records": [
+    {
+      "id": "rec0ANLPOAjleMgSp",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-ceremonial-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Ceremonial Matcha Latte",
+        "fldJR3stkFoVh1ATp": "334",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "223",
+        "fldN4zstqWe07gjSe": "93",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "rec0CpcManI2fnJbE",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-caffe-mocha",
+        "fldIiPtCUkfBS3BC1": "Hot Caffe Mocha",
+        "fldJR3stkFoVh1ATp": "363",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "242",
+        "fldN4zstqWe07gjSe": "101",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "rec0Ucm4WCTGNlZbX",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-pistachio-pure-hojicha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Pistachio Pure Hojicha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "327",
+        "fldN4zstqWe07gjSe": "91",
+        "fldg31a9rKincFfv8": "Pistachio"
+      }
+    },
+    {
+      "id": "rec0oJSQmKEoiCys7",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-almond-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Almond Latte",
+        "fldJR3stkFoVh1ATp": "78",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "52",
+        "fldN4zstqWe07gjSe": "22",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "rec0zLHx1MsZ6eUDk",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-ube-cloud-low-fat-hojicha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Ube Cloud Low Fat Hojicha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "331",
+        "fldN4zstqWe07gjSe": "92",
+        "fldg31a9rKincFfv8": "Ube"
+      }
+    },
+    {
+      "id": "rec10XIgrrcGKiiVY",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-matcha-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Matcha Oat Latte",
+        "fldJR3stkFoVh1ATp": "293",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "220",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "rec1NYXQKpoF02qn3",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-ube-cloud-low-fat-chocolate",
+        "fldIiPtCUkfBS3BC1": "Iced Ube Cloud Low Fat Chocolate",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "366",
+        "fldN4zstqWe07gjSe": "102",
+        "fldg31a9rKincFfv8": "Ube"
+      }
+    },
+    {
+      "id": "rec1aqNDYbazWxygP",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-soy-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Soy Latte",
+        "fldJR3stkFoVh1ATp": "138",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "92",
+        "fldN4zstqWe07gjSe": "38",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "rec21JCEESuAZVB8S",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-chocolate-almond",
+        "fldIiPtCUkfBS3BC1": "Iced Chocolate Almond",
+        "fldJR3stkFoVh1ATp": "236",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "177",
+        "fldN4zstqWe07gjSe": "49",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "rec2X9FmcD48dqEEa",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-manuka-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Manuka Oat Latte",
+        "fldJR3stkFoVh1ATp": "260",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "195",
+        "fldN4zstqWe07gjSe": "54",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "rec2XshERasVItzbS",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-caffe-americano",
+        "fldIiPtCUkfBS3BC1": "Iced Caffe Americano",
+        "fldJR3stkFoVh1ATp": "3",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "1",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "rec2oHqVrqCj1L4Db",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-ceremonial-unsweetened-matcha-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Ceremonial Unsweetened Matcha Oat Latte",
+        "fldJR3stkFoVh1ATp": "191",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "143",
+        "fldN4zstqWe07gjSe": "40",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "rec2ozs9N9B5KeeTG",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-s-o-e-caffe-americano",
+        "fldIiPtCUkfBS3BC1": "Hot S.O.E. Caffe Americano",
+        "fldJR3stkFoVh1ATp": "3",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "1",
+        "fldg31a9rKincFfv8": "Master S.O.E. Series"
+      }
+    },
+    {
+      "id": "rec2zZj6pmFA0dB5H",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-tomoro-aren-latte",
+        "fldIiPtCUkfBS3BC1": "Hot TOMORO Aren Latte",
+        "fldJR3stkFoVh1ATp": "329",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "219",
+        "fldN4zstqWe07gjSe": "91",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "rec386N6E9fZzAvYc",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-hojicha-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Hojicha Oat Latte",
+        "fldJR3stkFoVh1ATp": "324",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "243",
+        "fldN4zstqWe07gjSe": "67",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "rec3QGURuWDkgVYMB",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-ube-cloud-jasmine-green-milk-tea",
+        "fldIiPtCUkfBS3BC1": "Iced Ube Cloud Jasmine Green Milk Tea",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "328",
+        "fldN4zstqWe07gjSe": "91",
+        "fldg31a9rKincFfv8": "Ube"
+      }
+    },
+    {
+      "id": "rec4b9SlxUhR9rYJx",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-caffe-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Caffe Latte",
+        "fldJR3stkFoVh1ATp": "176",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "rec6KQ2u8KSPlXjR9",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-s-o-e-spanish-latte",
+        "fldIiPtCUkfBS3BC1": "Hot S.O.E. Spanish Latte",
+        "fldJR3stkFoVh1ATp": "328",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "218",
+        "fldN4zstqWe07gjSe": "91",
+        "fldg31a9rKincFfv8": "Master S.O.E. Series"
+      }
+    },
+    {
+      "id": "rec80wDLSygd5v01W",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-grapefruit-americano",
+        "fldIiPtCUkfBS3BC1": "Iced Grapefruit Americano",
+        "fldJR3stkFoVh1ATp": "136",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "28",
+        "fldg31a9rKincFfv8": "Fruity Americano"
+      }
+    },
+    {
+      "id": "recAzltvI9E8NhrwF",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-oat-aren-frappe",
+        "fldIiPtCUkfBS3BC1": "Iced Oat Aren Frappe",
+        "fldJR3stkFoVh1ATp": "285",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "59",
+        "fldg31a9rKincFfv8": "Frappe",
+        "fldwvgRLJpK7r7PNu": "Without optional whipped cream."
+      }
+    },
+    {
+      "id": "recBRt6y3jR115oGb",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-manuka-jasmine-tea",
+        "fldIiPtCUkfBS3BC1": "Iced Manuka Jasmine Tea",
+        "fldJR3stkFoVh1ATp": "108",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "22",
+        "fldg31a9rKincFfv8": "Tea"
+      }
+    },
+    {
+      "id": "recCLXEGI9u2h0Gg4",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-ube-cloud-low-fat-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Ube Cloud Low Fat Matcha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "328",
+        "fldN4zstqWe07gjSe": "91",
+        "fldg31a9rKincFfv8": "Ube"
+      }
+    },
+    {
+      "id": "recDLSBpHaUbwL76v",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-caffe-americano",
+        "fldIiPtCUkfBS3BC1": "Hot Caffe Americano",
+        "fldJR3stkFoVh1ATp": "3",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "1",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "recE8Z9IkuZsahLId",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-almond-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Almond Latte",
+        "fldJR3stkFoVh1ATp": "69",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "52",
+        "fldN4zstqWe07gjSe": "14",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "recErlXpEJ2NnCppA",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-caramel-macchiato",
+        "fldIiPtCUkfBS3BC1": "Hot Caramel Macchiato",
+        "fldJR3stkFoVh1ATp": "359",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "239",
+        "fldN4zstqWe07gjSe": "100",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "recErwfxmdLspNAfn",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-tomoro-coconut-latte",
+        "fldIiPtCUkfBS3BC1": "Iced TOMORO Coconut Latte",
+        "fldJR3stkFoVh1ATp": "322",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "242",
+        "fldN4zstqWe07gjSe": "67",
+        "fldg31a9rKincFfv8": "Coffee",
+        "fldwvgRLJpK7r7PNu": "Contains dairy."
+      }
+    },
+    {
+      "id": "recGdTIzI4ktd9Nqy",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-hojicha-frappe",
+        "fldIiPtCUkfBS3BC1": "Iced Hojicha Frappe",
+        "fldJR3stkFoVh1ATp": "299",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "62",
+        "fldg31a9rKincFfv8": "Frappe",
+        "fldwvgRLJpK7r7PNu": "Without optional whipped cream."
+      }
+    },
+    {
+      "id": "recGeYgibkjcJZGGF",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-oat-shaken-espresso",
+        "fldIiPtCUkfBS3BC1": "Iced Oat Shaken Espresso",
+        "fldJR3stkFoVh1ATp": "215",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "162",
+        "fldN4zstqWe07gjSe": "45",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "recHSlYHmNIJbqism",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-manuka-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Manuka Oat Latte",
+        "fldJR3stkFoVh1ATp": "293",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "195",
+        "fldN4zstqWe07gjSe": "81",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "recIEgNs04DePt1xi",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-strawberry-jasmine-tea",
+        "fldIiPtCUkfBS3BC1": "Iced Strawberry Jasmine Tea",
+        "fldJR3stkFoVh1ATp": "127",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "26",
+        "fldg31a9rKincFfv8": "Tea"
+      }
+    },
+    {
+      "id": "recIJO80eh9Q8FZD4",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-jasmine-green-tea",
+        "fldIiPtCUkfBS3BC1": "Iced Jasmine Green Tea",
+        "fldJR3stkFoVh1ATp": "2",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Tea"
+      }
+    },
+    {
+      "id": "recIRbCdMYaiAX6CJ",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-caffe-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Caffe Latte",
+        "fldJR3stkFoVh1ATp": "198",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "recIioKmb4dXm8Dfz",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Matcha Latte",
+        "fldJR3stkFoVh1ATp": "360",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "240",
+        "fldN4zstqWe07gjSe": "100",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "recIjuNbGJyLZGH5X",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-lemonade-americano",
+        "fldIiPtCUkfBS3BC1": "Iced Lemonade Americano",
+        "fldJR3stkFoVh1ATp": "120",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "25",
+        "fldg31a9rKincFfv8": "Fruity Americano"
+      }
+    },
+    {
+      "id": "recImjnZkZtgqpt1t",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-strawberry-coconut-frappe",
+        "fldIiPtCUkfBS3BC1": "Iced Strawberry Coconut Frappe",
+        "fldJR3stkFoVh1ATp": "322",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "67",
+        "fldg31a9rKincFfv8": "Frappe",
+        "fldwvgRLJpK7r7PNu": "Without optional whipped cream."
+      }
+    },
+    {
+      "id": "recLKDdiOsymg77CU",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-dubai-pistachio-chocolate",
+        "fldIiPtCUkfBS3BC1": "Iced Dubai Pistachio Chocolate",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "547",
+        "fldN4zstqWe07gjSe": "152",
+        "fldg31a9rKincFfv8": "Pistachio"
+      }
+    },
+    {
+      "id": "recMbHQ9IeeAgbhEf",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-aren-latte-frappe",
+        "fldIiPtCUkfBS3BC1": "Iced Aren Latte Frappe",
+        "fldJR3stkFoVh1ATp": "285",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "59",
+        "fldg31a9rKincFfv8": "Frappe",
+        "fldwvgRLJpK7r7PNu": "Without optional whipped cream."
+      }
+    },
+    {
+      "id": "recMx8GKPZ0WxvFGh",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-strawberry-cloud",
+        "fldIiPtCUkfBS3BC1": "Iced Strawberry Cloud",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "343",
+        "fldN4zstqWe07gjSe": "95",
+        "fldg31a9rKincFfv8": "Non-Coffee",
+        "fldwvgRLJpK7r7PNu": "Available at Khoo Teck Puat Hospital."
+      }
+    },
+    {
+      "id": "recNpAbxIPb7RMSOS",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-dirty-pistachio-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Dirty Pistachio Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "317",
+        "fldN4zstqWe07gjSe": "88",
+        "fldg31a9rKincFfv8": "Pistachio"
+      }
+    },
+    {
+      "id": "recOrPyLwAdfLgIuD",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-earl-grey-tea",
+        "fldIiPtCUkfBS3BC1": "Iced Earl Grey Tea",
+        "fldJR3stkFoVh1ATp": "2",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Tea"
+      }
+    },
+    {
+      "id": "recPJJavruJHwDjrV",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-chocolate",
+        "fldIiPtCUkfBS3BC1": "Iced Chocolate",
+        "fldJR3stkFoVh1ATp": "387",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "290",
+        "fldN4zstqWe07gjSe": "81",
+        "fldg31a9rKincFfv8": "Non-Coffee"
+      }
+    },
+    {
+      "id": "recPJkKRfPVwD44OO",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-soy-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Soy Latte",
+        "fldJR3stkFoVh1ATp": "123",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "92",
+        "fldN4zstqWe07gjSe": "26",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "recQMEH7UrwgmMuWz",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-matcha-soy-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Matcha Soy Latte",
+        "fldJR3stkFoVh1ATp": "240",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "180",
+        "fldN4zstqWe07gjSe": "50",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "recQwQrhXClbRyUvA",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-low-fat-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Low Fat Matcha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "58",
+        "fldg31a9rKincFfv8": "Low Fat"
+      }
+    },
+    {
+      "id": "recS4lUwNjC3yl3no",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-low-fat-strawberry-matcha",
+        "fldIiPtCUkfBS3BC1": "Iced Low Fat Strawberry Matcha",
+        "fldJR3stkFoVh1ATp": "263",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "197",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "recSlJJeeWUg6WYjw",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-s-o-e-caffe-latte",
+        "fldIiPtCUkfBS3BC1": "Hot S.O.E. Caffe Latte",
+        "fldJR3stkFoVh1ATp": "198",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Master S.O.E. Series"
+      }
+    },
+    {
+      "id": "recSp9GG65WxWV9TP",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-earl-grey-tea",
+        "fldIiPtCUkfBS3BC1": "Hot Earl Grey Tea",
+        "fldJR3stkFoVh1ATp": "1",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Tea"
+      }
+    },
+    {
+      "id": "recT1QiagKA44TLZ9",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-hojicha-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Hojicha Oat Latte",
+        "fldJR3stkFoVh1ATp": "364",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "243",
+        "fldN4zstqWe07gjSe": "101",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "recTXfMFB4AZ6U60M",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-caffe-mocha",
+        "fldIiPtCUkfBS3BC1": "Iced Caffe Mocha",
+        "fldJR3stkFoVh1ATp": "322",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "242",
+        "fldN4zstqWe07gjSe": "67",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "recUY67yYgxMLkesh",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-s-o-e-breve-latte",
+        "fldIiPtCUkfBS3BC1": "Hot S.O.E. Breve Latte",
+        "fldJR3stkFoVh1ATp": "354",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "236",
+        "fldN4zstqWe07gjSe": "98",
+        "fldg31a9rKincFfv8": "Master S.O.E. Series"
+      }
+    },
+    {
+      "id": "recVnXxGrBXvGLDyd",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-low-fat-tomoro-aren-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Low Fat TOMORO Aren Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "53",
+        "fldg31a9rKincFfv8": "Low Fat"
+      }
+    },
+    {
+      "id": "recVovaMxKESql8YC",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-cappuccino",
+        "fldIiPtCUkfBS3BC1": "Hot Cappuccino",
+        "fldJR3stkFoVh1ATp": "169",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "113",
+        "fldN4zstqWe07gjSe": "47",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "recXUvMU8IUSBN0yn",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-caramel-macchiato",
+        "fldIiPtCUkfBS3BC1": "Iced Caramel Macchiato",
+        "fldJR3stkFoVh1ATp": "319",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "239",
+        "fldN4zstqWe07gjSe": "66",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "recXyoJZo2lTmt0MC",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-pink-pop-lemonade",
+        "fldIiPtCUkfBS3BC1": "Iced Pink Pop Lemonade",
+        "fldJR3stkFoVh1ATp": "153",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "32",
+        "fldg31a9rKincFfv8": "Non-Coffee"
+      }
+    },
+    {
+      "id": "recYXmkY7BLHszfze",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-chocolate-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Chocolate Oat Latte",
+        "fldJR3stkFoVh1ATp": "343",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "257",
+        "fldN4zstqWe07gjSe": "71",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "recZWjv4Gy5oS0reU",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-spanish-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Spanish Latte",
+        "fldJR3stkFoVh1ATp": "291",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "218",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "recZyZVcxmwEQHKV3",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-low-fat-strawberry-hojicha",
+        "fldIiPtCUkfBS3BC1": "Iced Low Fat Strawberry Hojicha",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "200",
+        "fldN4zstqWe07gjSe": "56",
+        "fldg31a9rKincFfv8": "Matcha and Hojicha"
+      }
+    },
+    {
+      "id": "recavc0uV3zOmprgZ",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-low-fat-ube-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Low Fat Ube Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "258",
+        "fldN4zstqWe07gjSe": "72",
+        "fldg31a9rKincFfv8": "Ube"
+      }
+    },
+    {
+      "id": "recbooUZwEkkTL16Q",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-jasmine-green-milk-tea",
+        "fldIiPtCUkfBS3BC1": "Iced Jasmine Green Milk Tea",
+        "fldJR3stkFoVh1ATp": "264",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "198",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Tea"
+      }
+    },
+    {
+      "id": "recciV1imAyLT2xr3",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-hojicha-soy-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Hojicha Soy Latte",
+        "fldJR3stkFoVh1ATp": "304",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "203",
+        "fldN4zstqWe07gjSe": "85",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "recdMK6YgO7a2Y2y0",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-s-o-e-spanish-latte",
+        "fldIiPtCUkfBS3BC1": "Iced S.O.E. Spanish Latte",
+        "fldJR3stkFoVh1ATp": "291",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "218",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Master S.O.E. Series"
+      }
+    },
+    {
+      "id": "recdkpTXht9uewRSw",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-chocolate",
+        "fldIiPtCUkfBS3BC1": "Hot Chocolate",
+        "fldJR3stkFoVh1ATp": "436",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "290",
+        "fldN4zstqWe07gjSe": "121",
+        "fldg31a9rKincFfv8": "Non-Coffee"
+      }
+    },
+    {
+      "id": "reciw7MEPJ8u7WZq9",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-chocolate-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Chocolate Oat Latte",
+        "fldJR3stkFoVh1ATp": "386",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "257",
+        "fldN4zstqWe07gjSe": "107",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "recj1qdfrymhqgpoU",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-pistachio-ceremonial-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Pistachio Ceremonial Matcha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "327",
+        "fldN4zstqWe07gjSe": "91",
+        "fldg31a9rKincFfv8": "Pistachio"
+      }
+    },
+    {
+      "id": "recj8CtwWkU7OsrnJ",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-chocolate-soy",
+        "fldIiPtCUkfBS3BC1": "Iced Chocolate Soy",
+        "fldJR3stkFoVh1ATp": "290",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "217",
+        "fldN4zstqWe07gjSe": "60",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "reckeX5ObOhEHOwA3",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-chamomile-lavender-tea",
+        "fldIiPtCUkfBS3BC1": "Hot Chamomile & Lavender Tea",
+        "fldJR3stkFoVh1ATp": "1",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Tea"
+      }
+    },
+    {
+      "id": "reckwyMMHm63If1cW",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-chocolate-frappe",
+        "fldIiPtCUkfBS3BC1": "Iced Chocolate Frappe",
+        "fldJR3stkFoVh1ATp": "337",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "70",
+        "fldg31a9rKincFfv8": "Frappe",
+        "fldwvgRLJpK7r7PNu": "Without optional whipped cream."
+      }
+    },
+    {
+      "id": "reclNOyoLkeaUiQKV",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Oat Latte",
+        "fldJR3stkFoVh1ATp": "198",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "reclru9w8rPkyv4I2",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-hojicha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Hojicha Latte",
+        "fldJR3stkFoVh1ATp": "324",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "243",
+        "fldN4zstqWe07gjSe": "67",
+        "fldg31a9rKincFfv8": "Non-Coffee"
+      }
+    },
+    {
+      "id": "recluiD7xuq7sfk12",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-hojicha-soy-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Hojicha Soy Latte",
+        "fldJR3stkFoVh1ATp": "271",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "203",
+        "fldN4zstqWe07gjSe": "56",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "reclwi1G3mbcWCmLh",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-s-o-e-caffe-americano",
+        "fldIiPtCUkfBS3BC1": "Iced S.O.E. Caffe Americano",
+        "fldJR3stkFoVh1ATp": "3",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "1",
+        "fldg31a9rKincFfv8": "Master S.O.E. Series"
+      }
+    },
+    {
+      "id": "recnTyxDuUPfpR6y0",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-coffee-frappe",
+        "fldIiPtCUkfBS3BC1": "Iced Coffee Frappe",
+        "fldJR3stkFoVh1ATp": "265",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Frappe",
+        "fldwvgRLJpK7r7PNu": "Without optional whipped cream."
+      }
+    },
+    {
+      "id": "recoIY3rQbSwSl4nw",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-chamomile-lavender-tea",
+        "fldIiPtCUkfBS3BC1": "Iced Chamomile & Lavender Tea",
+        "fldJR3stkFoVh1ATp": "2",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Tea"
+      }
+    },
+    {
+      "id": "recoVxh8RztsJ6dxp",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-tomoro-aren-latte",
+        "fldIiPtCUkfBS3BC1": "Iced TOMORO Aren Latte",
+        "fldJR3stkFoVh1ATp": "292",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "219",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "recofeiflQPOZEQWa",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Matcha Latte",
+        "fldJR3stkFoVh1ATp": "320",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "240",
+        "fldN4zstqWe07gjSe": "67",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "recokSV3z6WwPJNyP",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-chocolate-soy",
+        "fldIiPtCUkfBS3BC1": "Hot Chocolate Soy",
+        "fldJR3stkFoVh1ATp": "326",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "217",
+        "fldN4zstqWe07gjSe": "91",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "recp9vZQ8kl6YFm36",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-s-o-e-caffe-latte",
+        "fldIiPtCUkfBS3BC1": "Iced S.O.E. Caffe Latte",
+        "fldJR3stkFoVh1ATp": "176",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Master S.O.E. Series"
+      }
+    },
+    {
+      "id": "recr39XkmlblZv8Xm",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-strawberry-americano",
+        "fldIiPtCUkfBS3BC1": "Iced Strawberry Americano",
+        "fldJR3stkFoVh1ATp": "128",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "27",
+        "fldg31a9rKincFfv8": "Fruity Americano"
+      }
+    },
+    {
+      "id": "recrN700CwxhCjqWw",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-flat-white",
+        "fldIiPtCUkfBS3BC1": "Hot Flat White",
+        "fldJR3stkFoVh1ATp": "180",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "120",
+        "fldN4zstqWe07gjSe": "50",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    },
+    {
+      "id": "recrRucApa3puZYmU",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-matcha-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Matcha Oat Latte",
+        "fldJR3stkFoVh1ATp": "330",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "220",
+        "fldN4zstqWe07gjSe": "92",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "rect8OzrktsE86BKP",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-matcha-frappe",
+        "fldIiPtCUkfBS3BC1": "Iced Matcha Frappe",
+        "fldJR3stkFoVh1ATp": "296",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "62",
+        "fldg31a9rKincFfv8": "Frappe",
+        "fldwvgRLJpK7r7PNu": "Without optional whipped cream."
+      }
+    },
+    {
+      "id": "rectj3mYcVZUx6TuZ",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-caffe-mocha-frappe",
+        "fldIiPtCUkfBS3BC1": "Iced Caffe Mocha Frappe",
+        "fldJR3stkFoVh1ATp": "312",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "65",
+        "fldg31a9rKincFfv8": "Frappe",
+        "fldwvgRLJpK7r7PNu": "Without optional whipped cream."
+      }
+    },
+    {
+      "id": "rectqC6wCbqR0W4mT",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-s-o-e-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Hot S.O.E. Oat Latte",
+        "fldJR3stkFoVh1ATp": "198",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Master S.O.E. Series"
+      }
+    },
+    {
+      "id": "rectxrqnw3XbN45CF",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-caramel-oat-shaken-espresso",
+        "fldIiPtCUkfBS3BC1": "Iced Caramel Oat Shaken Espresso",
+        "fldJR3stkFoVh1ATp": "295",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "222",
+        "fldN4zstqWe07gjSe": "62",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "recupyawUy47daM8o",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-ceremonial-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Ceremonial Matcha Latte",
+        "fldJR3stkFoVh1ATp": "297",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "223",
+        "fldN4zstqWe07gjSe": "62",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "recuqcED60RnQNeFZ",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-hojicha-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Hojicha Latte",
+        "fldJR3stkFoVh1ATp": "364",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "243",
+        "fldN4zstqWe07gjSe": "101",
+        "fldg31a9rKincFfv8": "Non-Coffee"
+      }
+    },
+    {
+      "id": "recwXRoB37tbypdYn",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-chocolate-almond",
+        "fldIiPtCUkfBS3BC1": "Hot Chocolate Almond",
+        "fldJR3stkFoVh1ATp": "266",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "177",
+        "fldN4zstqWe07gjSe": "74",
+        "fldg31a9rKincFfv8": "Plant-Based Non-Coffee"
+      }
+    },
+    {
+      "id": "recwoN84lQUVG6lRl",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Oat Latte",
+        "fldJR3stkFoVh1ATp": "176",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "recx24pTVvvsYfN6D",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-dirty-sea-salt-jasmatcha",
+        "fldIiPtCUkfBS3BC1": "Iced Dirty Sea Salt JasMatcha",
+        "fldJR3stkFoVh1ATp": "316",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "66",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "recxFiB50D7a4b1cC",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-vanilla-oat-shaken-espresso",
+        "fldIiPtCUkfBS3BC1": "Iced Vanilla Oat Shaken Espresso",
+        "fldJR3stkFoVh1ATp": "295",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "222",
+        "fldN4zstqWe07gjSe": "62",
+        "fldg31a9rKincFfv8": "Plant-Based Coffee"
+      }
+    },
+    {
+      "id": "recxNfHmSRQjQafoP",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-s-o-e-oat-latte",
+        "fldIiPtCUkfBS3BC1": "Iced S.O.E. Oat Latte",
+        "fldJR3stkFoVh1ATp": "176",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "132",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Master S.O.E. Series"
+      }
+    },
+    {
+      "id": "recxgr4oz1QpF7rNN",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-jasmine-green-tea",
+        "fldIiPtCUkfBS3BC1": "Hot Jasmine Green Tea",
+        "fldJR3stkFoVh1ATp": "1",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Tea"
+      }
+    },
+    {
+      "id": "recxnlAGMv8qWqGNf",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-sea-salt-jasmatcha",
+        "fldIiPtCUkfBS3BC1": "Iced Sea Salt JasMatcha",
+        "fldJR3stkFoVh1ATp": "333",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "69",
+        "fldg31a9rKincFfv8": "Matcha"
+      }
+    },
+    {
+      "id": "recyGKVWrz6IHkai5",
+      "createdTime": "2026-12-07T23:45:33.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-iced-low-fat-hojicha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Low Fat Hojicha Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "58",
+        "fldg31a9rKincFfv8": "Low Fat"
+      }
+    },
+    {
+      "id": "recz3JRxpnwpl3BEv",
+      "createdTime": "2026-12-07T23:45:22.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "tomoro-coffee-hot-spanish-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Spanish Latte",
+        "fldJR3stkFoVh1ATp": "328",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recO6SrqkjR73xBGa",
+            "name": "TOMORO COFFEE"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "218",
+        "fldN4zstqWe07gjSe": "91",
+        "fldg31a9rKincFfv8": "Coffee"
+      }
+    }
+  ],
+  "metadata": {
+    "totalRecordCount": 95
+  }
+}

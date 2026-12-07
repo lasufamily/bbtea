@@ -1,0 +1,4052 @@
+{
+  "requestId": "49f1e06f-9e0e-4287-aaa0-d511a1f30dd2",
+  "checkedDate": "2026-12-08",
+  "brandId": "recO6SrqkjR73xBGa",
+  "brandSlug": "tomoro-coffee",
+  "sources": {
+    "official": "https://www.tomoro-coffee.sg/",
+    "officialMenu": "https://www.tomoro-coffee.sg/menu-page",
+    "officialAnnouncements": "https://t.me/s/TOMOROCOFFEESG",
+    "currentNus": "https://www.foodpanda.sg/restaurant/h8xl/tomoro-coffee-nus",
+    "currentPlq": "https://www.foodpanda.sg/restaurant/bant/tomoro-coffee-plq-3",
+    "classpass": "https://classpass.com/studios/tomoro-coffee--nus-singapore-gioc",
+    "retailBoard": "https://oo-foodielicious.com/tomoro-coffee-singapore/",
+    "retailBoardImage": "https://oo-foodielicious.com/wp-content/uploads/2024/10/Tomoro-Coffee-Singapore-Menu-1.jpg",
+    "clubStreet": "https://www.semeny.no/public/sg/sted/tomoro-coffee-club-street-oij5",
+    "recentRetailSearch": "https://www.misslobang.com/article/best-coffee-chains-singapore",
+    "oat": "https://oatside.com/products/barista-blend/",
+    "oatNutrition": "https://berdeeats.com/products/oat-milk",
+    "milk": "https://www.fairprice.com.sg/product/fairprice-uht-milk-full-cream-12-x-1l-ctn-12704504",
+    "lowFatMilk": "https://www.hpb.gov.sg/docs/default-source/pdf/english---industry-guidance-document-%28april-2022%29.pdf",
+    "usda": "https://fdc.nal.usda.gov/"
+  },
+  "research": {
+    "retail": "Official Singapore site menu is generic global product text without Singapore retail prices. Official Telegram vouchers and mall bundle offers are promotional. Readable Sengkang Grand Mall board dated 31 October 2024; 2024 launch publications corroborate historical prices, but cannot establish December2026 prices. Recent guides copy Foodpanda delivery prices; Club Street aggregator does not establish retail basis or size. November2026 MissLobang explicitly says TOMORO prices not confirmed. All retail fields blank; do not substitute delivery figures or historical prices.",
+    "nutrition": "Official site/menu and Singapore calorie/nutrition searches found no applicable published kcal or exact cup volumes. Credible direct third-party target measurements not found. Generic OATSIDE label used only as an ingredient coefficient; no target official kcal claimed. Nutri-Grade/HCS left blank: historical badges are not verified for current preparations.",
+    "coverage": "NUS core beverages plus PLQ pistachio and current official November Ube, October strawberry and September Dubai Pistachio announcements. Matcha Frappe appears twice in delivery categories, imported once. 1L options grouped with iced cups when recipe identity matches. Low-fat bottles remain distinct recipes. No food, bundles or optional toppings. Old discontinued rice-milk, pomelo and guava series excluded. Kurogoma appears on ambiguous Club Street aggregator but no current official announcement; omitted pending current availability. Seasonal availability can vary."
+  },
+  "method": {
+    "status": "Ingredient estimates, not measured or brand-published",
+    "preparation": "Standard default sweetened recipe with included named cloud/foam. Plain coffee, tea and unsweetened matcha have no added sugar. Optional whipped cream excluded from frappes.",
+    "nominalMl": "Assumed iced R360/L480ml; hot R240/L360ml; labelled1L1000ml. Cup photos and R/L ClassPass listings support size categories but do not publish ml. These are coffee-cup modelling references, not brand facts. Single unspecified seasonal serving uses iced360ml. Plain iced tea450ml fits nominal L480ml; hot tea330ml fits nominal L360ml.",
+    "coefficients": {
+      "espresso": 0.067,
+      "tea": 0.004,
+      "milk": 0.65,
+      "lowFatMilk": 0.49,
+      "oat": 0.65,
+      "soy": 0.45,
+      "almond": 0.25,
+      "coconutDrink": 0.8,
+      "halfAndHalf": 1.3,
+      "sugar": 4,
+      "honey": 3.04,
+      "condensed": 3.21,
+      "cocoa": 2.28,
+      "matcha": 3.24,
+      "hojicha": 3.24,
+      "strawberry": 0.32,
+      "lemon": 0.22,
+      "grapefruit": 0.42,
+      "pistachioPaste": 5.5,
+      "foam": 3.0,
+      "ubePaste": 2,
+      "kunafa": 4.5
+    },
+    "units": "kcal per ml liquids or per gram solids, fruit, sweetener and foam. Ingredient quantities per row are explicit assumptions. Milk65kcal/100ml from FairPrice label; lowfat49 from HPB; Oatside65 from matching nutrition panel. Soy45, almond25, coconut drink80, half-and-half130, cocoa228, matcha/hojicha324, strawberry32, lemon22, grapefruit42, honey304, condensed321kcal/100unit are generic composition proxies, not supplier identifications. Pistachio paste550, foam300, ube paste200 and kunafa450 especially uncertain recipe proxies.",
+    "arithmetic": "Raw sum(quantity*coefficient), per100ml=raw*100/basisMl; each serving=raw*nominalMl/basisMl; half-up whole kcal. Same preparation concentration assumed across sizes. Bottles may have different milk/ice ratios; no matching published recipe available.",
+    "uncertainty": "Stored65%-140% portion sensitivity per size, illustrative scenario not CI or guaranteed bound. Iced nominalR300-450/L400-600ml; hotR200-300/L300-450ml. Recompute per100ml inversely with assumed volume. Ingredient recipe, chocolate ganache, cloud toppings and batch bottle concentration may exceed sensitivity scenarios.",
+    "sampleSize": "Zero drinks measured; deterministic ingredient models, no inferential sample size, p-values or CI.",
+    "arsValidation": "ANALYZED; 11/11 fallacy checklist reviewed. Simpson/ecological/Berkson/collider/base-rate/regression/survivorship/look-elsewhere/correlation-causation/reverse-causality inapplicable: no population comparisons or causal claims. Forking-path/model-choice sensitivity disclosed. Arithmetic independently verified before delivery."
+  },
+  "humanizerReview": {
+    "final": "Official product names retained; factual short captions only, optional whipped cream and outlet scope clarified. Menu headings, preparation labels, metadata and logo alt reviewed. No invented health benefits, promotional filler, sourcing text or calorie explanations on public pages."
+  },
+  "records": [
+    {
+      "name": "Iced Caffe Americano",
+      "slug": "tomoro-coffee-iced-caffe-americano",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 2.0100000000000002,
+      "caloriesPer100ml": "1",
+      "calories": {
+        "M": "2",
+        "L": "3"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "1",
+          "3"
+        ],
+        "L": [
+          "2",
+          "4"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Caffe Americano",
+      "slug": "tomoro-coffee-hot-caffe-americano",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 2.0100000000000002,
+      "caloriesPer100ml": "1",
+      "calories": {
+        "M": "2",
+        "L": "3"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "1",
+          "3"
+        ],
+        "L": [
+          "2",
+          "4"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Caffe Latte",
+      "slug": "tomoro-coffee-iced-caffe-latte",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 200
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 132.01,
+      "caloriesPer100ml": "37",
+      "calories": {
+        "M": "132",
+        "L": "176"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "86",
+          "185"
+        ],
+        "L": [
+          "114",
+          "246"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Caffe Latte",
+      "slug": "tomoro-coffee-hot-caffe-latte",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 200
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 132.01,
+      "caloriesPer100ml": "55",
+      "calories": {
+        "M": "132",
+        "L": "198"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "86",
+          "185"
+        ],
+        "L": [
+          "129",
+          "277"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Cappuccino",
+      "slug": "tomoro-coffee-hot-cappuccino",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 170
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 112.51,
+      "caloriesPer100ml": "47",
+      "calories": {
+        "M": "113",
+        "L": "169"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "73",
+          "158"
+        ],
+        "L": [
+          "110",
+          "237"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Flat White",
+      "slug": "tomoro-coffee-hot-flat-white",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 40,
+        "milk": 180
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 119.68,
+      "caloriesPer100ml": "50",
+      "calories": {
+        "M": "120",
+        "L": "180"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "78",
+          "168"
+        ],
+        "L": [
+          "117",
+          "252"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced TOMORO Aren Latte",
+      "slug": "tomoro-coffee-iced-tomoro-aren-latte",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced",
+        "1L": "1 litre iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null,
+        "1L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 180,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480,
+        "1L": 1000
+      },
+      "basisMl": 360,
+      "rawKcal": 219.01,
+      "caloriesPer100ml": "61",
+      "calories": {
+        "M": "219",
+        "L": "292",
+        "1L": "608"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "142",
+          "307"
+        ],
+        "L": [
+          "190",
+          "409"
+        ],
+        "1L": [
+          "395",
+          "851"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot TOMORO Aren Latte",
+      "slug": "tomoro-coffee-hot-tomoro-aren-latte",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 180,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 219.01,
+      "caloriesPer100ml": "91",
+      "calories": {
+        "M": "219",
+        "L": "329"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "142",
+          "307"
+        ],
+        "L": [
+          "214",
+          "461"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Spanish Latte",
+      "slug": "tomoro-coffee-iced-spanish-latte",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 160,
+        "condensed": 35
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 218.35999999999999,
+      "caloriesPer100ml": "61",
+      "calories": {
+        "M": "218",
+        "L": "291"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "142",
+          "305"
+        ],
+        "L": [
+          "189",
+          "407"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Spanish Latte",
+      "slug": "tomoro-coffee-hot-spanish-latte",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 160,
+        "condensed": 35
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 218.35999999999999,
+      "caloriesPer100ml": "91",
+      "calories": {
+        "M": "218",
+        "L": "328"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "142",
+          "305"
+        ],
+        "L": [
+          "213",
+          "459"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Caffe Mocha",
+      "slug": "tomoro-coffee-iced-caffe-mocha",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 180,
+        "cocoa": 10,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 241.81,
+      "caloriesPer100ml": "67",
+      "calories": {
+        "M": "242",
+        "L": "322"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "157",
+          "339"
+        ],
+        "L": [
+          "209",
+          "451"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Caffe Mocha",
+      "slug": "tomoro-coffee-hot-caffe-mocha",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 180,
+        "cocoa": 10,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 241.81,
+      "caloriesPer100ml": "101",
+      "calories": {
+        "M": "242",
+        "L": "363"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "157",
+          "339"
+        ],
+        "L": [
+          "236",
+          "508"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Caramel Macchiato",
+      "slug": "tomoro-coffee-iced-caramel-macchiato",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 180,
+        "sugar": 30
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 239.01,
+      "caloriesPer100ml": "66",
+      "calories": {
+        "M": "239",
+        "L": "319"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "155",
+          "335"
+        ],
+        "L": [
+          "207",
+          "447"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Caramel Macchiato",
+      "slug": "tomoro-coffee-hot-caramel-macchiato",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 180,
+        "sugar": 30
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 239.01,
+      "caloriesPer100ml": "100",
+      "calories": {
+        "M": "239",
+        "L": "359"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "155",
+          "335"
+        ],
+        "L": [
+          "233",
+          "503"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced TOMORO Coconut Latte",
+      "slug": "tomoro-coffee-iced-tomoro-coconut-latte",
+      "category": "Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "coconutDrink": 200,
+        "milk": 30,
+        "sugar": 15
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 241.51,
+      "caloriesPer100ml": "67",
+      "calories": {
+        "M": "242",
+        "L": "322"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "157",
+          "339"
+        ],
+        "L": [
+          "209",
+          "451"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": "Contains dairy."
+    },
+    {
+      "name": "Iced Oat Latte",
+      "slug": "tomoro-coffee-iced-oat-latte",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "oat": 200
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 132.01,
+      "caloriesPer100ml": "37",
+      "calories": {
+        "M": "132",
+        "L": "176"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "86",
+          "185"
+        ],
+        "L": [
+          "114",
+          "246"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Oat Latte",
+      "slug": "tomoro-coffee-hot-oat-latte",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "oat": 200
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 132.01,
+      "caloriesPer100ml": "55",
+      "calories": {
+        "M": "132",
+        "L": "198"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "86",
+          "185"
+        ],
+        "L": [
+          "129",
+          "277"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Almond Latte",
+      "slug": "tomoro-coffee-iced-almond-latte",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "almond": 200
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 52.01,
+      "caloriesPer100ml": "14",
+      "calories": {
+        "M": "52",
+        "L": "69"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "34",
+          "73"
+        ],
+        "L": [
+          "45",
+          "97"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Almond Latte",
+      "slug": "tomoro-coffee-hot-almond-latte",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "almond": 200
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 52.01,
+      "caloriesPer100ml": "22",
+      "calories": {
+        "M": "52",
+        "L": "78"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "34",
+          "73"
+        ],
+        "L": [
+          "51",
+          "109"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Soy Latte",
+      "slug": "tomoro-coffee-iced-soy-latte",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "soy": 200
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 92.01,
+      "caloriesPer100ml": "26",
+      "calories": {
+        "M": "92",
+        "L": "123"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "60",
+          "129"
+        ],
+        "L": [
+          "80",
+          "172"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Soy Latte",
+      "slug": "tomoro-coffee-hot-soy-latte",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "soy": 200
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 92.01,
+      "caloriesPer100ml": "38",
+      "calories": {
+        "M": "92",
+        "L": "138"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "60",
+          "129"
+        ],
+        "L": [
+          "90",
+          "193"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Oat Shaken Espresso",
+      "slug": "tomoro-coffee-iced-oat-shaken-espresso",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 60,
+        "oat": 150,
+        "sugar": 15
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 161.52,
+      "caloriesPer100ml": "45",
+      "calories": {
+        "M": "162",
+        "L": "215"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "105",
+          "227"
+        ],
+        "L": [
+          "140",
+          "301"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Manuka Oat Latte",
+      "slug": "tomoro-coffee-iced-manuka-oat-latte",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "oat": 180,
+        "honey": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 195.01,
+      "caloriesPer100ml": "54",
+      "calories": {
+        "M": "195",
+        "L": "260"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "127",
+          "273"
+        ],
+        "L": [
+          "169",
+          "364"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Manuka Oat Latte",
+      "slug": "tomoro-coffee-hot-manuka-oat-latte",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "oat": 180,
+        "honey": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 195.01,
+      "caloriesPer100ml": "81",
+      "calories": {
+        "M": "195",
+        "L": "293"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "127",
+          "273"
+        ],
+        "L": [
+          "190",
+          "410"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Caramel Oat Shaken Espresso",
+      "slug": "tomoro-coffee-iced-caramel-oat-shaken-espresso",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 60,
+        "oat": 150,
+        "sugar": 30
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 221.52,
+      "caloriesPer100ml": "62",
+      "calories": {
+        "M": "222",
+        "L": "295"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "144",
+          "311"
+        ],
+        "L": [
+          "192",
+          "413"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Vanilla Oat Shaken Espresso",
+      "slug": "tomoro-coffee-iced-vanilla-oat-shaken-espresso",
+      "category": "Plant-Based Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 60,
+        "oat": 150,
+        "sugar": 30
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 221.52,
+      "caloriesPer100ml": "62",
+      "calories": {
+        "M": "222",
+        "L": "295"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "144",
+          "311"
+        ],
+        "L": [
+          "192",
+          "413"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Matcha Latte",
+      "slug": "tomoro-coffee-iced-matcha-latte",
+      "category": "Matcha",
+      "sizes": [
+        "M",
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced",
+        "1L": "1 litre iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null,
+        "1L": null
+      },
+      "recipe": {
+        "matcha": 3,
+        "milk": 200,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480,
+        "1L": 1000
+      },
+      "basisMl": 360,
+      "rawKcal": 239.72,
+      "caloriesPer100ml": "67",
+      "calories": {
+        "M": "240",
+        "L": "320",
+        "1L": "666"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "156",
+          "336"
+        ],
+        "L": [
+          "208",
+          "448"
+        ],
+        "1L": [
+          "433",
+          "932"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Matcha Latte",
+      "slug": "tomoro-coffee-hot-matcha-latte",
+      "category": "Matcha",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "matcha": 3,
+        "milk": 200,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 239.72,
+      "caloriesPer100ml": "100",
+      "calories": {
+        "M": "240",
+        "L": "360"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "156",
+          "336"
+        ],
+        "L": [
+          "234",
+          "504"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Ceremonial Matcha Latte",
+      "slug": "tomoro-coffee-iced-ceremonial-matcha-latte",
+      "category": "Matcha",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "matcha": 4,
+        "milk": 200,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 222.96,
+      "caloriesPer100ml": "62",
+      "calories": {
+        "M": "223",
+        "L": "297"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "145",
+          "312"
+        ],
+        "L": [
+          "193",
+          "416"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Ceremonial Matcha Latte",
+      "slug": "tomoro-coffee-hot-ceremonial-matcha-latte",
+      "category": "Matcha",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "matcha": 4,
+        "milk": 200,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 222.96,
+      "caloriesPer100ml": "93",
+      "calories": {
+        "M": "223",
+        "L": "334"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "145",
+          "312"
+        ],
+        "L": [
+          "217",
+          "468"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Matcha Oat Latte",
+      "slug": "tomoro-coffee-iced-matcha-oat-latte",
+      "category": "Matcha",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "matcha": 3,
+        "oat": 200,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 219.72,
+      "caloriesPer100ml": "61",
+      "calories": {
+        "M": "220",
+        "L": "293"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "143",
+          "308"
+        ],
+        "L": [
+          "190",
+          "410"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Matcha Oat Latte",
+      "slug": "tomoro-coffee-hot-matcha-oat-latte",
+      "category": "Matcha",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "matcha": 3,
+        "oat": 200,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 219.72,
+      "caloriesPer100ml": "92",
+      "calories": {
+        "M": "220",
+        "L": "330"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "143",
+          "308"
+        ],
+        "L": [
+          "215",
+          "462"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Ceremonial Unsweetened Matcha Oat Latte",
+      "slug": "tomoro-coffee-iced-ceremonial-unsweetened-matcha-oat-latte",
+      "category": "Matcha",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "matcha": 4,
+        "oat": 200
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 142.96,
+      "caloriesPer100ml": "40",
+      "calories": {
+        "M": "143",
+        "L": "191"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "93",
+          "200"
+        ],
+        "L": [
+          "124",
+          "267"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Matcha Soy Latte",
+      "slug": "tomoro-coffee-iced-matcha-soy-latte",
+      "category": "Matcha",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "matcha": 3,
+        "soy": 200,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 179.72,
+      "caloriesPer100ml": "50",
+      "calories": {
+        "M": "180",
+        "L": "240"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "117",
+          "252"
+        ],
+        "L": [
+          "156",
+          "336"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Low Fat Strawberry Matcha",
+      "slug": "tomoro-coffee-iced-low-fat-strawberry-matcha",
+      "category": "Matcha",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "matcha": 3,
+        "lowFatMilk": 180,
+        "strawberry": 60,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 197.12,
+      "caloriesPer100ml": "55",
+      "calories": {
+        "M": "197",
+        "L": "263"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "128",
+          "276"
+        ],
+        "L": [
+          "171",
+          "368"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Sea Salt JasMatcha",
+      "slug": "tomoro-coffee-iced-sea-salt-jasmatcha",
+      "category": "Matcha",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "matcha": 4,
+        "tea": 100,
+        "milk": 200,
+        "sugar": 25,
+        "foam": 30
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 333.36,
+      "caloriesPer100ml": "69",
+      "calories": {
+        "L": "333"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "216",
+          "466"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Dirty Sea Salt JasMatcha",
+      "slug": "tomoro-coffee-iced-dirty-sea-salt-jasmatcha",
+      "category": "Matcha",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "matcha": 4,
+        "tea": 100,
+        "milk": 170,
+        "espresso": 30,
+        "sugar": 25,
+        "foam": 30
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 315.87,
+      "caloriesPer100ml": "66",
+      "calories": {
+        "L": "316"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "205",
+          "442"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced S.O.E. Caffe Americano",
+      "slug": "tomoro-coffee-iced-s-o-e-caffe-americano",
+      "category": "Master S.O.E. Series",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 2.0100000000000002,
+      "caloriesPer100ml": "1",
+      "calories": {
+        "M": "2",
+        "L": "3"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "1",
+          "3"
+        ],
+        "L": [
+          "2",
+          "4"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot S.O.E. Caffe Americano",
+      "slug": "tomoro-coffee-hot-s-o-e-caffe-americano",
+      "category": "Master S.O.E. Series",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 2.0100000000000002,
+      "caloriesPer100ml": "1",
+      "calories": {
+        "M": "2",
+        "L": "3"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "1",
+          "3"
+        ],
+        "L": [
+          "2",
+          "4"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced S.O.E. Caffe Latte",
+      "slug": "tomoro-coffee-iced-s-o-e-caffe-latte",
+      "category": "Master S.O.E. Series",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 200
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 132.01,
+      "caloriesPer100ml": "37",
+      "calories": {
+        "M": "132",
+        "L": "176"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "86",
+          "185"
+        ],
+        "L": [
+          "114",
+          "246"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot S.O.E. Caffe Latte",
+      "slug": "tomoro-coffee-hot-s-o-e-caffe-latte",
+      "category": "Master S.O.E. Series",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 200
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 132.01,
+      "caloriesPer100ml": "55",
+      "calories": {
+        "M": "132",
+        "L": "198"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "86",
+          "185"
+        ],
+        "L": [
+          "129",
+          "277"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced S.O.E. Oat Latte",
+      "slug": "tomoro-coffee-iced-s-o-e-oat-latte",
+      "category": "Master S.O.E. Series",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "oat": 200
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 132.01,
+      "caloriesPer100ml": "37",
+      "calories": {
+        "M": "132",
+        "L": "176"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "86",
+          "185"
+        ],
+        "L": [
+          "114",
+          "246"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot S.O.E. Oat Latte",
+      "slug": "tomoro-coffee-hot-s-o-e-oat-latte",
+      "category": "Master S.O.E. Series",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "oat": 200
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 132.01,
+      "caloriesPer100ml": "55",
+      "calories": {
+        "M": "132",
+        "L": "198"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "86",
+          "185"
+        ],
+        "L": [
+          "129",
+          "277"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced S.O.E. Spanish Latte",
+      "slug": "tomoro-coffee-iced-s-o-e-spanish-latte",
+      "category": "Master S.O.E. Series",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 160,
+        "condensed": 35
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 218.35999999999999,
+      "caloriesPer100ml": "61",
+      "calories": {
+        "M": "218",
+        "L": "291"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "142",
+          "305"
+        ],
+        "L": [
+          "189",
+          "407"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot S.O.E. Spanish Latte",
+      "slug": "tomoro-coffee-hot-s-o-e-spanish-latte",
+      "category": "Master S.O.E. Series",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 160,
+        "condensed": 35
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 218.35999999999999,
+      "caloriesPer100ml": "91",
+      "calories": {
+        "M": "218",
+        "L": "328"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "142",
+          "305"
+        ],
+        "L": [
+          "213",
+          "459"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot S.O.E. Breve Latte",
+      "slug": "tomoro-coffee-hot-s-o-e-breve-latte",
+      "category": "Master S.O.E. Series",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "halfAndHalf": 180
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 236.01,
+      "caloriesPer100ml": "98",
+      "calories": {
+        "M": "236",
+        "L": "354"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "153",
+          "330"
+        ],
+        "L": [
+          "230",
+          "496"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Grapefruit Americano",
+      "slug": "tomoro-coffee-iced-grapefruit-americano",
+      "category": "Fruity Americano",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "grapefruit": 80,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 135.61,
+      "caloriesPer100ml": "28",
+      "calories": {
+        "L": "136"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "88",
+          "190"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Lemonade Americano",
+      "slug": "tomoro-coffee-iced-lemonade-americano",
+      "category": "Fruity Americano",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "lemon": 80,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 119.61,
+      "caloriesPer100ml": "25",
+      "calories": {
+        "L": "120"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "78",
+          "168"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Strawberry Americano",
+      "slug": "tomoro-coffee-iced-strawberry-americano",
+      "category": "Fruity Americano",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "strawberry": 80,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 127.61,
+      "caloriesPer100ml": "27",
+      "calories": {
+        "L": "128"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "83",
+          "179"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Aren Latte Frappe",
+      "slug": "tomoro-coffee-iced-aren-latte-frappe",
+      "category": "Frappe",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 220,
+        "sugar": 35
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 285.01,
+      "caloriesPer100ml": "59",
+      "calories": {
+        "L": "285"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "185",
+          "399"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": "Without optional whipped cream."
+    },
+    {
+      "name": "Iced Caffe Mocha Frappe",
+      "slug": "tomoro-coffee-iced-caffe-mocha-frappe",
+      "category": "Frappe",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 220,
+        "cocoa": 12,
+        "sugar": 35
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 312.37,
+      "caloriesPer100ml": "65",
+      "calories": {
+        "L": "312"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "203",
+          "437"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": "Without optional whipped cream."
+    },
+    {
+      "name": "Iced Coffee Frappe",
+      "slug": "tomoro-coffee-iced-coffee-frappe",
+      "category": "Frappe",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 220,
+        "sugar": 30
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 265.01,
+      "caloriesPer100ml": "55",
+      "calories": {
+        "L": "265"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "172",
+          "371"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": "Without optional whipped cream."
+    },
+    {
+      "name": "Iced Chocolate Frappe",
+      "slug": "tomoro-coffee-iced-chocolate-frappe",
+      "category": "Frappe",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "milk": 220,
+        "cocoa": 15,
+        "sugar": 40
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 337.2,
+      "caloriesPer100ml": "70",
+      "calories": {
+        "L": "337"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "219",
+          "472"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": "Without optional whipped cream."
+    },
+    {
+      "name": "Iced Hojicha Frappe",
+      "slug": "tomoro-coffee-iced-hojicha-frappe",
+      "category": "Frappe",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "milk": 220,
+        "hojicha": 5,
+        "sugar": 35
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 299.2,
+      "caloriesPer100ml": "62",
+      "calories": {
+        "L": "299"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "194",
+          "419"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": "Without optional whipped cream."
+    },
+    {
+      "name": "Iced Strawberry Coconut Frappe",
+      "slug": "tomoro-coffee-iced-strawberry-coconut-frappe",
+      "category": "Frappe",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "coconutDrink": 220,
+        "strawberry": 80,
+        "sugar": 30
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 321.6,
+      "caloriesPer100ml": "67",
+      "calories": {
+        "L": "322"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "209",
+          "451"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": "Without optional whipped cream."
+    },
+    {
+      "name": "Iced Oat Aren Frappe",
+      "slug": "tomoro-coffee-iced-oat-aren-frappe",
+      "category": "Frappe",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "oat": 220,
+        "sugar": 35
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 285.01,
+      "caloriesPer100ml": "59",
+      "calories": {
+        "L": "285"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "185",
+          "399"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": "Without optional whipped cream."
+    },
+    {
+      "name": "Iced Matcha Frappe",
+      "slug": "tomoro-coffee-iced-matcha-frappe",
+      "category": "Frappe",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "milk": 220,
+        "matcha": 4,
+        "sugar": 35
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 295.96,
+      "caloriesPer100ml": "62",
+      "calories": {
+        "L": "296"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "192",
+          "414"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": "Without optional whipped cream."
+    },
+    {
+      "name": "Iced Pink Pop Lemonade",
+      "slug": "tomoro-coffee-iced-pink-pop-lemonade",
+      "category": "Non-Coffee",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "lemon": 60,
+        "sugar": 35
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 153.2,
+      "caloriesPer100ml": "32",
+      "calories": {
+        "L": "153"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "99",
+          "214"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Chocolate",
+      "slug": "tomoro-coffee-iced-chocolate",
+      "category": "Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "milk": 220,
+        "cocoa": 12,
+        "sugar": 30
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 290.36,
+      "caloriesPer100ml": "81",
+      "calories": {
+        "M": "290",
+        "L": "387"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "189",
+          "406"
+        ],
+        "L": [
+          "252",
+          "542"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Chocolate",
+      "slug": "tomoro-coffee-hot-chocolate",
+      "category": "Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "milk": 220,
+        "cocoa": 12,
+        "sugar": 30
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 290.36,
+      "caloriesPer100ml": "121",
+      "calories": {
+        "M": "290",
+        "L": "436"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "189",
+          "406"
+        ],
+        "L": [
+          "283",
+          "610"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Hojicha Latte",
+      "slug": "tomoro-coffee-iced-hojicha-latte",
+      "category": "Non-Coffee",
+      "sizes": [
+        "M",
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced",
+        "1L": "1 litre iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null,
+        "1L": null
+      },
+      "recipe": {
+        "milk": 200,
+        "hojicha": 4,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480,
+        "1L": 1000
+      },
+      "basisMl": 360,
+      "rawKcal": 242.96,
+      "caloriesPer100ml": "67",
+      "calories": {
+        "M": "243",
+        "L": "324",
+        "1L": "675"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "158",
+          "340"
+        ],
+        "L": [
+          "211",
+          "454"
+        ],
+        "1L": [
+          "439",
+          "945"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Hojicha Latte",
+      "slug": "tomoro-coffee-hot-hojicha-latte",
+      "category": "Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "milk": 200,
+        "hojicha": 4,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 242.96,
+      "caloriesPer100ml": "101",
+      "calories": {
+        "M": "243",
+        "L": "364"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "158",
+          "340"
+        ],
+        "L": [
+          "237",
+          "510"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Hojicha Oat Latte",
+      "slug": "tomoro-coffee-iced-hojicha-oat-latte",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "oat": 200,
+        "hojicha": 4,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 242.96,
+      "caloriesPer100ml": "67",
+      "calories": {
+        "M": "243",
+        "L": "324"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "158",
+          "340"
+        ],
+        "L": [
+          "211",
+          "454"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Hojicha Oat Latte",
+      "slug": "tomoro-coffee-hot-hojicha-oat-latte",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "oat": 200,
+        "hojicha": 4,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 242.96,
+      "caloriesPer100ml": "101",
+      "calories": {
+        "M": "243",
+        "L": "364"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "158",
+          "340"
+        ],
+        "L": [
+          "237",
+          "510"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Chocolate Oat Latte",
+      "slug": "tomoro-coffee-iced-chocolate-oat-latte",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "oat": 200,
+        "cocoa": 12,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 257.36,
+      "caloriesPer100ml": "71",
+      "calories": {
+        "M": "257",
+        "L": "343"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "167",
+          "360"
+        ],
+        "L": [
+          "223",
+          "480"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Chocolate Oat Latte",
+      "slug": "tomoro-coffee-hot-chocolate-oat-latte",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "oat": 200,
+        "cocoa": 12,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 257.36,
+      "caloriesPer100ml": "107",
+      "calories": {
+        "M": "257",
+        "L": "386"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "167",
+          "360"
+        ],
+        "L": [
+          "251",
+          "540"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Hojicha Soy Latte",
+      "slug": "tomoro-coffee-iced-hojicha-soy-latte",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "soy": 200,
+        "hojicha": 4,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 202.96,
+      "caloriesPer100ml": "56",
+      "calories": {
+        "M": "203",
+        "L": "271"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "132",
+          "284"
+        ],
+        "L": [
+          "176",
+          "379"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Hojicha Soy Latte",
+      "slug": "tomoro-coffee-hot-hojicha-soy-latte",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "soy": 200,
+        "hojicha": 4,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 202.96,
+      "caloriesPer100ml": "85",
+      "calories": {
+        "M": "203",
+        "L": "304"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "132",
+          "284"
+        ],
+        "L": [
+          "198",
+          "426"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Chocolate Soy",
+      "slug": "tomoro-coffee-iced-chocolate-soy",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "soy": 200,
+        "cocoa": 12,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 217.36,
+      "caloriesPer100ml": "60",
+      "calories": {
+        "M": "217",
+        "L": "290"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "141",
+          "304"
+        ],
+        "L": [
+          "189",
+          "406"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Chocolate Soy",
+      "slug": "tomoro-coffee-hot-chocolate-soy",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "soy": 200,
+        "cocoa": 12,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 217.36,
+      "caloriesPer100ml": "91",
+      "calories": {
+        "M": "217",
+        "L": "326"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "141",
+          "304"
+        ],
+        "L": [
+          "212",
+          "456"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Chocolate Almond",
+      "slug": "tomoro-coffee-iced-chocolate-almond",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "almond": 200,
+        "cocoa": 12,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 177.36,
+      "caloriesPer100ml": "49",
+      "calories": {
+        "M": "177",
+        "L": "236"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "115",
+          "248"
+        ],
+        "L": [
+          "153",
+          "330"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Chocolate Almond",
+      "slug": "tomoro-coffee-hot-chocolate-almond",
+      "category": "Plant-Based Non-Coffee",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "almond": 200,
+        "cocoa": 12,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 240,
+        "L": 360
+      },
+      "basisMl": 240,
+      "rawKcal": 177.36,
+      "caloriesPer100ml": "74",
+      "calories": {
+        "M": "177",
+        "L": "266"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "115",
+          "248"
+        ],
+        "L": [
+          "173",
+          "372"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Strawberry Jasmine Tea",
+      "slug": "tomoro-coffee-iced-strawberry-jasmine-tea",
+      "category": "Tea",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "tea": 300,
+        "strawberry": 80,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 126.8,
+      "caloriesPer100ml": "26",
+      "calories": {
+        "L": "127"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "83",
+          "178"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Manuka Jasmine Tea",
+      "slug": "tomoro-coffee-iced-manuka-jasmine-tea",
+      "category": "Tea",
+      "sizes": [
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "L": "Large iced",
+        "1L": "1 litre iced"
+      },
+      "prices": {
+        "L": null,
+        "1L": null
+      },
+      "recipe": {
+        "tea": 350,
+        "honey": 35
+      },
+      "nominalMl": {
+        "L": 480,
+        "1L": 1000
+      },
+      "basisMl": 480,
+      "rawKcal": 107.80000000000001,
+      "caloriesPer100ml": "22",
+      "calories": {
+        "L": "108",
+        "1L": "225"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "70",
+          "151"
+        ],
+        "1L": [
+          "146",
+          "315"
+        ]
+      },
+      "source": "NUS cup listing; Club Street 1L Manuka Honey Jasmine Tea is same honey/jasmine preparation",
+      "description": null
+    },
+    {
+      "name": "Iced Jasmine Green Milk Tea",
+      "slug": "tomoro-coffee-iced-jasmine-green-milk-tea",
+      "category": "Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "recipe": {
+        "tea": 150,
+        "milk": 150,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360,
+        "L": 480
+      },
+      "basisMl": 360,
+      "rawKcal": 198.1,
+      "caloriesPer100ml": "55",
+      "calories": {
+        "M": "198",
+        "L": "264"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "129",
+          "277"
+        ],
+        "L": [
+          "172",
+          "370"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Jasmine Green Tea",
+      "slug": "tomoro-coffee-iced-jasmine-green-tea",
+      "category": "Tea",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "tea": 450
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 1.8,
+      "caloriesPer100ml": "0",
+      "calories": {
+        "L": "2"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "1",
+          "3"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Jasmine Green Tea",
+      "slug": "tomoro-coffee-hot-jasmine-green-tea",
+      "category": "Tea",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large hot"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "tea": 330
+      },
+      "nominalMl": {
+        "L": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 1.32,
+      "caloriesPer100ml": "0",
+      "calories": {
+        "L": "1"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "1",
+          "1"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Earl Grey Tea",
+      "slug": "tomoro-coffee-iced-earl-grey-tea",
+      "category": "Tea",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "tea": 450
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 1.8,
+      "caloriesPer100ml": "0",
+      "calories": {
+        "L": "2"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "1",
+          "3"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Earl Grey Tea",
+      "slug": "tomoro-coffee-hot-earl-grey-tea",
+      "category": "Tea",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large hot"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "tea": 330
+      },
+      "nominalMl": {
+        "L": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 1.32,
+      "caloriesPer100ml": "0",
+      "calories": {
+        "L": "1"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "1",
+          "1"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Chamomile & Lavender Tea",
+      "slug": "tomoro-coffee-iced-chamomile-lavender-tea",
+      "category": "Tea",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large iced"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "tea": 450
+      },
+      "nominalMl": {
+        "L": 480
+      },
+      "basisMl": 480,
+      "rawKcal": 1.8,
+      "caloriesPer100ml": "0",
+      "calories": {
+        "L": "2"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "1",
+          "3"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Hot Chamomile & Lavender Tea",
+      "slug": "tomoro-coffee-hot-chamomile-lavender-tea",
+      "category": "Tea",
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large hot"
+      },
+      "prices": {
+        "L": null
+      },
+      "recipe": {
+        "tea": 330
+      },
+      "nominalMl": {
+        "L": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 1.32,
+      "caloriesPer100ml": "0",
+      "calories": {
+        "L": "1"
+      },
+      "sensitivityKcal": {
+        "L": [
+          "1",
+          "1"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Low Fat TOMORO Aren Latte",
+      "slug": "tomoro-coffee-iced-low-fat-tomoro-aren-latte",
+      "category": "Low Fat",
+      "sizes": [
+        "1L"
+      ],
+      "labels": {
+        "1L": "1 litre iced"
+      },
+      "prices": {
+        "1L": null
+      },
+      "recipe": {
+        "espresso": 83,
+        "lowFatMilk": 500,
+        "sugar": 69
+      },
+      "nominalMl": {
+        "1L": 1000
+      },
+      "basisMl": 1000,
+      "rawKcal": 526.561,
+      "caloriesPer100ml": "53",
+      "calories": {
+        "1L": "527"
+      },
+      "sensitivityKcal": {
+        "1L": [
+          "343",
+          "738"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Low Fat Hojicha Latte",
+      "slug": "tomoro-coffee-iced-low-fat-hojicha-latte",
+      "category": "Low Fat",
+      "sizes": [
+        "1L"
+      ],
+      "labels": {
+        "1L": "1 litre iced"
+      },
+      "prices": {
+        "1L": null
+      },
+      "recipe": {
+        "lowFatMilk": 556,
+        "hojicha": 11,
+        "sugar": 69
+      },
+      "nominalMl": {
+        "1L": 1000
+      },
+      "basisMl": 1000,
+      "rawKcal": 584.08,
+      "caloriesPer100ml": "58",
+      "calories": {
+        "1L": "584"
+      },
+      "sensitivityKcal": {
+        "1L": [
+          "380",
+          "818"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Low Fat Matcha Latte",
+      "slug": "tomoro-coffee-iced-low-fat-matcha-latte",
+      "category": "Low Fat",
+      "sizes": [
+        "1L"
+      ],
+      "labels": {
+        "1L": "1 litre iced"
+      },
+      "prices": {
+        "1L": null
+      },
+      "recipe": {
+        "lowFatMilk": 556,
+        "matcha": 8.3,
+        "sugar": 69
+      },
+      "nominalMl": {
+        "1L": 1000
+      },
+      "basisMl": 1000,
+      "rawKcal": 575.332,
+      "caloriesPer100ml": "58",
+      "calories": {
+        "1L": "575"
+      },
+      "sensitivityKcal": {
+        "1L": [
+          "374",
+          "805"
+        ]
+      },
+      "source": "NUS current menu; preparation cross-check ClassPass and historical Singapore board",
+      "description": null
+    },
+    {
+      "name": "Iced Low Fat Ube Latte",
+      "slug": "tomoro-coffee-iced-low-fat-ube-latte",
+      "category": "Ube",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "lowFatMilk": 200,
+        "ubePaste": 50,
+        "sugar": 15
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 258.0,
+      "caloriesPer100ml": "72",
+      "calories": {
+        "M": "258"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "168",
+          "361"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/120 ; 2026-11-04; size unspecified, one nominal serving",
+      "description": null
+    },
+    {
+      "name": "Iced Ube Cloud Low Fat Matcha Latte",
+      "slug": "tomoro-coffee-iced-ube-cloud-low-fat-matcha-latte",
+      "category": "Ube",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "lowFatMilk": 180,
+        "matcha": 3,
+        "ubePaste": 30,
+        "foam": 30,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 327.92,
+      "caloriesPer100ml": "91",
+      "calories": {
+        "M": "328"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "213",
+          "459"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/120 ; 2026-11-04; size unspecified, one nominal serving",
+      "description": null
+    },
+    {
+      "name": "Iced Ube Cloud Low Fat Hojicha Latte",
+      "slug": "tomoro-coffee-iced-ube-cloud-low-fat-hojicha-latte",
+      "category": "Ube",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "lowFatMilk": 180,
+        "hojicha": 4,
+        "ubePaste": 30,
+        "foam": 30,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 331.16,
+      "caloriesPer100ml": "92",
+      "calories": {
+        "M": "331"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "215",
+          "463"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/120 ; 2026-11-04; size unspecified, one nominal serving",
+      "description": null
+    },
+    {
+      "name": "Iced Ube Cloud Low Fat Chocolate",
+      "slug": "tomoro-coffee-iced-ube-cloud-low-fat-chocolate",
+      "category": "Ube",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "lowFatMilk": 180,
+        "cocoa": 12,
+        "ubePaste": 30,
+        "foam": 30,
+        "sugar": 25
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 365.56,
+      "caloriesPer100ml": "102",
+      "calories": {
+        "M": "366"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "238",
+          "512"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/120 ; 2026-11-04; size unspecified, one nominal serving",
+      "description": null
+    },
+    {
+      "name": "Iced Ube Cloud Jasmine Green Milk Tea",
+      "slug": "tomoro-coffee-iced-ube-cloud-jasmine-green-milk-tea",
+      "category": "Ube",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "tea": 100,
+        "milk": 150,
+        "ubePaste": 30,
+        "foam": 30,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 327.9,
+      "caloriesPer100ml": "91",
+      "calories": {
+        "M": "328"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "213",
+          "459"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/120 ; 2026-11-04; size unspecified, one nominal serving",
+      "description": null
+    },
+    {
+      "name": "Iced Low Fat Strawberry Hojicha",
+      "slug": "tomoro-coffee-iced-low-fat-strawberry-hojicha",
+      "category": "Matcha and Hojicha",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "lowFatMilk": 180,
+        "hojicha": 4,
+        "strawberry": 60,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 200.36,
+      "caloriesPer100ml": "56",
+      "calories": {
+        "M": "200"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "130",
+          "280"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/118 ; 2026-10-04; excludes KTPH",
+      "description": null
+    },
+    {
+      "name": "Iced Strawberry Cloud",
+      "slug": "tomoro-coffee-iced-strawberry-cloud",
+      "category": "Non-Coffee",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "milk": 180,
+        "strawberry": 80,
+        "foam": 40,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 342.6,
+      "caloriesPer100ml": "95",
+      "calories": {
+        "M": "343"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "223",
+          "480"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/118 ; KTPH exclusive",
+      "description": "Available at Khoo Teck Puat Hospital."
+    },
+    {
+      "name": "Iced Dirty Pistachio Latte",
+      "slug": "tomoro-coffee-iced-dirty-pistachio-latte",
+      "category": "Pistachio",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "espresso": 30,
+        "milk": 180,
+        "pistachioPaste": 25,
+        "sugar": 15
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 316.51,
+      "caloriesPer100ml": "88",
+      "calories": {
+        "M": "317"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "206",
+          "444"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/115 ; 2026-09-15; PLQ current listing confirms three pistachio lattes; single serving size unspecified",
+      "description": null
+    },
+    {
+      "name": "Iced Pistachio Ceremonial Matcha Latte",
+      "slug": "tomoro-coffee-iced-pistachio-ceremonial-matcha-latte",
+      "category": "Pistachio",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "matcha": 4,
+        "milk": 180,
+        "pistachioPaste": 25,
+        "sugar": 15
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 327.46,
+      "caloriesPer100ml": "91",
+      "calories": {
+        "M": "327"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "213",
+          "458"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/115 ; 2026-09-15; PLQ current listing confirms three pistachio lattes; single serving size unspecified",
+      "description": null
+    },
+    {
+      "name": "Iced Pistachio Pure Hojicha Latte",
+      "slug": "tomoro-coffee-iced-pistachio-pure-hojicha-latte",
+      "category": "Pistachio",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "hojicha": 4,
+        "milk": 180,
+        "pistachioPaste": 25,
+        "sugar": 15
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 327.46,
+      "caloriesPer100ml": "91",
+      "calories": {
+        "M": "327"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "213",
+          "458"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/115 ; 2026-09-15; PLQ current listing confirms three pistachio lattes; single serving size unspecified",
+      "description": null
+    },
+    {
+      "name": "Iced Dubai Pistachio Chocolate",
+      "slug": "tomoro-coffee-iced-dubai-pistachio-chocolate",
+      "category": "Pistachio",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "prices": {
+        "M": null
+      },
+      "recipe": {
+        "milk": 180,
+        "cocoa": 12,
+        "pistachioPaste": 30,
+        "foam": 30,
+        "kunafa": 15,
+        "sugar": 20
+      },
+      "nominalMl": {
+        "M": 360
+      },
+      "basisMl": 360,
+      "rawKcal": 546.86,
+      "caloriesPer100ml": "152",
+      "calories": {
+        "M": "547"
+      },
+      "sensitivityKcal": {
+        "M": [
+          "356",
+          "766"
+        ]
+      },
+      "source": "https://t.me/s/TOMOROCOFFEESG/115 ; 2026-09-15; PLQ current listing confirms three pistachio lattes; single serving size unspecified",
+      "description": null
+    }
+  ],
+  "logo": {
+    "name": "TOMORO COFFEE",
+    "alt": "TOMORO Coffee logo",
+    "url": "https://images.bbtea.sg/brands/tomoro-coffee-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.capitaland.com/sg/en/shop/malls/stores/tomoro-coffee.html",
+    "sourceImage": "https://www.capitaland.com/content/dam/capitaland-sites/singapore/shop/malls/sengkanggrandmall/tenants/tomoro-coffee/SKGM%20Tomoro%20Coffee%20Logo_Orange%20982x818.jpg",
+    "sha256": "7fadb71e0f2b4798246baa0840f12aaccd57a74a901e5147135e9a1d320d414f"
+  }
+}

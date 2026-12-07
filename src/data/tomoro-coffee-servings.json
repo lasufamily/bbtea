@@ -1,0 +1,895 @@
+{
+  "tomoro-coffee-iced-caffe-americano": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-caffe-americano": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-caffe-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-caffe-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-hot-cappuccino": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-hot-flat-white": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-tomoro-aren-latte": {
+    "sizes": [
+      "M",
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced",
+      "1L": "1 litre iced"
+    },
+    "caloriesOneLitre": "608"
+  },
+  "tomoro-coffee-hot-tomoro-aren-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-spanish-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-spanish-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-caffe-mocha": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-caffe-mocha": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-caramel-macchiato": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-caramel-macchiato": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-tomoro-coconut-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-almond-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-almond-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-soy-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-soy-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-oat-shaken-espresso": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-manuka-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-manuka-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-caramel-oat-shaken-espresso": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-vanilla-oat-shaken-espresso": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-matcha-latte": {
+    "sizes": [
+      "M",
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced",
+      "1L": "1 litre iced"
+    },
+    "caloriesOneLitre": "666"
+  },
+  "tomoro-coffee-hot-matcha-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-ceremonial-matcha-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-ceremonial-matcha-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-matcha-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-matcha-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-ceremonial-unsweetened-matcha-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-matcha-soy-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-low-fat-strawberry-matcha": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-sea-salt-jasmatcha": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-dirty-sea-salt-jasmatcha": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-s-o-e-caffe-americano": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-s-o-e-caffe-americano": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-s-o-e-caffe-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-s-o-e-caffe-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-s-o-e-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-s-o-e-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-s-o-e-spanish-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-s-o-e-spanish-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-hot-s-o-e-breve-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-grapefruit-americano": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-lemonade-americano": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-strawberry-americano": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-aren-latte-frappe": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-caffe-mocha-frappe": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-coffee-frappe": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-chocolate-frappe": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-hojicha-frappe": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-strawberry-coconut-frappe": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-oat-aren-frappe": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-matcha-frappe": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-pink-pop-lemonade": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-chocolate": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-chocolate": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-hojicha-latte": {
+    "sizes": [
+      "M",
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced",
+      "1L": "1 litre iced"
+    },
+    "caloriesOneLitre": "675"
+  },
+  "tomoro-coffee-hot-hojicha-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-hojicha-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-hojicha-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-chocolate-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-chocolate-oat-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-hojicha-soy-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-hojicha-soy-latte": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-chocolate-soy": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-chocolate-soy": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-chocolate-almond": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-chocolate-almond": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-strawberry-jasmine-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-manuka-jasmine-tea": {
+    "sizes": [
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "L": "Large iced",
+      "1L": "1 litre iced"
+    },
+    "caloriesOneLitre": "225"
+  },
+  "tomoro-coffee-iced-jasmine-green-milk-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-iced-jasmine-green-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-jasmine-green-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-earl-grey-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-earl-grey-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-chamomile-lavender-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large iced"
+    }
+  },
+  "tomoro-coffee-hot-chamomile-lavender-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large hot"
+    }
+  },
+  "tomoro-coffee-iced-low-fat-tomoro-aren-latte": {
+    "sizes": [
+      "1L"
+    ],
+    "labels": {
+      "1L": "1 litre iced"
+    },
+    "caloriesOneLitre": "527"
+  },
+  "tomoro-coffee-iced-low-fat-hojicha-latte": {
+    "sizes": [
+      "1L"
+    ],
+    "labels": {
+      "1L": "1 litre iced"
+    },
+    "caloriesOneLitre": "584"
+  },
+  "tomoro-coffee-iced-low-fat-matcha-latte": {
+    "sizes": [
+      "1L"
+    ],
+    "labels": {
+      "1L": "1 litre iced"
+    },
+    "caloriesOneLitre": "575"
+  },
+  "tomoro-coffee-iced-low-fat-ube-latte": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-ube-cloud-low-fat-matcha-latte": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-ube-cloud-low-fat-hojicha-latte": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-ube-cloud-low-fat-chocolate": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-ube-cloud-jasmine-green-milk-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-low-fat-strawberry-hojicha": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-strawberry-cloud": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-dirty-pistachio-latte": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-pistachio-ceremonial-matcha-latte": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-pistachio-pure-hojicha-latte": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "tomoro-coffee-iced-dubai-pistachio-chocolate": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  }
+}
