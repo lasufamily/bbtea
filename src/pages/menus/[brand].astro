@@ -8,6 +8,7 @@ import menuBrandLogos from '../../data/menu-brand-logos.json';
 import heyteaLargeCupSlugs from '../../data/heytea-large-cup-slugs.json';
 import mollyTeaServings from '../../data/molly-tea-servings.json';
 import wanpoServings from '../../data/wanpo-tea-shop-servings.json';
+import taimeiServings from '../../data/i-love-taimei-servings.json';
 import caiCaServings from '../../data/cai-ca-servings.json';
 import naisnowServings from '../../data/naisnow-tea-servings.json';
 import huggsServings from '../../data/huggs-coffee-servings.json' with { type: 'json' };
@@ -47,6 +48,7 @@ const isHeytea = brand.slug === 'heytea';
 const isMollyTea = brand.slug === 'molly-tea';
 const isChicha = brand.slug === 'chicha-san-chen';
 const isWanpo = brand.slug === 'wanpo-tea-shop';
+const isTaimei = brand.slug === 'i-love-taimei';
 const isCaiCa = brand.slug === 'cai-ca';
 const isNaisnow = brand.slug === 'naisnow-tea-formerly-naixue';
 const isHuggs = brand.slug === 'huggs-coffee';
@@ -113,8 +115,8 @@ const retailPriceParts = (drink: Drink) => isHuggs
       const price = size === 'M' ? drink.priceM : drink.priceL;
       return `${label} ${typeof price === 'number' ? `$${price.toFixed(2)}` : '-'}`;
     })
-  : isWanpo
-  ? (wanpoServings[drink.slug as keyof typeof wanpoServings]?.sizes ?? []).map(size => {
+  : (isWanpo || isTaimei)
+  ? ((isTaimei ? taimeiServings[drink.slug as keyof typeof taimeiServings] : wanpoServings[drink.slug as keyof typeof wanpoServings])?.sizes ?? []).map(size => {
       const price = size === 'M' ? drink.priceM : drink.priceL;
       return `${size} ${typeof price === 'number' ? `$${price.toFixed(2)}` : '-'}`;
     })
@@ -211,7 +213,7 @@ const jsonLd = {
               View brand profile
             </a>
           </div>
-          {!isKenangan && !isMollyTea && !isChicha && !isWanpo && !isCaiCa && <div class="pt-3">
+          {!isTaimei && !isKenangan && !isMollyTea && !isChicha && !isWanpo && !isCaiCa && <div class="pt-3">
             <PreferredSource compact />
           </div>}
         </div>

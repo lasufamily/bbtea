@@ -1,0 +1,1747 @@
+{
+  "requestId": "01a25131-5acf-70a2-94ca-1568f543ce59:add-menu-i-love-taimei",
+  "brand": "I Love Taimei",
+  "brandId": "rec7TZbROukENhGek",
+  "checkedOn": "2026-12-07",
+  "status": "Airtable and local website verified; production publishing pending",
+  "sources": [
+    {
+      "url": "https://ilovetaimei.com/menu/",
+      "basis": "official Singapore retail menu; image boards SEPT 2026 uploaded November 2026 take precedence over stale HTML text",
+      "boards": [
+        "https://ilovetaimei.com/wp-content/uploads/2026/11/SEPT-2026-ILTM-Full-Menu-07.jpg",
+        "https://ilovetaimei.com/wp-content/uploads/2026/11/SEPT-2026-ILTM-Full-Menu-09.jpg",
+        "https://ilovetaimei.com/wp-content/uploads/2026/11/SEPT-2026-ILTM-Full-Menu-11.jpg"
+      ]
+    },
+    {
+      "url": "https://ilovetaimei.com/what-is-cloud-tea-i-love-taimei/",
+      "date": "2026-09-16",
+      "basis": "retail prices and ingredients for light milk tea and Pomelo Apple Tea"
+    },
+    {
+      "url": "https://www.foodpanda.sg/restaurant/eb8c/i-love-taimei-lot-one",
+      "basis": "availability and preparation only; all delivery prices rejected"
+    },
+    {
+      "url": "https://menussingapore.com/i-love-taimei-menu/",
+      "date": "2026-10-28",
+      "basis": "retail cross-check; no reliable current retail prices for four delivery-only additions"
+    },
+    {
+      "url": "https://nex-mall.com/shop/i-love-taimei",
+      "basis": "menu-board history, conflicting undated editions; not used for current prices"
+    },
+    {
+      "url": "https://sgmenuprice.net/i-love-taimei-menu/",
+      "basis": "old undated price copied into 2026 title; rejected for current missing prices"
+    },
+    {
+      "url": "https://shopee.sg/m/1212-bday-m4in-26",
+      "basis": "promotional vouchers with different included toppings; rejected as standard retail prices"
+    },
+    {
+      "url": "https://sgmenus.org/i-love-taimei-menu/",
+      "basis": "nutrition lacks traceable methods and lists nonexistent pork/beef items; rejected"
+    },
+    {
+      "url": "https://sgrestaurantmenu.org/i-love-taimei-singapore-menu/",
+      "basis": "untraceable generic nutrition and conflicting menu; rejected"
+    }
+  ],
+  "nutritionMethod": {
+    "workflow": "academic-research-suite experiment-agent validate, proportionate deterministic recipe reconstruction",
+    "status": "ANALYZED; arithmetic reproducible; recipes unmeasured",
+    "sampleSize": null,
+    "sampleSizeReason": "No sample observations; recipe scenario arithmetic, no inferential statistics or confidence intervals.",
+    "servingMl": {
+      "M": 500,
+      "L": 700
+    },
+    "volumeBasis": "Assumed nominal conventional Taiwanese bubble-tea cup capacities, not verified brand facts; visually same two cup classes on official boards. M plausible 450-550ml, L 650-750ml.",
+    "preparation": "Standard iced recipe, normal/default sweetness, no optional toppings; named included pearls/popz/jelly included. Tea/water/ice fill remainder of cup. Recipe component quantities are assumptions, not brand disclosures.",
+    "formula": "sum(amount * ingredient kcal per unit) for 500ml; round per100ml half up to whole kcal; M=per100ml*5, L=per100ml*7. No unsupported serving is populated.",
+    "uncertainty": "Each row retains +/-30% ingredient scenario sensitivity; volume independently varies M +/-50ml, L +/-50ml. Sensitivity is not a confidence interval. Powder composition, syrup concentration, ice displacement and topping portion are unresolved.",
+    "nutriGrade": "Only grades directly read from official images; no grade inferred from energy or sugar. Label sugar percentages were not used to compute total energy. No HCS for finished drinks inferred from Yakult Gold.",
+    "fallacyScan": "11/11 reviewed: aggregation, ecological inference, selection, collider, base-rate, regression, survivorship, multiple testing, forking paths, causal inference, reverse causality all not applicable to deterministic recipe scenarios; no health effects claimed.",
+    "ingredientEnergy": [
+      {
+        "ingredient": "creamer powder",
+        "value": "5.48 kcal/g",
+        "url": "https://www.nestle-family.com/en/products/nestle-coffee-mate-original-450-g",
+        "applicability": "foreign-market ingredient comparator, not actual ILTM supplier"
+      },
+      {
+        "ingredient": "Yakult Gold",
+        "value": "0.34 kcal/ml",
+        "url": "https://www.fatsecret.com.sg/calories-nutrition/yakult",
+        "applicability": "SG secondary listing, not whole-drink published nutrition"
+      },
+      {
+        "ingredient": "whole milk",
+        "value": "0.7 kcal/ml",
+        "url": "https://payment.fairprice.com.sg/product/meiji-fresh-milk-regular-450ml-12678599",
+        "applicability": "Search-indexed FairPrice nutrition 140 kcal per 200ml; direct URL now 404; comparator only, actual ILTM supplier unknown."
+      },
+      {
+        "ingredient": "popping pearls",
+        "value": "1.1 kcal/g",
+        "url": "https://www.pearltea.com.au/wp-content/uploads/2023/08/PEARL_TEA_-_FOOD_RELATED_INFORMATION.pdf",
+        "applicability": "460kJ/100g =110kcal; flavor and supplier comparator, not actual ILTM product"
+      },
+      {
+        "ingredient": "sugar, honey, tea, fruit syrup, cocoa, red bean, cooked pearls, functional powders",
+        "value": "central generic recipe assumptions recorded per row; secondary ingredients use conventional food energy factors; syrup 2.6 kcal/g, honey 3.04, sugar4, cocoa3.8, cooked pearls1.6; broad sensitivity reflects preparation differences",
+        "applicability": "unmeasured comparator assumptions; not official nutrition"
+      }
+    ]
+  },
+  "reconciliation": [
+    "Boards supersede Chrysanthemum, Pink Guava and Guava Yakult HTML entries absent from newer boards/current Lot One delivery; not imported as current.",
+    "Sparkling Mango and Mango Yakult retained: official HTML retail plus current delivery availability.",
+    "Matcha Berry is the board name for Matcha Strawberry JMT; one drink, not duplicates.",
+    "Apple Pomelo Four Season Tea is the board fruit tea; Pomelo Apple Tea remains distinct due to moringa and included popz.",
+    "Current delivery-only Matcha Red Bean, Mango Lemon Osmanthus, Osmanthus Oolong, Yuzu Jasmine retained with missing retail prices.",
+    "Dessert bowls, food, add-on toppings and meal combos excluded from beverage catalogue.",
+    "No existing linked drinks or Menus row before import; brand record reused.",
+    "Newer official menu boards visually reviewed in full, including sugar/grade symbols. Only grade letters imported; sugar percentages do not establish full energy or default sweetness."
+  ],
+  "drinks": [
+    {
+      "name": "1988 Milk Tea",
+      "slug": "1988-milk-tea-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Wintermelon milk tea layered with butterfly pea tea.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.5,
+      "priceL": 5.5,
+      "nutriGrade": "C",
+      "caloriesPer100ml": "48",
+      "caloriesM": "240",
+      "caloriesL": "336",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 25,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 25,
+          "kcalPerUnit": 4
+        }
+      ],
+      "raw500mlEnergy": 240,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        168,
+        312
+      ],
+      "recordId": "reckYP7d1ahqrHpr8"
+    },
+    {
+      "name": "Moon River Honey Jasmine Milk Tea",
+      "slug": "moon-river-honey-jasmine-milk-tea-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Honey jasmine milk tea layered with butterfly pea tea.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.5,
+      "priceL": 5.5,
+      "nutriGrade": "C",
+      "caloriesPer100ml": "46",
+      "caloriesM": "230",
+      "caloriesL": "322",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 25,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "honey, g",
+          "amount": 30,
+          "kcalPerUnit": 3.04
+        }
+      ],
+      "raw500mlEnergy": 231.2,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        161,
+        300
+      ],
+      "recordId": "recKsHW19zCVK156t"
+    },
+    {
+      "name": "Matcha Berry Jasmine Milk Tea",
+      "slug": "matcha-berry-jasmine-milk-tea-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Jasmine milk tea with matcha and strawberry.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.5,
+      "priceL": 5.5,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "53",
+      "caloriesM": "265",
+      "caloriesL": "371",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 30,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "matcha powder, g",
+          "amount": 3,
+          "kcalPerUnit": 3
+        }
+      ],
+      "raw500mlEnergy": 267.4,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        187,
+        347
+      ],
+      "recordId": "recmbiVtRhNZqO2CC"
+    },
+    {
+      "name": "Milk Tea",
+      "slug": "milk-tea-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Black tea with a creamy milk tea base.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.5,
+      "priceL": 4.5,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "53",
+      "caloriesM": "265",
+      "caloriesL": "371",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 30,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 25,
+          "kcalPerUnit": 4
+        }
+      ],
+      "raw500mlEnergy": 267.4,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        187,
+        347
+      ],
+      "recordId": "rec9wr4gC2Uexu5Rr"
+    },
+    {
+      "name": "Jasmine Milk Tea",
+      "slug": "jasmine-milk-tea-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Jasmine tea with a creamy milk tea base.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.5,
+      "priceL": 4.5,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "53",
+      "caloriesM": "265",
+      "caloriesL": "371",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 30,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 25,
+          "kcalPerUnit": 4
+        }
+      ],
+      "raw500mlEnergy": 267.4,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        187,
+        347
+      ],
+      "recordId": "rec91YVj3CZw9M4pR"
+    },
+    {
+      "name": "Oolong Milk Tea",
+      "slug": "oolong-milk-tea-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Oolong tea with a creamy milk tea base.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.5,
+      "priceL": 4.5,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "53",
+      "caloriesM": "265",
+      "caloriesL": "371",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 30,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 25,
+          "kcalPerUnit": 4
+        }
+      ],
+      "raw500mlEnergy": 267.4,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        187,
+        347
+      ],
+      "recordId": "recIAnPOJWZBz4z1D"
+    },
+    {
+      "name": "Brown Sugar Milk Tea",
+      "slug": "brown-sugar-milk-tea-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Milk tea sweetened with brown sugar.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "61",
+      "caloriesM": "305",
+      "caloriesL": "427",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 30,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 35,
+          "kcalPerUnit": 4
+        }
+      ],
+      "raw500mlEnergy": 307.4,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        215,
+        399
+      ],
+      "recordId": "recAqRXLReog4kZvz"
+    },
+    {
+      "name": "Strawberry Milk Tea",
+      "slug": "strawberry-milk-tea-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Milk tea with strawberry.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "54",
+      "caloriesM": "270",
+      "caloriesL": "378",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 30,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 40,
+          "kcalPerUnit": 2.6
+        }
+      ],
+      "raw500mlEnergy": 271.4,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        189,
+        352
+      ],
+      "recordId": "recJpxuZP1FltMeag"
+    },
+    {
+      "name": "Strawberry Fresh Milk",
+      "slug": "strawberry-fresh-milk-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Fresh milk with strawberry.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.5,
+      "priceL": 5.5,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "56",
+      "caloriesM": "280",
+      "caloriesL": "392",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "whole milk, ml",
+          "amount": 250,
+          "kcalPerUnit": 0.7
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 40,
+          "kcalPerUnit": 2.6
+        }
+      ],
+      "raw500mlEnergy": 279,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        195,
+        362
+      ],
+      "recordId": "recx7xChILvbk9acf"
+    },
+    {
+      "name": "Brown Sugar Fresh Milk",
+      "slug": "brown-sugar-fresh-milk-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Fresh milk with brown sugar.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.5,
+      "priceL": 5.5,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "63",
+      "caloriesM": "315",
+      "caloriesL": "441",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "whole milk, ml",
+          "amount": 250,
+          "kcalPerUnit": 0.7
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 35,
+          "kcalPerUnit": 4
+        }
+      ],
+      "raw500mlEnergy": 315,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        220,
+        409
+      ],
+      "recordId": "recycPZ30hVcmGO00"
+    },
+    {
+      "name": "Matcha Red Bean Jasmine Milk Tea",
+      "slug": "matcha-red-bean-jasmine-milk-tea-i-love-taimei",
+      "category": "Milk Tea Series",
+      "description": "Jasmine milk tea with matcha and sweet red beans.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "nutriGrade": null,
+      "caloriesPer100ml": "71",
+      "caloriesM": "355",
+      "caloriesL": "497",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 30,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 15,
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "matcha powder, g",
+          "amount": 3,
+          "kcalPerUnit": 3
+        },
+        {
+          "ingredient": "sweet red bean paste, g",
+          "amount": 50,
+          "kcalPerUnit": 2.4
+        }
+      ],
+      "raw500mlEnergy": 356.4,
+      "sourceBoard": null,
+      "priceBasis": "unverified retail; currency fields left null",
+      "sensitivityKcalPer500ml": [
+        249,
+        463
+      ],
+      "recordId": "recUefhLEOD7EtNxL"
+    },
+    {
+      "name": "Lychee Four Season Tea",
+      "slug": "lychee-four-season-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Four Season tea with lychee bits.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "20",
+      "caloriesM": "100",
+      "caloriesL": "140",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 30,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "lychee flesh, g",
+          "amount": 30,
+          "kcalPerUnit": 0.66
+        }
+      ],
+      "raw500mlEnergy": 100.8,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        70,
+        131
+      ],
+      "recordId": "recKuATVtkzFGKGBf"
+    },
+    {
+      "name": "Apple Pomelo Four Season Tea",
+      "slug": "apple-pomelo-four-season-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Four Season tea with apple, pomelo and lemon slices.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "C",
+      "caloriesPer100ml": "25",
+      "caloriesM": "125",
+      "caloriesL": "175",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 40,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "mixed citrus/apple fruit, g",
+          "amount": 40,
+          "kcalPerUnit": 0.5
+        }
+      ],
+      "raw500mlEnergy": 127,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        88,
+        165
+      ],
+      "recordId": "recQvfWaLqDHPNW0p"
+    },
+    {
+      "name": "Strawberry Osmanthus Honey Oolong Tea",
+      "slug": "strawberry-osmanthus-honey-oolong-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Osmanthus oolong tea with strawberry and honey.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "C",
+      "caloriesPer100ml": "34",
+      "caloriesM": "170",
+      "caloriesL": "238",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 25,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "honey, g",
+          "amount": 20,
+          "kcalPerUnit": 3.04
+        },
+        {
+          "ingredient": "osmanthus jelly, g",
+          "amount": 40,
+          "kcalPerUnit": 1
+        }
+      ],
+      "raw500mlEnergy": 168.8,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        118,
+        219
+      ],
+      "recordId": "rect5MhhEHpQ5O4t8"
+    },
+    {
+      "name": "Jasmine Tea",
+      "slug": "jasmine-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Brewed jasmine tea.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.2,
+      "priceL": 4.2,
+      "nutriGrade": "A",
+      "caloriesPer100ml": "1",
+      "caloriesM": "5",
+      "caloriesL": "7",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        }
+      ],
+      "raw500mlEnergy": 3,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        2,
+        3
+      ],
+      "recordId": "rechJDykyFCmlhsjD"
+    },
+    {
+      "name": "Dong Ding Oolong Tea",
+      "slug": "dong-ding-oolong-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Brewed Dong Ding oolong tea.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.2,
+      "priceL": 4.2,
+      "nutriGrade": "A",
+      "caloriesPer100ml": "1",
+      "caloriesM": "5",
+      "caloriesL": "7",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        }
+      ],
+      "raw500mlEnergy": 3,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        2,
+        3
+      ],
+      "recordId": "recPTEFciVSo96lXG"
+    },
+    {
+      "name": "Honey Jasmine Tea",
+      "slug": "honey-jasmine-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Jasmine tea sweetened with honey.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "22",
+      "caloriesM": "110",
+      "caloriesL": "154",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "honey, g",
+          "amount": 35,
+          "kcalPerUnit": 3.04
+        }
+      ],
+      "raw500mlEnergy": 109.4,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        76,
+        142
+      ],
+      "recordId": "recjdYrDy32wAkPFP"
+    },
+    {
+      "name": "Honey Osmanthus Oolong Tea",
+      "slug": "honey-osmanthus-oolong-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Osmanthus oolong tea sweetened with honey.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "22",
+      "caloriesM": "110",
+      "caloriesL": "154",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "honey, g",
+          "amount": 35,
+          "kcalPerUnit": 3.04
+        }
+      ],
+      "raw500mlEnergy": 109.4,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        76,
+        142
+      ],
+      "recordId": "rec9C0EA1mZGK7Fzc"
+    },
+    {
+      "name": "Grape Jasmine Tea",
+      "slug": "grape-jasmine-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Jasmine tea with grape.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "C",
+      "caloriesPer100ml": "24",
+      "caloriesM": "120",
+      "caloriesL": "168",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 45,
+          "kcalPerUnit": 2.6
+        }
+      ],
+      "raw500mlEnergy": 120,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        84,
+        156
+      ],
+      "recordId": "recX9PwtzU0peML8q"
+    },
+    {
+      "name": "Mango Lemon Osmanthus Tea",
+      "slug": "mango-lemon-osmanthus-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Osmanthus tea with mango and lemon.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "nutriGrade": null,
+      "caloriesPer100ml": "22",
+      "caloriesM": "110",
+      "caloriesL": "154",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 40,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "lemon juice, ml",
+          "amount": 15,
+          "kcalPerUnit": 0.22
+        }
+      ],
+      "raw500mlEnergy": 110.3,
+      "sourceBoard": null,
+      "priceBasis": "unverified retail; currency fields left null",
+      "sensitivityKcalPer500ml": [
+        77,
+        143
+      ],
+      "recordId": "recHH74psOvgZq1DW"
+    },
+    {
+      "name": "Osmanthus Oolong Tea",
+      "slug": "osmanthus-oolong-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Oolong tea with osmanthus.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "nutriGrade": null,
+      "caloriesPer100ml": "1",
+      "caloriesM": "5",
+      "caloriesL": "7",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        }
+      ],
+      "raw500mlEnergy": 3,
+      "sourceBoard": null,
+      "priceBasis": "unverified retail; currency fields left null",
+      "sensitivityKcalPer500ml": [
+        2,
+        3
+      ],
+      "recordId": "recKJSrGsoIOZbX22"
+    },
+    {
+      "name": "Yuzu Jasmine Tea",
+      "slug": "yuzu-jasmine-tea-i-love-taimei",
+      "category": "Flavoured Tea Series",
+      "description": "Jasmine tea with yuzu.",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": null,
+      "nutriGrade": null,
+      "caloriesPer100ml": "21",
+      "caloriesM": null,
+      "caloriesL": "147",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 40,
+          "kcalPerUnit": 2.6
+        }
+      ],
+      "raw500mlEnergy": 107,
+      "sourceBoard": null,
+      "priceBasis": "unverified retail; currency fields left null",
+      "sensitivityKcalPer500ml": [
+        74,
+        139
+      ],
+      "recordId": "recJPnHyphwXHSEEM"
+    },
+    {
+      "name": "Grape Yakult Jasmine Tea",
+      "slug": "grape-yakult-jasmine-tea-i-love-taimei",
+      "category": "Yakult Gold Series",
+      "description": "Jasmine tea with grape and Yakult Gold.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.9,
+      "priceL": 5.9,
+      "nutriGrade": "C",
+      "caloriesPer100ml": "26",
+      "caloriesM": "130",
+      "caloriesL": "182",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "Yakult Gold, ml",
+          "amount": 100,
+          "kcalPerUnit": 0.34
+        }
+      ],
+      "raw500mlEnergy": 128,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        89,
+        166
+      ],
+      "recordId": "recAELuXZ5Kqec3SX"
+    },
+    {
+      "name": "Lychee Yakult Jasmine Tea",
+      "slug": "lychee-yakult-jasmine-tea-i-love-taimei",
+      "category": "Yakult Gold Series",
+      "description": "Jasmine tea with lychee and Yakult Gold.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.9,
+      "priceL": 5.9,
+      "nutriGrade": "C",
+      "caloriesPer100ml": "26",
+      "caloriesM": "130",
+      "caloriesL": "182",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "Yakult Gold, ml",
+          "amount": 100,
+          "kcalPerUnit": 0.34
+        }
+      ],
+      "raw500mlEnergy": 128,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        89,
+        166
+      ],
+      "recordId": "rec5ltRjFFtlFMjc6"
+    },
+    {
+      "name": "Strawberry Yakult Jasmine Tea",
+      "slug": "strawberry-yakult-jasmine-tea-i-love-taimei",
+      "category": "Yakult Gold Series",
+      "description": "Jasmine tea with strawberry and Yakult Gold.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.9,
+      "priceL": 5.9,
+      "nutriGrade": "C",
+      "caloriesPer100ml": "26",
+      "caloriesM": "130",
+      "caloriesL": "182",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "Yakult Gold, ml",
+          "amount": 100,
+          "kcalPerUnit": 0.34
+        }
+      ],
+      "raw500mlEnergy": 128,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        89,
+        166
+      ],
+      "recordId": "rec6bSdVdxCoXo3X1"
+    },
+    {
+      "name": "Mango Yakult Jasmine Tea",
+      "slug": "mango-yakult-jasmine-tea-i-love-taimei",
+      "category": "Yakult Gold Series",
+      "description": "Jasmine tea with mango and Yakult Gold.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.9,
+      "priceL": 5.9,
+      "nutriGrade": null,
+      "caloriesPer100ml": "26",
+      "caloriesM": "130",
+      "caloriesL": "182",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "Yakult Gold, ml",
+          "amount": 100,
+          "kcalPerUnit": 0.34
+        }
+      ],
+      "raw500mlEnergy": 128,
+      "sourceBoard": null,
+      "priceBasis": "official Singapore menu text / Cloud Tea announcement",
+      "sensitivityKcalPer500ml": [
+        89,
+        166
+      ],
+      "recordId": "rect2ytZBsI0G6q66"
+    },
+    {
+      "name": "Grape Yakult Jasmine Milk Tea",
+      "slug": "grape-yakult-jasmine-milk-tea-i-love-taimei",
+      "category": "Yakult Gold Series",
+      "description": "Jasmine milk tea with grape and Yakult Gold.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.9,
+      "priceL": 5.9,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "53",
+      "caloriesM": "265",
+      "caloriesL": "371",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 25,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "Yakult Gold, ml",
+          "amount": 100,
+          "kcalPerUnit": 0.34
+        }
+      ],
+      "raw500mlEnergy": 265,
+      "sourceBoard": 9,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        185,
+        344
+      ],
+      "recordId": "rec0Bx3uWLs8kmwIm"
+    },
+    {
+      "name": "Sparkling Lychee",
+      "slug": "sparkling-lychee-i-love-taimei",
+      "category": "Sparkling Series",
+      "description": "Sparkling water with lychee.",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": 4.5,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "18",
+      "caloriesM": null,
+      "caloriesL": "126",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        }
+      ],
+      "raw500mlEnergy": 91,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        63,
+        118
+      ],
+      "recordId": "recSQzyDKv9fUlW4U"
+    },
+    {
+      "name": "Sparkling Grape",
+      "slug": "sparkling-grape-i-love-taimei",
+      "category": "Sparkling Series",
+      "description": "Sparkling water with grape.",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": 4.5,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "18",
+      "caloriesM": null,
+      "caloriesL": "126",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        }
+      ],
+      "raw500mlEnergy": 91,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        63,
+        118
+      ],
+      "recordId": "recY7wYn0TT14KOcT"
+    },
+    {
+      "name": "Sparkling Strawberry",
+      "slug": "sparkling-strawberry-i-love-taimei",
+      "category": "Sparkling Series",
+      "description": "Sparkling water with strawberry.",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": 4.5,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "18",
+      "caloriesM": null,
+      "caloriesL": "126",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        }
+      ],
+      "raw500mlEnergy": 91,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        63,
+        118
+      ],
+      "recordId": "recIXiPIgEthlB71Z"
+    },
+    {
+      "name": "Sparkling Apple Pomelo",
+      "slug": "sparkling-apple-pomelo-i-love-taimei",
+      "category": "Sparkling Series",
+      "description": "Sparkling water with apple pomelo.",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": 4.5,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "18",
+      "caloriesM": null,
+      "caloriesL": "126",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        }
+      ],
+      "raw500mlEnergy": 91,
+      "sourceBoard": 7,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        63,
+        118
+      ],
+      "recordId": "recenhslgy4u1OMup"
+    },
+    {
+      "name": "Sparkling Mango",
+      "slug": "sparkling-mango-i-love-taimei",
+      "category": "Sparkling Series",
+      "description": "Sparkling water with mango.",
+      "sizes": [
+        "L"
+      ],
+      "priceM": null,
+      "priceL": 4.5,
+      "nutriGrade": null,
+      "caloriesPer100ml": "18",
+      "caloriesM": null,
+      "caloriesL": "126",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 35,
+          "kcalPerUnit": 2.6
+        }
+      ],
+      "raw500mlEnergy": 91,
+      "sourceBoard": null,
+      "priceBasis": "official Singapore menu text / Cloud Tea announcement",
+      "sensitivityKcalPer500ml": [
+        63,
+        118
+      ],
+      "recordId": "recDCeFAeuMea9a5Y"
+    },
+    {
+      "name": "Jasmine Cloud Milk Tea",
+      "slug": "jasmine-cloud-milk-tea-i-love-taimei",
+      "category": "Cloud Tea Series",
+      "description": "Light milk tea with jasmine tea.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "25",
+      "caloriesM": "125",
+      "caloriesL": "175",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "whole milk, ml",
+          "amount": 120,
+          "kcalPerUnit": 0.7
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 8,
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "functional powder, g",
+          "amount": 2,
+          "kcalPerUnit": 3
+        }
+      ],
+      "raw500mlEnergy": 125,
+      "sourceBoard": 11,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        87,
+        162
+      ],
+      "recordId": "recWXkUDfkSs3Zjjq"
+    },
+    {
+      "name": "Dong Ding Oolong Cloud Milk Tea",
+      "slug": "dong-ding-oolong-cloud-milk-tea-i-love-taimei",
+      "category": "Cloud Tea Series",
+      "description": "Light milk tea with Dong Ding oolong tea.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "25",
+      "caloriesM": "125",
+      "caloriesL": "175",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "whole milk, ml",
+          "amount": 120,
+          "kcalPerUnit": 0.7
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 8,
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "functional powder, g",
+          "amount": 2,
+          "kcalPerUnit": 3
+        }
+      ],
+      "raw500mlEnergy": 125,
+      "sourceBoard": 11,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        87,
+        162
+      ],
+      "recordId": "recC1MldqFhW8CtpI"
+    },
+    {
+      "name": "Four Season Cloud Milk Tea",
+      "slug": "four-season-cloud-milk-tea-i-love-taimei",
+      "category": "Cloud Tea Series",
+      "description": "Light milk tea with Four Season tea.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 3.9,
+      "priceL": 4.9,
+      "nutriGrade": "B",
+      "caloriesPer100ml": "25",
+      "caloriesM": "125",
+      "caloriesL": "175",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "whole milk, ml",
+          "amount": 120,
+          "kcalPerUnit": 0.7
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 8,
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "functional powder, g",
+          "amount": 2,
+          "kcalPerUnit": 3
+        }
+      ],
+      "raw500mlEnergy": 125,
+      "sourceBoard": 11,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        87,
+        162
+      ],
+      "recordId": "reczSxNFcbJU3GjIg"
+    },
+    {
+      "name": "Pomelo Apple Tea",
+      "slug": "pomelo-apple-tea-i-love-taimei",
+      "category": "Cloud Tea Series",
+      "description": "Four Season tea with apple, pomelo, lemon, orange, moringa powder and water chestnut popz.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.9,
+      "priceL": 5.9,
+      "nutriGrade": null,
+      "caloriesPer100ml": "29",
+      "caloriesM": "145",
+      "caloriesL": "203",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 30,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "fruit pieces, g",
+          "amount": 30,
+          "kcalPerUnit": 0.5
+        },
+        {
+          "ingredient": "water chestnut popz, g",
+          "amount": 40,
+          "kcalPerUnit": 1.1
+        },
+        {
+          "ingredient": "moringa powder, g",
+          "amount": 2,
+          "kcalPerUnit": 3
+        }
+      ],
+      "raw500mlEnergy": 146,
+      "sourceBoard": null,
+      "priceBasis": "official Singapore menu text / Cloud Tea announcement",
+      "sensitivityKcalPer500ml": [
+        102,
+        189
+      ],
+      "recordId": "rectflHAqtWNV4gWM"
+    },
+    {
+      "name": "Pomelo Ruby Cocoa Cloud Milk Tea",
+      "slug": "pomelo-ruby-cocoa-cloud-milk-tea-i-love-taimei",
+      "category": "Cozy Cloud Mood Tea Series",
+      "description": "Chocolate milk tea with pomelo, pomegranate and tongkat ali powder essence.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.5,
+      "priceL": 5.5,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "65",
+      "caloriesM": "325",
+      "caloriesL": "455",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 25,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 40,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "sweetened cocoa powder, g",
+          "amount": 20,
+          "kcalPerUnit": 3.8
+        },
+        {
+          "ingredient": "functional powder, g",
+          "amount": 2,
+          "kcalPerUnit": 3
+        }
+      ],
+      "raw500mlEnergy": 326,
+      "sourceBoard": 11,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        228,
+        423
+      ],
+      "recordId": "recfWwz4d0MMZf0oT"
+    },
+    {
+      "name": "Pomelo Ruby Jasmine Tea",
+      "slug": "pomelo-ruby-jasmine-tea-i-love-taimei",
+      "category": "Cozy Cloud Mood Tea Series",
+      "description": "Jasmine tea with pomelo, pomegranate, moringa powder essence and water chestnut popz.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.9,
+      "priceL": 5.9,
+      "nutriGrade": "D",
+      "caloriesPer100ml": "34",
+      "caloriesM": "170",
+      "caloriesL": "238",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "fruit syrup, g",
+          "amount": 45,
+          "kcalPerUnit": 2.6
+        },
+        {
+          "ingredient": "water chestnut popz, g",
+          "amount": 40,
+          "kcalPerUnit": 1.1
+        },
+        {
+          "ingredient": "moringa powder, g",
+          "amount": 2,
+          "kcalPerUnit": 3
+        }
+      ],
+      "raw500mlEnergy": 170,
+      "sourceBoard": 11,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        119,
+        221
+      ],
+      "recordId": "recN8WGVISDhBeZXN"
+    },
+    {
+      "name": "Cozy Cocoa Cloud Milk Tea",
+      "slug": "cozy-cocoa-cloud-milk-tea-i-love-taimei",
+      "category": "Cozy Cloud Mood Tea Series",
+      "description": "Chocolate milk tea with pearls and tongkat ali powder essence.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "priceM": 4.9,
+      "priceL": 5.9,
+      "nutriGrade": "C",
+      "caloriesPer100ml": "72",
+      "caloriesM": "360",
+      "caloriesL": "504",
+      "calorieBasis": "estimated",
+      "ingredientsPer500ml": [
+        {
+          "ingredient": "brewed tea, ml",
+          "amount": 300,
+          "kcalPerUnit": 0.01
+        },
+        {
+          "ingredient": "creamer powder, g",
+          "amount": 25,
+          "kcalPerUnit": 5.48
+        },
+        {
+          "ingredient": "sugar, g",
+          "amount": 15,
+          "kcalPerUnit": 4
+        },
+        {
+          "ingredient": "sweetened cocoa powder, g",
+          "amount": 20,
+          "kcalPerUnit": 3.8
+        },
+        {
+          "ingredient": "cooked tapioca pearls, g",
+          "amount": 50,
+          "kcalPerUnit": 1.6
+        },
+        {
+          "ingredient": "functional powder, g",
+          "amount": 2,
+          "kcalPerUnit": 3
+        }
+      ],
+      "raw500mlEnergy": 362,
+      "sourceBoard": 11,
+      "priceBasis": "official Singapore retail menu board",
+      "sensitivityKcalPer500ml": [
+        253,
+        470
+      ],
+      "recordId": "recsmSJeglOnIpDu6"
+    }
+  ],
+  "gaps": {
+    "officialCalories": "not found after official site, images, ordering page and third-party nutrition search",
+    "officialVolumes": "not found; assumed 500/700ml",
+    "missingRetail": [
+      "Matcha Red Bean Jasmine Milk Tea",
+      "Mango Lemon Osmanthus Tea",
+      "Osmanthus Oolong Tea",
+      "Yuzu Jasmine Tea"
+    ]
+  },
+  "airtableVerification": {
+    "records": 39,
+    "exactFieldReadback": true,
+    "uniqueBrandAndSlug": true
+  },
+  "humanizerReview": "Final anti-AI review completed for drink names, descriptions, menu headings/metadata and logo alt: factual ingredients, no promotional claims or unsupported health language; concise descriptions retained.",
+  "logoVerification": {
+    "url": "https://images.bbtea.sg/brands/i-love-taimei-logo.webp",
+    "sha256": "214474dd7525e2a7ac67daf0e3a6e2d532b393982a9659442442435bd507d0a0",
+    "remoteUpload": true,
+    "publicBytesMatchRecovery": true,
+    "sourceCheckedOn": "2026-12-07",
+    "visualReview": "Official complete blue logo on white; inspected source and final square WebP."
+  },
+  "menuRecordId": "recHt0xGQ9LcwXAHG",
+  "checks": {
+    "tests": "72 passed",
+    "buildVerify": "passed",
+    "internalLinkAudit": "5026 pages; 0 broken and 0 noncanonical links",
+    "builtMenuAndDrinkPages": "42 pages; prices, calories, grades and missing-price behavior verified",
+    "desktopMobile": "1440px and 390px inspected; logo loaded; no document overflow; focusable table scroll regions",
+    "graphifyUpdate": "completed AST-only; generated untracked graph preserved locally",
+    "humanizer": "Final review completed before push; factual names, ingredient descriptions, headings, metadata and logo alt reviewed."
+  }
+}

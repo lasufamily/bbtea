@@ -208,5 +208,15 @@
     "sourcePage": "https://huggscoffee.com/pages/menu",
     "sourceImage": "https://huggscoffee.com/cdn/shop/files/HUGGS_LOGO_FA-03.png?v=1723632307",
     "sha256": "c3e2275d435fc06b32777d2d74ee1a57b1a9547ee86b69075d04f6e97a783337"
+  },
+  "i-love-taimei": {
+    "name": "I Love Taimei",
+    "alt": "I Love Taimei logo",
+    "url": "https://images.bbtea.sg/brands/i-love-taimei-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://ilovetaimei.com/menu/",
+    "sourceImage": "https://ilovetaimei.com/wp-content/uploads/2026/05/ILOVETAIMEI_logo_Space-10-1.png",
+    "sha256": "214474dd7525e2a7ac67daf0e3a6e2d532b393982a9659442442435bd507d0a0"
   }
 }

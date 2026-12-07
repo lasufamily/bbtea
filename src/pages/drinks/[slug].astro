@@ -12,6 +12,7 @@ import type { Drink } from '../../lib/types';
 import heyteaLargeCupSlugs from '../../data/heytea-large-cup-slugs.json';
 import mollyTeaServings from '../../data/molly-tea-servings.json';
 import wanpoServings from '../../data/wanpo-tea-shop-servings.json';
+import taimeiServings from '../../data/i-love-taimei-servings.json';
 import caiCaServings from '../../data/cai-ca-servings.json';
 import naisnowServings from '../../data/naisnow-tea-servings.json';
 import huggsServings from '../../data/huggs-coffee-servings.json' with { type: 'json' };
@@ -36,6 +37,7 @@ const isHeytea = drink.brands.some(brand => brand.slug === 'heytea');
 const isMollyTea = drink.brands.some(brand => brand.slug === 'molly-tea');
 const isChicha = drink.brands.some(brand => brand.slug === 'chicha-san-chen');
 const isWanpo = drink.brands.some(brand => brand.slug === 'wanpo-tea-shop');
+const isTaimei = drink.brands.some(brand => brand.slug === 'i-love-taimei');
 const isCaiCa = drink.brands.some(brand => brand.slug === 'cai-ca');
 const isNaisnow = drink.brands.some(brand => brand.slug === 'naisnow-tea-formerly-naixue');
 const isHuggs = drink.brands.some(brand => brand.slug === 'huggs-coffee');
@@ -45,7 +47,7 @@ const kenanganServing = kenanganServings[drink.slug as keyof typeof kenanganServ
 const isSweetTalk = drink.brands.some(brand => brand.slug === 'sweet-talk');
 const naisnowServing = naisnowServings[drink.slug as keyof typeof naisnowServings];
 const caiCaServing = caiCaServings[drink.slug as keyof typeof caiCaServings]?.servingLabel ?? 'Regular';
-const wanpoSizes = wanpoServings[drink.slug as keyof typeof wanpoServings]?.sizes ?? [];
+const listedSizes = (isTaimei ? taimeiServings[drink.slug as keyof typeof taimeiServings] : wanpoServings[drink.slug as keyof typeof wanpoServings])?.sizes ?? [];
 const mollyTeaServing = mollyTeaServings[drink.slug as keyof typeof mollyTeaServings]?.servingLabel ?? 'Regular';
 const hasEstimatedCalories = drink.brands.some(brand => ['itea', 'each-a-cup'].includes(brand.slug));
 const allDrinks = await getDrinks();
@@ -69,7 +71,7 @@ const priceRows = isHuggs ? [
   { label: isSweetTalk ? 'Regular' : isCaiCa ? caiCaServing : drink.brands.some(brand => brand.slug === 'mr-coconut') && drink.name.startsWith('Hot ') ? 'Hot' : isChicha ? (drink.name.startsWith('Hot ') ? 'Hot' : 'Regular') : isMollyTea ? mollyTeaServing : isHeytea ? (drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular') : 'Medium', value: drink.priceM },
   { label: isBoost ? 'Original' : 'Large', value: drink.priceL },
   { label: '1 litre', value: drink.priceOneLitre },
-].filter((row, index) => (isWanpo && wanpoSizes.includes(index === 0 ? 'M' : index === 1 ? 'L' : '1L'))
+].filter((row, index) => ((isWanpo || isTaimei) && listedSizes.includes(index === 0 ? 'M' : index === 1 ? 'L' : '1L'))
   || typeof row.value === 'number'
   || ((isMollyTea || isChicha || isCaiCa || isSweetTalk) && index === 0)
   || (isHeytea && (index === 0 || (index === 1 && heyteaLargeCupSlugs.includes(drink.slug)))));
@@ -192,7 +194,7 @@ const jsonLd = {
             <thead><tr><th scope="col" class="p-3 border-b">Details</th><th scope="col" class="p-3 border-b">Listed value</th></tr></thead>
             <tbody>{nutritionRows.map(row => <tr><th scope="row" class="p-3 border-b">{row.label}</th><td class="p-3 border-b">{row.value ?? 'Not listed'}</td></tr>)}</tbody>
           </table>
-          <p class="text-sm text-[var(--color-stone-600)]">Confirm current prices and availability with the shop.{!isHuggs && !isKenangan && !isChapanda && !isHeytea && !isMollyTea && !isChicha && !isWanpo && !isCaiCa && !isNaisnow && ' Calories and nutrition labels apply to the listed serving; size, sugar level and toppings can change the values.'}</p>
+          <p class="text-sm text-[var(--color-stone-600)]">Confirm current prices and availability with the shop.{!isTaimei && !isHuggs && !isKenangan && !isChapanda && !isHeytea && !isMollyTea && !isChicha && !isWanpo && !isCaiCa && !isNaisnow && ' Calories and nutrition labels apply to the listed serving; size, sugar level and toppings can change the values.'}</p>
           <MrCoconutNutritionNote show={drink.brands.some(brand => brand.slug === 'mr-coconut')} />
           <PlayMadeNutritionNote show={drink.brands.some(brand => brand.slug === 'playmade')} />
           <BoostNutritionNote show={isBoost} />
