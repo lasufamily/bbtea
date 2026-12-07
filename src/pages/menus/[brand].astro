@@ -223,12 +223,13 @@ const jsonLd = {
     </div>
   </section>
 
-  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10" aria-labelledby="menu-calories-prices">
+    <h2 id="menu-calories-prices" class="text-3xl font-display font-bold text-[var(--color-stone-900)]" data-pagefind-body>{brand.name} Calories and Prices</h2>
     {groupedDrinks.map(group => (
       <section class="space-y-4" data-pagefind-body>
         <header class="flex flex-wrap items-end justify-between gap-3 border-b border-[var(--color-stone-200)] pb-3">
           <div>
-            <h2 class="text-2xl font-display font-bold text-[var(--color-stone-900)]">{group.category}</h2>
+            <h3 class="text-2xl font-display font-bold text-[var(--color-stone-900)]">{group.category}</h3>
           </div>
           <span class="text-sm text-[var(--color-stone-400)]">
             {group.drinks.length} item{group.drinks.length !== 1 ? 's' : ''}

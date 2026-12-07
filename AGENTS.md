@@ -5,6 +5,14 @@
 - Include only changes belonging to the current request or explicitly continued work; preserve unrelated local changes. Do not force-push or overwrite other work.
 - Verify the remote `main` commit after pushing. If pushing triggers a deployment, verify its outcome before reporting publication. Report any blocked push or unverified deployment accurately.
 
+## Menu headings and owner photographs
+
+- Apply this structure to every brand menu at `/menus/{brand-slug}/`: one H1 `{Brand} Menu`, an H2 `{Brand} Calories and Prices` above all drink tables, and an H3 for each drink category within that section. Keep drink names as table links. The `/menus/` listing is a separate hub.
+- When the owner supplies real store-menu photographs, add them after all drink tables in a separate section with an H2 `{Brand} Menu Photos {Year}`. Use the actual year photographed; never advance the year automatically. Group photographs by year when photographs from multiple years are retained. Add outlet H3 headings only when useful for grouping multiple photographs.
+- Render a photo section only when real photographs are available. Do not publish empty headings, placeholders, stock photographs or generated menu boards. Preserve the owner's original images and use readable, enlarged versions with responsive previews.
+- Record the outlet and actual photo date when supplied or verified; ask for missing details when needed rather than inventing them. Use short descriptive filenames, factual alt text and concise outlet/date captions. Follow the existing R2 image workflow and complete the required Humanizer review before publishing. These owner-requested photo captions are permitted alongside the photographs; keep research citations and calorie calculation notes in the audit files.
+- Verify photographed prices against the exact outlet, date, drink and size before updating table data. A menu photograph supports only information it actually shows; do not imply it verifies calorie estimates or unlisted nutrition values.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
