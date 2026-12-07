@@ -1,0 +1,2927 @@
+{
+  "requestId": "01a252b9-0025-70c1-948f-0d6a8c0a29ea:rb-tea-menu",
+  "checkedDate": "2026-12-08",
+  "brandId": "rechi3L1STDxmedLv",
+  "brandSlug": "rb-tea",
+  "sources": {
+    "boardPage": "https://rbtea.com.sg/rb-tea-menu",
+    "boardImage": "https://rbtea.com.sg/wp-content/uploads/2025/11/Screenshot-2025-11-11-173055.png",
+    "catalogue": "https://store.rbtea.com.sg/products?outlet_code=S049",
+    "onPremiseOrdering": "https://store.rbtea.com.sg/",
+    "customisation": "https://rbtea.com.sg/how-to-order",
+    "logo": "https://rbtea.com.sg/wp-content/uploads/2021/08/rnbtea-logo.png",
+    "milk": "https://www.fairprice.com.sg/product/fairprice-uht-milk-full-cream-12-x-1l-ctn-12704504",
+    "creamer": "https://www.nestle-family.com/en/products/nestle-coffee-mate-original",
+    "thirdPartyNutrition": "https://sgfoodprice.org/rb-tea-singapore-menu/",
+    "thirdPartyPrices": [
+      "https://menussingapore.com/rb-tea-menu/",
+      "https://www.sgmenuguide.com/r-b-tea-menu-singapore/"
+    ],
+    "cupComparison": "https://www.foodpanda.sg/restaurant/x3xs/randb-tea-koufu-thomson-plaza"
+  },
+  "research": {
+    "retail": "Current official menu page links Changi City Point board, image upload November2025; printed menu date absent. Prefer this exact retail board to third-party guides and MBS outlet prices for overlapping drinks. Additional drinks use official MBS on-premise order catalogue: landing page welcomes MBS customers and says rewards require ordering at counter; not a delivery platform, no delivery fees/basis stated. Catalogue prices are outlet-specific; not asserted chainwide. Raw direct HTTP catalogue currently shows closed-hours page while web-indexed catalogue exposes current products; checked via web tool. Third-party approximate guides conflict; not substituted. No promotional bundle or delivery prices imported.",
+    "nutrition": "Searched official Singapore site/menu/customisation/catalogue plus Singapore calorie searches and third-party nutrition tables. No traceable measured energy or official matching calorie sheet found. sgfoodprice nutrition and menu content are inconsistent/unsourced (invented-seeming unrelated snacks/bulk tables), rejected as measurement evidence. Foreign R&B recipes not substituted. All kcal reconstructed from ingredients; grades only directly transcribed board, never inferred from sugar/calories. Board grades apply core standard named preparations; no grades assigned to catalogue-only or hot drinks.",
+    "reconciliation": "Core board plus additional current official MBS catalogue; outlet-specific availability. Blush/Spring/Dusk board names match peach/jasmine/DaHongPao fresh milk line. Regular and large form one record. Baby/Mighty pairs grouped by fruit/preparation with Large/XL options. Board All in tea alternatives expanded by preparation, not cup size. Board Yogi flavour choices expanded. Optional fresh milk/toppings, tea eggs, bundles excluded. Board Pearl Milk Tea and MBS Golden Boba distinct topping identity retained. MBS caffeine-free versus Fruit Tea yuzu-pomelo preparations kept separate. No source menu photograph published as owner photograph."
+  },
+  "method": {
+    "preparation": "Standard normal sweetness and ice; included named toppings, no optional toppings. Hot preparations distinct. No energy inferred from Nutri-Grade.",
+    "nominalMl": {
+      "regularIced": 500,
+      "large": 700,
+      "XL": 1000,
+      "regularHot": 400
+    },
+    "volumeBasis": "Regular500ml/Large700ml are nominal assumptions supported only by secondary approximate-size guides and relative cups, not official measurements. Luffy Mighty1000ml is explicit in brand delivery description; other XL1L follows same cup family as an assumption. Unlabelled catalogue items use one Serving with nominal500ml reference. Hot400ml assumed. Actual fill/ice/recipe differences materially affect per100ml and scaling.",
+    "energyPerUnit": {
+      "tea": 0.004,
+      "coffee": 0.09,
+      "milk": 0.652,
+      "creamer": 5.46,
+      "sugar": 4,
+      "dryTapioca": 3.58,
+      "cheeseFoam": 2.5,
+      "yogurt": 0.65,
+      "fruitSyrup": 2.5,
+      "jelly": 0.6,
+      "mango": 0.6,
+      "strawberry": 0.32,
+      "orange": 0.47,
+      "watermelon": 0.3,
+      "grapefruit": 0.42,
+      "lemon": 0.29,
+      "lychee": 0.66,
+      "pear": 0.57,
+      "avocado": 1.6,
+      "pecan": 6.91,
+      "oatmeal": 3.79,
+      "coconutMilk": 1.5,
+      "honey": 3.04,
+      "citronPreserve": 2.5,
+      "cocoa": 2.28,
+      "hazelnutSpread": 5.39,
+      "matcha": 3.24,
+      "cookedSago": 0.83,
+      "cookedPeachGum": 0.2,
+      "cream": 3.4,
+      "caramelSyrup": 2.8
+    },
+    "units": "g solids/fruit/sweeteners; ml tea/coffee/milk/coconutMilk/yogurt. kcal per g/ml. Dry tapioca is dry starch equivalent;20g represents roughly50-60g cooked pearls.",
+    "coefficientEvidence": "Milk163kcal/250ml from FairPrice; creamer546kcal/100g from Nestle. Sugar4kcal/g macronutrient factor. Fruit, nuts, oats, cocoa, honey and espresso coefficients generic food-composition reference proxies; syrup/jelly/foam/coconut milk/yogurt cooked sago/peach gum are recipe-class assumptions, not supplier facts. No claim R&B uses FairPrice/Nestle. Generic dairy yogurt65kcal/100ml and coconut milk150kcal/100ml especially formulation-sensitive.",
+    "arithmetic": "Decimal sum(quantity*coefficient) at referenceMl, divide by referenceMl and multiply by actual reference serving volume; round half up to whole kcal. Per100ml independently rounded; cup totals from unrounded energy. XL stored in serving manifest; no nonexistent XL Airtable calorie field invented.",
+    "uncertainty": "Ingredient portion scenarios65%-140% at reference volume; not a confidence interval or guaranteed bound. Reference-volume sensitivity regular450-600ml,large600-800ml,hot300-500ml. Brulee/cream portions and rich coconut formulations may exceed scenario. Coffee espresso quantity held fixed within single-size models. No measured sample; no statistical inference.",
+    "arsValidation": "ANALYZED;11/11 fallacies checked. Simpson/ecological/Berkson/collider/base-rate/regression/survivorship/look-elsewhere/correlation-causation/reverse-causality inapplicable to deterministic non-sample arithmetic. Forking-path/model-choice risk addressed with explicit portions, source hierarchy, sensitivity and reproducible calculations; no confirmatory accuracy claim."
+  },
+  "humanizerReview": {
+    "initial": "Official product names with simple category headings; expanded w/,w/CofJ and hot markers. No promotional descriptions generated. Brand description replaced with factual tea/product sentence.",
+    "final": "Reviewed all77 drink names,11 categories,brand description,regular/large/hot/Serving/XL labels,headings,generated menu/drink metadata and R&B Tea logo alt. Simplified All in Green Milk Tea wording; no promotional filler, false experiences,source notes,health claims or estimate labels. Existing official names retained without endorsing claims."
+  },
+  "records": [
+    {
+      "name": "Peach Oolong Milk Tea (Blush)",
+      "slug": "peach-oolong-milk-tea-blush-rb-tea",
+      "category": "Fresh Milk Tea",
+      "prices": {
+        "L": 4.9
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 200,
+        "milk": 200,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "211.200",
+      "caloriesPer100ml": "42",
+      "caloriesM": null,
+      "caloriesL": "296",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "137",
+        "296"
+      ],
+      "notes": null,
+      "recordId": "recrtm3L7gHsUS80D"
+    },
+    {
+      "name": "Jasmine Green Milk Tea (Spring)",
+      "slug": "jasmine-green-milk-tea-spring-rb-tea",
+      "category": "Fresh Milk Tea",
+      "prices": {
+        "L": 4.9
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 200,
+        "milk": 200,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "211.200",
+      "caloriesPer100ml": "42",
+      "caloriesM": null,
+      "caloriesL": "296",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "137",
+        "296"
+      ],
+      "notes": null,
+      "recordId": "recbvRrBoBEnPYWt5"
+    },
+    {
+      "name": "Da Hong Pao Milk Tea (Dusk)",
+      "slug": "da-hong-pao-milk-tea-dusk-rb-tea",
+      "category": "Fresh Milk Tea",
+      "prices": {
+        "L": 4.9
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 200,
+        "milk": 200,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "211.200",
+      "caloriesPer100ml": "42",
+      "caloriesM": null,
+      "caloriesL": "296",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "137",
+        "296"
+      ],
+      "notes": null,
+      "recordId": "rec2j0JwmFn9l9Sf5"
+    },
+    {
+      "name": "Classic Milk Tea",
+      "slug": "classic-milk-tea-rb-tea",
+      "category": "Milk Tea",
+      "prices": {
+        "M": 3.2,
+        "L": 4.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "237.500",
+      "caloriesPer100ml": "48",
+      "caloriesM": "238",
+      "caloriesL": "333",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "154",
+        "333"
+      ],
+      "notes": null,
+      "recordId": "recRbjKPhoyN0XT28"
+    },
+    {
+      "name": "Pearl Milk Tea",
+      "slug": "pearl-milk-tea-rb-tea",
+      "category": "Milk Tea",
+      "prices": {
+        "M": 3.8,
+        "L": 4.8
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "dryTapioca": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "309.100",
+      "caloriesPer100ml": "62",
+      "caloriesM": "309",
+      "caloriesL": "433",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "201",
+        "433"
+      ],
+      "notes": null,
+      "recordId": "recxBzfJ3cIZnpZkG"
+    },
+    {
+      "name": "Hershey’s Chocolate Milk Tea",
+      "slug": "hershey-s-chocolate-milk-tea-rb-tea",
+      "category": "Milk Tea",
+      "prices": {
+        "M": 3.9,
+        "L": 4.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "D",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 32,
+        "cocoa": 10
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "288.300",
+      "caloriesPer100ml": "58",
+      "caloriesM": "288",
+      "caloriesL": "404",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "187",
+        "404"
+      ],
+      "notes": null,
+      "recordId": "recu3YW60Zv99wCjj"
+    },
+    {
+      "name": "Wintermelon Milk Tea",
+      "slug": "wintermelon-milk-tea-rb-tea",
+      "category": "Milk Tea",
+      "prices": {
+        "M": 3.2,
+        "L": 4.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "fruitSyrup": 45
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "250.000",
+      "caloriesPer100ml": "50",
+      "caloriesM": "250",
+      "caloriesL": "350",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "163",
+        "350"
+      ],
+      "notes": null,
+      "recordId": "recRKU9NmDAxIKCLI"
+    },
+    {
+      "name": "All in Green Milk Tea",
+      "slug": "all-in-green-milk-tea-rb-tea",
+      "category": "Milk Tea",
+      "prices": {
+        "L": 5.5,
+        "1L": 6.5
+      },
+      "sizes": [
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "L": "Large",
+        "1L": "XL (1 litre)"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "dryTapioca": 12,
+        "jelly": 60
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "316.460",
+      "caloriesPer100ml": "63",
+      "caloriesM": null,
+      "caloriesL": "443",
+      "caloriesOneLitre": "633",
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "206",
+        "443"
+      ],
+      "notes": "Board lists Golden Pearls, Grass Jelly, Aloe Vera and three tea-base choices. XL nominal1L assumption; proportions model three included toppings.",
+      "recordId": "recabH500dxqzJDkF"
+    },
+    {
+      "name": "All in Peach Oolong Milk Tea",
+      "slug": "all-in-peach-oolong-milk-tea-rb-tea",
+      "category": "Milk Tea",
+      "prices": {
+        "L": 5.5,
+        "1L": 6.5
+      },
+      "sizes": [
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "L": "Large",
+        "1L": "XL (1 litre)"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "dryTapioca": 12,
+        "jelly": 60
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "316.460",
+      "caloriesPer100ml": "63",
+      "caloriesM": null,
+      "caloriesL": "443",
+      "caloriesOneLitre": "633",
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "206",
+        "443"
+      ],
+      "notes": "Board lists Golden Pearls, Grass Jelly, Aloe Vera and three tea-base choices. XL nominal1L assumption; proportions model three included toppings.",
+      "recordId": "reckZxuqSWvVLrx2z"
+    },
+    {
+      "name": "All in Da Hong Pao Milk Tea",
+      "slug": "all-in-da-hong-pao-milk-tea-rb-tea",
+      "category": "Milk Tea",
+      "prices": {
+        "L": 5.5,
+        "1L": 6.5
+      },
+      "sizes": [
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "L": "Large",
+        "1L": "XL (1 litre)"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "dryTapioca": 12,
+        "jelly": 60
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "316.460",
+      "caloriesPer100ml": "63",
+      "caloriesM": null,
+      "caloriesL": "443",
+      "caloriesOneLitre": "633",
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "206",
+        "443"
+      ],
+      "notes": "Board lists Golden Pearls, Grass Jelly, Aloe Vera and three tea-base choices. XL nominal1L assumption; proportions model three included toppings.",
+      "recordId": "recnormWbDcK3Owul"
+    },
+    {
+      "name": "Brown Sugar Boba Milk with Cheese Brulee",
+      "slug": "brown-sugar-boba-milk-with-cheese-brulee-rb-tea",
+      "category": "Signature Brown Sugar",
+      "prices": {
+        "M": 5.3,
+        "L": 6.3
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "D",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "milk": 280,
+        "sugar": 42,
+        "dryTapioca": 22,
+        "cheeseFoam": 45
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "541.820",
+      "caloriesPer100ml": "108",
+      "caloriesM": "542",
+      "caloriesL": "759",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "352",
+        "759"
+      ],
+      "notes": null,
+      "recordId": "recljvoWoaRbHi2i0"
+    },
+    {
+      "name": "Brown Sugar Boba Fresh Milk",
+      "slug": "brown-sugar-boba-fresh-milk-rb-tea",
+      "category": "Signature Brown Sugar",
+      "prices": {
+        "M": 4.2,
+        "L": 5.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "milk": 280,
+        "sugar": 35,
+        "dryTapioca": 22
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "401.320",
+      "caloriesPer100ml": "80",
+      "caloriesM": "401",
+      "caloriesL": "562",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "261",
+        "562"
+      ],
+      "notes": null,
+      "recordId": "recvqn2FdjuraLFDB"
+    },
+    {
+      "name": "Brown Sugar Boba Milk Tea",
+      "slug": "brown-sugar-boba-milk-tea-rb-tea",
+      "category": "Signature Brown Sugar",
+      "prices": {
+        "M": 4,
+        "L": 5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 200,
+        "creamer": 28,
+        "sugar": 35,
+        "dryTapioca": 22
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "372.440",
+      "caloriesPer100ml": "74",
+      "caloriesM": "372",
+      "caloriesL": "521",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "242",
+        "521"
+      ],
+      "notes": null,
+      "recordId": "rec6jsOrOc7pqX0le"
+    },
+    {
+      "name": "Baby / Mighty Luffy",
+      "slug": "baby-mighty-luffy-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 5.9,
+        "1L": 6.9
+      },
+      "sizes": [
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "L": "Large",
+        "1L": "XL (1 litre)"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 220,
+        "watermelon": 60,
+        "orange": 40,
+        "lemon": 15,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "142.030",
+      "caloriesPer100ml": "28",
+      "caloriesM": null,
+      "caloriesL": "199",
+      "caloriesOneLitre": "284",
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "92",
+        "199"
+      ],
+      "notes": "Baby=L; Mighty=XL1L. Board lists Hawaiian Tea,Yuzu,Lime,Orange,Watermelon; citrus proxy used for yuzu/lime.",
+      "recordId": "recgwOT7GKZimr2Ef"
+    },
+    {
+      "name": "Baby / Mighty Berries",
+      "slug": "baby-mighty-berries-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 5.9,
+        "1L": 6.9
+      },
+      "sizes": [
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "L": "Large",
+        "1L": "XL (1 litre)"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 220,
+        "strawberry": 80,
+        "fruitSyrup": 20,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "156.480",
+      "caloriesPer100ml": "31",
+      "caloriesM": null,
+      "caloriesL": "219",
+      "caloriesOneLitre": "313",
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "102",
+        "219"
+      ],
+      "notes": null,
+      "recordId": "rec3TqLjcD2qR1JSX"
+    },
+    {
+      "name": "Peachy Crystal",
+      "slug": "peachy-crystal-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 4.8
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 230,
+        "fruitSyrup": 35,
+        "jelly": 75,
+        "sugar": 15
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "193.420",
+      "caloriesPer100ml": "39",
+      "caloriesM": null,
+      "caloriesL": "271",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "126",
+        "271"
+      ],
+      "notes": null,
+      "recordId": "recmLA395ag69LjoF"
+    },
+    {
+      "name": "Passion Crystal",
+      "slug": "passion-crystal-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 4.8
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 230,
+        "fruitSyrup": 35,
+        "jelly": 75,
+        "sugar": 15
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "193.420",
+      "caloriesPer100ml": "39",
+      "caloriesM": null,
+      "caloriesL": "271",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "126",
+        "271"
+      ],
+      "notes": null,
+      "recordId": "recibi0xn9a1gNwby"
+    },
+    {
+      "name": "Grape Crystal",
+      "slug": "grape-crystal-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 5.2
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 230,
+        "fruitSyrup": 40,
+        "jelly": 50,
+        "sugar": 15
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "190.920",
+      "caloriesPer100ml": "38",
+      "caloriesM": null,
+      "caloriesL": "267",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "124",
+        "267"
+      ],
+      "notes": null,
+      "recordId": "recaCEmh8hwApIvh5"
+    },
+    {
+      "name": "Lychee Crystal",
+      "slug": "lychee-crystal-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 5.2
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 230,
+        "lychee": 50,
+        "fruitSyrup": 25,
+        "jelly": 70,
+        "sugar": 15
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "198.420",
+      "caloriesPer100ml": "40",
+      "caloriesM": null,
+      "caloriesL": "278",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "129",
+        "278"
+      ],
+      "notes": null,
+      "recordId": "rec6tTkjrMPCCKkjP"
+    },
+    {
+      "name": "Strawberry Crystal",
+      "slug": "strawberry-crystal-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 5.2
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 230,
+        "strawberry": 60,
+        "fruitSyrup": 25,
+        "jelly": 70,
+        "sugar": 15
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "184.620",
+      "caloriesPer100ml": "37",
+      "caloriesM": null,
+      "caloriesL": "258",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "120",
+        "258"
+      ],
+      "notes": null,
+      "recordId": "rec7GG1UFPlsWgCIl"
+    },
+    {
+      "name": "Mango Crystal",
+      "slug": "mango-crystal-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 5.2
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 230,
+        "mango": 60,
+        "fruitSyrup": 25,
+        "jelly": 70,
+        "sugar": 15
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "201.420",
+      "caloriesPer100ml": "40",
+      "caloriesM": null,
+      "caloriesL": "282",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "131",
+        "282"
+      ],
+      "notes": null,
+      "recordId": "recLFMw6BNJX77dUs"
+    },
+    {
+      "name": "Zesty Pomelo",
+      "slug": "zesty-pomelo-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 5.9
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 230,
+        "orange": 70,
+        "grapefruit": 40,
+        "lemon": 10,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "153.520",
+      "caloriesPer100ml": "31",
+      "caloriesM": null,
+      "caloriesL": "215",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "100",
+        "215"
+      ],
+      "notes": null,
+      "recordId": "recpgSX2uhxBxq1O8"
+    },
+    {
+      "name": "Watermelon Crush",
+      "slug": "watermelon-crush-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 5.9
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 230,
+        "watermelon": 140,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "142.920",
+      "caloriesPer100ml": "29",
+      "caloriesM": null,
+      "caloriesL": "200",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "93",
+        "200"
+      ],
+      "notes": null,
+      "recordId": "recJhhCiJnwOseC0I"
+    },
+    {
+      "name": "Honey Yuzu",
+      "slug": "honey-yuzu-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "M": 3.9,
+        "L": 4.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 280,
+        "honey": 20,
+        "citronPreserve": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "124.420",
+      "caloriesPer100ml": "25",
+      "caloriesM": "124",
+      "caloriesL": "174",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "81",
+        "174"
+      ],
+      "notes": null,
+      "recordId": "recK6YRstRR7a9jxw"
+    },
+    {
+      "name": "Sparkling Aloe Berries",
+      "slug": "sparkling-aloe-berries-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 5.3
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "strawberry": 50,
+        "fruitSyrup": 30,
+        "jelly": 50,
+        "sugar": 15
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "181.00",
+      "caloriesPer100ml": "36",
+      "caloriesM": "181",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "118",
+        "253"
+      ],
+      "notes": null,
+      "recordId": "rec4SaFvduswHOVfG"
+    },
+    {
+      "name": "Sparkling Crystal Lemon Yuzu",
+      "slug": "sparkling-crystal-lemon-yuzu-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 4.8
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "lemon": 20,
+        "citronPreserve": 30,
+        "jelly": 50,
+        "sugar": 15
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "170.80",
+      "caloriesPer100ml": "34",
+      "caloriesM": "171",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "111",
+        "239"
+      ],
+      "notes": null,
+      "recordId": "reck1peGHpVN3s6y9"
+    },
+    {
+      "name": "Yuzu Lemon Pomelo",
+      "slug": "yuzu-lemon-pomelo-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 4.8,
+        "L": 5.8
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "grapefruit": 50,
+        "lemon": 20,
+        "citronPreserve": 30,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "181.80",
+      "caloriesPer100ml": "36",
+      "caloriesM": "182",
+      "caloriesL": "255",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "118",
+        "255"
+      ],
+      "notes": null,
+      "recordId": "recye66Rbygyx7ymD"
+    },
+    {
+      "name": "Grape Yogi",
+      "slug": "grape-yogi-rb-tea",
+      "category": "Yogurt",
+      "prices": {
+        "M": 5.5,
+        "L": 6.5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "yogurt": 180,
+        "fruitSyrup": 30,
+        "sugar": 20,
+        "jelly": 30
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "290.00",
+      "caloriesPer100ml": "58",
+      "caloriesM": "290",
+      "caloriesL": "406",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "189",
+        "406"
+      ],
+      "notes": "Official board lists Grape, Mango, Strawberry Low-Fat Yogi. Generic yogurt coefficient; no supplier/low-fat composition asserted.",
+      "recordId": "rec6cY19yqkxIpqsP"
+    },
+    {
+      "name": "Mango Yogi",
+      "slug": "mango-yogi-rb-tea",
+      "category": "Yogurt",
+      "prices": {
+        "M": 5.5,
+        "L": 6.5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "yogurt": 180,
+        "fruitSyrup": 30,
+        "sugar": 20,
+        "jelly": 30,
+        "mango": 60
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "326.00",
+      "caloriesPer100ml": "65",
+      "caloriesM": "326",
+      "caloriesL": "456",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "212",
+        "456"
+      ],
+      "notes": "Official board lists Grape, Mango, Strawberry Low-Fat Yogi. Generic yogurt coefficient; no supplier/low-fat composition asserted.",
+      "recordId": "recez3AgsIdrszJdE"
+    },
+    {
+      "name": "Strawberry Yogi",
+      "slug": "strawberry-yogi-rb-tea",
+      "category": "Yogurt",
+      "prices": {
+        "M": 5.5,
+        "L": 6.5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "yogurt": 180,
+        "fruitSyrup": 30,
+        "sugar": 20,
+        "jelly": 30,
+        "strawberry": 60
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "309.20",
+      "caloriesPer100ml": "62",
+      "caloriesM": "309",
+      "caloriesL": "433",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "201",
+        "433"
+      ],
+      "notes": "Official board lists Grape, Mango, Strawberry Low-Fat Yogi. Generic yogurt coefficient; no supplier/low-fat composition asserted.",
+      "recordId": "recKIeF8B123WQz6s"
+    },
+    {
+      "name": "Jasmine Green Tea",
+      "slug": "jasmine-green-tea-rb-tea",
+      "category": "Brewed Tea",
+      "prices": {
+        "M": 2.9,
+        "L": 3.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 300,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "81.200",
+      "caloriesPer100ml": "16",
+      "caloriesM": "81",
+      "caloriesL": "114",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "53",
+        "114"
+      ],
+      "notes": null,
+      "recordId": "rec0yUKyfo3bVhMb9"
+    },
+    {
+      "name": "Peach Oolong Tea",
+      "slug": "peach-oolong-tea-rb-tea",
+      "category": "Brewed Tea",
+      "prices": {
+        "M": 2.9,
+        "L": 3.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 300,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "81.200",
+      "caloriesPer100ml": "16",
+      "caloriesM": "81",
+      "caloriesL": "114",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "53",
+        "114"
+      ],
+      "notes": null,
+      "recordId": "receukWgappIrxaKR"
+    },
+    {
+      "name": "Da Hong Pao Tea",
+      "slug": "da-hong-pao-tea-rb-tea",
+      "category": "Brewed Tea",
+      "prices": {
+        "M": 2.9,
+        "L": 3.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "B",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 300,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "81.200",
+      "caloriesPer100ml": "16",
+      "caloriesM": "81",
+      "caloriesL": "114",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "53",
+        "114"
+      ],
+      "notes": null,
+      "recordId": "recOnY0iW4bh4VJrl"
+    },
+    {
+      "name": "Wintermelon Tea",
+      "slug": "wintermelon-tea-rb-tea",
+      "category": "Brewed Tea",
+      "prices": {
+        "M": 2.9,
+        "L": 3.6
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": "C",
+      "description": null,
+      "source": "board",
+      "recipe": {
+        "tea": 300,
+        "fruitSyrup": 45
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "113.700",
+      "caloriesPer100ml": "23",
+      "caloriesM": "114",
+      "caloriesL": "159",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "74",
+        "159"
+      ],
+      "notes": null,
+      "recordId": "recPALqTsklnu7oVX"
+    },
+    {
+      "name": "Peach Gum Snow Pear Oolong Tea",
+      "slug": "peach-gum-snow-pear-oolong-tea-rb-tea",
+      "category": "Peach Gum Series",
+      "prices": {
+        "M": 7.2,
+        "L": 8.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 250,
+        "pear": 100,
+        "cookedPeachGum": 40,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "166.000",
+      "caloriesPer100ml": "33",
+      "caloriesM": "166",
+      "caloriesL": "232",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "108",
+        "232"
+      ],
+      "notes": null,
+      "recordId": "recIfIHAG5paK1VCs"
+    },
+    {
+      "name": "Hot Peach Gum Snow Pear Oolong Tea",
+      "slug": "hot-peach-gum-snow-pear-oolong-tea-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 7.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 250,
+        "pear": 100,
+        "cookedPeachGum": 40,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "166.000",
+      "caloriesPer100ml": "33",
+      "caloriesM": "166",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "108",
+        "232"
+      ],
+      "notes": null,
+      "recordId": "recK2eR6bLbGW7NR5"
+    },
+    {
+      "name": "Peach Gum Snow Pear Coconut Milk",
+      "slug": "peach-gum-snow-pear-coconut-milk-rb-tea",
+      "category": "Peach Gum Series",
+      "prices": {
+        "M": 7.2,
+        "L": 8.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "coconutMilk": 160,
+        "pear": 100,
+        "cookedPeachGum": 40,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "405.00",
+      "caloriesPer100ml": "81",
+      "caloriesM": "405",
+      "caloriesL": "567",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "263",
+        "567"
+      ],
+      "notes": null,
+      "recordId": "rec2in733i7BBBkx3"
+    },
+    {
+      "name": "Hot Peach Gum Snow Pear Coconut Milk",
+      "slug": "hot-peach-gum-snow-pear-coconut-milk-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 7.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "coconutMilk": 160,
+        "pear": 100,
+        "cookedPeachGum": 40,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "405.00",
+      "caloriesPer100ml": "81",
+      "caloriesM": "405",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "263",
+        "567"
+      ],
+      "notes": null,
+      "recordId": "recPqg5sD0bj8lhfj"
+    },
+    {
+      "name": "Peach Gum Snow Brew",
+      "slug": "peach-gum-snow-brew-rb-tea",
+      "category": "Peach Gum Series",
+      "prices": {
+        "M": 7.2,
+        "L": 8.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "pear": 120,
+        "cookedPeachGum": 50,
+        "sugar": 30
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "198.40",
+      "caloriesPer100ml": "40",
+      "caloriesM": "198",
+      "caloriesL": "278",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "129",
+        "278"
+      ],
+      "notes": null,
+      "recordId": "recebTj275UJ9o8bu"
+    },
+    {
+      "name": "Hot Peach Gum Snow Brew",
+      "slug": "hot-peach-gum-snow-brew-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 7.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "pear": 120,
+        "cookedPeachGum": 50,
+        "sugar": 30
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "198.40",
+      "caloriesPer100ml": "40",
+      "caloriesM": "198",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "129",
+        "278"
+      ],
+      "notes": null,
+      "recordId": "recSD1JqUQImSqaBn"
+    },
+    {
+      "name": "Lustre of Golden Matcha",
+      "slug": "lustre-of-golden-matcha-rb-tea",
+      "category": "Seasonal Drinks",
+      "prices": {
+        "M": 8.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "milk": 230,
+        "matcha": 4,
+        "sugar": 25,
+        "cream": 30,
+        "jelly": 40
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "388.920",
+      "caloriesPer100ml": "78",
+      "caloriesM": "389",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "253",
+        "544"
+      ],
+      "notes": "Standard sweetened preparation; recipe reconstructed from product name/photo, all ingredient portions are assumptions. Lustre of Golden Matcha topping identity uncertain; generic cream/jelly scenario.",
+      "recordId": "recrnBeYumtdVbcN6"
+    },
+    {
+      "name": "Avocado Strawberry Yogurt Blend",
+      "slug": "avocado-strawberry-yogurt-blend-rb-tea",
+      "category": "Seasonal Drinks",
+      "prices": {
+        "M": 9.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "yogurt": 180,
+        "avocado": 75,
+        "strawberry": 60,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "356.20",
+      "caloriesPer100ml": "71",
+      "caloriesM": "356",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "232",
+        "499"
+      ],
+      "notes": "Standard sweetened preparation; recipe reconstructed from product name/photo, all ingredient portions are assumptions. Lustre of Golden Matcha topping identity uncertain; generic cream/jelly scenario.",
+      "recordId": "recuevNEgkcL0xO6i"
+    },
+    {
+      "name": "Avocado Yogurt with Oatmeal",
+      "slug": "avocado-yogurt-with-oatmeal-rb-tea",
+      "category": "Seasonal Drinks",
+      "prices": {
+        "M": 8.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "yogurt": 180,
+        "avocado": 75,
+        "oatmeal": 15,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "393.85",
+      "caloriesPer100ml": "79",
+      "caloriesM": "394",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "256",
+        "551"
+      ],
+      "notes": "Standard sweetened preparation; recipe reconstructed from product name/photo, all ingredient portions are assumptions. Lustre of Golden Matcha topping identity uncertain; generic cream/jelly scenario.",
+      "recordId": "recpwpIgueyADMlN0"
+    },
+    {
+      "name": "Avocado with Pecan Nuts Smoothie",
+      "slug": "avocado-with-pecan-nuts-smoothie-rb-tea",
+      "category": "Seasonal Drinks",
+      "prices": {
+        "M": 8.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "milk": 180,
+        "avocado": 90,
+        "pecan": 12,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "444.280",
+      "caloriesPer100ml": "89",
+      "caloriesM": "444",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "289",
+        "622"
+      ],
+      "notes": "Standard sweetened preparation; recipe reconstructed from product name/photo, all ingredient portions are assumptions. Lustre of Golden Matcha topping identity uncertain; generic cream/jelly scenario.",
+      "recordId": "recZZ4sy1fIpfJH7V"
+    },
+    {
+      "name": "Holly Matcha",
+      "slug": "holly-matcha-rb-tea",
+      "category": "Seasonal Drinks",
+      "prices": {
+        "M": 7.9,
+        "L": 8.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "milk": 200,
+        "matcha": 4,
+        "strawberry": 60,
+        "sugar": 25,
+        "cream": 30
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "364.560",
+      "caloriesPer100ml": "73",
+      "caloriesM": "365",
+      "caloriesL": "510",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "237",
+        "510"
+      ],
+      "notes": "Standard sweetened preparation; recipe reconstructed from product name/photo, all ingredient portions are assumptions. Lustre of Golden Matcha topping identity uncertain; generic cream/jelly scenario.",
+      "recordId": "recu9YWekJEIAJpWh"
+    },
+    {
+      "name": "Matcha Latte",
+      "slug": "matcha-latte-rb-tea",
+      "category": "Seasonal Drinks",
+      "prices": {
+        "M": 7.1
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "milk": 240,
+        "matcha": 4,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "269.440",
+      "caloriesPer100ml": "54",
+      "caloriesM": "269",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "175",
+        "377"
+      ],
+      "notes": "Standard sweetened preparation; recipe reconstructed from product name/photo, all ingredient portions are assumptions. Lustre of Golden Matcha topping identity uncertain; generic cream/jelly scenario.",
+      "recordId": "recA2WfzuYeulQ9Ol"
+    },
+    {
+      "name": "Berry Cloud",
+      "slug": "berry-cloud-rb-tea",
+      "category": "Seasonal Drinks",
+      "prices": {
+        "M": 7.9,
+        "L": 8.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "milk": 180,
+        "strawberry": 80,
+        "fruitSyrup": 25,
+        "cream": 30,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "387.460",
+      "caloriesPer100ml": "77",
+      "caloriesM": "387",
+      "caloriesL": "542",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "252",
+        "542"
+      ],
+      "notes": "Standard sweetened preparation; recipe reconstructed from product name/photo, all ingredient portions are assumptions. Lustre of Golden Matcha topping identity uncertain; generic cream/jelly scenario.",
+      "recordId": "rec6ps1Mbn9W33VGw"
+    },
+    {
+      "name": "Sparkling Crystal Grapefruit",
+      "slug": "sparkling-crystal-grapefruit-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 7.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "grapefruit": 80,
+        "fruitSyrup": 25,
+        "jelly": 50,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "206.10",
+      "caloriesPer100ml": "41",
+      "caloriesM": "206",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "134",
+        "289"
+      ],
+      "notes": null,
+      "recordId": "recBfQ5E83CBdmOa1"
+    },
+    {
+      "name": "Iced Cocoa Hazelnut Crunch",
+      "slug": "iced-cocoa-hazelnut-crunch-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 6.8
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "milk": 200,
+        "cocoa": 10,
+        "hazelnutSpread": 25,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "367.950",
+      "caloriesPer100ml": "74",
+      "caloriesM": "368",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "239",
+        "515"
+      ],
+      "notes": null,
+      "recordId": "rec8wWMn4u0N1lJpp"
+    },
+    {
+      "name": "Mango Sago Pomelo",
+      "slug": "mango-sago-pomelo-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 8.2,
+        "L": 9.5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "mango": 100,
+        "coconutMilk": 100,
+        "cookedSago": 60,
+        "grapefruit": 40,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "376.60",
+      "caloriesPer100ml": "75",
+      "caloriesM": "377",
+      "caloriesL": "527",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "245",
+        "527"
+      ],
+      "notes": null,
+      "recordId": "recyfxO3vd2iT4oNL"
+    },
+    {
+      "name": "Honey Citron",
+      "slug": "honey-citron-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 5.2,
+        "L": 6.2
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "honey": 25,
+        "citronPreserve": 35
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "163.50",
+      "caloriesPer100ml": "33",
+      "caloriesM": "164",
+      "caloriesL": "229",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "106",
+        "229"
+      ],
+      "notes": null,
+      "recordId": "recySbx9sWY2ItdaD"
+    },
+    {
+      "name": "Grape Ice Blend",
+      "slug": "grape-ice-blend-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 7.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "yogurt": 150,
+        "fruitSyrup": 45,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "290.00",
+      "caloriesPer100ml": "58",
+      "caloriesM": "290",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "189",
+        "406"
+      ],
+      "notes": null,
+      "recordId": "recNLUtvwDgW6OpjE"
+    },
+    {
+      "name": "Mango Ice Blend (Yoghurt Blend)",
+      "slug": "mango-ice-blend-yoghurt-blend-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 7.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "yogurt": 150,
+        "mango": 100,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "257.50",
+      "caloriesPer100ml": "52",
+      "caloriesM": "258",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "167",
+        "361"
+      ],
+      "notes": null,
+      "recordId": "rec0HgVQwXV6MjaWA"
+    },
+    {
+      "name": "Strawberry Ice Blend (Yoghurt Blend)",
+      "slug": "strawberry-ice-blend-yoghurt-blend-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 7.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "yogurt": 150,
+        "strawberry": 100,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "229.50",
+      "caloriesPer100ml": "46",
+      "caloriesM": "230",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "149",
+        "321"
+      ],
+      "notes": null,
+      "recordId": "recWNcpgZZalxkg7q"
+    },
+    {
+      "name": "Mango Avocado Slushie",
+      "slug": "mango-avocado-slushie-rb-tea",
+      "category": "Caffeine Free",
+      "prices": {
+        "M": 9.5
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "avocado": 80,
+        "mango": 100,
+        "milk": 130,
+        "sugar": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "372.760",
+      "caloriesPer100ml": "75",
+      "caloriesM": "373",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "242",
+        "522"
+      ],
+      "notes": null,
+      "recordId": "recBaXgfeLeZvxnKp"
+    },
+    {
+      "name": "Osmanthus Oolong Milk Tea",
+      "slug": "osmanthus-oolong-milk-tea-rb-tea",
+      "category": "Fresh Milk Tea",
+      "prices": {
+        "M": 5.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 200,
+        "milk": 200,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "211.200",
+      "caloriesPer100ml": "42",
+      "caloriesM": "211",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "137",
+        "296"
+      ],
+      "notes": "Catalogue gives no size. Nominal500ml recipe reference assumed; one serving, no unsupported second size.",
+      "recordId": "rec5hLRflUWKXZ8zX"
+    },
+    {
+      "name": "Lychee Rose Milk Tea",
+      "slug": "lychee-rose-milk-tea-rb-tea",
+      "category": "Fresh Milk Tea",
+      "prices": {
+        "M": 5.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 200,
+        "milk": 200,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "211.200",
+      "caloriesPer100ml": "42",
+      "caloriesM": "211",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "137",
+        "296"
+      ],
+      "notes": "Catalogue gives no size. Nominal500ml recipe reference assumed; one serving, no unsupported second size.",
+      "recordId": "recx7ebwAVvoCHYj5"
+    },
+    {
+      "name": "Golden Boba Milk Tea",
+      "slug": "golden-boba-milk-tea-rb-tea",
+      "category": "Milk Tea",
+      "prices": {
+        "M": 4.9,
+        "L": 5.9
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "dryTapioca": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "309.100",
+      "caloriesPer100ml": "62",
+      "caloriesM": "309",
+      "caloriesL": "433",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "201",
+        "433"
+      ],
+      "notes": "Catalogue Golden Boba retained separately from board Pearl Milk Tea: brown-sugar pearls versus golden pearls not established identical.",
+      "recordId": "recr2VLUTworQcxm7"
+    },
+    {
+      "name": "Chocolate Hazelnut Crunch Milk Tea",
+      "slug": "chocolate-hazelnut-crunch-milk-tea-rb-tea",
+      "category": "Milk Tea",
+      "prices": {
+        "M": 6.5,
+        "L": 7.5
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "labels": {
+        "M": "Regular",
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "cocoa": 10,
+        "hazelnutSpread": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "368.100",
+      "caloriesPer100ml": "74",
+      "caloriesM": "368",
+      "caloriesL": "515",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "239",
+        "515"
+      ],
+      "notes": null,
+      "recordId": "rec6bvqwHctF102Am"
+    },
+    {
+      "name": "Baby / Mighty Yuzu Pomelo",
+      "slug": "baby-mighty-yuzu-pomelo-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 6.9,
+        "1L": 7.9
+      },
+      "sizes": [
+        "L",
+        "1L"
+      ],
+      "labels": {
+        "L": "Large",
+        "1L": "XL (1 litre)"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 250,
+        "grapefruit": 60,
+        "citronPreserve": 30,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "181.200",
+      "caloriesPer100ml": "36",
+      "caloriesM": null,
+      "caloriesL": "254",
+      "caloriesOneLitre": "362",
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "118",
+        "254"
+      ],
+      "notes": "MBS Fruit Tea category versus board caffeine-free Yuzu Lemon Pomelo retained as different preparation; nominal tea-based reconstruction, not a published recipe. XL assumed1L by Mighty family analogy.",
+      "recordId": "recfeNkuSWX1bDwuz"
+    },
+    {
+      "name": "Classic Iced Lemon Tea",
+      "slug": "classic-iced-lemon-tea-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 5.8
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 280,
+        "lemon": 30,
+        "sugar": 30
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "129.820",
+      "caloriesPer100ml": "26",
+      "caloriesM": null,
+      "caloriesL": "182",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "84",
+        "182"
+      ],
+      "notes": null,
+      "recordId": "rec8fe51m4lpvTV6e"
+    },
+    {
+      "name": "Zesty Passion Lemon Green Tea",
+      "slug": "zesty-passion-lemon-green-tea-rb-tea",
+      "category": "Fruit Tea",
+      "prices": {
+        "L": 6
+      },
+      "sizes": [
+        "L"
+      ],
+      "labels": {
+        "L": "Large"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 250,
+        "lemon": 30,
+        "fruitSyrup": 35,
+        "sugar": 20
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "177.200",
+      "caloriesPer100ml": "35",
+      "caloriesM": null,
+      "caloriesL": "248",
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "115",
+        "248"
+      ],
+      "notes": null,
+      "recordId": "rectpp3K5OiuBa7gJ"
+    },
+    {
+      "name": "Brown Sugar Latte Brulee",
+      "slug": "brown-sugar-latte-brulee-rb-tea",
+      "category": "Coffee",
+      "prices": {
+        "M": 7.5
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "coffee": 60,
+        "milk": 220,
+        "sugar": 35,
+        "cheeseFoam": 35
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "376.340",
+      "caloriesPer100ml": "75",
+      "caloriesM": "376",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "245",
+        "527"
+      ],
+      "notes": "Catalogue single-size coffee; nominal500ml iced serving reference, fixed60ml espresso scenario. Coconut L w/CofJ expanded as Coconut Latte with Coffee Jelly based on catalogue name/photo.",
+      "recordId": "recfhHEXhPSlbxFCw"
+    },
+    {
+      "name": "Iced Salted Caramel Latte",
+      "slug": "iced-salted-caramel-latte-rb-tea",
+      "category": "Coffee",
+      "prices": {
+        "M": 7.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "coffee": 60,
+        "milk": 220,
+        "caramelSyrup": 35
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "246.840",
+      "caloriesPer100ml": "49",
+      "caloriesM": "247",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "160",
+        "346"
+      ],
+      "notes": "Catalogue single-size coffee; nominal500ml iced serving reference, fixed60ml espresso scenario. Coconut L w/CofJ expanded as Coconut Latte with Coffee Jelly based on catalogue name/photo.",
+      "recordId": "recoRF534QKD4bkHF"
+    },
+    {
+      "name": "Iced Coconut Latte with Coffee Jelly",
+      "slug": "iced-coconut-latte-with-coffee-jelly-rb-tea",
+      "category": "Coffee",
+      "prices": {
+        "M": 7.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "coffee": 60,
+        "coconutMilk": 180,
+        "sugar": 25,
+        "jelly": 50
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "405.40",
+      "caloriesPer100ml": "81",
+      "caloriesM": "405",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "264",
+        "568"
+      ],
+      "notes": "Catalogue single-size coffee; nominal500ml iced serving reference, fixed60ml espresso scenario. Coconut L w/CofJ expanded as Coconut Latte with Coffee Jelly based on catalogue name/photo.",
+      "recordId": "rectq5vL1mWDHmgay"
+    },
+    {
+      "name": "Iced Americano",
+      "slug": "iced-americano-rb-tea",
+      "category": "Coffee",
+      "prices": {
+        "M": 5.8
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "coffee": 60
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "5.40",
+      "caloriesPer100ml": "1",
+      "caloriesM": "5",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "4",
+        "8"
+      ],
+      "notes": "Catalogue single-size coffee; nominal500ml iced serving reference, fixed60ml espresso scenario. Coconut L w/CofJ expanded as Coconut Latte with Coffee Jelly based on catalogue name/photo.",
+      "recordId": "recdFVnjGVk6wRKKp"
+    },
+    {
+      "name": "Iced Grapefruit Americano",
+      "slug": "iced-grapefruit-americano-rb-tea",
+      "category": "Coffee",
+      "prices": {
+        "M": 6.5
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "coffee": 60,
+        "grapefruit": 100,
+        "fruitSyrup": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "109.90",
+      "caloriesPer100ml": "22",
+      "caloriesM": "110",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "71",
+        "154"
+      ],
+      "notes": "Catalogue single-size coffee; nominal500ml iced serving reference, fixed60ml espresso scenario. Coconut L w/CofJ expanded as Coconut Latte with Coffee Jelly based on catalogue name/photo.",
+      "recordId": "recY6uYSeptovLJTo"
+    },
+    {
+      "name": "Iced Orange Caramel Americano",
+      "slug": "iced-orange-caramel-americano-rb-tea",
+      "category": "Coffee",
+      "prices": {
+        "M": 6.5
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Serving"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "coffee": 60,
+        "orange": 100,
+        "caramelSyrup": 25
+      },
+      "referenceMl": 500,
+      "rawReferenceKcal": "122.40",
+      "caloriesPer100ml": "24",
+      "caloriesM": "122",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "80",
+        "171"
+      ],
+      "notes": "Catalogue single-size coffee; nominal500ml iced serving reference, fixed60ml espresso scenario. Coconut L w/CofJ expanded as Coconut Latte with Coffee Jelly based on catalogue name/photo.",
+      "recordId": "recVCVUAToCHVmTGd"
+    },
+    {
+      "name": "Hot Brown Sugar Boba Fresh Milk",
+      "slug": "hot-brown-sugar-boba-fresh-milk-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 5.6
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "milk": 280,
+        "sugar": 35,
+        "dryTapioca": 22
+      },
+      "referenceMl": 400,
+      "rawReferenceKcal": "401.320",
+      "caloriesPer100ml": "100",
+      "caloriesM": "401",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "261",
+        "562"
+      ],
+      "notes": "Regular hot reference400ml assumed, distinct from iced recipe. No hot size or price inferred from cold board.",
+      "recordId": "recIFnIbOxc1nzN3l"
+    },
+    {
+      "name": "Hot Brown Sugar Boba Milk Tea",
+      "slug": "hot-brown-sugar-boba-milk-tea-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 5.3
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 200,
+        "creamer": 28,
+        "sugar": 35,
+        "dryTapioca": 22
+      },
+      "referenceMl": 400,
+      "rawReferenceKcal": "372.440",
+      "caloriesPer100ml": "93",
+      "caloriesM": "372",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "242",
+        "521"
+      ],
+      "notes": "Regular hot reference400ml assumed, distinct from iced recipe. No hot size or price inferred from cold board.",
+      "recordId": "recnitdwxxYTAf3lb"
+    },
+    {
+      "name": "Hot Honey Citron",
+      "slug": "hot-honey-citron-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 5.2
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "honey": 25,
+        "citronPreserve": 35
+      },
+      "referenceMl": 400,
+      "rawReferenceKcal": "163.50",
+      "caloriesPer100ml": "41",
+      "caloriesM": "164",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "106",
+        "229"
+      ],
+      "notes": "Regular hot reference400ml assumed, distinct from iced recipe. No hot size or price inferred from cold board.",
+      "recordId": "rec1Uy6R88GdxtYQG"
+    },
+    {
+      "name": "Hot Classic Milk Tea",
+      "slug": "hot-classic-milk-tea-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 4.3
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25
+      },
+      "referenceMl": 400,
+      "rawReferenceKcal": "237.500",
+      "caloriesPer100ml": "59",
+      "caloriesM": "238",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "154",
+        "333"
+      ],
+      "notes": "Regular hot reference400ml assumed, distinct from iced recipe. No hot size or price inferred from cold board.",
+      "recordId": "recAdvHx4ODO4I0c6"
+    },
+    {
+      "name": "Hot Golden Boba Milk Tea",
+      "slug": "hot-golden-boba-milk-tea-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 4.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 25,
+        "dryTapioca": 20
+      },
+      "referenceMl": 400,
+      "rawReferenceKcal": "309.100",
+      "caloriesPer100ml": "77",
+      "caloriesM": "309",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "201",
+        "433"
+      ],
+      "notes": "Regular hot reference400ml assumed, distinct from iced recipe. No hot size or price inferred from cold board.",
+      "recordId": "receMAVDJojykbxmV"
+    },
+    {
+      "name": "Hot Jasmine Green Tea",
+      "slug": "hot-jasmine-green-tea-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 3.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 400,
+        "sugar": 20
+      },
+      "referenceMl": 400,
+      "rawReferenceKcal": "81.600",
+      "caloriesPer100ml": "20",
+      "caloriesM": "82",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "53",
+        "114"
+      ],
+      "notes": "Regular hot reference400ml assumed, distinct from iced recipe. No hot size or price inferred from cold board.",
+      "recordId": "recBWEG4i9unmOciR"
+    },
+    {
+      "name": "Hot Peach Oolong Tea",
+      "slug": "hot-peach-oolong-tea-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 3.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 400,
+        "sugar": 20
+      },
+      "referenceMl": 400,
+      "rawReferenceKcal": "81.600",
+      "caloriesPer100ml": "20",
+      "caloriesM": "82",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "53",
+        "114"
+      ],
+      "notes": "Regular hot reference400ml assumed, distinct from iced recipe. No hot size or price inferred from cold board.",
+      "recordId": "recFxE7cFgZG7KDnr"
+    },
+    {
+      "name": "Hot Da Hong Pao Tea",
+      "slug": "hot-da-hong-pao-tea-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 4.5
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "tea": 400,
+        "sugar": 20
+      },
+      "referenceMl": 400,
+      "rawReferenceKcal": "81.600",
+      "caloriesPer100ml": "20",
+      "caloriesM": "82",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "53",
+        "114"
+      ],
+      "notes": "Regular hot reference400ml assumed, distinct from iced recipe. No hot size or price inferred from cold board.",
+      "recordId": "recvPHhNuiXwRm6VL"
+    },
+    {
+      "name": "Hot Coconut Latte",
+      "slug": "hot-coconut-latte-rb-tea",
+      "category": "Hot Drinks",
+      "prices": {
+        "M": 4.9
+      },
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Hot"
+      },
+      "grade": null,
+      "description": null,
+      "source": "official-mbs-catalogue",
+      "recipe": {
+        "coffee": 60,
+        "coconutMilk": 180,
+        "sugar": 20
+      },
+      "referenceMl": 400,
+      "rawReferenceKcal": "355.40",
+      "caloriesPer100ml": "89",
+      "caloriesM": "355",
+      "caloriesL": null,
+      "caloriesOneLitre": null,
+      "basis": "estimated",
+      "sensitivityReferenceKcal": [
+        "231",
+        "498"
+      ],
+      "notes": "Regular hot reference400ml assumed, distinct from iced recipe. No hot size or price inferred from cold board.",
+      "recordId": "rechHsCklUI3M94IY"
+    }
+  ],
+  "verification": {
+    "airtable": "77 records read back; every imported field, price, calorie, category and brand link exactly matched the import manifest. No prior target-brand drinks or conflicting target slugs existed.",
+    "arithmetic": "Independent Decimal recalculation passed for all77 drinks and108 servings, including XL from unrounded energy. No unofficial grades or badges inferred.",
+    "logo": "Official website original944x200px logo inspected; full logo fitted onto white640x640 losslessWebP; public R2 URL returned200 image/webp.",
+    "tests": "77/77 tests passed, including sold-size/missing-price/zero/hot/XL regression cases.",
+    "build": "npm run build:verify passed;5,168 generated pages; strict internal link audit0 broken links,0 noncanonical links,0 noncanonical URL references.",
+    "builtContent": "Menu and every77 drink page independently compared with108 price/calorie serving entries; exact H1/H2,77 unique canonical drink links,XL per-serving totals and source-note suppression verified. Menu hub and brand link verified.",
+    "layout": "Local desktop1440px and mobile390px inspected; logo loaded, no page overflow,11 horizontally scrolling table regions keyboard-focusable.",
+    "graph": "graphify update . completed; generated graph kept out of commit."
+  }
+}

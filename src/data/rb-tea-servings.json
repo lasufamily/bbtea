@@ -1,0 +1,686 @@
+{
+  "peach-oolong-milk-tea-blush-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "jasmine-green-milk-tea-spring-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "da-hong-pao-milk-tea-dusk-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "classic-milk-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "pearl-milk-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "hershey-s-chocolate-milk-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "wintermelon-milk-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "all-in-green-milk-tea-rb-tea": {
+    "sizes": [
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "L": "Large",
+      "1L": "XL (1 litre)"
+    },
+    "caloriesOneLitre": "633"
+  },
+  "all-in-peach-oolong-milk-tea-rb-tea": {
+    "sizes": [
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "L": "Large",
+      "1L": "XL (1 litre)"
+    },
+    "caloriesOneLitre": "633"
+  },
+  "all-in-da-hong-pao-milk-tea-rb-tea": {
+    "sizes": [
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "L": "Large",
+      "1L": "XL (1 litre)"
+    },
+    "caloriesOneLitre": "633"
+  },
+  "brown-sugar-boba-milk-with-cheese-brulee-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "brown-sugar-boba-fresh-milk-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "brown-sugar-boba-milk-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "baby-mighty-luffy-rb-tea": {
+    "sizes": [
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "L": "Large",
+      "1L": "XL (1 litre)"
+    },
+    "caloriesOneLitre": "284"
+  },
+  "baby-mighty-berries-rb-tea": {
+    "sizes": [
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "L": "Large",
+      "1L": "XL (1 litre)"
+    },
+    "caloriesOneLitre": "313"
+  },
+  "peachy-crystal-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "passion-crystal-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "grape-crystal-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "lychee-crystal-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "strawberry-crystal-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "mango-crystal-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "zesty-pomelo-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "watermelon-crush-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "honey-yuzu-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "sparkling-aloe-berries-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "sparkling-crystal-lemon-yuzu-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "yuzu-lemon-pomelo-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "grape-yogi-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "mango-yogi-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "strawberry-yogi-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "jasmine-green-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "peach-oolong-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "da-hong-pao-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "wintermelon-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "peach-gum-snow-pear-oolong-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "hot-peach-gum-snow-pear-oolong-tea-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "peach-gum-snow-pear-coconut-milk-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "hot-peach-gum-snow-pear-coconut-milk-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "peach-gum-snow-brew-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "hot-peach-gum-snow-brew-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "lustre-of-golden-matcha-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "avocado-strawberry-yogurt-blend-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "avocado-yogurt-with-oatmeal-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "avocado-with-pecan-nuts-smoothie-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "holly-matcha-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "matcha-latte-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "berry-cloud-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "sparkling-crystal-grapefruit-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "iced-cocoa-hazelnut-crunch-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "mango-sago-pomelo-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "honey-citron-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "grape-ice-blend-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "mango-ice-blend-yoghurt-blend-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "strawberry-ice-blend-yoghurt-blend-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "mango-avocado-slushie-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "osmanthus-oolong-milk-tea-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "lychee-rose-milk-tea-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "golden-boba-milk-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "chocolate-hazelnut-crunch-milk-tea-rb-tea": {
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "labels": {
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "baby-mighty-yuzu-pomelo-rb-tea": {
+    "sizes": [
+      "L",
+      "1L"
+    ],
+    "labels": {
+      "L": "Large",
+      "1L": "XL (1 litre)"
+    },
+    "caloriesOneLitre": "362"
+  },
+  "classic-iced-lemon-tea-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "zesty-passion-lemon-green-tea-rb-tea": {
+    "sizes": [
+      "L"
+    ],
+    "labels": {
+      "L": "Large"
+    }
+  },
+  "brown-sugar-latte-brulee-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "iced-salted-caramel-latte-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "iced-coconut-latte-with-coffee-jelly-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "iced-americano-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "iced-grapefruit-americano-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "iced-orange-caramel-americano-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Serving"
+    }
+  },
+  "hot-brown-sugar-boba-fresh-milk-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "hot-brown-sugar-boba-milk-tea-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "hot-honey-citron-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "hot-classic-milk-tea-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "hot-golden-boba-milk-tea-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "hot-jasmine-green-tea-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "hot-peach-oolong-tea-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "hot-da-hong-pao-tea-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  },
+  "hot-coconut-latte-rb-tea": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Hot"
+    }
+  }
+}

@@ -57,3 +57,20 @@ test('small-cup static redirects precede wildcard rules in the deployment file',
     }
   }
 });
+
+test('R&B serving rows retain sold sizes with missing prices and keep XL separate from large', () => {
+  assert.equal(typeof servings.menuServingPrices, 'function');
+  const rows = servings.menuServingPrices({ priceM: 0, priceL: undefined, priceOneLitre: 6.9 }, {
+    sizes: ['M', 'L', '1L'], labels: { M: 'Regular', L: 'Large', '1L': 'XL (1 litre)' },
+  });
+  assert.deepEqual(rows, [
+    { label: 'Regular', value: 0 }, { label: 'Large', value: undefined }, { label: 'XL (1 litre)', value: 6.9 },
+  ]);
+});
+
+test('single hot and unlabelled servings do not invent other cup sizes', () => {
+  assert.equal(typeof servings.menuServingPrices, 'function');
+  const values = { priceM: 5.6, priceL: 6.6 };
+  assert.deepEqual(servings.menuServingPrices(values, { sizes: ['M'], labels: { M: 'Hot' } }), [{ label: 'Hot', value: 5.6 }]);
+  assert.deepEqual(servings.menuServingPrices(values, { sizes: ['M'], labels: { M: 'Serving' } }), [{ label: 'Serving', value: 5.6 }]);
+});
