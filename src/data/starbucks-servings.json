@@ -1,0 +1,1468 @@
+{
+  "starbucks-iced-low-fat-matcha-latte-less-sweet": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-oatmilk-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "127"
+  },
+  "starbucks-low-fat-vanilla-latte-less-sweet": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "125"
+  },
+  "starbucks-low-fat-cappuccino": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "104"
+  },
+  "starbucks-low-fat-caramel-macchiato-less-sweet": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "153"
+  },
+  "starbucks-iced-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-low-fat-vanilla-latte-less-sweet": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-low-fat-caffe-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "104"
+  },
+  "starbucks-iced-low-fat-caramel-macchiato-less-sweet": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-low-fat-matcha-latte-less-sweet": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "132"
+  },
+  "starbucks-iced-toffee-nut-crunch-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-peppermint-mocha": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-chocolate-cold-foam-peppermint-iced-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-toffee-nut-crunch-coffee-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-peppermint-mocha-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-toffee-nut-crunch-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "224"
+  },
+  "starbucks-toffee-nut-cold-foam-iced-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-peppermint-mocha": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "290"
+  },
+  "starbucks-double-strength-low-fat-latte": {
+    "sizes": [
+      "S"
+    ],
+    "labels": {
+      "S": "Short"
+    },
+    "shortCalories": null
+  },
+  "starbucks-ristretto-bianco": {
+    "sizes": [
+      "S"
+    ],
+    "labels": {
+      "S": "Short"
+    },
+    "shortCalories": null
+  },
+  "starbucks-double-strength-hazelnut-latte-less-sweet": {
+    "sizes": [
+      "S"
+    ],
+    "labels": {
+      "S": "Short"
+    },
+    "shortCalories": null
+  },
+  "starbucks-espresso": {
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "labels": {
+      "S": "Solo",
+      "M": "Doppio"
+    },
+    "shortCalories": null
+  },
+  "starbucks-caffe-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "144"
+  },
+  "starbucks-white-chocolate-mocha": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "281"
+  },
+  "starbucks-double-strength-oatmilk-latte": {
+    "sizes": [
+      "S"
+    ],
+    "labels": {
+      "S": "Short"
+    },
+    "shortCalories": null
+  },
+  "starbucks-double-strength-caffe-latte": {
+    "sizes": [
+      "S"
+    ],
+    "labels": {
+      "S": "Short"
+    },
+    "shortCalories": null
+  },
+  "starbucks-flat-white": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "139"
+  },
+  "starbucks-vanilla-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "172"
+  },
+  "starbucks-caramel-macchiato": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "179"
+  },
+  "starbucks-caffe-americano": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "5"
+  },
+  "starbucks-cappuccino": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "146"
+  },
+  "starbucks-caffe-mocha": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "222"
+  },
+  "starbucks-salted-caramel-oatmilk-iced-shaken-latte-less-sweet": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-vanilla-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-cappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-pistachio-oatmilk-iced-shaken-latte-less-sweet": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-caramel-macchiato": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-yuzu-aerocanotm": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-aerocanotm": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-vanilla-oatmilk-iced-shaken-latte-less-sweet": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-hojicha-cold-foam-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-caffe-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-white-chocolate-mocha": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-caramel-cold-foam-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-mocha": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-frozen-strawberry-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-hazelnut-cold-foam-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-freshly-brewed-coffee": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "5"
+  },
+  "starbucks-cold-brew": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-frozen-yuzu-cold-brew": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-vanilla-sweet-cream-cold-brew": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-nitro-sweet-cream-cold-brew": {
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande"
+    },
+    "shortCalories": null
+  },
+  "starbucks-nitro-cold-brew": {
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande"
+    },
+    "shortCalories": null
+  },
+  "starbucks-chocolate-chip-creme-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-dark-mocha-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-vanilla-creme-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-mango-passion-fruit-blended-juice-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-java-chip-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-matcha-creme-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-caramel-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-mocha-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-yuan-yang-coffee-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-caramel-macchiato-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-hojicha-tea-creme-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-raspberry-black-currant-blended-juice-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-white-chocolate-mocha-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-espresso-frappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-chocolate-cream-protein-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-vanilla-cream-protein-low-fat-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-vanilla-cream-protein-matcha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-vanilla-cream-protein-low-fat-matcha-latte-not-sweet": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-vanilla-cream-protein-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-english-breakfast-tea-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "116"
+  },
+  "starbucks-earl-grey-tea-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "106"
+  },
+  "starbucks-hojicha-tea-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "196"
+  },
+  "starbucks-matcha-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "179"
+  },
+  "starbucks-chai-tea-latte": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "137"
+  },
+  "starbucks-iced-hojicha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-matcha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-frozen-strawberry-black-tea": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-chai-tea-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-strawberry-matcha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-pistachio-oatmilk-matcha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-coconut-hojicha": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-strawberry-hojicha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-shaken-hibiscus-tea-with-pomegranate-pearls": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-yuzu-oolong-tea": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-shaken-strawberry-oolong-lemonade": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-shaken-black-tea-lemonade": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-shaken-zen-clouds-oolong-lemonade": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-shaken-strawberry-black-tea-lemonade": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-iced-shaken-hibiscus-tea-lemonade": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-emperor-s-clouds-misttm-tea": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "2"
+  },
+  "starbucks-earl-grey-tea": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "5"
+  },
+  "starbucks-youthberrytm-tea": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "7"
+  },
+  "starbucks-mint-blend-tea": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "2"
+  },
+  "starbucks-chamomile-tea": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "2"
+  },
+  "starbucks-chai-tea": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "2"
+  },
+  "starbucks-zen-clouds-oolong-tea": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "7"
+  },
+  "starbucks-english-breakfast-tea": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "5"
+  },
+  "starbucks-frozen-pink-drink-with-strawberry-acai": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-dragon-drink-with-mango-dragonfruit": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-mango-dragonfruit-with-lemonade": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-pink-drink-with-strawberry-acai": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-strawberry-acai-with-lemonade": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-frozen-mango-dragonfruit-with-lemonade": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-frozen-strawberry-acai-with-lemonade": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-frozen-dragon-drink-with-mango-dragonfruit": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  },
+  "starbucks-signature-hot-chocolate": {
+    "sizes": [
+      "Q",
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti",
+      "Q": "Short"
+    },
+    "shortCalories": "288"
+  },
+  "starbucks-signature-iced-chocolate": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Tall",
+      "M": "Grande",
+      "L": "Venti"
+    },
+    "shortCalories": null
+  }
+}

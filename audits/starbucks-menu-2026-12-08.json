@@ -1,0 +1,5853 @@
+{
+  "requestId": "starbucks-menu-2026-12-08-01a25517-0de4-7d10-886a-eef4e9dd25a7",
+  "checkedOn": "2026-12-08",
+  "brandId": "recLS04n212B6g7Zv",
+  "sources": {
+    "menu": "https://www.starbucks.com.sg/menu/beverages/",
+    "sizes": "https://www.starbucks.com.sg/frequently-asked-questions-in-our-stores",
+    "sizesConflict": "Mobile Order FAQ says 354ml Tall; in-store FAQ says355ml. Selected355ml; <=1kcal rounding effect for most recipes.",
+    "retail": [
+      "https://plazasing.com/shop/starbucks-plaza-singapura",
+      "https://changicitypoint.com/shop/starbucks-changi-city-point",
+      "https://www.sgmenuguide.com/starbucks-menu-singapore/",
+      "https://menussingapore.com/starbucks-menu/"
+    ],
+    "sizeExceptions": [
+      "https://newonthemenu.com/starbucks-singapore-menu/",
+      "https://www.starbucks.com/menu/product/2121912/iced",
+      "https://operalane.ie/news/new-year-begins-in-starbucks-opera-lane/"
+    ],
+    "documentDates": "Official product pages and menu have no publication date; current availability checked2026-12-08. Retail photos undated; guides claim October2026."
+  },
+  "research": {
+    "coverage": "110 unique product URLs on official All Beverages page; repeated category placements deduplicated. Includes current seasonal, Better Options and Protein Options. No food or customisations as separate drinks. General Singapore cup sizes used; Double Strength and Ristretto use Short, Espresso Solo/Doppio nominal30/60ml, Nitro Tall/Grande. Specialty size exceptions supported by Singapore guide and foreign brand comparator, not a verified Singapore ordering configuration; local store availability can differ.",
+    "prices": "Official product pages have no retail prices. Official pickup ordering requires mobile app. Actively searched local retail guides and photographed Singapore boards. Plaza photo visibly shows older menu items and lacks capture date; no current date can be established. Changi and Plaza extracted menus conflict. SGMenuGuide prose says latte about6.50 but table says5.50; prices labelled approximate and mix delivery. MenusSingapore image contains conflicting latte7.10/7.50 entries and unspecified sizes. Rejected as current size-specific retail evidence. All price currency fields blank; every supported serving displays ASCII hyphen. No delivery/promotional prices substituted.",
+    "nutrition": "109 matching official Singapore per100ml values preserved including zero and84.0 precision. Chamomile researched through official page and herbal tea comparators; use1kcal/100ml central estimate from matching unsweetened herbal category. No Nutri-Grade or certification inferred from energy."
+  },
+  "method": {
+    "status": "ANALYZED; deterministic serving estimates",
+    "formula": "cup kcal = official kcal/100ml * nominal cup ml * liquidFraction /100; ROUND_HALF_UP whole kcal. Official per100ml remains on pre-ice preparation basis; no alteration to that published field.",
+    "ice": "Official footnote says default preparation before addition of ice. Iced unblended drinks use assumed65% liquid fill, sensitivity50%-80%. Frozen/blended recipes use full cup nominal volume, assuming published blended concentration describes finished blend; uncertainty20% for composition/aeration. Nitro served without ice: full nominal cup. No official size-specific recipe supplied; scale one concentration. These are serving estimates, not measured Starbucks cup totals.",
+    "uncertainty": "Frozen/hot/espresso sensitivity80%-120% central volumes; cold unblended50%-80% cup as liquid. Recipe changes, foam, whipping/toppings, size-specific espresso/syrup counts and local cups may fall outside. Chamomile energy plausible0-2kcal/100ml. Scenarios are not confidence intervals.",
+    "sampleSize": "0 drinks measured; no inferential sample size, p-value or confidence interval applies.",
+    "arsReview": "11/11 fallacies reviewed: Simpson, ecological, Berkson, collider, base rate, regression-to-mean, survivorship, look-elsewhere, forking paths, causal attribution, reverse causality. No group, diagnostic or causal inference. Coverage tied to official menu; estimation choices and sensitivities retained for reproducibility.",
+    "humanizer": "Final Humanizer review completed2026-12-08: all110 official drink names,13 category names, serving and nutrition labels, logo alt, menu heading and inherited metadata reviewed. Factual official names retained; no promotional descriptions, unsupported claims, source notes or estimate explanations added to public pages."
+  },
+  "drinks": [
+    {
+      "name": "Iced Low-fat Matcha Latte (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/iced-low-fat-matcha-latte-less-sweet",
+      "category": "Better Options",
+      "slug": "starbucks-iced-low-fat-matcha-latte-less-sweet",
+      "sourceFile": "product-000.html",
+      "sourceSha256": "ff8f0f6a08dfc5ad7db83b18c1d78025d992a2839febcca616825c500d25ea09",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "55",
+      "calories": {
+        "S": "127",
+        "M": "169",
+        "L": "211"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "98",
+          "156"
+        ],
+        "M": [
+          "130",
+          "208"
+        ],
+        "L": [
+          "163",
+          "260"
+        ]
+      }
+    },
+    {
+      "name": "Oatmilk Latte",
+      "url": "https://www.starbucks.com.sg/oatmilk-latte",
+      "category": "Better Options",
+      "slug": "starbucks-oatmilk-latte",
+      "sourceFile": "product-001.html",
+      "sourceSha256": "268feb298c4cfaae24530b55bf05fe661adf7b896e0aa2cbe63e80fa9da40f39",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "54",
+      "calories": {
+        "Q": "127",
+        "S": "192",
+        "M": "255",
+        "L": "319"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "102",
+          "153"
+        ],
+        "S": [
+          "153",
+          "230"
+        ],
+        "M": [
+          "204",
+          "307"
+        ],
+        "L": [
+          "255",
+          "383"
+        ]
+      }
+    },
+    {
+      "name": "Low-fat Vanilla Latte (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/low-fat-vanilla-latte-less-sweet",
+      "category": "Better Options",
+      "slug": "starbucks-low-fat-vanilla-latte-less-sweet",
+      "sourceFile": "product-002.html",
+      "sourceSha256": "d57108ab191f8d07562a4acae3cd7c6bb624a6bca2767f7a9611b7a83afaaea5",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "53",
+      "calories": {
+        "Q": "125",
+        "S": "188",
+        "M": "251",
+        "L": "313"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "100",
+          "150"
+        ],
+        "S": [
+          "151",
+          "226"
+        ],
+        "M": [
+          "201",
+          "301"
+        ],
+        "L": [
+          "251",
+          "376"
+        ]
+      }
+    },
+    {
+      "name": "Low-fat Cappuccino",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/low-fat-cappuccino",
+      "category": "Better Options",
+      "slug": "starbucks-low-fat-cappuccino",
+      "sourceFile": "product-003.html",
+      "sourceSha256": "4b46a477b734dd585abe4701414ffdb306d2b28b92e75b56c0fc55cbc20f93fa",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "44",
+      "calories": {
+        "Q": "104",
+        "S": "156",
+        "M": "208",
+        "L": "260"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "83",
+          "125"
+        ],
+        "S": [
+          "125",
+          "187"
+        ],
+        "M": [
+          "166",
+          "250"
+        ],
+        "L": [
+          "208",
+          "312"
+        ]
+      }
+    },
+    {
+      "name": "Low-fat Caramel Macchiato (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/low-fat-caramel-macchiato-less-sweet",
+      "category": "Better Options",
+      "slug": "starbucks-low-fat-caramel-macchiato-less-sweet",
+      "sourceFile": "product-004.html",
+      "sourceSha256": "e47c6b1d940ec0ded1adcc637cb4f5f61dcbe12d804e55f1c1facf4199ef2357",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "65",
+      "calories": {
+        "Q": "153",
+        "S": "231",
+        "M": "307",
+        "L": "384"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "123",
+          "184"
+        ],
+        "S": [
+          "185",
+          "277"
+        ],
+        "M": [
+          "246",
+          "369"
+        ],
+        "L": [
+          "307",
+          "461"
+        ]
+      }
+    },
+    {
+      "name": "Iced Americano",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-americano",
+      "category": "Better Options",
+      "slug": "starbucks-iced-americano",
+      "sourceFile": "product-005.html",
+      "sourceSha256": "047ef862bbc910f5399306d6d88d4a2c4a0e7f8c734a226169f66fcec22ddfc1",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "3",
+      "calories": {
+        "S": "7",
+        "M": "9",
+        "L": "12"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "5",
+          "9"
+        ],
+        "M": [
+          "7",
+          "11"
+        ],
+        "L": [
+          "9",
+          "14"
+        ]
+      }
+    },
+    {
+      "name": "Iced Low-fat Vanilla Latte (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/iced-low-fat-vanilla-latte-less-sweet",
+      "category": "Better Options",
+      "slug": "starbucks-iced-low-fat-vanilla-latte-less-sweet",
+      "sourceFile": "product-006.html",
+      "sourceSha256": "51fe244de7cbb7e1c96f3d9ad001f1cefb4274d59f7c4e6320a98a72463e4c3b",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "55",
+      "calories": {
+        "S": "127",
+        "M": "169",
+        "L": "211"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "98",
+          "156"
+        ],
+        "M": [
+          "130",
+          "208"
+        ],
+        "L": [
+          "163",
+          "260"
+        ]
+      }
+    },
+    {
+      "name": "Low-fat Caffè Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/low-fat-caffe-latte",
+      "category": "Better Options",
+      "slug": "starbucks-low-fat-caffe-latte",
+      "sourceFile": "product-007.html",
+      "sourceSha256": "812665bad7f23361bbddf29462784c72af95941b8f3db67d5bb7bb67581d6dcc",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "44",
+      "calories": {
+        "Q": "104",
+        "S": "156",
+        "M": "208",
+        "L": "260"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "83",
+          "125"
+        ],
+        "S": [
+          "125",
+          "187"
+        ],
+        "M": [
+          "166",
+          "250"
+        ],
+        "L": [
+          "208",
+          "312"
+        ]
+      }
+    },
+    {
+      "name": "Iced Low-fat Caramel Macchiato (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/iced-low-fat-caramel-macchiato-less-sweet",
+      "category": "Better Options",
+      "slug": "starbucks-iced-low-fat-caramel-macchiato-less-sweet",
+      "sourceFile": "product-008.html",
+      "sourceSha256": "b14934b3ea4e23e2390ecb99769521c0c6ee5a18163e535134fc3501e0d62088",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "60",
+      "calories": {
+        "S": "138",
+        "M": "184",
+        "L": "230"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "107",
+          "170"
+        ],
+        "M": [
+          "142",
+          "227"
+        ],
+        "L": [
+          "177",
+          "284"
+        ]
+      }
+    },
+    {
+      "name": "Low-fat Matcha Latte (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/low-fat-matcha-latte-less-sweet",
+      "category": "Better Options",
+      "slug": "starbucks-low-fat-matcha-latte-less-sweet",
+      "sourceFile": "product-009.html",
+      "sourceSha256": "37c044ed4294d962dc6703576b589fc6b2e5cb7b99cbfd93a3f077186284ccee",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "56",
+      "calories": {
+        "Q": "132",
+        "S": "199",
+        "M": "265",
+        "L": "331"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "106",
+          "159"
+        ],
+        "S": [
+          "159",
+          "239"
+        ],
+        "M": [
+          "212",
+          "318"
+        ],
+        "L": [
+          "265",
+          "397"
+        ]
+      }
+    },
+    {
+      "name": "Iced Toffee Nut Crunch Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/iced-toffee-nut-crunch-latte",
+      "category": "Seasonal",
+      "slug": "starbucks-iced-toffee-nut-crunch-latte",
+      "sourceFile": "product-010.html",
+      "sourceSha256": "217f09c3f733122e173e52d18a33c26d85252ca68e51ece18c35bd90538fc249",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "110",
+      "calories": {
+        "S": "254",
+        "M": "338",
+        "L": "423"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "195",
+          "312"
+        ],
+        "M": [
+          "260",
+          "416"
+        ],
+        "L": [
+          "325",
+          "520"
+        ]
+      }
+    },
+    {
+      "name": "Iced Peppermint Mocha",
+      "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/iced-peppermint-mocha",
+      "category": "Seasonal",
+      "slug": "starbucks-iced-peppermint-mocha",
+      "sourceFile": "product-011.html",
+      "sourceSha256": "898cf69d3b56acd93429994cc13fa3512ca6ae59a70aea508e9c9347616ce52d",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "141",
+      "calories": {
+        "S": "325",
+        "M": "434",
+        "L": "542"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "250",
+          "400"
+        ],
+        "M": [
+          "333",
+          "534"
+        ],
+        "L": [
+          "417",
+          "667"
+        ]
+      }
+    },
+    {
+      "name": "Chocolate Cold Foam Peppermint Iced Americano",
+      "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/chocolate-cold-foam-peppermint-iced-americano",
+      "category": "Seasonal",
+      "slug": "starbucks-chocolate-cold-foam-peppermint-iced-americano",
+      "sourceFile": "product-012.html",
+      "sourceSha256": "2158ebced23a585d4fb67e113c440eca1d8793d46c6f8007cff040d98cf2cfc6",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "76",
+      "calories": {
+        "S": "175",
+        "M": "234",
+        "L": "292"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "135",
+          "216"
+        ],
+        "M": [
+          "180",
+          "288"
+        ],
+        "L": [
+          "225",
+          "359"
+        ]
+      }
+    },
+    {
+      "name": "Toffee Nut Crunch Coffee Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/toffee-nut-crunch-coffee-frappuccino",
+      "category": "Seasonal",
+      "slug": "starbucks-toffee-nut-crunch-coffee-frappuccino",
+      "sourceFile": "product-013.html",
+      "sourceSha256": "2e54bf4c72518d965c622f8ce1657cbb2c9fc907222c2bbfc9b941238786ac80",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "75",
+      "calories": {
+        "S": "266",
+        "M": "355",
+        "L": "443"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "213",
+          "320"
+        ],
+        "M": [
+          "284",
+          "426"
+        ],
+        "L": [
+          "355",
+          "532"
+        ]
+      }
+    },
+    {
+      "name": "Peppermint Mocha Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/peppermint-mocha-coffee-frappuccino",
+      "category": "Seasonal",
+      "slug": "starbucks-peppermint-mocha-frappuccino",
+      "sourceFile": "product-014.html",
+      "sourceSha256": "55c8577b4e689747434fe1e192a87937fc6338caa911e81c9187bca2ead06641",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "91",
+      "calories": {
+        "S": "323",
+        "M": "430",
+        "L": "538"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "258",
+          "388"
+        ],
+        "M": [
+          "344",
+          "517"
+        ],
+        "L": [
+          "430",
+          "645"
+        ]
+      }
+    },
+    {
+      "name": "Toffee Nut Crunch Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/toffee-nut-crunch-latte",
+      "category": "Seasonal",
+      "slug": "starbucks-toffee-nut-crunch-latte",
+      "sourceFile": "product-015.html",
+      "sourceSha256": "406ce65627b38c6b199bc39d7c6eb11d29c6dfc611422dad78628acc035a1947",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "95",
+      "calories": {
+        "Q": "224",
+        "S": "337",
+        "M": "449",
+        "L": "561"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "179",
+          "269"
+        ],
+        "S": [
+          "270",
+          "405"
+        ],
+        "M": [
+          "359",
+          "539"
+        ],
+        "L": [
+          "449",
+          "674"
+        ]
+      }
+    },
+    {
+      "name": "Toffee Nut Cold Foam Iced Americano",
+      "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/toffee-nut-cold-foam-iced-americano",
+      "category": "Seasonal",
+      "slug": "starbucks-toffee-nut-cold-foam-iced-americano",
+      "sourceFile": "product-016.html",
+      "sourceSha256": "25d801f8b7d37bb296cf24f0090b37ffd9f757c72b4777384bda6a002770e591",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "37",
+      "calories": {
+        "S": "85",
+        "M": "114",
+        "L": "142"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "66",
+          "105"
+        ],
+        "M": [
+          "88",
+          "140"
+        ],
+        "L": [
+          "109",
+          "175"
+        ]
+      }
+    },
+    {
+      "name": "Peppermint Mocha",
+      "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/peppermint-mocha",
+      "category": "Seasonal",
+      "slug": "starbucks-peppermint-mocha",
+      "sourceFile": "product-017.html",
+      "sourceSha256": "f0ff5c6684219f1d44731a643fda10053cd94c20f46c3086944ce44ff89e4a39",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "123",
+      "calories": {
+        "Q": "290",
+        "S": "437",
+        "M": "582",
+        "L": "727"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "232",
+          "348"
+        ],
+        "S": [
+          "349",
+          "524"
+        ],
+        "M": [
+          "465",
+          "698"
+        ],
+        "L": [
+          "582",
+          "872"
+        ]
+      }
+    },
+    {
+      "name": "Double Strength Low-Fat Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/double-strength-low-fat-latte",
+      "category": "Hot Coffees",
+      "slug": "starbucks-double-strength-low-fat-latte",
+      "sourceFile": "product-018.html",
+      "sourceSha256": "5c2abdcc73201648fb67e3282300f3583f4b98292bc919ee15b3eef23d40e291",
+      "sizes": [
+        "S"
+      ],
+      "labels": {
+        "S": "Short"
+      },
+      "prices": {
+        "S": null
+      },
+      "caloriesPer100ml": "41",
+      "calories": {
+        "S": "97"
+      },
+      "nominalMl": {
+        "S": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "77",
+          "116"
+        ]
+      }
+    },
+    {
+      "name": "Ristretto Bianco",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/ristretto-bianco",
+      "category": "Hot Coffees",
+      "slug": "starbucks-ristretto-bianco",
+      "sourceFile": "product-019.html",
+      "sourceSha256": "d368c4f5433fbb0864b2b073367512f67e4f4f70c4bd505f7a42ee6897238572",
+      "sizes": [
+        "S"
+      ],
+      "labels": {
+        "S": "Short"
+      },
+      "prices": {
+        "S": null
+      },
+      "caloriesPer100ml": "56",
+      "calories": {
+        "S": "132"
+      },
+      "nominalMl": {
+        "S": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "106",
+          "159"
+        ]
+      }
+    },
+    {
+      "name": "Double Strength Hazelnut Latte (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/double-strength-hazelnut-latte-less-sweet",
+      "category": "Hot Coffees",
+      "slug": "starbucks-double-strength-hazelnut-latte-less-sweet",
+      "sourceFile": "product-020.html",
+      "sourceSha256": "5f381199b80185bffa85c4274a8534001202808bbc2f94e6f834e6848f83b0d4",
+      "sizes": [
+        "S"
+      ],
+      "labels": {
+        "S": "Short"
+      },
+      "prices": {
+        "S": null
+      },
+      "caloriesPer100ml": "66",
+      "calories": {
+        "S": "156"
+      },
+      "nominalMl": {
+        "S": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "125",
+          "187"
+        ]
+      }
+    },
+    {
+      "name": "Espresso",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/espresso",
+      "category": "Hot Coffees",
+      "slug": "starbucks-espresso",
+      "sourceFile": "product-021.html",
+      "sourceSha256": "21670b043de839f1ba28a494fbc841089e47fa56ef3c90c3aebcfafb87522505",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "labels": {
+        "S": "Solo",
+        "M": "Doppio"
+      },
+      "prices": {
+        "S": null,
+        "M": null
+      },
+      "caloriesPer100ml": "18",
+      "calories": {
+        "S": "5",
+        "M": "11"
+      },
+      "nominalMl": {
+        "S": 30,
+        "M": 60
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "4",
+          "6"
+        ],
+        "M": [
+          "9",
+          "13"
+        ]
+      }
+    },
+    {
+      "name": "Caffè Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caffe-latte",
+      "category": "Hot Coffees",
+      "slug": "starbucks-caffe-latte",
+      "sourceFile": "product-022.html",
+      "sourceSha256": "2aae89b539b17f20249a110d8478ddcc256d95b75d3434527db5a803d7050a3d",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "61",
+      "calories": {
+        "Q": "144",
+        "S": "217",
+        "M": "289",
+        "L": "361"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "115",
+          "173"
+        ],
+        "S": [
+          "173",
+          "260"
+        ],
+        "M": [
+          "231",
+          "346"
+        ],
+        "L": [
+          "288",
+          "433"
+        ]
+      }
+    },
+    {
+      "name": "White Chocolate Mocha",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/white-chocolate-mocha",
+      "category": "Hot Coffees",
+      "slug": "starbucks-white-chocolate-mocha",
+      "sourceFile": "product-023.html",
+      "sourceSha256": "aaa0d90099aa0389b811c0afed59dcff0d5399e43808b86c5d5c15f8c33c3f78",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "119",
+      "calories": {
+        "Q": "281",
+        "S": "422",
+        "M": "563",
+        "L": "703"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "225",
+          "337"
+        ],
+        "S": [
+          "338",
+          "507"
+        ],
+        "M": [
+          "450",
+          "675"
+        ],
+        "L": [
+          "563",
+          "844"
+        ]
+      }
+    },
+    {
+      "name": "Double Strength Oatmilk Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/double-strength-oatmilk-latte",
+      "category": "Hot Coffees",
+      "slug": "starbucks-double-strength-oatmilk-latte",
+      "sourceFile": "product-024.html",
+      "sourceSha256": "211f24fef510c0c68b2e7bf65263af6e863fd5a8e6f54ff871e95df2d4bc44f1",
+      "sizes": [
+        "S"
+      ],
+      "labels": {
+        "S": "Short"
+      },
+      "prices": {
+        "S": null
+      },
+      "caloriesPer100ml": "52",
+      "calories": {
+        "S": "123"
+      },
+      "nominalMl": {
+        "S": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "98",
+          "147"
+        ]
+      }
+    },
+    {
+      "name": "Double Strength Caffé Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/double-strength-caffe-latte",
+      "category": "Hot Coffees",
+      "slug": "starbucks-double-strength-caffe-latte",
+      "sourceFile": "product-025.html",
+      "sourceSha256": "e03365c313c18b12b635f07315b00521ad16cb03cdc9c8702827f1d2345708f2",
+      "sizes": [
+        "S"
+      ],
+      "labels": {
+        "S": "Short"
+      },
+      "prices": {
+        "S": null
+      },
+      "caloriesPer100ml": "58",
+      "calories": {
+        "S": "137"
+      },
+      "nominalMl": {
+        "S": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "110",
+          "164"
+        ]
+      }
+    },
+    {
+      "name": "Flat White",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/flat-white",
+      "category": "Hot Coffees",
+      "slug": "starbucks-flat-white",
+      "sourceFile": "product-026.html",
+      "sourceSha256": "a41be6810e0f195a474d24011a536eda1ca20ce316ca7a4331675c6c14c76ec6",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "59",
+      "calories": {
+        "Q": "139",
+        "S": "209",
+        "M": "279",
+        "L": "349"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "111",
+          "167"
+        ],
+        "S": [
+          "168",
+          "251"
+        ],
+        "M": [
+          "223",
+          "335"
+        ],
+        "L": [
+          "279",
+          "418"
+        ]
+      }
+    },
+    {
+      "name": "Vanilla Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/vanilla-latte",
+      "category": "Hot Coffees",
+      "slug": "starbucks-vanilla-latte",
+      "sourceFile": "product-027.html",
+      "sourceSha256": "3ef79eab33bc8d48ef4dcbf28062764b554cb87a503a6ffec58b61da6796ce6b",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "73",
+      "calories": {
+        "Q": "172",
+        "S": "259",
+        "M": "345",
+        "L": "431"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "138",
+          "207"
+        ],
+        "S": [
+          "207",
+          "311"
+        ],
+        "M": [
+          "276",
+          "414"
+        ],
+        "L": [
+          "345",
+          "518"
+        ]
+      }
+    },
+    {
+      "name": "Caramel Macchiato",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caramel-macchiato",
+      "category": "Hot Coffees",
+      "slug": "starbucks-caramel-macchiato",
+      "sourceFile": "product-028.html",
+      "sourceSha256": "efbc7b53a0c1f68eb57de74bed60a3e6a61bab685d5d89afc5f1c4aeb83b9152",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "76",
+      "calories": {
+        "Q": "179",
+        "S": "270",
+        "M": "359",
+        "L": "449"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "143",
+          "215"
+        ],
+        "S": [
+          "216",
+          "324"
+        ],
+        "M": [
+          "288",
+          "431"
+        ],
+        "L": [
+          "359",
+          "539"
+        ]
+      }
+    },
+    {
+      "name": "Caffè Americano",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caffe-americano",
+      "category": "Hot Coffees",
+      "slug": "starbucks-caffe-americano",
+      "sourceFile": "product-029.html",
+      "sourceSha256": "eec2bfbfd2c4bd8aa22ae7c7d2350b4e9a15b04276f5d3264384e70b011817d0",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "2",
+      "calories": {
+        "Q": "5",
+        "S": "7",
+        "M": "9",
+        "L": "12"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "4",
+          "6"
+        ],
+        "S": [
+          "6",
+          "9"
+        ],
+        "M": [
+          "8",
+          "11"
+        ],
+        "L": [
+          "9",
+          "14"
+        ]
+      }
+    },
+    {
+      "name": "Cappuccino",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/cappuccino",
+      "category": "Hot Coffees",
+      "slug": "starbucks-cappuccino",
+      "sourceFile": "product-030.html",
+      "sourceSha256": "ffef913283b7974c5eee2be598290d2d47a95f4b79600b1bd5831c747a52c58a",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "62",
+      "calories": {
+        "Q": "146",
+        "S": "220",
+        "M": "293",
+        "L": "366"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "117",
+          "176"
+        ],
+        "S": [
+          "176",
+          "264"
+        ],
+        "M": [
+          "235",
+          "352"
+        ],
+        "L": [
+          "293",
+          "440"
+        ]
+      }
+    },
+    {
+      "name": "Caffè Mocha",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caffe-mocha",
+      "category": "Hot Coffees",
+      "slug": "starbucks-caffe-mocha",
+      "sourceFile": "product-031.html",
+      "sourceSha256": "6dfa8f02e6f5b465467aebb14fef4bde534904778d84d195185da2d2068345c8",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "94",
+      "calories": {
+        "Q": "222",
+        "S": "334",
+        "M": "445",
+        "L": "556"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "177",
+          "266"
+        ],
+        "S": [
+          "267",
+          "400"
+        ],
+        "M": [
+          "356",
+          "534"
+        ],
+        "L": [
+          "444",
+          "667"
+        ]
+      }
+    },
+    {
+      "name": "Salted Caramel Oatmilk Iced Shaken Latte (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/salted-caramel-oatmilk-iced-shaken-latte-less-sweet",
+      "category": "Iced Coffees",
+      "slug": "starbucks-salted-caramel-oatmilk-iced-shaken-latte-less-sweet",
+      "sourceFile": "product-032.html",
+      "sourceSha256": "f118412ad94445e96c33d2202b38856f72ea1edaf5b1174e49ed1ea78d94f340",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "30",
+      "calories": {
+        "S": "69",
+        "M": "92",
+        "L": "115"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "53",
+          "85"
+        ],
+        "M": [
+          "71",
+          "114"
+        ],
+        "L": [
+          "89",
+          "142"
+        ]
+      }
+    },
+    {
+      "name": "Iced Vanilla Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-vanilla-latte",
+      "category": "Iced Coffees",
+      "slug": "starbucks-iced-vanilla-latte",
+      "sourceFile": "product-033.html",
+      "sourceSha256": "74160697017ded9cadaa1b67591cfeb2e5e54ffc339a7153938c194dbfd8d3db",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "78",
+      "calories": {
+        "S": "180",
+        "M": "240",
+        "L": "300"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "138",
+          "222"
+        ],
+        "M": [
+          "184",
+          "295"
+        ],
+        "L": [
+          "230",
+          "369"
+        ]
+      }
+    },
+    {
+      "name": "Iced Cappuccino",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-cappuccino",
+      "category": "Iced Coffees",
+      "slug": "starbucks-iced-cappuccino",
+      "sourceFile": "product-034.html",
+      "sourceSha256": "e32daa5e3ba2b4ff660f42f239d4ddc2736bdbbdd996467328690704c797eb69",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "60",
+      "calories": {
+        "S": "138",
+        "M": "184",
+        "L": "230"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "107",
+          "170"
+        ],
+        "M": [
+          "142",
+          "227"
+        ],
+        "L": [
+          "177",
+          "284"
+        ]
+      }
+    },
+    {
+      "name": "Pistachio Oatmilk Iced Shaken Latte (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/menu/beverages/pistachio-oatmilk-iced-shaken-latte-less-sweet",
+      "category": "Iced Coffees",
+      "slug": "starbucks-pistachio-oatmilk-iced-shaken-latte-less-sweet",
+      "sourceFile": "product-035.html",
+      "sourceSha256": "e40a4617b951331f75396bf25cfceca57646215f1718baefd29c31bb3cc2c2f4",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "84.0",
+      "calories": {
+        "S": "194",
+        "M": "258",
+        "L": "323"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "149",
+          "239"
+        ],
+        "M": [
+          "199",
+          "318"
+        ],
+        "L": [
+          "248",
+          "397"
+        ]
+      }
+    },
+    {
+      "name": "Iced Caramel Macchiato",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-caramel-macchiato",
+      "category": "Iced Coffees",
+      "slug": "starbucks-iced-caramel-macchiato",
+      "sourceFile": "product-036.html",
+      "sourceSha256": "c9dd21f2b33350b5e84b60566e9064a85fcb0ec11dc6cda51d40fd320252ddd0",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "80",
+      "calories": {
+        "S": "185",
+        "M": "246",
+        "L": "307"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "142",
+          "227"
+        ],
+        "M": [
+          "189",
+          "303"
+        ],
+        "L": [
+          "236",
+          "378"
+        ]
+      }
+    },
+    {
+      "name": "Yuzu Aerocano™",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/yuzu-aerocanotm",
+      "category": "Iced Coffees",
+      "slug": "starbucks-yuzu-aerocanotm",
+      "sourceFile": "product-037.html",
+      "sourceSha256": "ae1a310028968623e8cfdb842dd7d82402ce02bfda83589868beae3617f7e52d",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "39",
+      "calories": {
+        "S": "90",
+        "M": "120",
+        "L": "150"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "69",
+          "111"
+        ],
+        "M": [
+          "92",
+          "148"
+        ],
+        "L": [
+          "115",
+          "184"
+        ]
+      }
+    },
+    {
+      "name": "Aerocano™",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/aerocanotm",
+      "category": "Iced Coffees",
+      "slug": "starbucks-aerocanotm",
+      "sourceFile": "product-038.html",
+      "sourceSha256": "6f4df62635f7a976c68952a049b8dd4831824ae2b69781278a20ac8a1fd10f70",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "4",
+      "calories": {
+        "S": "9",
+        "M": "12",
+        "L": "15"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "7",
+          "11"
+        ],
+        "M": [
+          "9",
+          "15"
+        ],
+        "L": [
+          "12",
+          "19"
+        ]
+      }
+    },
+    {
+      "name": "Vanilla Oatmilk Iced Shaken Latte (Less Sweet)",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/vanilla-oatmilk-iced-shaken-latte-less-sweet",
+      "category": "Iced Coffees",
+      "slug": "starbucks-vanilla-oatmilk-iced-shaken-latte-less-sweet",
+      "sourceFile": "product-039.html",
+      "sourceSha256": "89db0dde3394d83d140ead7c5df870ec426ca0a3fb1e30b380791ca70932278b",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "29",
+      "calories": {
+        "S": "67",
+        "M": "89",
+        "L": "111"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "51",
+          "82"
+        ],
+        "M": [
+          "69",
+          "110"
+        ],
+        "L": [
+          "86",
+          "137"
+        ]
+      }
+    },
+    {
+      "name": "Hojicha Cold Foam Americano",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/hojicha-cold-foam-americano",
+      "category": "Iced Coffees",
+      "slug": "starbucks-hojicha-cold-foam-americano",
+      "sourceFile": "product-040.html",
+      "sourceSha256": "0270f6d4885b946d8f915daaeddb04f53b00594a83e73d48b155301beaba5e9c",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "87",
+      "calories": {
+        "S": "201",
+        "M": "267",
+        "L": "334"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "154",
+          "247"
+        ],
+        "M": [
+          "206",
+          "329"
+        ],
+        "L": [
+          "257",
+          "411"
+        ]
+      }
+    },
+    {
+      "name": "Iced Caffè Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-caffe-latte",
+      "category": "Iced Coffees",
+      "slug": "starbucks-iced-caffe-latte",
+      "sourceFile": "product-041.html",
+      "sourceSha256": "82aadc9b7c2ecca3781dbaf86cc77c795204af1fec1efdc7258d892ca235fc82",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "61",
+      "calories": {
+        "S": "141",
+        "M": "188",
+        "L": "234"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "108",
+          "173"
+        ],
+        "M": [
+          "144",
+          "231"
+        ],
+        "L": [
+          "180",
+          "288"
+        ]
+      }
+    },
+    {
+      "name": "Iced White Chocolate Mocha",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-white-chocolate-mocha",
+      "category": "Iced Coffees",
+      "slug": "starbucks-iced-white-chocolate-mocha",
+      "sourceFile": "product-042.html",
+      "sourceSha256": "4534d44cfff7cecf126889d190e7e478f4b3d72d7b9d86e598e9e4b04412fdf4",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "137",
+      "calories": {
+        "S": "316",
+        "M": "421",
+        "L": "526"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "243",
+          "389"
+        ],
+        "M": [
+          "324",
+          "518"
+        ],
+        "L": [
+          "405",
+          "648"
+        ]
+      }
+    },
+    {
+      "name": "Caramel Cold Foam Americano",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caramel-cold-foam-americano",
+      "category": "Iced Coffees",
+      "slug": "starbucks-caramel-cold-foam-americano",
+      "sourceFile": "product-043.html",
+      "sourceSha256": "8946f7ad4f57e12c6ce8413769bae2b9cdba73827bb70ae8d82243f693c9a710",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "58",
+      "calories": {
+        "S": "134",
+        "M": "178",
+        "L": "223"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "103",
+          "165"
+        ],
+        "M": [
+          "137",
+          "219"
+        ],
+        "L": [
+          "171",
+          "274"
+        ]
+      }
+    },
+    {
+      "name": "Iced Mocha",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-mocha",
+      "category": "Iced Coffees",
+      "slug": "starbucks-iced-mocha",
+      "sourceFile": "product-044.html",
+      "sourceSha256": "b362bcbaf9707aa3d84b7d235ad5666cfd8739d90e40868dc961e9cc19cd47c9",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "108",
+      "calories": {
+        "S": "249",
+        "M": "332",
+        "L": "415"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "192",
+          "307"
+        ],
+        "M": [
+          "255",
+          "409"
+        ],
+        "L": [
+          "319",
+          "511"
+        ]
+      }
+    },
+    {
+      "name": "Frozen Strawberry Americano",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/frozen-strawberry-americano",
+      "category": "Iced Coffees",
+      "slug": "starbucks-frozen-strawberry-americano",
+      "sourceFile": "product-045.html",
+      "sourceSha256": "6e8c133524428baff4c5954b75b7e3c7ca07cec52a7bd486a585e736a503cdaf",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "40",
+      "calories": {
+        "S": "142",
+        "M": "189",
+        "L": "236"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "114",
+          "170"
+        ],
+        "M": [
+          "151",
+          "227"
+        ],
+        "L": [
+          "189",
+          "284"
+        ]
+      }
+    },
+    {
+      "name": "Hazelnut Cold Foam Americano",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/hazelnut-cold-foam-americano",
+      "category": "Iced Coffees",
+      "slug": "starbucks-hazelnut-cold-foam-americano",
+      "sourceFile": "product-046.html",
+      "sourceSha256": "a295e833c800f24f4e54419ab63dd24c11c8a7511718b3533c3ac7ec76933e8f",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "54",
+      "calories": {
+        "S": "125",
+        "M": "166",
+        "L": "207"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "96",
+          "153"
+        ],
+        "M": [
+          "128",
+          "204"
+        ],
+        "L": [
+          "160",
+          "255"
+        ]
+      }
+    },
+    {
+      "name": "Freshly Brewed Coffee",
+      "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/freshly-brewed-coffee",
+      "category": "Nitro & Brewed Coffee",
+      "slug": "starbucks-freshly-brewed-coffee",
+      "sourceFile": "product-047.html",
+      "sourceSha256": "49edeb206bafea97bd72d70fec7751e72f6b8f06cb1558c6fe409b05d708f076",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "2",
+      "calories": {
+        "Q": "5",
+        "S": "7",
+        "M": "9",
+        "L": "12"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "4",
+          "6"
+        ],
+        "S": [
+          "6",
+          "9"
+        ],
+        "M": [
+          "8",
+          "11"
+        ],
+        "L": [
+          "9",
+          "14"
+        ]
+      }
+    },
+    {
+      "name": "Cold Brew",
+      "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/cold-brew",
+      "category": "Nitro & Brewed Coffee",
+      "slug": "starbucks-cold-brew",
+      "sourceFile": "product-048.html",
+      "sourceSha256": "8372a4eb2f0863153d448294b58d16f806fedfc6ad42b6cad994f086ffc82926",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "0",
+      "calories": {
+        "S": "0",
+        "M": "0",
+        "L": "0"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "0",
+          "0"
+        ],
+        "M": [
+          "0",
+          "0"
+        ],
+        "L": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    {
+      "name": "Frozen Yuzu Cold Brew",
+      "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/frozen-yuzu-cold-brew",
+      "category": "Nitro & Brewed Coffee",
+      "slug": "starbucks-frozen-yuzu-cold-brew",
+      "sourceFile": "product-049.html",
+      "sourceSha256": "6d36318c8c2541509e01698d32626559e93a85001f19ca0a084b2d13d9490c41",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "41",
+      "calories": {
+        "S": "146",
+        "M": "194",
+        "L": "242"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "116",
+          "175"
+        ],
+        "M": [
+          "155",
+          "233"
+        ],
+        "L": [
+          "194",
+          "291"
+        ]
+      }
+    },
+    {
+      "name": "Vanilla Sweet Cream Cold Brew",
+      "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/vanilla-sweet-cream-cold-brew",
+      "category": "Nitro & Brewed Coffee",
+      "slug": "starbucks-vanilla-sweet-cream-cold-brew",
+      "sourceFile": "product-050.html",
+      "sourceSha256": "03ae8722b6a2e8e984c1d85dd4ee80720222bae474b4c1827884943705fb11f1",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "49",
+      "calories": {
+        "S": "113",
+        "M": "151",
+        "L": "188"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "87",
+          "139"
+        ],
+        "M": [
+          "116",
+          "185"
+        ],
+        "L": [
+          "145",
+          "232"
+        ]
+      }
+    },
+    {
+      "name": "Nitro Sweet Cream Cold Brew",
+      "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/nitro-sweet-cream-cold-brew",
+      "category": "Nitro & Brewed Coffee",
+      "slug": "starbucks-nitro-sweet-cream-cold-brew",
+      "sourceFile": "product-051.html",
+      "sourceSha256": "5509bde580a06467efc4a00b6d3710ac7c4050eb71c8e7e7d3d5a6fba8d030b8",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande"
+      },
+      "prices": {
+        "S": null,
+        "M": null
+      },
+      "caloriesPer100ml": "131",
+      "calories": {
+        "S": "465",
+        "M": "620"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "372",
+          "558"
+        ],
+        "M": [
+          "496",
+          "744"
+        ]
+      }
+    },
+    {
+      "name": "Nitro Cold Brew",
+      "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/nitro-cold-brew",
+      "category": "Nitro & Brewed Coffee",
+      "slug": "starbucks-nitro-cold-brew",
+      "sourceFile": "product-052.html",
+      "sourceSha256": "ea069f3a96300e59b361c9aaedf32c91aebcb19317bd5af55fbb3fa2ee8b0d69",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande"
+      },
+      "prices": {
+        "S": null,
+        "M": null
+      },
+      "caloriesPer100ml": "0",
+      "calories": {
+        "S": "0",
+        "M": "0"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "0",
+          "0"
+        ],
+        "M": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    {
+      "name": "Chocolate Chip Crème Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/chocolate-chip-creme-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-chocolate-chip-creme-frappuccino",
+      "sourceFile": "product-053.html",
+      "sourceSha256": "bb40d558f3715f55ef73eacf7fb510ebe7a0f76e0e23b82fd5f40b209c9a93a4",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "79",
+      "calories": {
+        "S": "280",
+        "M": "374",
+        "L": "467"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "224",
+          "337"
+        ],
+        "M": [
+          "299",
+          "448"
+        ],
+        "L": [
+          "374",
+          "560"
+        ]
+      }
+    },
+    {
+      "name": "Dark Mocha Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/dark-mocha-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-dark-mocha-frappuccino",
+      "sourceFile": "product-054.html",
+      "sourceSha256": "a045bb54ede42ff53215a496fd387e50e8266c938cd84fe820efecefef29b3c0",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "81",
+      "calories": {
+        "S": "288",
+        "M": "383",
+        "L": "479"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "230",
+          "345"
+        ],
+        "M": [
+          "307",
+          "460"
+        ],
+        "L": [
+          "383",
+          "574"
+        ]
+      }
+    },
+    {
+      "name": "Vanilla Crème Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/vanilla-creme-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-vanilla-creme-frappuccino",
+      "sourceFile": "product-055.html",
+      "sourceSha256": "561dca1be25281997489c368e3608f73aa81e61f56d6b9c9ee635c47a067e2a3",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "62",
+      "calories": {
+        "S": "220",
+        "M": "293",
+        "L": "366"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "176",
+          "264"
+        ],
+        "M": [
+          "235",
+          "352"
+        ],
+        "L": [
+          "293",
+          "440"
+        ]
+      }
+    },
+    {
+      "name": "Mango Passion Fruit Blended Juice Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/mango-passion-fruit-blended-juice-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-mango-passion-fruit-blended-juice-frappuccino",
+      "sourceFile": "product-056.html",
+      "sourceSha256": "a4b48673e9cf03f67cfcb9255a9fd38b30b86c3f79d4421b385fdf7de44bfb2c",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "36",
+      "calories": {
+        "S": "128",
+        "M": "170",
+        "L": "213"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "102",
+          "153"
+        ],
+        "M": [
+          "136",
+          "204"
+        ],
+        "L": [
+          "170",
+          "255"
+        ]
+      }
+    },
+    {
+      "name": "Java Chip Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/java-chip-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-java-chip-frappuccino",
+      "sourceFile": "product-057.html",
+      "sourceSha256": "4dca2ce995a348c5054825784bccdc314da765c6dab5fef5c38fc4a57bbab3cd",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "82",
+      "calories": {
+        "S": "291",
+        "M": "388",
+        "L": "485"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "233",
+          "349"
+        ],
+        "M": [
+          "310",
+          "465"
+        ],
+        "L": [
+          "388",
+          "582"
+        ]
+      }
+    },
+    {
+      "name": "Matcha Crème Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/matcha-creme-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-matcha-creme-frappuccino",
+      "sourceFile": "product-058.html",
+      "sourceSha256": "9178549ec80a5059dddb0d921a8130f19b6a85c170f26848dafb808773b0d575",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "70",
+      "calories": {
+        "S": "249",
+        "M": "331",
+        "L": "414"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "199",
+          "298"
+        ],
+        "M": [
+          "265",
+          "397"
+        ],
+        "L": [
+          "331",
+          "496"
+        ]
+      }
+    },
+    {
+      "name": "Caramel Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/caramel-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-caramel-frappuccino",
+      "sourceFile": "product-059.html",
+      "sourceSha256": "9fe63026b0761db509f05a1b61f732eef23a281c20638925e0b28ac240db18cc",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "73",
+      "calories": {
+        "S": "259",
+        "M": "345",
+        "L": "431"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "207",
+          "311"
+        ],
+        "M": [
+          "276",
+          "414"
+        ],
+        "L": [
+          "345",
+          "518"
+        ]
+      }
+    },
+    {
+      "name": "Mocha Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/mocha-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-mocha-frappuccino",
+      "sourceFile": "product-060.html",
+      "sourceSha256": "2eb459ef37745961563e226c49e8aa26fed64f3b3f91d75a08e29dcea43680ad",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "69",
+      "calories": {
+        "S": "245",
+        "M": "326",
+        "L": "408"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "196",
+          "294"
+        ],
+        "M": [
+          "261",
+          "392"
+        ],
+        "L": [
+          "326",
+          "489"
+        ]
+      }
+    },
+    {
+      "name": "Yuan Yang Coffee Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/yuan-yang-coffee-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-yuan-yang-coffee-frappuccino",
+      "sourceFile": "product-061.html",
+      "sourceSha256": "46784ad0d900090c9ddb751e396330a2e715f28bd35560776fa49e3226244266",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "79",
+      "calories": {
+        "S": "280",
+        "M": "374",
+        "L": "467"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "224",
+          "337"
+        ],
+        "M": [
+          "299",
+          "448"
+        ],
+        "L": [
+          "374",
+          "560"
+        ]
+      }
+    },
+    {
+      "name": "Caramel Macchiato Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/caramel-macchiato-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-caramel-macchiato-frappuccino",
+      "sourceFile": "product-062.html",
+      "sourceSha256": "fb5fd14306c0c68255a573e6765c7951133df798bfeab8f02ec605adb3fd2191",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "40",
+      "calories": {
+        "S": "142",
+        "M": "189",
+        "L": "236"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "114",
+          "170"
+        ],
+        "M": [
+          "151",
+          "227"
+        ],
+        "L": [
+          "189",
+          "284"
+        ]
+      }
+    },
+    {
+      "name": "Hojicha Tea Crème Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/hojicha-tea-creme-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-hojicha-tea-creme-frappuccino",
+      "sourceFile": "product-063.html",
+      "sourceSha256": "28a680a8a14c4d49bb633839e3cbcf3b4e40ad802d7dfa403c9d97c2befa68a2",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "73",
+      "calories": {
+        "S": "259",
+        "M": "345",
+        "L": "431"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "207",
+          "311"
+        ],
+        "M": [
+          "276",
+          "414"
+        ],
+        "L": [
+          "345",
+          "518"
+        ]
+      }
+    },
+    {
+      "name": "Raspberry Black Currant Blended Juice Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/raspberry-black-currant-blended-juice-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-raspberry-black-currant-blended-juice-frappuccino",
+      "sourceFile": "product-064.html",
+      "sourceSha256": "c2a02fad66d2d967e412bed3a6391c3dc24f0b503e6ebc18cbb2b202d53ee807",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "46",
+      "calories": {
+        "S": "163",
+        "M": "218",
+        "L": "272"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "131",
+          "196"
+        ],
+        "M": [
+          "174",
+          "261"
+        ],
+        "L": [
+          "217",
+          "326"
+        ]
+      }
+    },
+    {
+      "name": "White Chocolate Mocha Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/white-chocolate-mocha-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-white-chocolate-mocha-frappuccino",
+      "sourceFile": "product-065.html",
+      "sourceSha256": "7f74054fd2f6ee5ae7b9f94cdd69967769505f0d0b0f24e9f86b0ee4592893fc",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "75",
+      "calories": {
+        "S": "266",
+        "M": "355",
+        "L": "443"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "213",
+          "320"
+        ],
+        "M": [
+          "284",
+          "426"
+        ],
+        "L": [
+          "355",
+          "532"
+        ]
+      }
+    },
+    {
+      "name": "Espresso Frappuccino®",
+      "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/espresso-frappuccino",
+      "category": "Frappuccino® Blended Beverages",
+      "slug": "starbucks-espresso-frappuccino",
+      "sourceFile": "product-066.html",
+      "sourceSha256": "e1b769fa777282aa90b44f43de917d01ed47c950e9491a7227c01528d41d14b3",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "40",
+      "calories": {
+        "S": "142",
+        "M": "189",
+        "L": "236"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "114",
+          "170"
+        ],
+        "M": [
+          "151",
+          "227"
+        ],
+        "L": [
+          "189",
+          "284"
+        ]
+      }
+    },
+    {
+      "name": "Iced Chocolate Cream Protein Americano",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-chocolate-cream-protein-americano",
+      "category": "Protein Options",
+      "slug": "starbucks-iced-chocolate-cream-protein-americano",
+      "sourceFile": "product-067.html",
+      "sourceSha256": "fe15a8385e5b8aca063f8f5d4ade2b50322806b1707590539ef96bc505395e29",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "44",
+      "calories": {
+        "S": "102",
+        "M": "135",
+        "L": "169"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "78",
+          "125"
+        ],
+        "M": [
+          "104",
+          "166"
+        ],
+        "L": [
+          "130",
+          "208"
+        ]
+      }
+    },
+    {
+      "name": "Iced Vanilla Cream Protein Low Fat Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-vanilla-cream-protein-low-fat-latte",
+      "category": "Protein Options",
+      "slug": "starbucks-iced-vanilla-cream-protein-low-fat-latte",
+      "sourceFile": "product-068.html",
+      "sourceSha256": "f705cb23bde99c2cd87684371f153942f4b3642a63e67f466040d1ec50d072a8",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "64",
+      "calories": {
+        "S": "148",
+        "M": "197",
+        "L": "246"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "114",
+          "182"
+        ],
+        "M": [
+          "151",
+          "242"
+        ],
+        "L": [
+          "189",
+          "303"
+        ]
+      }
+    },
+    {
+      "name": "Iced Vanilla Cream Protein Matcha Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-vanilla-cream-protein-matcha-latte",
+      "category": "Protein Options",
+      "slug": "starbucks-iced-vanilla-cream-protein-matcha-latte",
+      "sourceFile": "product-069.html",
+      "sourceSha256": "ce47a2f0cf378f3d166397d14c91c3554e07ac023166e0a13418c1d54e4518da",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "94",
+      "calories": {
+        "S": "217",
+        "M": "289",
+        "L": "361"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "167",
+          "267"
+        ],
+        "M": [
+          "222",
+          "356"
+        ],
+        "L": [
+          "278",
+          "444"
+        ]
+      }
+    },
+    {
+      "name": "Iced Vanilla Cream Protein Low Fat Matcha Latte (Not Sweet)",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-vanilla-cream-protein-low-fat-matcha-latte-not-sweet",
+      "category": "Protein Options",
+      "slug": "starbucks-iced-vanilla-cream-protein-low-fat-matcha-latte-not-sweet",
+      "sourceFile": "product-070.html",
+      "sourceSha256": "854b00461c97e1f6f0cf1fd00a7651629aef6e59efc16374deb87426f3c91ed4",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "73",
+      "calories": {
+        "S": "168",
+        "M": "224",
+        "L": "280"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "130",
+          "207"
+        ],
+        "M": [
+          "173",
+          "276"
+        ],
+        "L": [
+          "216",
+          "345"
+        ]
+      }
+    },
+    {
+      "name": "Iced Vanilla Cream Protein Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-vanilla-cream-protein-latte",
+      "category": "Protein Options",
+      "slug": "starbucks-iced-vanilla-cream-protein-latte",
+      "sourceFile": "product-071.html",
+      "sourceSha256": "b09f12f4159b8206e77d49db7d75f1e42a6fd3e820c76ed2d1170be55791fd19",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "79",
+      "calories": {
+        "S": "182",
+        "M": "243",
+        "L": "303"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "140",
+          "224"
+        ],
+        "M": [
+          "187",
+          "299"
+        ],
+        "L": [
+          "233",
+          "374"
+        ]
+      }
+    },
+    {
+      "name": "English Breakfast Tea Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/english-breakfast-tea-latte",
+      "category": "Hot Tea",
+      "slug": "starbucks-english-breakfast-tea-latte",
+      "sourceFile": "product-072.html",
+      "sourceSha256": "3a39fb5572bed9e2dc8796cbf0b3a4a5289eb7664b6766095597971b77e9207d",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "49",
+      "calories": {
+        "Q": "116",
+        "S": "174",
+        "M": "232",
+        "L": "290"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "93",
+          "139"
+        ],
+        "S": [
+          "139",
+          "209"
+        ],
+        "M": [
+          "185",
+          "278"
+        ],
+        "L": [
+          "232",
+          "348"
+        ]
+      }
+    },
+    {
+      "name": "Earl Grey Tea Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/earl-grey-tea-latte",
+      "category": "Hot Tea",
+      "slug": "starbucks-earl-grey-tea-latte",
+      "sourceFile": "product-073.html",
+      "sourceSha256": "4ab6840848e30dd4be1a24a841784c483aa1f13ed0ed8b6b19b50c9537091460",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "45",
+      "calories": {
+        "Q": "106",
+        "S": "160",
+        "M": "213",
+        "L": "266"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "85",
+          "127"
+        ],
+        "S": [
+          "128",
+          "192"
+        ],
+        "M": [
+          "170",
+          "255"
+        ],
+        "L": [
+          "213",
+          "319"
+        ]
+      }
+    },
+    {
+      "name": "Hojicha Tea Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/hojicha-tea-latte",
+      "category": "Hot Tea",
+      "slug": "starbucks-hojicha-tea-latte",
+      "sourceFile": "product-074.html",
+      "sourceSha256": "831ddf907e11c3826e442156ec5ee12295c7c2fdfbb205d8dec87f9bc000c7ad",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "83",
+      "calories": {
+        "Q": "196",
+        "S": "295",
+        "M": "393",
+        "L": "491"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "157",
+          "235"
+        ],
+        "S": [
+          "236",
+          "354"
+        ],
+        "M": [
+          "314",
+          "471"
+        ],
+        "L": [
+          "392",
+          "589"
+        ]
+      }
+    },
+    {
+      "name": "Matcha Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/matcha-latte",
+      "category": "Hot Tea",
+      "slug": "starbucks-matcha-latte",
+      "sourceFile": "product-075.html",
+      "sourceSha256": "191babef14a750bc6d4bf23b9ef39c83ff657c9f99d633f6b5bc12960cdff8d4",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "76",
+      "calories": {
+        "Q": "179",
+        "S": "270",
+        "M": "359",
+        "L": "449"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "143",
+          "215"
+        ],
+        "S": [
+          "216",
+          "324"
+        ],
+        "M": [
+          "288",
+          "431"
+        ],
+        "L": [
+          "359",
+          "539"
+        ]
+      }
+    },
+    {
+      "name": "Chai Tea Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/chai-tea-latte",
+      "category": "Hot Tea",
+      "slug": "starbucks-chai-tea-latte",
+      "sourceFile": "product-076.html",
+      "sourceSha256": "733336e33800a6754ecf5acf36d0c01ede3cf579832d994657ea76b6e8af8f5a",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "58",
+      "calories": {
+        "Q": "137",
+        "S": "206",
+        "M": "274",
+        "L": "343"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "110",
+          "164"
+        ],
+        "S": [
+          "165",
+          "247"
+        ],
+        "M": [
+          "219",
+          "329"
+        ],
+        "L": [
+          "274",
+          "411"
+        ]
+      }
+    },
+    {
+      "name": "Iced Hojicha Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-hojicha-latte",
+      "category": "Iced Tea",
+      "slug": "starbucks-iced-hojicha-latte",
+      "sourceFile": "product-077.html",
+      "sourceSha256": "e89042d2c8e889277b1ef168e06c3522b17820fe73da6f3341199d891188e2a2",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "91",
+      "calories": {
+        "S": "210",
+        "M": "280",
+        "L": "350"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "162",
+          "258"
+        ],
+        "M": [
+          "215",
+          "344"
+        ],
+        "L": [
+          "269",
+          "430"
+        ]
+      }
+    },
+    {
+      "name": "Iced Matcha Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-matcha-latte",
+      "category": "Iced Tea",
+      "slug": "starbucks-iced-matcha-latte",
+      "sourceFile": "product-078.html",
+      "sourceSha256": "89ca3ce7c9f7ff24c8a00d97354e1ce40af6a0f2428329b87537d7323d9d5d86",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "81",
+      "calories": {
+        "S": "187",
+        "M": "249",
+        "L": "311"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "144",
+          "230"
+        ],
+        "M": [
+          "192",
+          "307"
+        ],
+        "L": [
+          "239",
+          "383"
+        ]
+      }
+    },
+    {
+      "name": "Frozen Strawberry Black Tea",
+      "url": "https://www.starbucks.com.sg/menu/coffee-products/teavana-teas/frozen-strawberry-black-tea",
+      "category": "Iced Tea",
+      "slug": "starbucks-frozen-strawberry-black-tea",
+      "sourceFile": "product-079.html",
+      "sourceSha256": "c7bba88657b635b46e7fc45af6d6582f1a2d42fe599748fba426720a41339e5b",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "40",
+      "calories": {
+        "S": "142",
+        "M": "189",
+        "L": "236"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "114",
+          "170"
+        ],
+        "M": [
+          "151",
+          "227"
+        ],
+        "L": [
+          "189",
+          "284"
+        ]
+      }
+    },
+    {
+      "name": "Iced Chai Tea Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-chai-tea-latte",
+      "category": "Iced Tea",
+      "slug": "starbucks-iced-chai-tea-latte",
+      "sourceFile": "product-080.html",
+      "sourceSha256": "84428a52c5a0b0e382fda85247d467c3e2976f4219fbaab72a6df7e791d43984",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "92",
+      "calories": {
+        "S": "212",
+        "M": "283",
+        "L": "353"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "163",
+          "261"
+        ],
+        "M": [
+          "218",
+          "348"
+        ],
+        "L": [
+          "272",
+          "435"
+        ]
+      }
+    },
+    {
+      "name": "Iced Strawberry Matcha Latte",
+      "url": "https://www.starbucks.com.sg/menu/coffee-products/teavana-teas/iced-strawberry-matcha-latte",
+      "category": "Iced Tea",
+      "slug": "starbucks-iced-strawberry-matcha-latte",
+      "sourceFile": "product-081.html",
+      "sourceSha256": "b46e8fe43f0aee1dd581364ad9f739737cda4724ef252acdfbcdf2cf4876f7ed",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "105",
+      "calories": {
+        "S": "242",
+        "M": "323",
+        "L": "403"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "186",
+          "298"
+        ],
+        "M": [
+          "248",
+          "397"
+        ],
+        "L": [
+          "310",
+          "496"
+        ]
+      }
+    },
+    {
+      "name": "Iced Pistachio Oatmilk Matcha Latte",
+      "url": "https://www.starbucks.com.sg/menu/coffee-products/teavana-teas/iced-pistachio-oatmilk-matcha-latte",
+      "category": "Iced Tea",
+      "slug": "starbucks-iced-pistachio-oatmilk-matcha-latte",
+      "sourceFile": "product-082.html",
+      "sourceSha256": "bfc370ef2ddc02622233c1d9d208916914381de8802e609605348ca8137afdc9",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "90",
+      "calories": {
+        "S": "208",
+        "M": "277",
+        "L": "346"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "160",
+          "256"
+        ],
+        "M": [
+          "213",
+          "341"
+        ],
+        "L": [
+          "266",
+          "426"
+        ]
+      }
+    },
+    {
+      "name": "Iced Coconut Hojicha",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-coconut-hojicha",
+      "category": "Iced Tea",
+      "slug": "starbucks-iced-coconut-hojicha",
+      "sourceFile": "product-083.html",
+      "sourceSha256": "a6ca94751f7f8850cdaa52abc1541bf84839e00b9bc93f96693aacb043392b86",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "47",
+      "calories": {
+        "S": "108",
+        "M": "145",
+        "L": "181"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "83",
+          "133"
+        ],
+        "M": [
+          "111",
+          "178"
+        ],
+        "L": [
+          "139",
+          "222"
+        ]
+      }
+    },
+    {
+      "name": "Iced Strawberry Hojicha Latte",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-strawberry-hojicha-latte",
+      "category": "Iced Tea",
+      "slug": "starbucks-iced-strawberry-hojicha-latte",
+      "sourceFile": "product-084.html",
+      "sourceSha256": "03f8d2d19b9c9ddc87e4b32055c15faf75ceff088018962b3e94672ae406a2a3",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "122",
+      "calories": {
+        "S": "282",
+        "M": "375",
+        "L": "469"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "217",
+          "346"
+        ],
+        "M": [
+          "289",
+          "462"
+        ],
+        "L": [
+          "361",
+          "577"
+        ]
+      }
+    },
+    {
+      "name": "Iced Shaken Hibiscus Tea with Pomegranate Pearls",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-hibiscus-tea-with-pomegranate-pearls",
+      "category": "Iced Shaken Tea",
+      "slug": "starbucks-iced-shaken-hibiscus-tea-with-pomegranate-pearls",
+      "sourceFile": "product-085.html",
+      "sourceSha256": "a012f17af87ad33ff8291ddc4ed99cd5624f59bb430604512ba8779911a559a1",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "24",
+      "calories": {
+        "S": "55",
+        "M": "74",
+        "L": "92"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "43",
+          "68"
+        ],
+        "M": [
+          "57",
+          "91"
+        ],
+        "L": [
+          "71",
+          "113"
+        ]
+      }
+    },
+    {
+      "name": "Iced Yuzu Oolong Tea",
+      "url": "https://www.starbucks.com.sg/menu/coffee-products/teavana-teas/yuzu-oolong-tea-0",
+      "category": "Iced Shaken Tea",
+      "slug": "starbucks-iced-yuzu-oolong-tea",
+      "sourceFile": "product-086.html",
+      "sourceSha256": "320f695018f2cf6a1c016211d78b9dcaef1340d160833e0364326eea9ede0bf9",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "70",
+      "calories": {
+        "S": "162",
+        "M": "215",
+        "L": "269"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "124",
+          "199"
+        ],
+        "M": [
+          "166",
+          "265"
+        ],
+        "L": [
+          "207",
+          "331"
+        ]
+      }
+    },
+    {
+      "name": "Iced Shaken Strawberry Oolong Lemonade",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-strawberry-oolong-lemonade",
+      "category": "Iced Shaken Tea",
+      "slug": "starbucks-iced-shaken-strawberry-oolong-lemonade",
+      "sourceFile": "product-087.html",
+      "sourceSha256": "dd4fca60e08a9fdfb1b10299603c8dc79a5f3382b32cdfec3ed795b87bc63134",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "69",
+      "calories": {
+        "S": "159",
+        "M": "212",
+        "L": "265"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "122",
+          "196"
+        ],
+        "M": [
+          "163",
+          "261"
+        ],
+        "L": [
+          "204",
+          "326"
+        ]
+      }
+    },
+    {
+      "name": "Iced Shaken Black Tea Lemonade",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-black-tea-lemonade",
+      "category": "Iced Shaken Tea",
+      "slug": "starbucks-iced-shaken-black-tea-lemonade",
+      "sourceFile": "product-088.html",
+      "sourceSha256": "fb48d48e5a386c0ad03b578a80ba9b1096350a2c3920e14bf7964251adee65fa",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "32",
+      "calories": {
+        "S": "74",
+        "M": "98",
+        "L": "123"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "57",
+          "91"
+        ],
+        "M": [
+          "76",
+          "121"
+        ],
+        "L": [
+          "95",
+          "151"
+        ]
+      }
+    },
+    {
+      "name": "Iced Shaken Zen Clouds Oolong Lemonade",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-zen-clouds-oolong-lemonade",
+      "category": "Iced Shaken Tea",
+      "slug": "starbucks-iced-shaken-zen-clouds-oolong-lemonade",
+      "sourceFile": "product-089.html",
+      "sourceSha256": "edf3cc34360c75a38956d02b2406eef196d7f0937db54ae80a516a0d93b3e7d8",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "32",
+      "calories": {
+        "S": "74",
+        "M": "98",
+        "L": "123"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "57",
+          "91"
+        ],
+        "M": [
+          "76",
+          "121"
+        ],
+        "L": [
+          "95",
+          "151"
+        ]
+      }
+    },
+    {
+      "name": "Iced Shaken Strawberry Black Tea Lemonade",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-strawberry-black-tea-lemonade",
+      "category": "Iced Shaken Tea",
+      "slug": "starbucks-iced-shaken-strawberry-black-tea-lemonade",
+      "sourceFile": "product-090.html",
+      "sourceSha256": "a9b6541d38bf39abb4b6ac79bcc73161df4cb47e65c88a118cd06e90fc49488a",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "69",
+      "calories": {
+        "S": "159",
+        "M": "212",
+        "L": "265"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "122",
+          "196"
+        ],
+        "M": [
+          "163",
+          "261"
+        ],
+        "L": [
+          "204",
+          "326"
+        ]
+      }
+    },
+    {
+      "name": "Iced Shaken Hibiscus Tea Lemonade",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-hibiscus-tea-lemonade",
+      "category": "Iced Shaken Tea",
+      "slug": "starbucks-iced-shaken-hibiscus-tea-lemonade",
+      "sourceFile": "product-091.html",
+      "sourceSha256": "507b15492ac22d7a5fc3f60d83bc9520d4e564bc5a073d7943a0c91b11f8b4e6",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "30",
+      "calories": {
+        "S": "69",
+        "M": "92",
+        "L": "115"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "53",
+          "85"
+        ],
+        "M": [
+          "71",
+          "114"
+        ],
+        "L": [
+          "89",
+          "142"
+        ]
+      }
+    },
+    {
+      "name": "Emperor's Clouds & Mist™ Tea",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/emperor-s-clouds-mist-tea",
+      "category": "Full-Leaf Brewed Tea",
+      "slug": "starbucks-emperor-s-clouds-misttm-tea",
+      "sourceFile": "product-092.html",
+      "sourceSha256": "402095501c1e83aaa5f89f6939bedb3d990fa0b6dd01687b5f1c9513cad7fb46",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "1",
+      "calories": {
+        "Q": "2",
+        "S": "4",
+        "M": "5",
+        "L": "6"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "2",
+          "3"
+        ],
+        "S": [
+          "3",
+          "4"
+        ],
+        "M": [
+          "4",
+          "6"
+        ],
+        "L": [
+          "5",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "Earl Grey Tea",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/earl-grey-tea",
+      "category": "Full-Leaf Brewed Tea",
+      "slug": "starbucks-earl-grey-tea",
+      "sourceFile": "product-093.html",
+      "sourceSha256": "7595a29e66efde05e8ee773baa7143deb3b83b80a2afcfd8735b0a630183b1a4",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "2",
+      "calories": {
+        "Q": "5",
+        "S": "7",
+        "M": "9",
+        "L": "12"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "4",
+          "6"
+        ],
+        "S": [
+          "6",
+          "9"
+        ],
+        "M": [
+          "8",
+          "11"
+        ],
+        "L": [
+          "9",
+          "14"
+        ]
+      }
+    },
+    {
+      "name": "Youthberry™ Tea",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/youthberry-tea",
+      "category": "Full-Leaf Brewed Tea",
+      "slug": "starbucks-youthberrytm-tea",
+      "sourceFile": "product-094.html",
+      "sourceSha256": "4c1ff6596a514fe958a06978b2680b20e75c3cf413e341cc89122df9bc29d2ef",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "3",
+      "calories": {
+        "Q": "7",
+        "S": "11",
+        "M": "14",
+        "L": "18"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "6",
+          "8"
+        ],
+        "S": [
+          "9",
+          "13"
+        ],
+        "M": [
+          "11",
+          "17"
+        ],
+        "L": [
+          "14",
+          "21"
+        ]
+      }
+    },
+    {
+      "name": "Mint Blend Tea",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/mint-blend-tea",
+      "category": "Full-Leaf Brewed Tea",
+      "slug": "starbucks-mint-blend-tea",
+      "sourceFile": "product-095.html",
+      "sourceSha256": "010f7637b6e6494ca0cfb8cadbfe73dd9e03c005e7f5c0cc8118847c8e72c5a2",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "1",
+      "calories": {
+        "Q": "2",
+        "S": "4",
+        "M": "5",
+        "L": "6"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "2",
+          "3"
+        ],
+        "S": [
+          "3",
+          "4"
+        ],
+        "M": [
+          "4",
+          "6"
+        ],
+        "L": [
+          "5",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "Chamomile Tea",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/chamomile-tea",
+      "category": "Full-Leaf Brewed Tea",
+      "slug": "starbucks-chamomile-tea",
+      "sourceFile": "product-096.html",
+      "sourceSha256": "ee369449bf61480d543d455cba8050678a7b29b768cd67374942f2fd36cea688",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "1",
+      "calories": {
+        "Q": "2",
+        "S": "4",
+        "M": "5",
+        "L": "6"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "estimated from official Singapore Mint Blend Tea (1 kcal/100ml), unsweetened herbal-tea comparator; Chamomile page has no energy value",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "2",
+          "3"
+        ],
+        "S": [
+          "3",
+          "4"
+        ],
+        "M": [
+          "4",
+          "6"
+        ],
+        "L": [
+          "5",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "Chai Tea",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/chai-tea",
+      "category": "Full-Leaf Brewed Tea",
+      "slug": "starbucks-chai-tea",
+      "sourceFile": "product-097.html",
+      "sourceSha256": "f2394c60089651be9dd157dd732fb06e68a52534508d10d6844ecbf1627f40f6",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "1",
+      "calories": {
+        "Q": "2",
+        "S": "4",
+        "M": "5",
+        "L": "6"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "2",
+          "3"
+        ],
+        "S": [
+          "3",
+          "4"
+        ],
+        "M": [
+          "4",
+          "6"
+        ],
+        "L": [
+          "5",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "Zen Clouds Oolong Tea",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/zen-cloud-oolong-tea",
+      "category": "Full-Leaf Brewed Tea",
+      "slug": "starbucks-zen-clouds-oolong-tea",
+      "sourceFile": "product-098.html",
+      "sourceSha256": "2e2af585983c0e4a7b56d2e660e14f1b953b8e946b0321f41e53ccf8d679848f",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "3",
+      "calories": {
+        "Q": "7",
+        "S": "11",
+        "M": "14",
+        "L": "18"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "6",
+          "8"
+        ],
+        "S": [
+          "9",
+          "13"
+        ],
+        "M": [
+          "11",
+          "17"
+        ],
+        "L": [
+          "14",
+          "21"
+        ]
+      }
+    },
+    {
+      "name": "English Breakfast Tea",
+      "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/english-breakfast-tea",
+      "category": "Full-Leaf Brewed Tea",
+      "slug": "starbucks-english-breakfast-tea",
+      "sourceFile": "product-099.html",
+      "sourceSha256": "a2f9ac26a83921033e823c50949ac9030f973b80d76fd5e5ba541bfd6f764061",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "2",
+      "calories": {
+        "Q": "5",
+        "S": "7",
+        "M": "9",
+        "L": "12"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "4",
+          "6"
+        ],
+        "S": [
+          "6",
+          "9"
+        ],
+        "M": [
+          "8",
+          "11"
+        ],
+        "L": [
+          "9",
+          "14"
+        ]
+      }
+    },
+    {
+      "name": "Frozen Pink Drink with Strawberry Açai",
+      "url": "https://www.starbucks.com.sg/frozen-pink-drink-with-strawberry-acai",
+      "category": "Starbucks Refreshers™",
+      "slug": "starbucks-frozen-pink-drink-with-strawberry-acai",
+      "sourceFile": "product-100.html",
+      "sourceSha256": "75f8b8edee4088b687b09054b41e8f19cd8f78dddfb2105b9a9d3cd6f75d6194",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "44",
+      "calories": {
+        "S": "156",
+        "M": "208",
+        "L": "260"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "125",
+          "187"
+        ],
+        "M": [
+          "166",
+          "250"
+        ],
+        "L": [
+          "208",
+          "312"
+        ]
+      }
+    },
+    {
+      "name": "Dragon Drink with Mango Dragonfruit",
+      "url": "https://www.starbucks.com.sg/dragon-drink-with-mango-dragonfruit",
+      "category": "Starbucks Refreshers™",
+      "slug": "starbucks-dragon-drink-with-mango-dragonfruit",
+      "sourceFile": "product-101.html",
+      "sourceSha256": "5a33514feb06f3837d50aae21c285d4434ac386444743082d43328179a289049",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "88",
+      "calories": {
+        "S": "203",
+        "M": "271",
+        "L": "338"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "156",
+          "250"
+        ],
+        "M": [
+          "208",
+          "333"
+        ],
+        "L": [
+          "260",
+          "416"
+        ]
+      }
+    },
+    {
+      "name": "Mango Dragonfruit with Lemonade",
+      "url": "https://www.starbucks.com.sg/mango-dragonfruit-with-lemonade",
+      "category": "Starbucks Refreshers™",
+      "slug": "starbucks-mango-dragonfruit-with-lemonade",
+      "sourceFile": "product-102.html",
+      "sourceSha256": "a81a2641061d89b5a31af8d3550a40511bc013958f9af94236decadeab3571eb",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "59",
+      "calories": {
+        "S": "136",
+        "M": "181",
+        "L": "227"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "105",
+          "168"
+        ],
+        "M": [
+          "140",
+          "223"
+        ],
+        "L": [
+          "174",
+          "279"
+        ]
+      }
+    },
+    {
+      "name": "Pink Drink with Strawberry Açai",
+      "url": "https://www.starbucks.com.sg/pink-drink-with-strawberry-acai",
+      "category": "Starbucks Refreshers™",
+      "slug": "starbucks-pink-drink-with-strawberry-acai",
+      "sourceFile": "product-103.html",
+      "sourceSha256": "625f99c9293e3c8190b076e23aa2e198dd571e9f8b0e515f30e03671a5258891",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "91",
+      "calories": {
+        "S": "210",
+        "M": "280",
+        "L": "350"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "162",
+          "258"
+        ],
+        "M": [
+          "215",
+          "344"
+        ],
+        "L": [
+          "269",
+          "430"
+        ]
+      }
+    },
+    {
+      "name": "Strawberry Açai with Lemonade",
+      "url": "https://www.starbucks.com.sg/strawberry-acai-with-lemonade",
+      "category": "Starbucks Refreshers™",
+      "slug": "starbucks-strawberry-acai-with-lemonade",
+      "sourceFile": "product-104.html",
+      "sourceSha256": "275f31827017e9ffe54aac190b064e298036cd32727f26de50a5e8b6bcedff1f",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "56",
+      "calories": {
+        "S": "129",
+        "M": "172",
+        "L": "215"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "99",
+          "159"
+        ],
+        "M": [
+          "132",
+          "212"
+        ],
+        "L": [
+          "165",
+          "265"
+        ]
+      }
+    },
+    {
+      "name": "Frozen Mango Dragonfruit with Lemonade",
+      "url": "https://www.starbucks.com.sg/frozen-mango-dragonfruit-with-lemonade",
+      "category": "Starbucks Refreshers™",
+      "slug": "starbucks-frozen-mango-dragonfruit-with-lemonade",
+      "sourceFile": "product-105.html",
+      "sourceSha256": "429e71c0b0338a7af28afcb5f6aad367a43df6bda1571d9687d2f4b8468e4bff",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "56",
+      "calories": {
+        "S": "199",
+        "M": "265",
+        "L": "331"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "159",
+          "239"
+        ],
+        "M": [
+          "212",
+          "318"
+        ],
+        "L": [
+          "265",
+          "397"
+        ]
+      }
+    },
+    {
+      "name": "Frozen Strawberry Açai with Lemonade",
+      "url": "https://www.starbucks.com.sg/frozen-strawberry-acai-with-lemonade",
+      "category": "Starbucks Refreshers™",
+      "slug": "starbucks-frozen-strawberry-acai-with-lemonade",
+      "sourceFile": "product-106.html",
+      "sourceSha256": "21dc51cdaa3553ef0eb418b905865f9677c49d88951aafd798d782376518020e",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "62",
+      "calories": {
+        "S": "220",
+        "M": "293",
+        "L": "366"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "176",
+          "264"
+        ],
+        "M": [
+          "235",
+          "352"
+        ],
+        "L": [
+          "293",
+          "440"
+        ]
+      }
+    },
+    {
+      "name": "Frozen Dragon Drink with Mango Dragonfruit",
+      "url": "https://www.starbucks.com.sg/frozen-dragon-drink-with-mango-dragonfruit",
+      "category": "Starbucks Refreshers™",
+      "slug": "starbucks-frozen-dragon-drink-with-mango-dragonfruit",
+      "sourceFile": "product-107.html",
+      "sourceSha256": "67c644e7f68ba44a9d638e593d23e3fd0f9e7b6e6f5c1a3ad82adf4fcb69c247",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "48",
+      "calories": {
+        "S": "170",
+        "M": "227",
+        "L": "284"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "136",
+          "204"
+        ],
+        "M": [
+          "182",
+          "272"
+        ],
+        "L": [
+          "227",
+          "340"
+        ]
+      }
+    },
+    {
+      "name": "Signature Hot Chocolate",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/signature-hot-chocolate",
+      "category": "Other Beverages",
+      "slug": "starbucks-signature-hot-chocolate",
+      "sourceFile": "product-108.html",
+      "sourceSha256": "6fdfd82e634eba534fedafd422a437f5c033381f7cad1a71c8dbfbb222bc6098",
+      "sizes": [
+        "Q",
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti",
+        "Q": "Short"
+      },
+      "prices": {
+        "Q": null,
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "122",
+      "calories": {
+        "Q": "288",
+        "S": "433",
+        "M": "577",
+        "L": "721"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591,
+        "Q": 236
+      },
+      "liquidFraction": 1,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "Q": [
+          "230",
+          "346"
+        ],
+        "S": [
+          "346",
+          "520"
+        ],
+        "M": [
+          "462",
+          "692"
+        ],
+        "L": [
+          "577",
+          "865"
+        ]
+      }
+    },
+    {
+      "name": "Signature Iced Chocolate",
+      "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/signature-iced-chocolate",
+      "category": "Other Beverages",
+      "slug": "starbucks-signature-iced-chocolate",
+      "sourceFile": "product-109.html",
+      "sourceSha256": "df2a0d40f1e73c7adb49431eedfdf3854d2ed3f55e36f3ba34a90876333fa61f",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Tall",
+        "M": "Grande",
+        "L": "Venti"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "caloriesPer100ml": "130",
+      "calories": {
+        "S": "300",
+        "M": "400",
+        "L": "499"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "liquidFraction": 0.65,
+      "energyBasis": "official Singapore per 100ml",
+      "servingBasis": "calculated central serving estimate; not official measured cup totals",
+      "sensitivity": {
+        "S": [
+          "231",
+          "369"
+        ],
+        "M": [
+          "307",
+          "492"
+        ],
+        "L": [
+          "384",
+          "615"
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "airtableReadback": {
+      "records": 110,
+      "uniqueSlugs": 110,
+      "allExpectedFieldsMatch": true,
+      "brandLinksVerified": true,
+      "unverifiedPricesNull": true
+    },
+    "calculationRecheck": {
+      "servings": 348,
+      "mismatches": 0
+    },
+    "logo": {
+      "url": "https://images.bbtea.sg/brands/starbucks-logo.webp",
+      "httpStatus": 200,
+      "contentType": "image/webp",
+      "visualReview": "Complete sharp official green and white logo; no clipping."
+    },
+    "tests": {
+      "passed": 78,
+      "failed": 0
+    },
+    "build": "npm run build:verify passed",
+    "strictLinkAudit": {
+      "pages": 5521,
+      "brokenLinks": 0,
+      "nonCanonicalLinks": 0,
+      "nonCanonicalReferences": 0
+    },
+    "builtPages": {
+      "menuRows": 110,
+      "drinkPages": 110,
+      "servingPricesAndCalories": "all verified",
+      "sourceNotesAndCalorieExplanations": "absent"
+    },
+    "layout": {
+      "desktopWidth": 1440,
+      "mobileWidth": 390,
+      "pageOverflow": false,
+      "tableRegions": "13 keyboard-focusable horizontal scroll regions",
+      "logoLoaded": true
+    }
+  }
+}

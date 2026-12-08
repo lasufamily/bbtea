@@ -268,5 +268,15 @@
     "sourcePage": "https://www.coffeebean.com.sg/",
     "sourceImage": "https://www.coffeebean.com.sg/media/logo/stores/1/Untitled-1-01.png",
     "sha256": "c74721ebfdd64b3a5deae9043b239b6b689178810158de4495c11672550ea8b9"
+  },
+  "starbucks": {
+    "name": "Starbucks",
+    "alt": "Starbucks logo",
+    "url": "https://images.bbtea.sg/brands/starbucks-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.starbucks.com.sg/",
+    "sourceImage": "https://www.starbucks.com.sg/StarbucksTheme/img/logo.svg",
+    "sha256": "a66308532cc1b5591c3e42ac279e400d169826a276350d053af5a478b5e7e13e"
   }
 }

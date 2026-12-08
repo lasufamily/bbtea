@@ -18,6 +18,7 @@ import caiCaServings from '../../data/cai-ca-servings.json';
 import naisnowServings from '../../data/naisnow-tea-servings.json';
 import huggsServings from '../../data/huggs-coffee-servings.json' with { type: 'json' };
 import rbTeaServings from '../../data/rb-tea-servings.json';
+import { starbucksServing, starbucksCalories, starbucksCalorieLabels } from '../../lib/starbucksServings';
 import coffeeBeanServings from '../../data/coffee-bean-servings.json';
 import tomoroServings from '../../data/tomoro-coffee-servings.json';
 import { menuServingPrices } from '../../lib/drinkServings';
@@ -56,6 +57,7 @@ const isBoost = brand.slug === 'boost';
 const isHeytea = brand.slug === 'heytea';
 const isMollyTea = brand.slug === 'molly-tea';
 const isChicha = brand.slug === 'chicha-san-chen';
+const isStarbucks = brand.slug === 'starbucks';
 const isCoffeeBean = brand.slug === 'coffee-bean';
 const isTomoro = brand.slug === 'tomoro-coffee';
 const isRbTea = brand.slug === 'rb-tea';
@@ -110,8 +112,8 @@ const regularPriceLabel = (drink: Drink) => {
   return serving;
 };
 
-const retailPriceParts = (drink: Drink) => (isRbTea || isTomoro || isCoffeeBean)
-  ? menuServingPrices(drink, isCoffeeBean ? coffeeBeanServings[drink.slug as keyof typeof coffeeBeanServings] : rbServing(drink)).map(row => `${row.label} ${typeof row.value === 'number' ? `$${row.value.toFixed(2)}` : '-'}`)
+const retailPriceParts = (drink: Drink) => (isRbTea || isTomoro || isCoffeeBean || isStarbucks)
+  ? menuServingPrices(drink, isStarbucks ? starbucksServing(drink) : isCoffeeBean ? coffeeBeanServings[drink.slug as keyof typeof coffeeBeanServings] : rbServing(drink)).map(row => `${row.label} ${typeof row.value === 'number' ? `$${row.value.toFixed(2)}` : '-'}`)
   : isHuggs
   ? [
       ...(drink.smallServingLabel ? [`${drink.smallServingLabel} ${typeof drink.priceSmall === 'number' ? `$${drink.priceSmall.toFixed(2)}` : '-'}`] : []),
@@ -257,9 +259,12 @@ const jsonLd = {
               <th scope="col" class="p-4">Drink</th>
               <th scope="col" class="p-4">{brand.slug === 'chapanda' ? 'Delivery prices (SGD)' : isHeytea ? 'Prices (SGD)' : 'Listed prices (SGD)'}</th>
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml'}</th>
+              {isStarbucks && starbucksCalorieLabels(group.drinks).map(label => <th scope="col" class="p-4">Calories per {label} serving</th>)}
+              {!isStarbucks && <>
               {(isKenangan || isHuggs || isCoffeeBean) && <th scope="col" class="p-4">{isHuggs ? 'Calories per Short serving' : 'Calories per small serving'}</th>}
               <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isHuggs ? 'Calories per serving' : (isKenangan || isWhale || isRbTea || isTomoro || isCoffeeBean) ? 'Calories per regular serving' : (isMollyTea || isChicha || isCaiCa || isSweetTalk) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup'}</th>
               {!isHuggs && <th scope="col" class="p-4">{hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : (isKenangan || isWhale || isRbTea || isTomoro || isCoffeeBean) ? 'Calories per large serving' : 'Calories per L cup'}</th>}
+              </>}
               {(isRbTea || isTomoro) && group.drinks.some(drink => rbServing(drink)?.sizes.includes('1L')) && <th scope="col" class="p-4">{isTomoro ? 'Calories per 1 litre' : 'Calories per XL serving (1 litre)'}</th>}
               {hasEstimatedCalories && group.drinks.some(drink => typeof drink.priceOneLitre === 'number') && <th scope="col" class="p-4">Estimated calories per 1 litre</th>}
               <th scope="col" class="p-4">Nutri-Grade</th>
@@ -276,9 +281,12 @@ const jsonLd = {
                 </th>
                 <td class="p-4 whitespace-nowrap">{retailPriceParts(drink).length > 0 ? retailPriceParts(drink).map(price => <span class="block">{price}</span>) : 'Price not recorded'}</td>
                 <td class="p-4">{caloriesText(drink.caloriesPer100ml)}</td>
+                {isStarbucks && starbucksCalorieLabels(group.drinks).map(label => <td class="p-4">{caloriesText(starbucksCalories(drink, label))}</td>)}
+                {!isStarbucks && <>
                 {(isKenangan || isHuggs || isCoffeeBean) && <td class="p-4">{caloriesText(drink.caloriesSmall)}</td>}
                 <td class="p-4">{caloriesText(drink.caloriesM)}</td>
                 {!isHuggs && <td class="p-4">{caloriesText(drink.caloriesL)}</td>}
+                </>}
                 {(isRbTea || isTomoro) && group.drinks.some(drink => rbServing(drink)?.sizes.includes('1L')) && <td class="p-4">{caloriesText(rbServing(drink)?.caloriesOneLitre)}</td>}
                 {hasEstimatedCalories && group.drinks.some(item => typeof item.priceOneLitre === 'number') && <td class="p-4">{typeof drink.priceOneLitre === 'number' && drink.caloriesPer100ml ? `${Math.round(Number(drink.caloriesPer100ml) * 10)} kcal` : 'Not listed'}</td>}
                 <td class="p-4">{drink.nutriGrade ?? 'Not listed'}</td>

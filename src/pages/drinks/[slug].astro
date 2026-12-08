@@ -19,6 +19,7 @@ import caiCaServings from '../../data/cai-ca-servings.json';
 import naisnowServings from '../../data/naisnow-tea-servings.json';
 import huggsServings from '../../data/huggs-coffee-servings.json' with { type: 'json' };
 import rbTeaServings from '../../data/rb-tea-servings.json';
+import { starbucksServing, starbucksCalories } from '../../lib/starbucksServings';
 import coffeeBeanServings from '../../data/coffee-bean-servings.json';
 import tomoroServings from '../../data/tomoro-coffee-servings.json';
 import { menuServingPrices } from '../../lib/drinkServings';
@@ -42,6 +43,7 @@ const isChapanda = drink.brands.some(brand => brand.slug === 'chapanda');
 const isHeytea = drink.brands.some(brand => brand.slug === 'heytea');
 const isMollyTea = drink.brands.some(brand => brand.slug === 'molly-tea');
 const isChicha = drink.brands.some(brand => brand.slug === 'chicha-san-chen');
+const isStarbucks = drink.brands.some(brand => brand.slug === 'starbucks');
 const isCoffeeBean = drink.brands.some(brand => brand.slug === 'coffee-bean');
 const isTomoro = drink.brands.some(brand => brand.slug === 'tomoro-coffee');
 const isRbTea = drink.brands.some(brand => brand.slug === 'rb-tea');
@@ -68,7 +70,7 @@ const relatedDrinks = allDrinks
   .slice(0, 4);
 const brandMenuLinks = menuLinksForBrands(drink.brands, 6);
 
-const priceRows = (isRbTea || isTomoro || isCoffeeBean) ? menuServingPrices(drink, isCoffeeBean ? coffeeBeanServings[drink.slug as keyof typeof coffeeBeanServings] : rbTeaServing) : isHuggs ? [
+const priceRows = (isRbTea || isTomoro || isCoffeeBean || isStarbucks) ? menuServingPrices(drink, isStarbucks ? starbucksServing(drink) : isCoffeeBean ? coffeeBeanServings[drink.slug as keyof typeof coffeeBeanServings] : rbTeaServing) : isHuggs ? [
   ...(drink.smallServingLabel ? [{ label: drink.smallServingLabel, value: drink.priceSmall }] : []),
   { label: huggsServing?.label ?? 'Regular', value: drink.priceM },
 ] : isKenangan ? [
@@ -91,9 +93,15 @@ const priceRows = (isRbTea || isTomoro || isCoffeeBean) ? menuServingPrices(drin
 const brandNames = drink.brands.map(brand => brand.name).join(', ');
 const nutritionRows = [
   { label: hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml', value: drink.caloriesPer100ml ? `${drink.caloriesPer100ml} kcal` : undefined },
+  ...(isStarbucks ? starbucksServing(drink).sizes.map(size => {
+    const label = starbucksServing(drink).labels[size];
+    const calories = starbucksCalories(drink, label);
+    return { label: `Calories per ${label} serving`, value: calories ? `${calories} kcal` : undefined };
+  }) : [
   ...((isKenangan || isHuggs || isCoffeeBean) ? [{ label: isHuggs ? 'Calories per Short serving' : 'Calories per small serving', value: drink.caloriesSmall ? `${drink.caloriesSmall} kcal` : undefined }] : []),
   { label: hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isHuggs ? `Calories per ${huggsServing?.label.toLowerCase() ?? 'regular serving'}` : (isKenangan || isWhale || isRbTea || isTomoro || isCoffeeBean) ? 'Calories per regular serving' : (isMollyTea || isChicha || isCaiCa || isSweetTalk) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup', value: drink.caloriesM ? `${drink.caloriesM} kcal` : undefined },
   ...(!isHuggs ? [{ label: hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : (isKenangan || isWhale || isRbTea || isTomoro || isCoffeeBean) ? 'Calories per large serving' : 'Calories per L cup', value: drink.caloriesL ? `${drink.caloriesL} kcal` : undefined }] : []),
+  ]),
   ...((isRbTea || isTomoro) && rbTeaServing?.sizes.includes('1L') ? [{ label: isTomoro ? 'Calories per 1 litre' : 'Calories per XL serving (1 litre)', value: rbTeaServing.caloriesOneLitre ? `${rbTeaServing.caloriesOneLitre} kcal` : undefined }] : []),
   ...(!drink.caloriesM && !drink.caloriesL && !drink.caloriesPer100ml && drink.calories
     ? [{ label: 'Calories (serving not specified)', value: `${drink.calories} kcal` }] : []),

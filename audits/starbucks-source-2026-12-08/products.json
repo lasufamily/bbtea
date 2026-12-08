@@ -1,0 +1,552 @@
+[
+  {
+    "name": "Iced Low-fat Matcha Latte (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/iced-low-fat-matcha-latte-less-sweet",
+    "category": "Better Options"
+  },
+  {
+    "name": "Oatmilk Latte",
+    "url": "https://www.starbucks.com.sg/oatmilk-latte",
+    "category": "Better Options"
+  },
+  {
+    "name": "Low-fat Vanilla Latte (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/low-fat-vanilla-latte-less-sweet",
+    "category": "Better Options"
+  },
+  {
+    "name": "Low-fat Cappuccino",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/low-fat-cappuccino",
+    "category": "Better Options"
+  },
+  {
+    "name": "Low-fat Caramel Macchiato (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/low-fat-caramel-macchiato-less-sweet",
+    "category": "Better Options"
+  },
+  {
+    "name": "Iced Americano",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-americano",
+    "category": "Better Options"
+  },
+  {
+    "name": "Iced Low-fat Vanilla Latte (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/iced-low-fat-vanilla-latte-less-sweet",
+    "category": "Better Options"
+  },
+  {
+    "name": "Low-fat Caffè Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/low-fat-caffe-latte",
+    "category": "Better Options"
+  },
+  {
+    "name": "Iced Low-fat Caramel Macchiato (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/iced-low-fat-caramel-macchiato-less-sweet",
+    "category": "Better Options"
+  },
+  {
+    "name": "Low-fat Matcha Latte (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/low-fat-matcha-latte-less-sweet",
+    "category": "Better Options"
+  },
+  {
+    "name": "Iced Toffee Nut Crunch Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/iced-toffee-nut-crunch-latte",
+    "category": "Seasonal"
+  },
+  {
+    "name": "Iced Peppermint Mocha",
+    "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/iced-peppermint-mocha",
+    "category": "Seasonal"
+  },
+  {
+    "name": "Chocolate Cold Foam Peppermint Iced Americano",
+    "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/chocolate-cold-foam-peppermint-iced-americano",
+    "category": "Seasonal"
+  },
+  {
+    "name": "Toffee Nut Crunch Coffee Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/toffee-nut-crunch-coffee-frappuccino",
+    "category": "Seasonal"
+  },
+  {
+    "name": "Peppermint Mocha Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/peppermint-mocha-coffee-frappuccino",
+    "category": "Seasonal"
+  },
+  {
+    "name": "Toffee Nut Crunch Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/toffee-nut-crunch-latte",
+    "category": "Seasonal"
+  },
+  {
+    "name": "Toffee Nut Cold Foam Iced Americano",
+    "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/toffee-nut-cold-foam-iced-americano",
+    "category": "Seasonal"
+  },
+  {
+    "name": "Peppermint Mocha",
+    "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/peppermint-mocha",
+    "category": "Seasonal"
+  },
+  {
+    "name": "Double Strength Low-Fat Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/double-strength-low-fat-latte",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Ristretto Bianco",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/ristretto-bianco",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Double Strength Hazelnut Latte (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/double-strength-hazelnut-latte-less-sweet",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Espresso",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/espresso",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Caffè Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caffe-latte",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "White Chocolate Mocha",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/white-chocolate-mocha",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Double Strength Oatmilk Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/double-strength-oatmilk-latte",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Double Strength Caffé Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/double-strength-caffe-latte",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Flat White",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/flat-white",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Vanilla Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/vanilla-latte",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Caramel Macchiato",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caramel-macchiato",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Caffè Americano",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caffe-americano",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Cappuccino",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/cappuccino",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Caffè Mocha",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caffe-mocha",
+    "category": "Hot Coffees"
+  },
+  {
+    "name": "Salted Caramel Oatmilk Iced Shaken Latte (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/salted-caramel-oatmilk-iced-shaken-latte-less-sweet",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Iced Vanilla Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-vanilla-latte",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Iced Cappuccino",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-cappuccino",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Pistachio Oatmilk Iced Shaken Latte (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/menu/beverages/pistachio-oatmilk-iced-shaken-latte-less-sweet",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Iced Caramel Macchiato",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-caramel-macchiato",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Yuzu Aerocano™",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/yuzu-aerocanotm",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Aerocano™",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/aerocanotm",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Vanilla Oatmilk Iced Shaken Latte (Less Sweet)",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/vanilla-oatmilk-iced-shaken-latte-less-sweet",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Hojicha Cold Foam Americano",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/hojicha-cold-foam-americano",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Iced Caffè Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-caffe-latte",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Iced White Chocolate Mocha",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-white-chocolate-mocha",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Caramel Cold Foam Americano",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/caramel-cold-foam-americano",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Iced Mocha",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/iced-mocha",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Frozen Strawberry Americano",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/frozen-strawberry-americano",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Hazelnut Cold Foam Americano",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/hazelnut-cold-foam-americano",
+    "category": "Iced Coffees"
+  },
+  {
+    "name": "Freshly Brewed Coffee",
+    "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/freshly-brewed-coffee",
+    "category": "Nitro & Brewed Coffee"
+  },
+  {
+    "name": "Cold Brew",
+    "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/cold-brew",
+    "category": "Nitro & Brewed Coffee"
+  },
+  {
+    "name": "Frozen Yuzu Cold Brew",
+    "url": "https://www.starbucks.com.sg/menu/beverages/espresso-beverages/frozen-yuzu-cold-brew",
+    "category": "Nitro & Brewed Coffee"
+  },
+  {
+    "name": "Vanilla Sweet Cream Cold Brew",
+    "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/vanilla-sweet-cream-cold-brew",
+    "category": "Nitro & Brewed Coffee"
+  },
+  {
+    "name": "Nitro Sweet Cream Cold Brew",
+    "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/nitro-sweet-cream-cold-brew",
+    "category": "Nitro & Brewed Coffee"
+  },
+  {
+    "name": "Nitro Cold Brew",
+    "url": "https://www.starbucks.com.sg/menu/beverages/nitro-cold-brew-brewed-coffee/nitro-cold-brew",
+    "category": "Nitro & Brewed Coffee"
+  },
+  {
+    "name": "Chocolate Chip Crème Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/chocolate-chip-creme-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Dark Mocha Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/dark-mocha-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Vanilla Crème Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/vanilla-creme-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Mango Passion Fruit Blended Juice Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/mango-passion-fruit-blended-juice-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Java Chip Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/java-chip-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Matcha Crème Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/matcha-creme-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Caramel Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/caramel-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Mocha Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/mocha-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Yuan Yang Coffee Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/seasonal/yuan-yang-coffee-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Caramel Macchiato Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/caramel-macchiato-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Hojicha Tea Crème Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/hojicha-tea-creme-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Raspberry Black Currant Blended Juice Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/raspberry-black-currant-blended-juice-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "White Chocolate Mocha Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/white-chocolate-mocha-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Espresso Frappuccino®",
+    "url": "https://www.starbucks.com.sg/menu/beverages/frappuccino-blended-beverages/espresso-frappuccino",
+    "category": "Frappuccino® Blended Beverages"
+  },
+  {
+    "name": "Iced Chocolate Cream Protein Americano",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-chocolate-cream-protein-americano",
+    "category": "Protein Options"
+  },
+  {
+    "name": "Iced Vanilla Cream Protein Low Fat Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-vanilla-cream-protein-low-fat-latte",
+    "category": "Protein Options"
+  },
+  {
+    "name": "Iced Vanilla Cream Protein Matcha Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-vanilla-cream-protein-matcha-latte",
+    "category": "Protein Options"
+  },
+  {
+    "name": "Iced Vanilla Cream Protein Low Fat Matcha Latte (Not Sweet)",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-vanilla-cream-protein-low-fat-matcha-latte-not-sweet",
+    "category": "Protein Options"
+  },
+  {
+    "name": "Iced Vanilla Cream Protein Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-vanilla-cream-protein-latte",
+    "category": "Protein Options"
+  },
+  {
+    "name": "English Breakfast Tea Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/english-breakfast-tea-latte",
+    "category": "Hot Tea"
+  },
+  {
+    "name": "Earl Grey Tea Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/earl-grey-tea-latte",
+    "category": "Hot Tea"
+  },
+  {
+    "name": "Hojicha Tea Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/hojicha-tea-latte",
+    "category": "Hot Tea"
+  },
+  {
+    "name": "Matcha Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/matcha-latte",
+    "category": "Hot Tea"
+  },
+  {
+    "name": "Chai Tea Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/chai-tea-latte",
+    "category": "Hot Tea"
+  },
+  {
+    "name": "Iced Hojicha Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-hojicha-latte",
+    "category": "Iced Tea"
+  },
+  {
+    "name": "Iced Matcha Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-matcha-latte",
+    "category": "Iced Tea"
+  },
+  {
+    "name": "Frozen Strawberry Black Tea",
+    "url": "https://www.starbucks.com.sg/menu/coffee-products/teavana-teas/frozen-strawberry-black-tea",
+    "category": "Iced Tea"
+  },
+  {
+    "name": "Iced Chai Tea Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-chai-tea-latte",
+    "category": "Iced Tea"
+  },
+  {
+    "name": "Iced Strawberry Matcha Latte",
+    "url": "https://www.starbucks.com.sg/menu/coffee-products/teavana-teas/iced-strawberry-matcha-latte",
+    "category": "Iced Tea"
+  },
+  {
+    "name": "Iced Pistachio Oatmilk Matcha Latte",
+    "url": "https://www.starbucks.com.sg/menu/coffee-products/teavana-teas/iced-pistachio-oatmilk-matcha-latte",
+    "category": "Iced Tea"
+  },
+  {
+    "name": "Iced Coconut Hojicha",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-coconut-hojicha",
+    "category": "Iced Tea"
+  },
+  {
+    "name": "Iced Strawberry Hojicha Latte",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/iced-strawberry-hojicha-latte",
+    "category": "Iced Tea"
+  },
+  {
+    "name": "Iced Shaken Hibiscus Tea with Pomegranate Pearls",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-hibiscus-tea-with-pomegranate-pearls",
+    "category": "Iced Shaken Tea"
+  },
+  {
+    "name": "Iced Yuzu Oolong Tea",
+    "url": "https://www.starbucks.com.sg/menu/coffee-products/teavana-teas/yuzu-oolong-tea-0",
+    "category": "Iced Shaken Tea"
+  },
+  {
+    "name": "Iced Shaken Strawberry Oolong Lemonade",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-strawberry-oolong-lemonade",
+    "category": "Iced Shaken Tea"
+  },
+  {
+    "name": "Iced Shaken Black Tea Lemonade",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-black-tea-lemonade",
+    "category": "Iced Shaken Tea"
+  },
+  {
+    "name": "Iced Shaken Zen Clouds Oolong Lemonade",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-zen-clouds-oolong-lemonade",
+    "category": "Iced Shaken Tea"
+  },
+  {
+    "name": "Iced Shaken Strawberry Black Tea Lemonade",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-strawberry-black-tea-lemonade",
+    "category": "Iced Shaken Tea"
+  },
+  {
+    "name": "Iced Shaken Hibiscus Tea Lemonade",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/iced-shaken-hibiscus-tea-lemonade",
+    "category": "Iced Shaken Tea"
+  },
+  {
+    "name": "Emperor's Clouds & Mist™ Tea",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/emperor-s-clouds-mist-tea",
+    "category": "Full-Leaf Brewed Tea"
+  },
+  {
+    "name": "Earl Grey Tea",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/earl-grey-tea",
+    "category": "Full-Leaf Brewed Tea"
+  },
+  {
+    "name": "Youthberry™ Tea",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/youthberry-tea",
+    "category": "Full-Leaf Brewed Tea"
+  },
+  {
+    "name": "Mint Blend Tea",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/mint-blend-tea",
+    "category": "Full-Leaf Brewed Tea"
+  },
+  {
+    "name": "Chamomile Tea",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/chamomile-tea",
+    "category": "Full-Leaf Brewed Tea"
+  },
+  {
+    "name": "Chai Tea",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/chai-tea",
+    "category": "Full-Leaf Brewed Tea"
+  },
+  {
+    "name": "Zen Clouds Oolong Tea",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/zen-cloud-oolong-tea",
+    "category": "Full-Leaf Brewed Tea"
+  },
+  {
+    "name": "English Breakfast Tea",
+    "url": "https://www.starbucks.com.sg/menu/beverages/teavana-tea/english-breakfast-tea",
+    "category": "Full-Leaf Brewed Tea"
+  },
+  {
+    "name": "Frozen Pink Drink with Strawberry Açai",
+    "url": "https://www.starbucks.com.sg/frozen-pink-drink-with-strawberry-acai",
+    "category": "Starbucks Refreshers™"
+  },
+  {
+    "name": "Dragon Drink with Mango Dragonfruit",
+    "url": "https://www.starbucks.com.sg/dragon-drink-with-mango-dragonfruit",
+    "category": "Starbucks Refreshers™"
+  },
+  {
+    "name": "Mango Dragonfruit with Lemonade",
+    "url": "https://www.starbucks.com.sg/mango-dragonfruit-with-lemonade",
+    "category": "Starbucks Refreshers™"
+  },
+  {
+    "name": "Pink Drink with Strawberry Açai",
+    "url": "https://www.starbucks.com.sg/pink-drink-with-strawberry-acai",
+    "category": "Starbucks Refreshers™"
+  },
+  {
+    "name": "Strawberry Açai with Lemonade",
+    "url": "https://www.starbucks.com.sg/strawberry-acai-with-lemonade",
+    "category": "Starbucks Refreshers™"
+  },
+  {
+    "name": "Frozen Mango Dragonfruit with Lemonade",
+    "url": "https://www.starbucks.com.sg/frozen-mango-dragonfruit-with-lemonade",
+    "category": "Starbucks Refreshers™"
+  },
+  {
+    "name": "Frozen Strawberry Açai with Lemonade",
+    "url": "https://www.starbucks.com.sg/frozen-strawberry-acai-with-lemonade",
+    "category": "Starbucks Refreshers™"
+  },
+  {
+    "name": "Frozen Dragon Drink with Mango Dragonfruit",
+    "url": "https://www.starbucks.com.sg/frozen-dragon-drink-with-mango-dragonfruit",
+    "category": "Starbucks Refreshers™"
+  },
+  {
+    "name": "Signature Hot Chocolate",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/signature-hot-chocolate",
+    "category": "Other Beverages"
+  },
+  {
+    "name": "Signature Iced Chocolate",
+    "url": "https://www.starbucks.com.sg/menu/beverages/other-beverages/signature-iced-chocolate",
+    "category": "Other Beverages"
+  }
+]
