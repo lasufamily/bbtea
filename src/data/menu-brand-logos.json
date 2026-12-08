@@ -10,8 +10,8 @@
     "sha256": "776223e467da66fa2fb89bb5c5ca2ffb795936645a0a2f16463bede48a517801"
   },
   "koi-the": {
-    "name": "KOI Thé",
-    "alt": "KOI Thé logo",
+    "name": "KOI Th\u00e9",
+    "alt": "KOI Th\u00e9 logo",
     "url": "https://images.bbtea.sg/brands/koi-the-logo.webp",
     "width": 640,
     "height": 640,
@@ -248,5 +248,15 @@
     "sourcePage": "https://www.capitaland.com/sg/en/shop/malls/stores/tomoro-coffee.html",
     "sourceImage": "https://www.capitaland.com/content/dam/capitaland-sites/singapore/shop/malls/sengkanggrandmall/tenants/tomoro-coffee/SKGM%20Tomoro%20Coffee%20Logo_Orange%20982x818.jpg",
     "sha256": "7fadb71e0f2b4798246baa0840f12aaccd57a74a901e5147135e9a1d320d414f"
+  },
+  "sharetea": {
+    "name": "Sharetea",
+    "alt": "Sharetea logo",
+    "url": "https://images.bbtea.sg/brands/sharetea-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.1992sharetea.com/",
+    "sourceImage": "https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692086495-86LAD44UNHCZCYEARGQV/logo.png?format=1500w",
+    "sha256": "93085287ecf88516061dc42bf2434ea11b21e84c73ceda4d117b3eea7feaccfb"
   }
 }

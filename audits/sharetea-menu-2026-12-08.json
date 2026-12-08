@@ -1,0 +1,2057 @@
+{
+  "requestId": "01a25335-7d8f-7bf1-9460-23fcf2b916a2:sharetea-menu",
+  "checkedDate": "2026-12-08",
+  "brandId": "recAx3KM16tkoF4nL",
+  "brandSlug": "sharetea",
+  "sources": {
+    "woodlands": "https://www.foodpanda.sg/restaurant/v6kk/share-tea-woodlands",
+    "northpoint": "https://www.foodpanda.sg/restaurant/w4eh/sharetea-premium-northpoint",
+    "officialSingapore": "https://www.facebook.com/ShareteaSG",
+    "officialGlobal": "https://www.1992sharetea.com/",
+    "overseasNutrition": "https://sharetea.multiscreensite.com/drink-nutrition-facts",
+    "oldRetail": "https://sgmenu.org/sharetea-menu/",
+    "oldBoard": "https://www.allsgpromo.com/sharetea-menu/",
+    "mixedPriceGuide": "https://menussingapore.com/sharetea-menu/",
+    "oldSingaporeMenu": "https://tanyongray7.wixsite.com/thebbtxpert/sharetea-1",
+    "milk": "https://www.fairprice.com.sg/product/fairprice-uht-milk-full-cream-12-x-1l-ctn-12704504",
+    "creamer": "https://www.nestle-family.com/en/products/nestle-coffee-mate-original",
+    "yakult": "https://www.fatsecret.com.sg/calories-nutrition/yakult/yakult/100ml"
+  },
+  "research": {
+    "availability": "60 current Woodlands items plus 6 distinct Northpoint additions. Merchant delivery menus used for names, ingredients and availability only; no delivery prices imported. Web snapshots checked 2026-12-08; Woodlands includes Nov2026 reviews; Northpoint includes Sep2026 reviews. Direct downloads returned403; no bypass attempted.",
+    "retail": "Official Singapore Facebook inaccessible; no verifiable official local retail ordering page found. Actively searched Singapore retail board photos, local food guides, mall and outlet listings. AllSGPromo explicitly dates in-store board2020 and price list2021 despite2026 title; sgmenu Apr2024 tables are old; newer2026 guide mixes Grab/in-store and gives incompatible overseas/extra products. Wix board filenames trace to2022. None establishes current exact outlet/size retail prices. All127 sold-size price fields blank and displayed as ASCII hyphens. No conversion from delivery markup.",
+    "nutrition": "No matching Singapore published calories or volumes found in official local channels or merchant listings. Global USA nutrition sheet has materially different pearl-included recipes and unusually high totals; not copied into local cream-only recipes. Generic SG menu guide nutrition lacks serving/preparation method. Ingredient models chosen instead. No Nutri-Grade or certification inferred.",
+    "reconciliation": "Classic Milk(Red)Tea and Pearl Milk(Red)Tea expanded to plain names; Northpoint Black Pearl Milk Tea/Milk Tea/QQ/Taro Crunchy Jelly Balls map to Woodlands equivalents. Repeated Earl Grey Honey and Ice Cream Milk Tea(Black Tea) are duplicates. Jasmine Macchiato maps to Green Tea with Creme; other same-base Macchiatos map to Creme rows. Northpoint cold-brew Oolong maps to Oolong Milk Tea, while Earl Grey and Jasmine have unique rows. Cold Brew Tea chooser is represented by Classic Green/Oolong tea; no duplicate chooser item. Historical unavailable longan red date, mango smoothie, Yakult peach, overseas Thai/Tiger Boba excluded. No hot option confirmed; iced only.",
+    "sizes": "Four fruit/yam smoothies explicitly L only; Mocha explicitly M only. Other M/L support cross-checked with Singapore menu tables/boards; 500/700ml are nominal modelling assumptions, not published local facts."
+  },
+  "method": {
+    "preparation": "Standard sweetened iced recipe with included toppings, no optional toppings. Creme default selected sea salt, not averaged with vanilla. QQ includes pearls and mini pearls20g dry equivalent total, red bean25g, pudding25g and three jelly portions totalling75g. Model portions are assumptions.",
+    "nominalMl": {
+      "M": 500,
+      "L": 700
+    },
+    "energyPerUnit": {
+      "tea": 0.004,
+      "sugar": 4,
+      "creamer": 5.46,
+      "milk": 0.652,
+      "honey": 3.04,
+      "dryTapioca": 3.58,
+      "jelly": 0.6,
+      "pudding": 1.3,
+      "sweetRedBean": 2.2,
+      "fruitPreserve": 2.5,
+      "wintermelonSyrup": 2.6,
+      "cocoa": 2.28,
+      "matcha": 3.24,
+      "avocado": 1.6,
+      "corn": 0.86,
+      "iceCream": 2.07,
+      "foam": 2.5,
+      "lemon": 0.29,
+      "lime": 0.3,
+      "yakult": 0.75,
+      "coffee": 0.01,
+      "chocolateChips": 5
+    },
+    "units": "g for solids, syrup and preserves; ml for tea, milk, Yakult and coffee. kcal per unit. Dry pearl20g approximates50-60g cooked. Hazelnut syrup uses sweetened-preserve proxy; taro powder uses sweetened starch/preserve energy proxy. These uncertain proxies are explicit assumptions, not supplier facts.",
+    "coefficientBasis": "Milk163kcal/250ml (FairPrice), creamer546kcal/100g (Nestle Coffee-mate). Yakult75kcal/100ml from Singapore FatSecret entry, a third-party ingredient proxy; official local FAQ confirms product but supplies no accessible energy panel. Original ingredient choice assumed; not Sharetea supplier confirmation. Sugar4kcal/g. Generic composition proxies tea0.4/100ml, honey304/100g, dry tapioca358/100g, cocoa228/100g, avocado160/100g, corn86/100g, ice cream207/100g, matcha324/100g. Topping recipes unavailable: jelly60, pudding130, sweet red bean220, foam250, fruit preserve250, wintermelon syrup260kcal/100g assumed. Supplier substitutions affect values.",
+    "arithmetic": "Sum grams/ml * kcal per unit at500ml; raw/5 for100ml and raw*1.4 for700ml. Half-up whole kcal; no published target totals overwritten.",
+    "uncertainty": "Recipe portions65%-140% central500ml stored per drink as sensitivity scenarios, not confidence intervals or guaranteed bounds. Nominal volumes M450-600/L600-800ml also uncertain; proportional large recipe may differ in real topping portions and ice displacement.",
+    "sampleSize": "Zero drinks measured. Deterministic scenario models, no inference, confidence intervals or significance tests.",
+    "arsValidation": "ANALYZED;11/11 fallacies checked. Simpson/ecological/Berkson/collider/base-rate/regression/survivorship/look-elsewhere/correlation-causation/reverse-causality inapplicable. Forking-path risk addressed by explicit fixed central recipe and sensitivity. Overseas-to-local recipe transfer rejected."
+  },
+  "humanizerReview": {
+    "draft": "Official product names normalized for consistent spelling; no borrowed promotional prose. Short factual creme descriptions document selected preparation.",
+    "antiAiPass": "Removed advertising adjectives and health claims. Preserved product names, exact brand references and factual logo alt text.",
+    "final": "Reviewed66 names,9 category labels,6 descriptions,shared menu headings/metadata,size labels and Sharetea logo alt; no invented experience, measurements or certification."
+  },
+  "records": [
+    {
+      "name": "Classic Milk Tea",
+      "slug": "classic-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Classic Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30
+      },
+      "raw500mlKcal": "257.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "52",
+      "caloriesM": "258",
+      "caloriesL": "361",
+      "sensitivity500mlKcal": [
+        "167",
+        "361"
+      ]
+    },
+    {
+      "name": "Oolong Milk Tea",
+      "slug": "oolong-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Oolong Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30
+      },
+      "raw500mlKcal": "257.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "52",
+      "caloriesM": "258",
+      "caloriesL": "361",
+      "sensitivity500mlKcal": [
+        "167",
+        "361"
+      ]
+    },
+    {
+      "name": "Pearl Milk Tea",
+      "slug": "pearl-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Pearl Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30,
+        "dryTapioca": 20
+      },
+      "raw500mlKcal": "329.220",
+      "basis": "estimated",
+      "caloriesPer100ml": "66",
+      "caloriesM": "329",
+      "caloriesL": "461",
+      "sensitivity500mlKcal": [
+        "214",
+        "461"
+      ]
+    },
+    {
+      "name": "Homemade Pudding Milk Tea",
+      "slug": "homemade-pudding-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Homemade Pudding Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30,
+        "pudding": 60
+      },
+      "raw500mlKcal": "335.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "67",
+      "caloriesM": "336",
+      "caloriesL": "470",
+      "sensitivity500mlKcal": [
+        "218",
+        "470"
+      ]
+    },
+    {
+      "name": "Grass Jelly Milk Tea",
+      "slug": "grass-jelly-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Grass Jelly Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30,
+        "jelly": 60
+      },
+      "raw500mlKcal": "293.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "59",
+      "caloriesM": "294",
+      "caloriesL": "411",
+      "sensitivity500mlKcal": [
+        "191",
+        "411"
+      ]
+    },
+    {
+      "name": "Honey Milk Tea",
+      "slug": "honey-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Honey Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "honey": 35
+      },
+      "raw500mlKcal": "244.020",
+      "basis": "estimated",
+      "caloriesPer100ml": "49",
+      "caloriesM": "244",
+      "caloriesL": "342",
+      "sensitivity500mlKcal": [
+        "159",
+        "342"
+      ]
+    },
+    {
+      "name": "Matcha Red Bean Milk Tea",
+      "slug": "matcha-red-bean-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Matcha Red Bean Milk Tea",
+      "recipeAt500ml": {
+        "creamer": 25,
+        "sugar": 30,
+        "matcha": 3,
+        "sweetRedBean": 50
+      },
+      "raw500mlKcal": "376.22",
+      "basis": "estimated",
+      "caloriesPer100ml": "75",
+      "caloriesM": "376",
+      "caloriesL": "527",
+      "sensitivity500mlKcal": [
+        "245",
+        "527"
+      ]
+    },
+    {
+      "name": "Coffee Jelly Milk Tea",
+      "slug": "coffee-jelly-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Coffee Jelly Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30,
+        "jelly": 60
+      },
+      "raw500mlKcal": "293.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "59",
+      "caloriesM": "294",
+      "caloriesL": "411",
+      "sensitivity500mlKcal": [
+        "191",
+        "411"
+      ]
+    },
+    {
+      "name": "Lychee De Coco Milk Tea",
+      "slug": "lychee-de-coco-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Lychee De Coco Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30,
+        "jelly": 60
+      },
+      "raw500mlKcal": "293.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "59",
+      "caloriesM": "294",
+      "caloriesL": "411",
+      "sensitivity500mlKcal": [
+        "191",
+        "411"
+      ]
+    },
+    {
+      "name": "Red Bean Milk Tea",
+      "slug": "red-bean-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Red Bean Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30,
+        "sweetRedBean": 50
+      },
+      "raw500mlKcal": "367.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "74",
+      "caloriesM": "368",
+      "caloriesL": "515",
+      "sensitivity500mlKcal": [
+        "239",
+        "515"
+      ]
+    },
+    {
+      "name": "Winter Melon Milk Tea",
+      "slug": "winter-melon-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Winter Melon Milk Tea",
+      "recipeAt500ml": {
+        "creamer": 25,
+        "wintermelonSyrup": 60
+      },
+      "raw500mlKcal": "292.50",
+      "basis": "estimated",
+      "caloriesPer100ml": "59",
+      "caloriesM": "293",
+      "caloriesL": "410",
+      "sensitivity500mlKcal": [
+        "190",
+        "410"
+      ]
+    },
+    {
+      "name": "Okinawa Milk Tea",
+      "slug": "okinawa-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Okinawa Milk Tea",
+      "recipeAt500ml": {
+        "tea": 250,
+        "coffee": 30,
+        "creamer": 25,
+        "sugar": 40
+      },
+      "raw500mlKcal": "297.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "60",
+      "caloriesM": "298",
+      "caloriesL": "417",
+      "sensitivity500mlKcal": [
+        "194",
+        "417"
+      ]
+    },
+    {
+      "name": "Hokkaido Milk Tea",
+      "slug": "hokkaido-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Hokkaido Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 35
+      },
+      "raw500mlKcal": "277.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "56",
+      "caloriesM": "278",
+      "caloriesL": "389",
+      "sensitivity500mlKcal": [
+        "180",
+        "389"
+      ]
+    },
+    {
+      "name": "Taro White Pearls Milk Tea",
+      "slug": "taro-white-pearls-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Taro White Pearls Milk Tea",
+      "recipeAt500ml": {
+        "creamer": 25,
+        "sugar": 25,
+        "fruitPreserve": 35,
+        "jelly": 60
+      },
+      "raw500mlKcal": "360.00",
+      "basis": "estimated",
+      "caloriesPer100ml": "72",
+      "caloriesM": "360",
+      "caloriesL": "504",
+      "sensitivity500mlKcal": [
+        "234",
+        "504"
+      ]
+    },
+    {
+      "name": "Avocado Paradise",
+      "slug": "avocado-paradise-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Avocado Paradise",
+      "recipeAt500ml": {
+        "avocado": 90,
+        "creamer": 25,
+        "sugar": 25
+      },
+      "raw500mlKcal": "380.50",
+      "basis": "estimated",
+      "caloriesPer100ml": "76",
+      "caloriesM": "381",
+      "caloriesL": "533",
+      "sensitivity500mlKcal": [
+        "247",
+        "533"
+      ]
+    },
+    {
+      "name": "Cocoa Lover",
+      "slug": "cocoa-lover-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Cocoa Lover",
+      "recipeAt500ml": {
+        "creamer": 25,
+        "cocoa": 10,
+        "sugar": 30
+      },
+      "raw500mlKcal": "279.30",
+      "basis": "estimated",
+      "caloriesPer100ml": "56",
+      "caloriesM": "279",
+      "caloriesL": "391",
+      "sensitivity500mlKcal": [
+        "182",
+        "391"
+      ]
+    },
+    {
+      "name": "Creamy Corn",
+      "slug": "creamy-corn-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Creamy Corn",
+      "recipeAt500ml": {
+        "corn": 80,
+        "creamer": 25,
+        "sugar": 25
+      },
+      "raw500mlKcal": "305.30",
+      "basis": "estimated",
+      "caloriesPer100ml": "61",
+      "caloriesM": "305",
+      "caloriesL": "427",
+      "sensitivity500mlKcal": [
+        "198",
+        "427"
+      ]
+    },
+    {
+      "name": "QQ Happy Family Milk Tea",
+      "slug": "qq-happy-family-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "QQ Happy Family Milk Tea",
+      "recipeAt500ml": {
+        "tea": 200,
+        "creamer": 20,
+        "sugar": 25,
+        "dryTapioca": 20,
+        "sweetRedBean": 25,
+        "pudding": 25,
+        "jelly": 75
+      },
+      "raw500mlKcal": "414.100",
+      "basis": "estimated",
+      "caloriesPer100ml": "83",
+      "caloriesM": "414",
+      "caloriesL": "580",
+      "sensitivity500mlKcal": [
+        "269",
+        "580"
+      ]
+    },
+    {
+      "name": "Mango Milk Tea",
+      "slug": "mango-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Mango Milk Tea",
+      "recipeAt500ml": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 15,
+        "fruitPreserve": 50
+      },
+      "raw500mlKcal": "322.500",
+      "basis": "estimated",
+      "caloriesPer100ml": "65",
+      "caloriesM": "323",
+      "caloriesL": "452",
+      "sensitivity500mlKcal": [
+        "210",
+        "452"
+      ]
+    },
+    {
+      "name": "Earl Grey Honey Milk Tea",
+      "slug": "earl-grey-honey-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Earl Grey Honey Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "honey": 35
+      },
+      "raw500mlKcal": "244.020",
+      "basis": "estimated",
+      "caloriesPer100ml": "49",
+      "caloriesM": "244",
+      "caloriesL": "342",
+      "sensitivity500mlKcal": [
+        "159",
+        "342"
+      ]
+    },
+    {
+      "name": "Ice Cream Milk Tea",
+      "slug": "ice-cream-milk-tea-sharetea",
+      "category": "Ice Cream",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Ice Cream Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30,
+        "iceCream": 60
+      },
+      "raw500mlKcal": "381.820",
+      "basis": "estimated",
+      "caloriesPer100ml": "76",
+      "caloriesM": "382",
+      "caloriesL": "535",
+      "sensitivity500mlKcal": [
+        "248",
+        "535"
+      ]
+    },
+    {
+      "name": "Ice Cream Cocoa Lover",
+      "slug": "ice-cream-cocoa-lover-sharetea",
+      "category": "Ice Cream",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Ice Cream Cocoa Lover",
+      "recipeAt500ml": {
+        "creamer": 25,
+        "cocoa": 10,
+        "sugar": 30,
+        "iceCream": 60
+      },
+      "raw500mlKcal": "403.50",
+      "basis": "estimated",
+      "caloriesPer100ml": "81",
+      "caloriesM": "404",
+      "caloriesL": "565",
+      "sensitivity500mlKcal": [
+        "262",
+        "565"
+      ]
+    },
+    {
+      "name": "Matcha Latte",
+      "slug": "matcha-latte-sharetea",
+      "category": "Fresh Milk",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Matcha Latte",
+      "recipeAt500ml": {
+        "milk": 250,
+        "matcha": 3,
+        "sugar": 25
+      },
+      "raw500mlKcal": "272.720",
+      "basis": "estimated",
+      "caloriesPer100ml": "55",
+      "caloriesM": "273",
+      "caloriesL": "382",
+      "sensitivity500mlKcal": [
+        "177",
+        "382"
+      ]
+    },
+    {
+      "name": "Chocolate Fresh Milk",
+      "slug": "chocolate-fresh-milk-sharetea",
+      "category": "Fresh Milk",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Chocolate Fresh Milk",
+      "recipeAt500ml": {
+        "milk": 250,
+        "cocoa": 10,
+        "sugar": 25
+      },
+      "raw500mlKcal": "285.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "57",
+      "caloriesM": "286",
+      "caloriesL": "400",
+      "sensitivity500mlKcal": [
+        "186",
+        "400"
+      ]
+    },
+    {
+      "name": "Grass Jelly Fresh Milk",
+      "slug": "grass-jelly-fresh-milk-sharetea",
+      "category": "Fresh Milk",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Grass Jelly Fresh Milk",
+      "recipeAt500ml": {
+        "milk": 250,
+        "jelly": 60,
+        "sugar": 20
+      },
+      "raw500mlKcal": "279.000",
+      "basis": "estimated",
+      "caloriesPer100ml": "56",
+      "caloriesM": "279",
+      "caloriesL": "391",
+      "sensitivity500mlKcal": [
+        "181",
+        "391"
+      ]
+    },
+    {
+      "name": "Strawberry Iced Tea",
+      "slug": "strawberry-iced-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Strawberry Iced Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15
+      },
+      "raw500mlKcal": "186.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "186",
+      "caloriesL": "261",
+      "sensitivity500mlKcal": [
+        "121",
+        "261"
+      ]
+    },
+    {
+      "name": "Peach Fruit Tea",
+      "slug": "peach-fruit-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Peach Fruit Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15
+      },
+      "raw500mlKcal": "186.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "186",
+      "caloriesL": "261",
+      "sensitivity500mlKcal": [
+        "121",
+        "261"
+      ]
+    },
+    {
+      "name": "Mango Green Tea",
+      "slug": "mango-green-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Mango Green Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15
+      },
+      "raw500mlKcal": "186.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "186",
+      "caloriesL": "261",
+      "sensitivity500mlKcal": [
+        "121",
+        "261"
+      ]
+    },
+    {
+      "name": "Honey Aloe Vera",
+      "slug": "honey-aloe-vera-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Honey Aloe Vera",
+      "recipeAt500ml": {
+        "honey": 35,
+        "jelly": 60
+      },
+      "raw500mlKcal": "142.40",
+      "basis": "estimated",
+      "caloriesPer100ml": "28",
+      "caloriesM": "142",
+      "caloriesL": "199",
+      "sensitivity500mlKcal": [
+        "93",
+        "199"
+      ]
+    },
+    {
+      "name": "Honey Lemon",
+      "slug": "honey-lemon-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Honey Lemon",
+      "recipeAt500ml": {
+        "honey": 35,
+        "lemon": 40
+      },
+      "raw500mlKcal": "118.00",
+      "basis": "estimated",
+      "caloriesPer100ml": "24",
+      "caloriesM": "118",
+      "caloriesL": "165",
+      "sensitivity500mlKcal": [
+        "77",
+        "165"
+      ]
+    },
+    {
+      "name": "Orange Green Tea",
+      "slug": "orange-green-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Orange Green Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15
+      },
+      "raw500mlKcal": "186.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "186",
+      "caloriesL": "261",
+      "sensitivity500mlKcal": [
+        "121",
+        "261"
+      ]
+    },
+    {
+      "name": "Fruity Fruit Tea",
+      "slug": "fruity-fruit-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Fruity Fruit Tea",
+      "recipeAt500ml": {
+        "tea": 250,
+        "fruitPreserve": 75,
+        "sugar": 15
+      },
+      "raw500mlKcal": "248.500",
+      "basis": "estimated",
+      "caloriesPer100ml": "50",
+      "caloriesM": "249",
+      "caloriesL": "348",
+      "sensitivity500mlKcal": [
+        "162",
+        "348"
+      ]
+    },
+    {
+      "name": "Passion Fruit Green Tea",
+      "slug": "passion-fruit-green-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Passion Fruit Green Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15
+      },
+      "raw500mlKcal": "186.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "186",
+      "caloriesL": "261",
+      "sensitivity500mlKcal": [
+        "121",
+        "261"
+      ]
+    },
+    {
+      "name": "Passion Fruit Red Tea",
+      "slug": "passion-fruit-red-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Passion Fruit Red Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15
+      },
+      "raw500mlKcal": "186.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "186",
+      "caloriesL": "261",
+      "sensitivity500mlKcal": [
+        "121",
+        "261"
+      ]
+    },
+    {
+      "name": "Sour Plum Iced Tea",
+      "slug": "sour-plum-iced-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Sour Plum Iced Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15
+      },
+      "raw500mlKcal": "186.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "186",
+      "caloriesL": "261",
+      "sensitivity500mlKcal": [
+        "121",
+        "261"
+      ]
+    },
+    {
+      "name": "Lime Green Tea",
+      "slug": "lime-green-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Lime Green Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "lime": 40,
+        "sugar": 35
+      },
+      "raw500mlKcal": "153.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "31",
+      "caloriesM": "153",
+      "caloriesL": "214",
+      "sensitivity500mlKcal": [
+        "100",
+        "214"
+      ]
+    },
+    {
+      "name": "Lime Red Tea",
+      "slug": "lime-red-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Lime Red Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "lime": 40,
+        "sugar": 35
+      },
+      "raw500mlKcal": "153.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "31",
+      "caloriesM": "153",
+      "caloriesL": "214",
+      "sensitivity500mlKcal": [
+        "100",
+        "214"
+      ]
+    },
+    {
+      "name": "Mixed Berries Iced Tea with Aiyu",
+      "slug": "mixed-berries-iced-tea-with-aiyu-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Mixed Berries Iced Tea with Aiyu",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15,
+        "jelly": 60
+      },
+      "raw500mlKcal": "222.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "44",
+      "caloriesM": "222",
+      "caloriesL": "311",
+      "sensitivity500mlKcal": [
+        "144",
+        "311"
+      ]
+    },
+    {
+      "name": "Earl Grey Orange Iced Tea",
+      "slug": "earl-grey-orange-iced-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Earl Grey Orange Iced Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15
+      },
+      "raw500mlKcal": "186.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "186",
+      "caloriesL": "261",
+      "sensitivity500mlKcal": [
+        "121",
+        "261"
+      ]
+    },
+    {
+      "name": "Honey Grapefruit Iced Tea",
+      "slug": "honey-grapefruit-iced-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Honey Grapefruit Iced Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 40,
+        "honey": 25
+      },
+      "raw500mlKcal": "177.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "35",
+      "caloriesM": "177",
+      "caloriesL": "248",
+      "sensitivity500mlKcal": [
+        "115",
+        "248"
+      ]
+    },
+    {
+      "name": "Passion Fruit Citrus Iced Tea",
+      "slug": "passion-fruit-citrus-iced-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Passion Fruit Citrus Iced Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15,
+        "lemon": 30
+      },
+      "raw500mlKcal": "194.900",
+      "basis": "estimated",
+      "caloriesPer100ml": "39",
+      "caloriesM": "195",
+      "caloriesL": "273",
+      "sensitivity500mlKcal": [
+        "127",
+        "273"
+      ]
+    },
+    {
+      "name": "Passion Fruit Honey Iced Tea",
+      "slug": "passion-fruit-honey-iced-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Passion Fruit Honey Iced Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 40,
+        "honey": 25
+      },
+      "raw500mlKcal": "177.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "35",
+      "caloriesM": "177",
+      "caloriesL": "248",
+      "sensitivity500mlKcal": [
+        "115",
+        "248"
+      ]
+    },
+    {
+      "name": "Grapefruit Lime Ice Blend with White Pearls",
+      "slug": "grapefruit-lime-ice-blend-with-white-pearls-sharetea",
+      "category": "Ice Blend and Smoothie",
+      "sizes": [
+        "L"
+      ],
+      "prices": {
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Grapefruit Lime Ice Blend with White Pearls",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15,
+        "lime": 30,
+        "jelly": 60
+      },
+      "raw500mlKcal": "231.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "46",
+      "caloriesM": null,
+      "caloriesL": "324",
+      "sensitivity500mlKcal": [
+        "150",
+        "324"
+      ]
+    },
+    {
+      "name": "Passionfruit Ice Blend with White Pearls",
+      "slug": "passionfruit-ice-blend-with-white-pearls-sharetea",
+      "category": "Ice Blend and Smoothie",
+      "sizes": [
+        "L"
+      ],
+      "prices": {
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Passionfruit Ice Blend with White Pearls",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15,
+        "jelly": 60
+      },
+      "raw500mlKcal": "222.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "44",
+      "caloriesM": null,
+      "caloriesL": "311",
+      "sensitivity500mlKcal": [
+        "144",
+        "311"
+      ]
+    },
+    {
+      "name": "Yam Smoothie with Pudding",
+      "slug": "yam-smoothie-with-pudding-sharetea",
+      "category": "Ice Blend and Smoothie",
+      "sizes": [
+        "L"
+      ],
+      "prices": {
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Yam Smoothie with Pudding",
+      "recipeAt500ml": {
+        "creamer": 25,
+        "sugar": 25,
+        "fruitPreserve": 35,
+        "pudding": 60
+      },
+      "raw500mlKcal": "402.00",
+      "basis": "estimated",
+      "caloriesPer100ml": "80",
+      "caloriesM": null,
+      "caloriesL": "563",
+      "sensitivity500mlKcal": [
+        "261",
+        "563"
+      ]
+    },
+    {
+      "name": "Strawberry Smoothie with Lychee De Coco",
+      "slug": "strawberry-smoothie-with-lychee-de-coco-sharetea",
+      "category": "Ice Blend and Smoothie",
+      "sizes": [
+        "L"
+      ],
+      "prices": {
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Strawberry Smoothie with Lychee De Coco",
+      "recipeAt500ml": {
+        "creamer": 20,
+        "fruitPreserve": 60,
+        "sugar": 20,
+        "jelly": 60
+      },
+      "raw500mlKcal": "375.20",
+      "basis": "estimated",
+      "caloriesPer100ml": "75",
+      "caloriesM": null,
+      "caloriesL": "525",
+      "sensitivity500mlKcal": [
+        "244",
+        "525"
+      ]
+    },
+    {
+      "name": "Mocha Frappe with Hershey Chips",
+      "slug": "mocha-frappe-with-hershey-chips-sharetea",
+      "category": "Ice Blend and Smoothie",
+      "sizes": [
+        "M"
+      ],
+      "prices": {
+        "M": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Mocha Frappe with Hershey Chips",
+      "recipeAt500ml": {
+        "milk": 200,
+        "coffee": 60,
+        "cocoa": 10,
+        "sugar": 25,
+        "chocolateChips": 15
+      },
+      "raw500mlKcal": "328.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "66",
+      "caloriesM": "329",
+      "caloriesL": null,
+      "sensitivity500mlKcal": [
+        "214",
+        "460"
+      ]
+    },
+    {
+      "name": "Green Tea with Creme",
+      "slug": "green-tea-with-creme-sharetea",
+      "category": "Creme Beverages",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": "Tea with sea salt creme.",
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Green Tea with Creme",
+      "recipeAt500ml": {
+        "tea": 300,
+        "sugar": 30,
+        "foam": 40
+      },
+      "raw500mlKcal": "221.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "44",
+      "caloriesM": "221",
+      "caloriesL": "310",
+      "sensitivity500mlKcal": [
+        "144",
+        "310"
+      ]
+    },
+    {
+      "name": "Red Tea with Creme",
+      "slug": "red-tea-with-creme-sharetea",
+      "category": "Creme Beverages",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": "Tea with sea salt creme.",
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Red Tea with Creme",
+      "recipeAt500ml": {
+        "tea": 300,
+        "sugar": 30,
+        "foam": 40
+      },
+      "raw500mlKcal": "221.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "44",
+      "caloriesM": "221",
+      "caloriesL": "310",
+      "sensitivity500mlKcal": [
+        "144",
+        "310"
+      ]
+    },
+    {
+      "name": "Oolong Tea with Creme",
+      "slug": "oolong-tea-with-creme-sharetea",
+      "category": "Creme Beverages",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": "Tea with sea salt creme.",
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Oolong Tea with Creme",
+      "recipeAt500ml": {
+        "tea": 300,
+        "sugar": 30,
+        "foam": 40
+      },
+      "raw500mlKcal": "221.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "44",
+      "caloriesM": "221",
+      "caloriesL": "310",
+      "sensitivity500mlKcal": [
+        "144",
+        "310"
+      ]
+    },
+    {
+      "name": "Winter Melon Tea with Creme",
+      "slug": "winter-melon-tea-with-creme-sharetea",
+      "category": "Creme Beverages",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": "Winter melon drink with sea salt creme.",
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Winter Melon Tea with Creme",
+      "recipeAt500ml": {
+        "wintermelonSyrup": 60,
+        "foam": 40
+      },
+      "raw500mlKcal": "256.0",
+      "basis": "estimated",
+      "caloriesPer100ml": "51",
+      "caloriesM": "256",
+      "caloriesL": "358",
+      "sensitivity500mlKcal": [
+        "166",
+        "358"
+      ]
+    },
+    {
+      "name": "Mango Green Tea with Creme",
+      "slug": "mango-green-tea-with-creme-sharetea",
+      "category": "Creme Beverages",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": "Tea with sea salt creme.",
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Mango Green Tea with Creme",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15,
+        "foam": 40
+      },
+      "raw500mlKcal": "286.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "57",
+      "caloriesM": "286",
+      "caloriesL": "401",
+      "sensitivity500mlKcal": [
+        "186",
+        "401"
+      ]
+    },
+    {
+      "name": "Yakult Green Tea",
+      "slug": "yakult-green-tea-sharetea",
+      "category": "Yakult",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Yakult Green Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "yakult": 100,
+        "sugar": 20
+      },
+      "raw500mlKcal": "156.120",
+      "basis": "estimated",
+      "caloriesPer100ml": "31",
+      "caloriesM": "156",
+      "caloriesL": "219",
+      "sensitivity500mlKcal": [
+        "101",
+        "219"
+      ]
+    },
+    {
+      "name": "Yakult Lime Green Tea",
+      "slug": "yakult-lime-green-tea-sharetea",
+      "category": "Yakult",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Yakult Lime Green Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "yakult": 100,
+        "sugar": 20,
+        "lime": 30
+      },
+      "raw500mlKcal": "165.120",
+      "basis": "estimated",
+      "caloriesPer100ml": "33",
+      "caloriesM": "165",
+      "caloriesL": "231",
+      "sensitivity500mlKcal": [
+        "107",
+        "231"
+      ]
+    },
+    {
+      "name": "Honey Green Tea",
+      "slug": "honey-green-tea-sharetea",
+      "category": "Brewed Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Honey Green Tea",
+      "recipeAt500ml": {
+        "tea": 350,
+        "honey": 35
+      },
+      "raw500mlKcal": "107.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "22",
+      "caloriesM": "108",
+      "caloriesL": "151",
+      "sensitivity500mlKcal": [
+        "70",
+        "151"
+      ]
+    },
+    {
+      "name": "Honey Red Tea",
+      "slug": "honey-red-tea-sharetea",
+      "category": "Brewed Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Honey Red Tea",
+      "recipeAt500ml": {
+        "tea": 350,
+        "honey": 35
+      },
+      "raw500mlKcal": "107.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "22",
+      "caloriesM": "108",
+      "caloriesL": "151",
+      "sensitivity500mlKcal": [
+        "70",
+        "151"
+      ]
+    },
+    {
+      "name": "Winter Melon Tea",
+      "slug": "winter-melon-tea-sharetea",
+      "category": "Brewed Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Winter Melon Tea",
+      "recipeAt500ml": {
+        "wintermelonSyrup": 60
+      },
+      "raw500mlKcal": "156.0",
+      "basis": "estimated",
+      "caloriesPer100ml": "31",
+      "caloriesM": "156",
+      "caloriesL": "218",
+      "sensitivity500mlKcal": [
+        "101",
+        "218"
+      ]
+    },
+    {
+      "name": "Classic Oolong Tea",
+      "slug": "classic-oolong-tea-sharetea",
+      "category": "Brewed Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Classic Oolong Tea",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 30
+      },
+      "raw500mlKcal": "121.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "24",
+      "caloriesM": "121",
+      "caloriesL": "170",
+      "sensitivity500mlKcal": [
+        "79",
+        "170"
+      ]
+    },
+    {
+      "name": "Classic Green Tea",
+      "slug": "classic-green-tea-sharetea",
+      "category": "Brewed Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Classic Green Tea",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 30
+      },
+      "raw500mlKcal": "121.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "24",
+      "caloriesM": "121",
+      "caloriesL": "170",
+      "sensitivity500mlKcal": [
+        "79",
+        "170"
+      ]
+    },
+    {
+      "name": "Classic Red Tea",
+      "slug": "classic-red-tea-sharetea",
+      "category": "Brewed Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Woodlands",
+      "sourceName": "Classic Red Tea",
+      "recipeAt500ml": {
+        "tea": 350,
+        "sugar": 30
+      },
+      "raw500mlKcal": "121.400",
+      "basis": "estimated",
+      "caloriesPer100ml": "24",
+      "caloriesM": "121",
+      "caloriesL": "170",
+      "sensitivity500mlKcal": [
+        "79",
+        "170"
+      ]
+    },
+    {
+      "name": "Earl Grey Milk Tea",
+      "slug": "earl-grey-milk-tea-sharetea",
+      "category": "Cold Brew Blends",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Northpoint",
+      "sourceName": "Earl Grey Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30
+      },
+      "raw500mlKcal": "257.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "52",
+      "caloriesM": "258",
+      "caloriesL": "361",
+      "sensitivity500mlKcal": [
+        "167",
+        "361"
+      ]
+    },
+    {
+      "name": "Jasmine Milk Tea",
+      "slug": "jasmine-milk-tea-sharetea",
+      "category": "Cold Brew Blends",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Northpoint",
+      "sourceName": "Jasmine Milk Tea",
+      "recipeAt500ml": {
+        "tea": 280,
+        "creamer": 25,
+        "sugar": 30
+      },
+      "raw500mlKcal": "257.620",
+      "basis": "estimated",
+      "caloriesPer100ml": "52",
+      "caloriesM": "258",
+      "caloriesL": "361",
+      "sensitivity500mlKcal": [
+        "167",
+        "361"
+      ]
+    },
+    {
+      "name": "Hazelnut Milk Tea",
+      "slug": "hazelnut-milk-tea-sharetea",
+      "category": "Milk Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Northpoint",
+      "sourceName": "Hazelnut Milk Tea",
+      "recipeAt500ml": {
+        "tea": 250,
+        "creamer": 25,
+        "sugar": 15,
+        "fruitPreserve": 30
+      },
+      "raw500mlKcal": "272.500",
+      "basis": "estimated",
+      "caloriesPer100ml": "55",
+      "caloriesM": "273",
+      "caloriesL": "382",
+      "sensitivity500mlKcal": [
+        "177",
+        "382"
+      ]
+    },
+    {
+      "name": "Earl Grey Macchiato",
+      "slug": "earl-grey-macchiato-sharetea",
+      "category": "Creme Beverages",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": "Cold brewed Earl Grey tea with sea salt creme.",
+      "sourceOutlet": "Northpoint",
+      "sourceName": "Earl Grey Macchiato",
+      "recipeAt500ml": {
+        "tea": 300,
+        "sugar": 30,
+        "foam": 40
+      },
+      "raw500mlKcal": "221.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "44",
+      "caloriesM": "221",
+      "caloriesL": "310",
+      "sensitivity500mlKcal": [
+        "144",
+        "310"
+      ]
+    },
+    {
+      "name": "Cold Brew Ume Plum Iced Tea",
+      "slug": "cold-brew-ume-plum-iced-tea-sharetea",
+      "category": "Fruit Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Northpoint",
+      "sourceName": "Cold Brew Ume Plum Iced Tea",
+      "recipeAt500ml": {
+        "tea": 300,
+        "fruitPreserve": 50,
+        "sugar": 15
+      },
+      "raw500mlKcal": "186.200",
+      "basis": "estimated",
+      "caloriesPer100ml": "37",
+      "caloriesM": "186",
+      "caloriesL": "261",
+      "sensitivity500mlKcal": [
+        "121",
+        "261"
+      ]
+    },
+    {
+      "name": "Honey Oolong Tea",
+      "slug": "honey-oolong-tea-sharetea",
+      "category": "Brewed Tea",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "prices": {
+        "M": null,
+        "L": null
+      },
+      "description": null,
+      "sourceOutlet": "Northpoint",
+      "sourceName": "Honey Oolong Tea",
+      "recipeAt500ml": {
+        "tea": 350,
+        "honey": 35
+      },
+      "raw500mlKcal": "107.800",
+      "basis": "estimated",
+      "caloriesPer100ml": "22",
+      "caloriesM": "108",
+      "caloriesL": "151",
+      "sensitivity500mlKcal": [
+        "70",
+        "151"
+      ]
+    }
+  ]
+}

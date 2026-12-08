@@ -1,0 +1,45 @@
+{
+  "checkedDate": "2026-12-08",
+  "tests": {
+    "passed": 77,
+    "failed": 0
+  },
+  "build": "npm run build:verify passed",
+  "strictLinks": {
+    "pages": 5331,
+    "brokenLinks": 0,
+    "nonCanonicalLinks": 0,
+    "nonCanonicalReferences": 0,
+    "existingWeakPriorityPages": 28
+  },
+  "airtableAndPages": {
+    "origin": "built dist",
+    "pages": 69,
+    "drinks": 66,
+    "servings": 127,
+    "airtable": "66 exact readbacks; unique slugs; correct brand",
+    "calories": "independent decimal arithmetic passed",
+    "prices": "127 ASCII hyphens; no invented offers",
+    "sourceNotes": "absent from menu",
+    "links": "passed"
+  },
+  "humanizerFinal": "Reviewed all66 names,9 categories,6 creme descriptions,shared metadata and headings,price labels and logo alt after final website edits; factual concise copy, no unsupported claims.",
+  "logo": {
+    "source": "Official global Sharetea header; Singapore site/Facebook inaccessible",
+    "sourceChecked": "2026-12-08",
+    "publicUrl": "https://images.bbtea.sg/brands/sharetea-logo.webp",
+    "display": "640x640 lossless WebP; complete logo contained; inspected actual source and desktop/mobile render; loaded from R2"
+  },
+  "layout": {
+    "desktopWidth": 1440,
+    "mobileWidth": 390,
+    "pageOverflow": false,
+    "menuRows": 66,
+    "focusableScrollableTables": 9
+  },
+  "limitations": [
+    "All127 retail serving prices unverified and shown as ASCII hyphens.",
+    "All calories and500/700ml serving volumes modelled; no measured Singapore nutrition found.",
+    "Menu represents combined Singapore Woodlands/Northpoint range; outlet availability differs."
+  ]
+}

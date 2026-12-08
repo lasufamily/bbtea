@@ -1,0 +1,1195 @@
+{
+  "checkedDate": "2026-12-08",
+  "menuRecordId": "rec1omCLP1R2B0FcO",
+  "records": [
+    {
+      "id": "rec17OKo3GTBTsfub",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "mixed-berries-iced-tea-with-aiyu-sharetea",
+        "fldIiPtCUkfBS3BC1": "Mixed Berries Iced Tea with Aiyu",
+        "fldJR3stkFoVh1ATp": "311",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "222",
+        "fldN4zstqWe07gjSe": "44",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "rec1vou2kyqXuOSSX",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "honey-green-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Honey Green Tea",
+        "fldJR3stkFoVh1ATp": "151",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "108",
+        "fldN4zstqWe07gjSe": "22",
+        "fldg31a9rKincFfv8": "Brewed Tea"
+      }
+    },
+    {
+      "id": "rec2STtKge0KwNYmZ",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "classic-green-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Classic Green Tea",
+        "fldJR3stkFoVh1ATp": "170",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "121",
+        "fldN4zstqWe07gjSe": "24",
+        "fldg31a9rKincFfv8": "Brewed Tea"
+      }
+    },
+    {
+      "id": "rec2ZP63bYQIuO6uM",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "peach-fruit-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Peach Fruit Tea",
+        "fldJR3stkFoVh1ATp": "261",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "186",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "rec2kZJdogoIs1cXw",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "homemade-pudding-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Homemade Pudding Milk Tea",
+        "fldJR3stkFoVh1ATp": "470",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "336",
+        "fldN4zstqWe07gjSe": "67",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "rec2kzcICZS1MNX9H",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "cocoa-lover-sharetea",
+        "fldIiPtCUkfBS3BC1": "Cocoa Lover",
+        "fldJR3stkFoVh1ATp": "391",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "279",
+        "fldN4zstqWe07gjSe": "56",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "rec40QxffTIyAtu68",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "yam-smoothie-with-pudding-sharetea",
+        "fldIiPtCUkfBS3BC1": "Yam Smoothie with Pudding",
+        "fldJR3stkFoVh1ATp": "563",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "80",
+        "fldg31a9rKincFfv8": "Ice Blend and Smoothie"
+      }
+    },
+    {
+      "id": "rec5NK0K52JohXmaF",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "mango-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Mango Milk Tea",
+        "fldJR3stkFoVh1ATp": "452",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "323",
+        "fldN4zstqWe07gjSe": "65",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "rec5wnbWQxYtEdUKX",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "ice-cream-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Ice Cream Milk Tea",
+        "fldJR3stkFoVh1ATp": "535",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "382",
+        "fldN4zstqWe07gjSe": "76",
+        "fldg31a9rKincFfv8": "Ice Cream"
+      }
+    },
+    {
+      "id": "rec6JPlgmHrhR4tF4",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "okinawa-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Okinawa Milk Tea",
+        "fldJR3stkFoVh1ATp": "417",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "298",
+        "fldN4zstqWe07gjSe": "60",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "rec6h41AyD8v955sW",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "mocha-frappe-with-hershey-chips-sharetea",
+        "fldIiPtCUkfBS3BC1": "Mocha Frappe with Hershey Chips",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "329",
+        "fldN4zstqWe07gjSe": "66",
+        "fldg31a9rKincFfv8": "Ice Blend and Smoothie"
+      }
+    },
+    {
+      "id": "rec7XpYiHdIgrIQRc",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "honey-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Honey Milk Tea",
+        "fldJR3stkFoVh1ATp": "342",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "244",
+        "fldN4zstqWe07gjSe": "49",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "rec8Jgg9SjlRpDyp5",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "hokkaido-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Hokkaido Milk Tea",
+        "fldJR3stkFoVh1ATp": "389",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "278",
+        "fldN4zstqWe07gjSe": "56",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "rec8ZKEHIVcf3VedB",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "red-tea-with-creme-sharetea",
+        "fldIiPtCUkfBS3BC1": "Red Tea with Creme",
+        "fldJR3stkFoVh1ATp": "310",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "221",
+        "fldN4zstqWe07gjSe": "44",
+        "fldg31a9rKincFfv8": "Creme Beverages",
+        "fldwvgRLJpK7r7PNu": "Tea with sea salt creme."
+      }
+    },
+    {
+      "id": "rec8ewrvruX0lJqDr",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "yakult-green-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Yakult Green Tea",
+        "fldJR3stkFoVh1ATp": "219",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "156",
+        "fldN4zstqWe07gjSe": "31",
+        "fldg31a9rKincFfv8": "Yakult"
+      }
+    },
+    {
+      "id": "rec8i1mCWPeSQmfcm",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "passion-fruit-citrus-iced-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Passion Fruit Citrus Iced Tea",
+        "fldJR3stkFoVh1ATp": "273",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "195",
+        "fldN4zstqWe07gjSe": "39",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "rec91MFzzRRKoGAUZ",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "qq-happy-family-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "QQ Happy Family Milk Tea",
+        "fldJR3stkFoVh1ATp": "580",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "414",
+        "fldN4zstqWe07gjSe": "83",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recAEpZfCE4PPGdJk",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "honey-aloe-vera-sharetea",
+        "fldIiPtCUkfBS3BC1": "Honey Aloe Vera",
+        "fldJR3stkFoVh1ATp": "199",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "142",
+        "fldN4zstqWe07gjSe": "28",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recAt73CR5Tp2gBeG",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "winter-melon-tea-with-creme-sharetea",
+        "fldIiPtCUkfBS3BC1": "Winter Melon Tea with Creme",
+        "fldJR3stkFoVh1ATp": "358",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "256",
+        "fldN4zstqWe07gjSe": "51",
+        "fldg31a9rKincFfv8": "Creme Beverages",
+        "fldwvgRLJpK7r7PNu": "Winter melon drink with sea salt creme."
+      }
+    },
+    {
+      "id": "recD3h8oHK8PyyDz6",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "classic-oolong-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Classic Oolong Tea",
+        "fldJR3stkFoVh1ATp": "170",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "121",
+        "fldN4zstqWe07gjSe": "24",
+        "fldg31a9rKincFfv8": "Brewed Tea"
+      }
+    },
+    {
+      "id": "recEB5LKe2roSnZn4",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "classic-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Classic Milk Tea",
+        "fldJR3stkFoVh1ATp": "361",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "258",
+        "fldN4zstqWe07gjSe": "52",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recFg7M73UPiO9o7u",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "green-tea-with-creme-sharetea",
+        "fldIiPtCUkfBS3BC1": "Green Tea with Creme",
+        "fldJR3stkFoVh1ATp": "310",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "221",
+        "fldN4zstqWe07gjSe": "44",
+        "fldg31a9rKincFfv8": "Creme Beverages",
+        "fldwvgRLJpK7r7PNu": "Tea with sea salt creme."
+      }
+    },
+    {
+      "id": "recFoC0XnUBvISpDJ",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "strawberry-iced-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Strawberry Iced Tea",
+        "fldJR3stkFoVh1ATp": "261",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "186",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recGn0wlJFmJbVNkV",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "grass-jelly-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Grass Jelly Milk Tea",
+        "fldJR3stkFoVh1ATp": "411",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "294",
+        "fldN4zstqWe07gjSe": "59",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recGsssDZ2FD9uN7u",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "honey-oolong-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Honey Oolong Tea",
+        "fldJR3stkFoVh1ATp": "151",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "108",
+        "fldN4zstqWe07gjSe": "22",
+        "fldg31a9rKincFfv8": "Brewed Tea"
+      }
+    },
+    {
+      "id": "recIHnKlVJRgbYCya",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "winter-melon-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Winter Melon Tea",
+        "fldJR3stkFoVh1ATp": "218",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "156",
+        "fldN4zstqWe07gjSe": "31",
+        "fldg31a9rKincFfv8": "Brewed Tea"
+      }
+    },
+    {
+      "id": "recIQLI9v07bSOIrn",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "earl-grey-orange-iced-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Earl Grey Orange Iced Tea",
+        "fldJR3stkFoVh1ATp": "261",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "186",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recItuAmWCRFmMOvF",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "passion-fruit-green-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Passion Fruit Green Tea",
+        "fldJR3stkFoVh1ATp": "261",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "186",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recJCVwHv2JAAROVT",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "honey-grapefruit-iced-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Honey Grapefruit Iced Tea",
+        "fldJR3stkFoVh1ATp": "248",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "177",
+        "fldN4zstqWe07gjSe": "35",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recJS9dVqCU1i7CAt",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "earl-grey-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Earl Grey Milk Tea",
+        "fldJR3stkFoVh1ATp": "361",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "258",
+        "fldN4zstqWe07gjSe": "52",
+        "fldg31a9rKincFfv8": "Cold Brew Blends"
+      }
+    },
+    {
+      "id": "recJk4OjRZIWKuB7W",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "passion-fruit-honey-iced-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Passion Fruit Honey Iced Tea",
+        "fldJR3stkFoVh1ATp": "248",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "177",
+        "fldN4zstqWe07gjSe": "35",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recJyz7tsw6vReWdm",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "pearl-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Pearl Milk Tea",
+        "fldJR3stkFoVh1ATp": "461",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "329",
+        "fldN4zstqWe07gjSe": "66",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recKNErrBqLRKcas8",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "avocado-paradise-sharetea",
+        "fldIiPtCUkfBS3BC1": "Avocado Paradise",
+        "fldJR3stkFoVh1ATp": "533",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "381",
+        "fldN4zstqWe07gjSe": "76",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recKnJTKFQy9moUWV",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "yakult-lime-green-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Yakult Lime Green Tea",
+        "fldJR3stkFoVh1ATp": "231",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "165",
+        "fldN4zstqWe07gjSe": "33",
+        "fldg31a9rKincFfv8": "Yakult"
+      }
+    },
+    {
+      "id": "recKnjDBreMTB1xfC",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "mango-green-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Mango Green Tea",
+        "fldJR3stkFoVh1ATp": "261",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "186",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recKyvjQDpACOTJ2w",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-jelly-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Coffee Jelly Milk Tea",
+        "fldJR3stkFoVh1ATp": "411",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "294",
+        "fldN4zstqWe07gjSe": "59",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recM0Kl0QBnS3sZAg",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "cold-brew-ume-plum-iced-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Cold Brew Ume Plum Iced Tea",
+        "fldJR3stkFoVh1ATp": "261",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "186",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recOAwDpL98Uod6bN",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "mango-green-tea-with-creme-sharetea",
+        "fldIiPtCUkfBS3BC1": "Mango Green Tea with Creme",
+        "fldJR3stkFoVh1ATp": "401",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "286",
+        "fldN4zstqWe07gjSe": "57",
+        "fldg31a9rKincFfv8": "Creme Beverages",
+        "fldwvgRLJpK7r7PNu": "Tea with sea salt creme."
+      }
+    },
+    {
+      "id": "recOSFePRjsKcO4Ue",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "strawberry-smoothie-with-lychee-de-coco-sharetea",
+        "fldIiPtCUkfBS3BC1": "Strawberry Smoothie with Lychee De Coco",
+        "fldJR3stkFoVh1ATp": "525",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "75",
+        "fldg31a9rKincFfv8": "Ice Blend and Smoothie"
+      }
+    },
+    {
+      "id": "recUhCJBG7H9vABxU",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "ice-cream-cocoa-lover-sharetea",
+        "fldIiPtCUkfBS3BC1": "Ice Cream Cocoa Lover",
+        "fldJR3stkFoVh1ATp": "565",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "404",
+        "fldN4zstqWe07gjSe": "81",
+        "fldg31a9rKincFfv8": "Ice Cream"
+      }
+    },
+    {
+      "id": "recXCT7Ca9lSxo5Jn",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "lime-green-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Lime Green Tea",
+        "fldJR3stkFoVh1ATp": "214",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "153",
+        "fldN4zstqWe07gjSe": "31",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recZpHp7mDtZ5vITr",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "chocolate-fresh-milk-sharetea",
+        "fldIiPtCUkfBS3BC1": "Chocolate Fresh Milk",
+        "fldJR3stkFoVh1ATp": "400",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "286",
+        "fldN4zstqWe07gjSe": "57",
+        "fldg31a9rKincFfv8": "Fresh Milk"
+      }
+    },
+    {
+      "id": "recb523PecfjBYt6Q",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "matcha-latte-sharetea",
+        "fldIiPtCUkfBS3BC1": "Matcha Latte",
+        "fldJR3stkFoVh1ATp": "382",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "273",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Fresh Milk"
+      }
+    },
+    {
+      "id": "recdkfY23fTVroW8T",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "lime-red-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Lime Red Tea",
+        "fldJR3stkFoVh1ATp": "214",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "153",
+        "fldN4zstqWe07gjSe": "31",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "receLjgJo3D1NLYu8",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "oolong-tea-with-creme-sharetea",
+        "fldIiPtCUkfBS3BC1": "Oolong Tea with Creme",
+        "fldJR3stkFoVh1ATp": "310",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "221",
+        "fldN4zstqWe07gjSe": "44",
+        "fldg31a9rKincFfv8": "Creme Beverages",
+        "fldwvgRLJpK7r7PNu": "Tea with sea salt creme."
+      }
+    },
+    {
+      "id": "receYJz3b69q0Vvmx",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "oolong-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Oolong Milk Tea",
+        "fldJR3stkFoVh1ATp": "361",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "258",
+        "fldN4zstqWe07gjSe": "52",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "rechqKzY5zuZVj0HE",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "grass-jelly-fresh-milk-sharetea",
+        "fldIiPtCUkfBS3BC1": "Grass Jelly Fresh Milk",
+        "fldJR3stkFoVh1ATp": "391",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "279",
+        "fldN4zstqWe07gjSe": "56",
+        "fldg31a9rKincFfv8": "Fresh Milk"
+      }
+    },
+    {
+      "id": "recilURzreCulqsrU",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "honey-lemon-sharetea",
+        "fldIiPtCUkfBS3BC1": "Honey Lemon",
+        "fldJR3stkFoVh1ATp": "165",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "118",
+        "fldN4zstqWe07gjSe": "24",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recjAogxLIQepDUfy",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "sour-plum-iced-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Sour Plum Iced Tea",
+        "fldJR3stkFoVh1ATp": "261",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "186",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "reclCYfZYVuhtMKm5",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "creamy-corn-sharetea",
+        "fldIiPtCUkfBS3BC1": "Creamy Corn",
+        "fldJR3stkFoVh1ATp": "427",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "305",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recltDaK57OQAuzO0",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "classic-red-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Classic Red Tea",
+        "fldJR3stkFoVh1ATp": "170",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "121",
+        "fldN4zstqWe07gjSe": "24",
+        "fldg31a9rKincFfv8": "Brewed Tea"
+      }
+    },
+    {
+      "id": "recmAduHxbKtVwJ55",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "lychee-de-coco-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Lychee De Coco Milk Tea",
+        "fldJR3stkFoVh1ATp": "411",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "294",
+        "fldN4zstqWe07gjSe": "59",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recnJLhXPJTjxy3Nv",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "honey-red-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Honey Red Tea",
+        "fldJR3stkFoVh1ATp": "151",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "108",
+        "fldN4zstqWe07gjSe": "22",
+        "fldg31a9rKincFfv8": "Brewed Tea"
+      }
+    },
+    {
+      "id": "recnUqpDHg13BEN8Z",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "earl-grey-macchiato-sharetea",
+        "fldIiPtCUkfBS3BC1": "Earl Grey Macchiato",
+        "fldJR3stkFoVh1ATp": "310",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "221",
+        "fldN4zstqWe07gjSe": "44",
+        "fldg31a9rKincFfv8": "Creme Beverages",
+        "fldwvgRLJpK7r7PNu": "Cold brewed Earl Grey tea with sea salt creme."
+      }
+    },
+    {
+      "id": "reco2je7iXMBu5EkN",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "passion-fruit-red-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Passion Fruit Red Tea",
+        "fldJR3stkFoVh1ATp": "261",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "186",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "reconuBJXzLX1V2of",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "fruity-fruit-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Fruity Fruit Tea",
+        "fldJR3stkFoVh1ATp": "348",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "249",
+        "fldN4zstqWe07gjSe": "50",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recqfXul3B5BU5KSJ",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "matcha-red-bean-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Matcha Red Bean Milk Tea",
+        "fldJR3stkFoVh1ATp": "527",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "376",
+        "fldN4zstqWe07gjSe": "75",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recuzBL7DzbUu2272",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "orange-green-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Orange Green Tea",
+        "fldJR3stkFoVh1ATp": "261",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "186",
+        "fldN4zstqWe07gjSe": "37",
+        "fldg31a9rKincFfv8": "Fruit Tea"
+      }
+    },
+    {
+      "id": "recvR0S7hqdsy5w78",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "hazelnut-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Hazelnut Milk Tea",
+        "fldJR3stkFoVh1ATp": "382",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "273",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recvXCdvzY5SX6UwP",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "earl-grey-honey-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Earl Grey Honey Milk Tea",
+        "fldJR3stkFoVh1ATp": "342",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "244",
+        "fldN4zstqWe07gjSe": "49",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recxhksccsQFMUTfB",
+      "createdTime": "2026-12-08T01:18:17.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "jasmine-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Jasmine Milk Tea",
+        "fldJR3stkFoVh1ATp": "361",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "258",
+        "fldN4zstqWe07gjSe": "52",
+        "fldg31a9rKincFfv8": "Cold Brew Blends"
+      }
+    },
+    {
+      "id": "recy8Btv2accONBQd",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "taro-white-pearls-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Taro White Pearls Milk Tea",
+        "fldJR3stkFoVh1ATp": "504",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "360",
+        "fldN4zstqWe07gjSe": "72",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recyMy7b0mrgdoUVs",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "red-bean-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Red Bean Milk Tea",
+        "fldJR3stkFoVh1ATp": "515",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "368",
+        "fldN4zstqWe07gjSe": "74",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    },
+    {
+      "id": "recyeThZAIiz6p6Nj",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "passionfruit-ice-blend-with-white-pearls-sharetea",
+        "fldIiPtCUkfBS3BC1": "Passionfruit Ice Blend with White Pearls",
+        "fldJR3stkFoVh1ATp": "311",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "44",
+        "fldg31a9rKincFfv8": "Ice Blend and Smoothie"
+      }
+    },
+    {
+      "id": "recyrfAkqvWBzZnyX",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "grapefruit-lime-ice-blend-with-white-pearls-sharetea",
+        "fldIiPtCUkfBS3BC1": "Grapefruit Lime Ice Blend with White Pearls",
+        "fldJR3stkFoVh1ATp": "324",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldN4zstqWe07gjSe": "46",
+        "fldg31a9rKincFfv8": "Ice Blend and Smoothie"
+      }
+    },
+    {
+      "id": "reczuDOHtF8hHeeSR",
+      "createdTime": "2026-12-08T01:18:06.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "winter-melon-milk-tea-sharetea",
+        "fldIiPtCUkfBS3BC1": "Winter Melon Milk Tea",
+        "fldJR3stkFoVh1ATp": "410",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recAx3KM16tkoF4nL",
+            "name": "Sharetea"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "293",
+        "fldN4zstqWe07gjSe": "59",
+        "fldg31a9rKincFfv8": "Milk Tea"
+      }
+    }
+  ]
+}

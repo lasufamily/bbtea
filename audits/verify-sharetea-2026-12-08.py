@@ -1,0 +1,51 @@
+"""Verify exact readbacks, deterministic calorie models and all built/live menu pages."""
+import concurrent.futures,json,re,sys,urllib.request
+from decimal import Decimal,ROUND_HALF_UP
+from html import unescape
+from pathlib import Path
+root=Path(__file__).resolve().parents[1];a=json.loads((root/'audits/sharetea-menu-2026-12-08.json').read_text())
+origin=sys.argv[1].rstrip('/') if len(sys.argv)>1 else None
+def read(path):
+ if origin:
+  with urllib.request.urlopen(origin+path,timeout=40) as response:
+   assert response.status==200,(path,response.status)
+   return response.read().decode()
+ return (root/'dist'/path.strip('/')/'index.html').read_text()
+def text(s):return re.sub(r'\s+',' ',unescape(re.sub('<[^>]+>',' ',s))).strip()
+def rounded(x):return str(x.quantize(Decimal('1'),rounding=ROUND_HALF_UP))
+readback=json.loads((root/'audits/sharetea-record-ids-2026-12-08.json').read_text())['records'];assert len(readback)==66
+by_slug={r['cellValuesByFieldId']['fld6cJn7bkETDWUKy']:r for r in readback};assert len(by_slug)==66
+for r in a['records']:
+ f=by_slug[r['slug']]['cellValuesByFieldId'];assert f['fldIiPtCUkfBS3BC1']==r['name'];assert f['fldg31a9rKincFfv8']==r['category']
+ assert [x['id'] for x in f['fldKQg2dBe7PPeP06']]==[a['brandId']]
+ for field in ['fldEgGhc5iNKHLiMM','fld6NIafSQQyYJAkP','fldn7vAQndMsWWaQG','fld4G6dmdKvtN7p5p','fldI15HsmZAGp2OMB']:assert not f.get(field)
+ for key,field in [('caloriesPer100ml','fldN4zstqWe07gjSe'),('caloriesM','fldLrw0evtwSf4IyM'),('caloriesL','fldJR3stkFoVh1ATp')]:assert f.get(field)==r[key],(r['slug'],key)
+ raw=sum(Decimal(str(q))*Decimal(str(a['method']['energyPerUnit'][k])) for k,q in r['recipeAt500ml'].items());assert rounded(raw/5)==r['caloriesPer100ml']
+ for size,key,mult in [('M','caloriesM','1'),('L','caloriesL','1.4')]:assert r[key]==(rounded(raw*Decimal(mult)) if size in r['sizes'] else None)
+menu=read('/menus/sharetea/');main=re.search(r'<main\b.*?</main>',menu,re.S).group()
+assert 'Sharetea Menu' in text(main) and 'Sharetea Calories and Prices' in text(main)
+assert len(re.findall(r'<h1\b',main))==1 and '66 drinks' in text(main)
+assert 'https://images.bbtea.sg/brands/sharetea-logo.webp' in main and 'alt="Sharetea logo"' in main
+assert not re.search(r'Estimated calories|approximately|source-note|nutrition-note|\bSources?:|https?://(?:www\.)?(?:sharetea|foodpanda|hpb|1992sharetea)',main,re.I)
+rows=re.findall(r'<tr\b.*?</tr>',main,re.S)
+for r in a['records']:
+ match=[row for row in rows if f'/drinks/{r["slug"]}/' in row];assert len(match)==1,r['slug'];v=text(match[0])
+ for size in r['sizes']:assert size+' -' in v,(r['slug'],size)
+ for key in ['caloriesPer100ml','caloriesM','caloriesL']:
+  if r[key]:assert r[key]+' kcal' in v,(r['slug'],key)
+for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>',menu,re.S):assert '"offers"' not in block
+
+def check_drink(r):
+ html=read('/drinks/'+r['slug']+'/');assert f'https://bbtea.sg/drinks/{r["slug"]}/' in html
+ tables=re.findall(r'<table\b.*?</table>',html,re.S);visible=' '.join(text(t) for t in tables)
+ for size,label in [('M','Medium'),('L','Large')]:
+  price_rows=[text(row) for row in re.findall(r'<tr\b.*?</tr>',tables[0],re.S)]
+  assert (label+' -' in price_rows)==(size in r['sizes']),(r['slug'],size,price_rows)
+ for key in ['caloriesPer100ml','caloriesM','caloriesL']:
+  if r[key]:assert r[key]+' kcal' in visible,(r['slug'],key)
+ assert not re.search(r'Estimated calories|approximately|calorie estimates|calculation method',visible,re.I)
+ return r['slug']
+with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:checked=list(pool.map(check_drink,a['records']))
+hub=read('/menus/');assert '/menus/sharetea/' in hub and 'https://images.bbtea.sg/brands/sharetea-logo.webp' in hub
+assert '/menus/sharetea/' in read('/brands/sharetea/')
+print(json.dumps(dict(origin=origin or 'built dist',pages=len(checked)+3,drinks=len(checked),servings=127,airtable='66 exact readbacks; unique slugs; correct brand',calories='independent decimal arithmetic passed',prices='127 ASCII hyphens; no invented offers',sourceNotes='absent from menu',links='passed'),indent=2))

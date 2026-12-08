@@ -13,6 +13,7 @@ import heyteaLargeCupSlugs from '../../data/heytea-large-cup-slugs.json';
 import mollyTeaServings from '../../data/molly-tea-servings.json';
 import wanpoServings from '../../data/wanpo-tea-shop-servings.json';
 import whaleServings from '../../data/the-whale-tea-servings.json';
+import shareteaServings from '../../data/sharetea-servings.json';
 import taimeiServings from '../../data/i-love-taimei-servings.json';
 import caiCaServings from '../../data/cai-ca-servings.json';
 import naisnowServings from '../../data/naisnow-tea-servings.json';
@@ -43,6 +44,7 @@ const isChicha = drink.brands.some(brand => brand.slug === 'chicha-san-chen');
 const isTomoro = drink.brands.some(brand => brand.slug === 'tomoro-coffee');
 const isRbTea = drink.brands.some(brand => brand.slug === 'rb-tea');
 const rbTeaServing = isTomoro ? tomoroServings[drink.slug as keyof typeof tomoroServings] : rbTeaServings[drink.slug as keyof typeof rbTeaServings];
+const isSharetea = drink.brands.some(brand => brand.slug === 'sharetea');
 const isWhale = drink.brands.some(brand => brand.slug === 'the-whale-tea');
 const isWanpo = drink.brands.some(brand => brand.slug === 'wanpo-tea-shop');
 const isTaimei = drink.brands.some(brand => brand.slug === 'i-love-taimei');
@@ -55,7 +57,7 @@ const kenanganServing = kenanganServings[drink.slug as keyof typeof kenanganServ
 const isSweetTalk = drink.brands.some(brand => brand.slug === 'sweet-talk');
 const naisnowServing = naisnowServings[drink.slug as keyof typeof naisnowServings];
 const caiCaServing = caiCaServings[drink.slug as keyof typeof caiCaServings]?.servingLabel ?? 'Regular';
-const listedSizes = (isWhale ? whaleServings[drink.slug as keyof typeof whaleServings] : isTaimei ? taimeiServings[drink.slug as keyof typeof taimeiServings] : wanpoServings[drink.slug as keyof typeof wanpoServings])?.sizes ?? [];
+const listedSizes = (isSharetea ? shareteaServings[drink.slug as keyof typeof shareteaServings] : isWhale ? whaleServings[drink.slug as keyof typeof whaleServings] : isTaimei ? taimeiServings[drink.slug as keyof typeof taimeiServings] : wanpoServings[drink.slug as keyof typeof wanpoServings])?.sizes ?? [];
 const mollyTeaServing = mollyTeaServings[drink.slug as keyof typeof mollyTeaServings]?.servingLabel ?? 'Regular';
 const hasEstimatedCalories = drink.brands.some(brand => ['itea', 'each-a-cup'].includes(brand.slug));
 const allDrinks = await getDrinks();
@@ -79,7 +81,7 @@ const priceRows = (isRbTea || isTomoro) ? menuServingPrices(drink, rbTeaServing)
   { label: (isWhale || isSweetTalk) ? 'Regular' : isCaiCa ? caiCaServing : drink.brands.some(brand => brand.slug === 'mr-coconut') && drink.name.startsWith('Hot ') ? 'Hot' : isChicha ? (drink.name.startsWith('Hot ') ? 'Hot' : 'Regular') : isMollyTea ? mollyTeaServing : isHeytea ? (drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular') : 'Medium', value: drink.priceM },
   { label: isBoost ? 'Original' : 'Large', value: drink.priceL },
   { label: '1 litre', value: drink.priceOneLitre },
-].filter((row, index) => ((isWhale || isWanpo || isTaimei) && listedSizes.includes(index === 0 ? 'M' : index === 1 ? 'L' : '1L'))
+].filter((row, index) => ((isSharetea || isWhale || isWanpo || isTaimei) && listedSizes.includes(index === 0 ? 'M' : index === 1 ? 'L' : '1L'))
   || typeof row.value === 'number'
   || ((isMollyTea || isChicha || isCaiCa || isSweetTalk) && index === 0)
   || (isHeytea && (index === 0 || (index === 1 && heyteaLargeCupSlugs.includes(drink.slug)))));

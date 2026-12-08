@@ -1,0 +1,393 @@
+{
+  "classic-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "oolong-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "pearl-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "homemade-pudding-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "grass-jelly-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "matcha-red-bean-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "coffee-jelly-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "lychee-de-coco-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "red-bean-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "winter-melon-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "okinawa-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "hokkaido-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "taro-white-pearls-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "avocado-paradise-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "cocoa-lover-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "creamy-corn-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "qq-happy-family-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "mango-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "earl-grey-honey-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "ice-cream-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "ice-cream-cocoa-lover-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "matcha-latte-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "chocolate-fresh-milk-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "grass-jelly-fresh-milk-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "strawberry-iced-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "peach-fruit-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "mango-green-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-aloe-vera-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-lemon-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "orange-green-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "fruity-fruit-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "passion-fruit-green-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "passion-fruit-red-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "sour-plum-iced-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "lime-green-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "lime-red-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "mixed-berries-iced-tea-with-aiyu-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "earl-grey-orange-iced-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-grapefruit-iced-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "passion-fruit-citrus-iced-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "passion-fruit-honey-iced-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "grapefruit-lime-ice-blend-with-white-pearls-sharetea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "passionfruit-ice-blend-with-white-pearls-sharetea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "yam-smoothie-with-pudding-sharetea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "strawberry-smoothie-with-lychee-de-coco-sharetea": {
+    "sizes": [
+      "L"
+    ]
+  },
+  "mocha-frappe-with-hershey-chips-sharetea": {
+    "sizes": [
+      "M"
+    ]
+  },
+  "green-tea-with-creme-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "red-tea-with-creme-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "oolong-tea-with-creme-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "winter-melon-tea-with-creme-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "mango-green-tea-with-creme-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "yakult-green-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "yakult-lime-green-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-green-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-red-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "winter-melon-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "classic-oolong-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "classic-green-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "classic-red-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "earl-grey-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "jasmine-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "hazelnut-milk-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "earl-grey-macchiato-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "cold-brew-ume-plum-iced-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  "honey-oolong-tea-sharetea": {
+    "sizes": [
+      "M",
+      "L"
+    ]
+  }
+}
