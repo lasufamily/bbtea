@@ -10,7 +10,7 @@ interface Props {
 const { brand, brandSlug, photos } = Astro.props;
 const groups = groupMenuPhotos(photos);
 const dateText = (date: string) => new Intl.DateTimeFormat('en-SG', {
-  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
+  day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC',
 }).format(new Date(`${date}T00:00:00Z`));
 ---
 
@@ -28,8 +28,14 @@ const dateText = (date: string) => new Intl.DateTimeFormat('en-SG', {
                 <img src={photo.previewUrl} alt={photo.alt} width={photo.previewWidth} height={photo.previewHeight} loading="lazy" decoding="async" />
               </a>
               <figcaption class="pt-3 text-sm text-[var(--color-stone-600)]">
-                {photo.outlet && <span>{photo.outlet} · </span>}
-                {photo.takenOn ? <time datetime={photo.takenOn}>{dateText(photo.takenOn)}</time> : <span>{photo.year}</span>}
+                {photo.takenOn && photo.outlet ? (
+                  <span>Photo was taken on <time datetime={photo.takenOn}>{dateText(photo.takenOn)}</time> at {`${brand} ${photo.outlet}`}</span>
+                ) : (
+                  <>
+                    {photo.outlet && <span>{photo.outlet} · </span>}
+                    {photo.takenOn ? <time datetime={photo.takenOn}>{dateText(photo.takenOn)}</time> : <span>{photo.year}</span>}
+                  </>
+                )}
                 <a href={photo.url} target="_blank" rel="noopener" class="ml-3 underline">View full-size photo<span class="sr-only"> (opens in a new tab)</span></a>
               </figcaption>
             </figure>
