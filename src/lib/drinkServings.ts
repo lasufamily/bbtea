@@ -26,11 +26,11 @@ export function combineKenanganSizes(drinks: Drink[]): Drink[] {
 
 /** Preserve each listed serving, including sold sizes whose retail price is unknown. */
 export function menuServingPrices(
-  drink: Pick<Drink, 'priceM' | 'priceL' | 'priceOneLitre'>,
+  drink: Pick<Drink, 'priceSmall' | 'priceM' | 'priceL' | 'priceOneLitre'>,
   serving: { sizes: string[]; labels: Record<string, string> },
 ): { label: string; value: number | undefined }[] {
   return serving.sizes.map(size => ({
     label: serving.labels[size] ?? size,
-    value: size === 'M' ? drink.priceM : size === 'L' ? drink.priceL : size === '1L' ? drink.priceOneLitre : undefined,
+    value: size === 'S' ? drink.priceSmall : size === 'M' ? drink.priceM : size === 'L' ? drink.priceL : size === '1L' ? drink.priceOneLitre : undefined,
   }));
 }

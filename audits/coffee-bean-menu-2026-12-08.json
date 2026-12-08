@@ -1,0 +1,3771 @@
+{
+  "requestId": "coffee-bean-menu-461b552c-83c4-434e-b4c4-4256e62d7d4c",
+  "brand": {
+    "name": "Coffee Bean & Tea Leaf",
+    "slug": "coffee-bean",
+    "website": "https://www.coffeebean.com.sg/"
+  },
+  "checkedOn": "2026-12-08",
+  "sources": {
+    "official": "https://www.coffeebean.com.sg/",
+    "board": "https://bugis-junction.com/shop/the-coffee-bean-and-tea-leaftm-bugis-junction",
+    "boardDate": "Unknown actual photograph date; do not publish as owner photographs.",
+    "guide": "https://menussingapore.com/coffee-bean-tea-leaf-menu/",
+    "guideDate": "2026-11-20 displayed modification",
+    "forum": "https://the-coffee-bean-tea-leaf-forum.locallya.com/menu",
+    "forumDate": "2026-03-15 displayed update; delivery-like pricing not verified retail",
+    "nutrition": "https://www.coffeebean.com/pages/nutrition",
+    "nutritionPdf": "https://cdn.shopify.com/s/files/1/0462/8021/2633/files/CBTL_Nutrition.pdf?v=1744407185",
+    "seasonal": "https://mothership.sg/2026/11/coffee-bean-christmas-tumbler-tiramisu/",
+    "seasonalDate": "2026-11-14",
+    "logo": "https://www.coffeebean.com.sg/media/logo/stores/1/Untitled-1-01.png"
+  },
+  "research": {
+    "prices": "Official SG shop sells retail beans/cakes, no applicable cafe retail schedule. Undated Bugis boards establish core drinks and S/R/L size categories, but prices conflict with recent guides and have no verifiable photo date. November guide claims retail but is uncorroborated and numbers overlap delivery aggregator prices; rejected as current exact retail evidence. Forum prices have ambiguous basis. No retail prices imported. Seasonal from prices $8/$8.80 lack explicit size-specific schedule; not assigned to a cup. All sold sizes retained with ASCII hyphens. No price inferred from bundle or promo.",
+    "nutrition": "No matching official Singapore kcal sheet found after official SG/FAQ and third-party searches. US official brand sheet is foreign comparator only. Generic third-party tables cannot verify Singapore recipes. Every display calorie is an estimate, including copied foreign totals; none claimed SG official. No certification or Nutri-Grade imported from undated board.",
+    "coverage": "Core photographed beverage range: hot/iced lattes where supported by Singapore menu listings, espresso shots grouped Single/Double, hot Flat White only. Classic hot teas separate names. Sparkling versions optional water substitution, not duplicate recipes. Latest verified November2026 seasonal range included, available while stocks last. No food, retail tins, party jugs or unconfirmed expired seasonal specials."
+  },
+  "method": {
+    "status": "ANALYZED; deterministic estimates, not measured nutrition",
+    "volume": "SG S/R/L nominal355/473/591ml (12/16/20USfl oz rounded); assumptions inspired by brand US12/16/20hot cups. Iced SG24oz support not verified: use20oz L assumption, scale US24oz kcal by5/6. Not evidence of actual SG cups. Shot volumes and single hot tea pot explicitly assumed per row.",
+    "rounding": "Cup and per100ml to whole kcal half up; per100ml uses regular unless absent. Same-recipe unmeasured size estimates scale0.75/1.25 around regular473ml.",
+    "uncertainty": "70%-140% central-energy sensitivity scenario per serving, not CI or guaranteed bounds. SG milk/powder recipes, ice fill, toppings and actual serving volumes may fall outside. Nominal volume +/-20% changes per100ml inversely. Salted caramel powder, Spanish condensed milk and seasonal cream highly uncertain.",
+    "sampleSize": "0 drinks measured; no p-value, confidence interval or inferential sample size applicable.",
+    "arsReview": "11 fallacy types reviewed: no population aggregation, conditioning, selection, causal direction or repeated hypothesis testing; model choice and portion sensitivity explicitly disclosed. Descriptive arithmetic only; reproducibility checked separately.",
+    "humanizer": "Final Humanizer review completed2026-12-08: drink names, category headings, size labels, brand name, metadata, logo alt and inherited menu/drink copy checked. Factual labels retained; no promotional fillers or invented descriptions."
+  },
+  "drinks": [
+    {
+      "name": "Hot Caf\u00e9 Latte",
+      "slug": "coffee-bean-hot-cafe-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 230,
+        "M": 290,
+        "L": 350
+      },
+      "calories": {
+        "S": "230",
+        "M": "290",
+        "L": "350"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "61",
+      "basis": "US comparator",
+      "detail": "US Caf\u00e9 Latte / Iced Latte. Default milk; no additional sugar.",
+      "sensitivity": {
+        "S": [
+          "161",
+          "322"
+        ],
+        "M": [
+          "203",
+          "406"
+        ],
+        "L": [
+          "245",
+          "490"
+        ]
+      }
+    },
+    {
+      "name": "Iced Caf\u00e9 Latte",
+      "slug": "coffee-bean-iced-cafe-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 140,
+        "M": 190,
+        "L": 191.66666666666666
+      },
+      "calories": {
+        "S": "140",
+        "M": "190",
+        "L": "192"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "40",
+      "basis": "US comparator",
+      "detail": "US Caf\u00e9 Latte / Iced Latte. Default milk; no additional sugar.",
+      "sensitivity": {
+        "S": [
+          "98",
+          "196"
+        ],
+        "M": [
+          "133",
+          "266"
+        ],
+        "L": [
+          "134",
+          "268"
+        ]
+      }
+    },
+    {
+      "name": "Hot Oat Milk Latte",
+      "slug": "coffee-bean-hot-oat-milk-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 230,
+        "M": 290,
+        "L": 350
+      },
+      "calories": {
+        "S": "230",
+        "M": "290",
+        "L": "350"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "61",
+      "basis": "US comparator",
+      "detail": "Whole-milk latte comparator; oat65 vs milk65kcal/100ml central substitution, no assumed calorie reduction; recipe uncertainty retained.",
+      "sensitivity": {
+        "S": [
+          "161",
+          "322"
+        ],
+        "M": [
+          "203",
+          "406"
+        ],
+        "L": [
+          "245",
+          "490"
+        ]
+      }
+    },
+    {
+      "name": "Iced Oat Milk Latte",
+      "slug": "coffee-bean-iced-oat-milk-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 140,
+        "M": 190,
+        "L": 191.66666666666666
+      },
+      "calories": {
+        "S": "140",
+        "M": "190",
+        "L": "192"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "40",
+      "basis": "US comparator",
+      "detail": "Whole-milk latte comparator; oat65 vs milk65kcal/100ml central substitution, no assumed calorie reduction; recipe uncertainty retained.",
+      "sensitivity": {
+        "S": [
+          "98",
+          "196"
+        ],
+        "M": [
+          "133",
+          "266"
+        ],
+        "L": [
+          "134",
+          "268"
+        ]
+      }
+    },
+    {
+      "name": "Hot Flat White",
+      "slug": "coffee-bean-hot-flat-white",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 250,
+        "M": 310,
+        "L": 360
+      },
+      "calories": {
+        "S": "250",
+        "M": "310",
+        "L": "360"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "66",
+      "basis": "US comparator",
+      "detail": "Hot US Flat White; iced latte plus10/10/20kcal for extra espresso/milk reference; iced availability uncertain, omitted below.",
+      "sensitivity": {
+        "S": [
+          "175",
+          "350"
+        ],
+        "M": [
+          "217",
+          "434"
+        ],
+        "L": [
+          "252",
+          "504"
+        ]
+      }
+    },
+    {
+      "name": "Hot Spanish Latte",
+      "slug": "coffee-bean-hot-spanish-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 300.62,
+        "M": 379.88,
+        "L": 459.14
+      },
+      "calories": {
+        "S": "301",
+        "M": "380",
+        "L": "459"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "80",
+      "basis": "US comparator",
+      "detail": "US latte plus assumed condensed milk: S22g/M28g/L34g at3.21kcal/g; iced uses same explicit condensed-milk assumptions. Central estimate; not published SG recipe.",
+      "sensitivity": {
+        "S": [
+          "210",
+          "421"
+        ],
+        "M": [
+          "266",
+          "532"
+        ],
+        "L": [
+          "321",
+          "643"
+        ]
+      }
+    },
+    {
+      "name": "Iced Spanish Latte",
+      "slug": "coffee-bean-iced-spanish-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 210.62,
+        "M": 279.88,
+        "L": 282.6166666666666
+      },
+      "calories": {
+        "S": "211",
+        "M": "280",
+        "L": "283"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "59",
+      "basis": "US comparator",
+      "detail": "US latte plus assumed condensed milk: S22g/M28g/L34g at3.21kcal/g; iced uses same explicit condensed-milk assumptions. Central estimate; not published SG recipe.",
+      "sensitivity": {
+        "S": [
+          "147",
+          "295"
+        ],
+        "M": [
+          "196",
+          "392"
+        ],
+        "L": [
+          "198",
+          "396"
+        ]
+      }
+    },
+    {
+      "name": "Hot Mocha Latte",
+      "slug": "coffee-bean-hot-mocha-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 280,
+        "M": 390,
+        "L": 500
+      },
+      "calories": {
+        "S": "280",
+        "M": "390",
+        "L": "500"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "82",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "196",
+          "392"
+        ],
+        "M": [
+          "273",
+          "546"
+        ],
+        "L": [
+          "350",
+          "700"
+        ]
+      }
+    },
+    {
+      "name": "Iced Mocha Latte",
+      "slug": "coffee-bean-iced-mocha-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 200,
+        "M": 250,
+        "L": 300.0
+      },
+      "calories": {
+        "S": "200",
+        "M": "250",
+        "L": "300"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "53",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "140",
+          "280"
+        ],
+        "M": [
+          "175",
+          "350"
+        ],
+        "L": [
+          "210",
+          "420"
+        ]
+      }
+    },
+    {
+      "name": "Hot Vanilla Latte",
+      "slug": "coffee-bean-hot-vanilla-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 280,
+        "M": 400,
+        "L": 510
+      },
+      "calories": {
+        "S": "280",
+        "M": "400",
+        "L": "510"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "85",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "196",
+          "392"
+        ],
+        "M": [
+          "280",
+          "560"
+        ],
+        "L": [
+          "357",
+          "714"
+        ]
+      }
+    },
+    {
+      "name": "Iced Vanilla Latte",
+      "slug": "coffee-bean-iced-vanilla-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 200,
+        "M": 260,
+        "L": 308.3333333333333
+      },
+      "calories": {
+        "S": "200",
+        "M": "260",
+        "L": "308"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "55",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "140",
+          "280"
+        ],
+        "M": [
+          "182",
+          "364"
+        ],
+        "L": [
+          "216",
+          "432"
+        ]
+      }
+    },
+    {
+      "name": "Hot Hazelnut Latte",
+      "slug": "coffee-bean-hot-hazelnut-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 300,
+        "M": 420,
+        "L": 530
+      },
+      "calories": {
+        "S": "300",
+        "M": "420",
+        "L": "530"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "89",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "210",
+          "420"
+        ],
+        "M": [
+          "294",
+          "588"
+        ],
+        "L": [
+          "371",
+          "742"
+        ]
+      }
+    },
+    {
+      "name": "Iced Hazelnut Latte",
+      "slug": "coffee-bean-iced-hazelnut-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 210,
+        "M": 270,
+        "L": 325.0
+      },
+      "calories": {
+        "S": "210",
+        "M": "270",
+        "L": "325"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "57",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "147",
+          "294"
+        ],
+        "M": [
+          "189",
+          "378"
+        ],
+        "L": [
+          "227",
+          "455"
+        ]
+      }
+    },
+    {
+      "name": "Hot Salted Caramel Latte",
+      "slug": "coffee-bean-hot-salted-caramel-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 270,
+        "M": 400,
+        "L": 530
+      },
+      "calories": {
+        "S": "270",
+        "M": "400",
+        "L": "530"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "85",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "189",
+          "378"
+        ],
+        "M": [
+          "280",
+          "560"
+        ],
+        "L": [
+          "371",
+          "742"
+        ]
+      }
+    },
+    {
+      "name": "Iced Salted Caramel Latte",
+      "slug": "coffee-bean-iced-salted-caramel-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 200,
+        "M": 290,
+        "L": 350.0
+      },
+      "calories": {
+        "S": "200",
+        "M": "290",
+        "L": "350"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "61",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "140",
+          "280"
+        ],
+        "M": [
+          "203",
+          "406"
+        ],
+        "L": [
+          "245",
+          "490"
+        ]
+      }
+    },
+    {
+      "name": "Hot Dark Chocolate Latte",
+      "slug": "coffee-bean-hot-dark-chocolate-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 270,
+        "M": 380,
+        "L": 490
+      },
+      "calories": {
+        "S": "270",
+        "M": "380",
+        "L": "490"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "80",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "189",
+          "378"
+        ],
+        "M": [
+          "266",
+          "532"
+        ],
+        "L": [
+          "343",
+          "686"
+        ]
+      }
+    },
+    {
+      "name": "Iced Dark Chocolate Latte",
+      "slug": "coffee-bean-iced-dark-chocolate-latte",
+      "category": "Signature Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 190,
+        "M": 250,
+        "L": 291.6666666666667
+      },
+      "calories": {
+        "S": "190",
+        "M": "250",
+        "L": "292"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "53",
+      "basis": "US comparator",
+      "detail": "US same flavour latte; salted caramel uses Caramel Latte with negligible salt energy. Iced L scaled24oz to20oz; SG recipe/milk not verified.",
+      "sensitivity": {
+        "S": [
+          "133",
+          "266"
+        ],
+        "M": [
+          "175",
+          "350"
+        ],
+        "L": [
+          "204",
+          "408"
+        ]
+      }
+    },
+    {
+      "name": "Hot Cappuccino",
+      "slug": "coffee-bean-hot-cappuccino",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 140,
+        "M": 187,
+        "L": 233
+      },
+      "calories": {
+        "S": "140",
+        "M": "187",
+        "L": "233"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "40",
+      "basis": "US comparator",
+      "detail": "US12oz Cappuccino Single140; hot R/L scale12oz by4/3,5/3. US iced cappuccino per size.",
+      "sensitivity": {
+        "S": [
+          "98",
+          "196"
+        ],
+        "M": [
+          "131",
+          "262"
+        ],
+        "L": [
+          "163",
+          "326"
+        ]
+      }
+    },
+    {
+      "name": "Iced Cappuccino",
+      "slug": "coffee-bean-iced-cappuccino",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 60,
+        "M": 90,
+        "L": 91.66666666666667
+      },
+      "calories": {
+        "S": "60",
+        "M": "90",
+        "L": "92"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "19",
+      "basis": "US comparator",
+      "detail": "US12oz Cappuccino Single140; hot R/L scale12oz by4/3,5/3. US iced cappuccino per size.",
+      "sensitivity": {
+        "S": [
+          "42",
+          "84"
+        ],
+        "M": [
+          "63",
+          "126"
+        ],
+        "L": [
+          "64",
+          "128"
+        ]
+      }
+    },
+    {
+      "name": "Hot Americano",
+      "slug": "coffee-bean-hot-americano",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 5,
+        "M": 10,
+        "L": 10
+      },
+      "calories": {
+        "S": "5",
+        "M": "10",
+        "L": "10"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "2",
+      "basis": "US comparator",
+      "detail": null,
+      "sensitivity": {
+        "S": [
+          "4",
+          "7"
+        ],
+        "M": [
+          "7",
+          "14"
+        ],
+        "L": [
+          "7",
+          "14"
+        ]
+      }
+    },
+    {
+      "name": "Iced Americano",
+      "slug": "coffee-bean-iced-americano",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 5,
+        "M": 10,
+        "L": 8.333333333333334
+      },
+      "calories": {
+        "S": "5",
+        "M": "10",
+        "L": "8"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "2",
+      "basis": "US comparator",
+      "detail": null,
+      "sensitivity": {
+        "S": [
+          "4",
+          "7"
+        ],
+        "M": [
+          "7",
+          "14"
+        ],
+        "L": [
+          "6",
+          "12"
+        ]
+      }
+    },
+    {
+      "name": "Hot Hazelnut Americano",
+      "slug": "coffee-bean-hot-hazelnut-americano",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 190,
+        "M": 290,
+        "L": 430
+      },
+      "calories": {
+        "S": "190",
+        "M": "290",
+        "L": "430"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "61",
+      "basis": "US comparator",
+      "detail": "US hot and iced Hazelnut Americano; flavoured powder may contain dairy. No dairy-free claim.",
+      "sensitivity": {
+        "S": [
+          "133",
+          "266"
+        ],
+        "M": [
+          "203",
+          "406"
+        ],
+        "L": [
+          "301",
+          "602"
+        ]
+      }
+    },
+    {
+      "name": "Iced Hazelnut Americano",
+      "slug": "coffee-bean-iced-hazelnut-americano",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 140,
+        "M": 190,
+        "L": 241.66666666666666
+      },
+      "calories": {
+        "S": "140",
+        "M": "190",
+        "L": "242"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "40",
+      "basis": "US comparator",
+      "detail": "US hot and iced Hazelnut Americano; flavoured powder may contain dairy. No dairy-free claim.",
+      "sensitivity": {
+        "S": [
+          "98",
+          "196"
+        ],
+        "M": [
+          "133",
+          "266"
+        ],
+        "L": [
+          "169",
+          "338"
+        ]
+      }
+    },
+    {
+      "name": "Hot Salted Caramel Macchiato",
+      "slug": "coffee-bean-hot-salted-caramel-macchiato",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 260,
+        "M": 360,
+        "L": 460
+      },
+      "calories": {
+        "S": "260",
+        "M": "360",
+        "L": "460"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "76",
+      "basis": "US comparator",
+      "detail": "US Caramel Macchiato; salt negligible energy, SG caramel powder/syrup may differ.",
+      "sensitivity": {
+        "S": [
+          "182",
+          "364"
+        ],
+        "M": [
+          "252",
+          "504"
+        ],
+        "L": [
+          "322",
+          "644"
+        ]
+      }
+    },
+    {
+      "name": "Iced Salted Caramel Macchiato",
+      "slug": "coffee-bean-iced-salted-caramel-macchiato",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 210,
+        "M": 280,
+        "L": 308.3333333333333
+      },
+      "calories": {
+        "S": "210",
+        "M": "280",
+        "L": "308"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "59",
+      "basis": "US comparator",
+      "detail": "US Caramel Macchiato; salt negligible energy, SG caramel powder/syrup may differ.",
+      "sensitivity": {
+        "S": [
+          "147",
+          "294"
+        ],
+        "M": [
+          "196",
+          "392"
+        ],
+        "L": [
+          "216",
+          "432"
+        ]
+      }
+    },
+    {
+      "name": "Espresso",
+      "slug": "coffee-bean-espresso",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "labels": {
+        "S": "Single",
+        "M": "Double"
+      },
+      "prices": {
+        "S": null,
+        "M": null
+      },
+      "rawKcal": {
+        "S": 5,
+        "M": 5
+      },
+      "calories": {
+        "S": "5",
+        "M": "5"
+      },
+      "nominalMl": {
+        "S": 30,
+        "M": 60
+      },
+      "caloriesPer100ml": "8",
+      "basis": "US comparator",
+      "detail": "US single/double5kcal; shot30/60ml assumptions.",
+      "sensitivity": {
+        "S": [
+          "4",
+          "7"
+        ],
+        "M": [
+          "4",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "Espresso Macchiato",
+      "slug": "coffee-bean-espresso-macchiato",
+      "category": "Espresso Drinks",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "labels": {
+        "S": "Single",
+        "M": "Double"
+      },
+      "prices": {
+        "S": null,
+        "M": null
+      },
+      "rawKcal": {
+        "S": 15,
+        "M": 25
+      },
+      "calories": {
+        "S": "15",
+        "M": "25"
+      },
+      "nominalMl": {
+        "S": 45,
+        "M": 90
+      },
+      "caloriesPer100ml": "28",
+      "basis": "Ingredient estimate",
+      "detail": "Espresso5kcal plus assumed milk15/30ml at65kcal/100ml; rounded15/25.",
+      "sensitivity": {
+        "S": [
+          "11",
+          "21"
+        ],
+        "M": [
+          "18",
+          "35"
+        ]
+      }
+    },
+    {
+      "name": "Hot Today's Brew",
+      "slug": "coffee-bean-hot-today-s-brew",
+      "category": "Brewed Coffee",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 2,
+        "M": 3,
+        "L": 4
+      },
+      "calories": {
+        "S": "2",
+        "M": "3",
+        "L": "4"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "1",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened brewed coffee about0.6kcal/100ml; cup355/473/591ml.",
+      "sensitivity": {
+        "S": [
+          "1",
+          "3"
+        ],
+        "M": [
+          "2",
+          "4"
+        ],
+        "L": [
+          "3",
+          "6"
+        ]
+      }
+    },
+    {
+      "name": "Hot Caf\u00e9 Mocha",
+      "slug": "coffee-bean-hot-cafe-mocha",
+      "category": "Brewed Coffee",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 170,
+        "M": 250,
+        "L": 340
+      },
+      "calories": {
+        "S": "170",
+        "M": "250",
+        "L": "340"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "53",
+      "basis": "US comparator",
+      "detail": "US flavoured Americano comparator: brewed coffee plus corresponding powder; brewed base and espresso base differ negligibly in energy, not same official SG recipe.",
+      "sensitivity": {
+        "S": [
+          "119",
+          "238"
+        ],
+        "M": [
+          "175",
+          "350"
+        ],
+        "L": [
+          "238",
+          "476"
+        ]
+      }
+    },
+    {
+      "name": "Hot Caf\u00e9 Vanilla",
+      "slug": "coffee-bean-hot-cafe-vanilla",
+      "category": "Brewed Coffee",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 180,
+        "M": 270,
+        "L": 350
+      },
+      "calories": {
+        "S": "180",
+        "M": "270",
+        "L": "350"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "57",
+      "basis": "US comparator",
+      "detail": "US flavoured Americano comparator: brewed coffee plus corresponding powder; brewed base and espresso base differ negligibly in energy, not same official SG recipe.",
+      "sensitivity": {
+        "S": [
+          "126",
+          "252"
+        ],
+        "M": [
+          "189",
+          "378"
+        ],
+        "L": [
+          "245",
+          "490"
+        ]
+      }
+    },
+    {
+      "name": "Hot Caf\u00e9 Salted Caramel",
+      "slug": "coffee-bean-hot-cafe-salted-caramel",
+      "category": "Brewed Coffee",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 150,
+        "M": 260,
+        "L": 360
+      },
+      "calories": {
+        "S": "150",
+        "M": "260",
+        "L": "360"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "55",
+      "basis": "US comparator",
+      "detail": "US flavoured Americano comparator: brewed coffee plus corresponding powder; brewed base and espresso base differ negligibly in energy, not same official SG recipe.",
+      "sensitivity": {
+        "S": [
+          "105",
+          "210"
+        ],
+        "M": [
+          "182",
+          "364"
+        ],
+        "L": [
+          "252",
+          "504"
+        ]
+      }
+    },
+    {
+      "name": "Cold Brew",
+      "slug": "coffee-bean-cold-brew",
+      "category": "Cold Brew Coffee",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 5
+      },
+      "calories": {
+        "M": "5"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "1",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened black coffee; US Cold Brew Coffee row contains milk-related macros and is not an applicable plain-black comparator.",
+      "sensitivity": {
+        "M": [
+          "4",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "Cold Brew Vanilla Bean Latte",
+      "slug": "coffee-bean-cold-brew-vanilla-bean-latte",
+      "category": "Cold Brew Coffee",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 230
+      },
+      "calories": {
+        "M": "230"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "49",
+      "basis": "US comparator",
+      "detail": "US16oz Vanilla Bean Cold Brew Latte230kcal.",
+      "sensitivity": {
+        "M": [
+          "161",
+          "322"
+        ]
+      }
+    },
+    {
+      "name": "Cold Brew Salted Caramel Latte",
+      "slug": "coffee-bean-cold-brew-salted-caramel-latte",
+      "category": "Cold Brew Coffee",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 230
+      },
+      "calories": {
+        "M": "230"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "49",
+      "basis": "US comparator",
+      "detail": "US Vanilla Bean Cold Brew Latte230kcal; caramel in place of vanilla, same powder-dose central assumption.",
+      "sensitivity": {
+        "M": [
+          "161",
+          "322"
+        ]
+      }
+    },
+    {
+      "name": "Hot Chai Latte",
+      "slug": "coffee-bean-hot-chai-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 210,
+        "M": 290,
+        "L": 370
+      },
+      "calories": {
+        "S": "210",
+        "M": "290",
+        "L": "370"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "61",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "147",
+          "294"
+        ],
+        "M": [
+          "203",
+          "406"
+        ],
+        "L": [
+          "259",
+          "518"
+        ]
+      }
+    },
+    {
+      "name": "Iced Chai Latte",
+      "slug": "coffee-bean-iced-chai-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 130,
+        "M": 170,
+        "L": 216.66666666666666
+      },
+      "calories": {
+        "S": "130",
+        "M": "170",
+        "L": "217"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "36",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "91",
+          "182"
+        ],
+        "M": [
+          "119",
+          "238"
+        ],
+        "L": [
+          "152",
+          "303"
+        ]
+      }
+    },
+    {
+      "name": "Hot Matcha Latte",
+      "slug": "coffee-bean-hot-matcha-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 280,
+        "M": 400,
+        "L": 510
+      },
+      "calories": {
+        "S": "280",
+        "M": "400",
+        "L": "510"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "85",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "196",
+          "392"
+        ],
+        "M": [
+          "280",
+          "560"
+        ],
+        "L": [
+          "357",
+          "714"
+        ]
+      }
+    },
+    {
+      "name": "Iced Matcha Latte",
+      "slug": "coffee-bean-iced-matcha-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 180,
+        "M": 240,
+        "L": 291.6666666666667
+      },
+      "calories": {
+        "S": "180",
+        "M": "240",
+        "L": "292"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "51",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "126",
+          "252"
+        ],
+        "M": [
+          "168",
+          "336"
+        ],
+        "L": [
+          "204",
+          "408"
+        ]
+      }
+    },
+    {
+      "name": "Hot English Breakfast Latte",
+      "slug": "coffee-bean-hot-english-breakfast-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 200,
+        "M": 280,
+        "L": 350
+      },
+      "calories": {
+        "S": "200",
+        "M": "280",
+        "L": "350"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "59",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "140",
+          "280"
+        ],
+        "M": [
+          "196",
+          "392"
+        ],
+        "L": [
+          "245",
+          "490"
+        ]
+      }
+    },
+    {
+      "name": "Iced English Breakfast Latte",
+      "slug": "coffee-bean-iced-english-breakfast-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 130,
+        "M": 180,
+        "L": 208.33333333333334
+      },
+      "calories": {
+        "S": "130",
+        "M": "180",
+        "L": "208"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "38",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "91",
+          "182"
+        ],
+        "M": [
+          "126",
+          "252"
+        ],
+        "L": [
+          "146",
+          "292"
+        ]
+      }
+    },
+    {
+      "name": "Hot Soy Chai Latte",
+      "slug": "coffee-bean-hot-soy-chai-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 180,
+        "M": 250,
+        "L": 320
+      },
+      "calories": {
+        "S": "180",
+        "M": "250",
+        "L": "320"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "53",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "126",
+          "252"
+        ],
+        "M": [
+          "175",
+          "350"
+        ],
+        "L": [
+          "224",
+          "448"
+        ]
+      }
+    },
+    {
+      "name": "Iced Soy Chai Latte",
+      "slug": "coffee-bean-iced-soy-chai-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 110,
+        "M": 140,
+        "L": 183.33333333333334
+      },
+      "calories": {
+        "S": "110",
+        "M": "140",
+        "L": "183"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "30",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "77",
+          "154"
+        ],
+        "M": [
+          "98",
+          "196"
+        ],
+        "L": [
+          "128",
+          "257"
+        ]
+      }
+    },
+    {
+      "name": "Hot Soy Matcha Latte",
+      "slug": "coffee-bean-hot-soy-matcha-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 250,
+        "M": 350,
+        "L": 450
+      },
+      "calories": {
+        "S": "250",
+        "M": "350",
+        "L": "450"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "74",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "175",
+          "350"
+        ],
+        "M": [
+          "245",
+          "490"
+        ],
+        "L": [
+          "315",
+          "630"
+        ]
+      }
+    },
+    {
+      "name": "Iced Soy Matcha Latte",
+      "slug": "coffee-bean-iced-soy-matcha-latte",
+      "category": "Signature Tea Lattes",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 160,
+        "M": 210,
+        "L": 258.3333333333333
+      },
+      "calories": {
+        "S": "160",
+        "M": "210",
+        "L": "258"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "44",
+      "basis": "US comparator",
+      "detail": "US Chai/Matcha/Tea Latte with Vanilla Powder comparator. Soy assumes45 vs milk65kcal/100ml and replaces150/200/250ml hot or100/150/200ml iced. See raw inputs below; central recipe estimate.",
+      "sensitivity": {
+        "S": [
+          "112",
+          "224"
+        ],
+        "M": [
+          "147",
+          "294"
+        ],
+        "L": [
+          "181",
+          "362"
+        ]
+      }
+    },
+    {
+      "name": "Hot Lung Ching Dragonwell",
+      "slug": "coffee-bean-hot-lung-ching-dragonwell",
+      "category": "Hot Brewed Tea",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular hot"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 2
+      },
+      "calories": {
+        "M": "2"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "0",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened tea at about0.4kcal/100ml, single assumed473ml pot/cup. Photo confirms named loose teas, single serving price; actual ml unverified.",
+      "sensitivity": {
+        "M": [
+          "1",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "Hot Genmaicha",
+      "slug": "coffee-bean-hot-genmaicha",
+      "category": "Hot Brewed Tea",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular hot"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 2
+      },
+      "calories": {
+        "M": "2"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "0",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened tea at about0.4kcal/100ml, single assumed473ml pot/cup. Photo confirms named loose teas, single serving price; actual ml unverified.",
+      "sensitivity": {
+        "M": [
+          "1",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "Hot English Breakfast",
+      "slug": "coffee-bean-hot-english-breakfast",
+      "category": "Hot Brewed Tea",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular hot"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 2
+      },
+      "calories": {
+        "M": "2"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "0",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened tea at about0.4kcal/100ml, single assumed473ml pot/cup. Photo confirms named loose teas, single serving price; actual ml unverified.",
+      "sensitivity": {
+        "M": [
+          "1",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "Hot Ginseng Peppermint",
+      "slug": "coffee-bean-hot-ginseng-peppermint",
+      "category": "Hot Brewed Tea",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular hot"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 2
+      },
+      "calories": {
+        "M": "2"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "0",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened tea at about0.4kcal/100ml, single assumed473ml pot/cup. Photo confirms named loose teas, single serving price; actual ml unverified.",
+      "sensitivity": {
+        "M": [
+          "1",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "Hot Lemon Chamomile",
+      "slug": "coffee-bean-hot-lemon-chamomile",
+      "category": "Hot Brewed Tea",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular hot"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 2
+      },
+      "calories": {
+        "M": "2"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "0",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened tea at about0.4kcal/100ml, single assumed473ml pot/cup. Photo confirms named loose teas, single serving price; actual ml unverified.",
+      "sensitivity": {
+        "M": [
+          "1",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "Hot Jasmine Dragon Phoenix Pearl",
+      "slug": "coffee-bean-hot-jasmine-dragon-phoenix-pearl",
+      "category": "Hot Brewed Tea",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular hot"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 2
+      },
+      "calories": {
+        "M": "2"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "0",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened tea at about0.4kcal/100ml, single assumed473ml pot/cup. Photo confirms named loose teas, single serving price; actual ml unverified.",
+      "sensitivity": {
+        "M": [
+          "1",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "Hot Pomegranate Blueberry",
+      "slug": "coffee-bean-hot-pomegranate-blueberry",
+      "category": "Hot Brewed Tea",
+      "sizes": [
+        "M"
+      ],
+      "labels": {
+        "M": "Regular hot"
+      },
+      "prices": {
+        "M": null
+      },
+      "rawKcal": {
+        "M": 2
+      },
+      "calories": {
+        "M": "2"
+      },
+      "nominalMl": {
+        "M": 473
+      },
+      "caloriesPer100ml": "0",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened tea at about0.4kcal/100ml, single assumed473ml pot/cup. Photo confirms named loose teas, single serving price; actual ml unverified.",
+      "sensitivity": {
+        "M": [
+          "1",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "Peach Jasmine Cold Brew Tea with Jelly",
+      "slug": "coffee-bean-peach-jasmine-cold-brew-tea-with-jelly",
+      "category": "Cold Brew Tea",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 157.5,
+        "M": 210,
+        "L": 262.5
+      },
+      "calories": {
+        "S": "158",
+        "M": "210",
+        "L": "263"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "44",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened berry infusion0; black tea2kcal. Fruity teas: assumed sugar30g(120kcal)+fruit/juice40kcal at R; peach adds jelly25g at2kcal/g. Sparkling alternative not a separate drink.",
+      "sensitivity": {
+        "S": [
+          "110",
+          "221"
+        ],
+        "M": [
+          "147",
+          "294"
+        ],
+        "L": [
+          "184",
+          "368"
+        ]
+      }
+    },
+    {
+      "name": "Watermelon Mint Lychee Cold Brew Tea",
+      "slug": "coffee-bean-watermelon-mint-lychee-cold-brew-tea",
+      "category": "Cold Brew Tea",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 120.0,
+        "M": 160,
+        "L": 200.0
+      },
+      "calories": {
+        "S": "120",
+        "M": "160",
+        "L": "200"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "34",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened berry infusion0; black tea2kcal. Fruity teas: assumed sugar30g(120kcal)+fruit/juice40kcal at R; peach adds jelly25g at2kcal/g. Sparkling alternative not a separate drink.",
+      "sensitivity": {
+        "S": [
+          "84",
+          "168"
+        ],
+        "M": [
+          "112",
+          "224"
+        ],
+        "L": [
+          "140",
+          "280"
+        ]
+      }
+    },
+    {
+      "name": "Swedish Berries Cold Brew Tea",
+      "slug": "coffee-bean-swedish-berries-cold-brew-tea",
+      "category": "Cold Brew Tea",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 0.0,
+        "M": 0,
+        "L": 0.0
+      },
+      "calories": {
+        "S": "0",
+        "M": "0",
+        "L": "0"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "0",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened berry infusion0; black tea2kcal. Fruity teas: assumed sugar30g(120kcal)+fruit/juice40kcal at R; peach adds jelly25g at2kcal/g. Sparkling alternative not a separate drink.",
+      "sensitivity": {
+        "S": [
+          "0",
+          "0"
+        ],
+        "M": [
+          "0",
+          "0"
+        ],
+        "L": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    {
+      "name": "Ceylon Black Cold Brew Tea",
+      "slug": "coffee-bean-ceylon-black-cold-brew-tea",
+      "category": "Cold Brew Tea",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 1.5,
+        "M": 2,
+        "L": 2.5
+      },
+      "calories": {
+        "S": "2",
+        "M": "2",
+        "L": "3"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "0",
+      "basis": "Ingredient estimate",
+      "detail": "Unsweetened berry infusion0; black tea2kcal. Fruity teas: assumed sugar30g(120kcal)+fruit/juice40kcal at R; peach adds jelly25g at2kcal/g. Sparkling alternative not a separate drink.",
+      "sensitivity": {
+        "S": [
+          "1",
+          "2"
+        ],
+        "M": [
+          "1",
+          "3"
+        ],
+        "L": [
+          "2",
+          "4"
+        ]
+      }
+    },
+    {
+      "name": "The Original Mocha Ice Blended",
+      "slug": "coffee-bean-the-original-mocha-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 292.5,
+        "M": 390,
+        "L": 487.5
+      },
+      "calories": {
+        "S": "293",
+        "M": "390",
+        "L": "488"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "82",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "205",
+          "410"
+        ],
+        "M": [
+          "273",
+          "546"
+        ],
+        "L": [
+          "341",
+          "683"
+        ]
+      }
+    },
+    {
+      "name": "The Original Vanilla Ice Blended",
+      "slug": "coffee-bean-the-original-vanilla-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 300.0,
+        "M": 400,
+        "L": 500.0
+      },
+      "calories": {
+        "S": "300",
+        "M": "400",
+        "L": "500"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "85",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "210",
+          "420"
+        ],
+        "M": [
+          "280",
+          "560"
+        ],
+        "L": [
+          "350",
+          "700"
+        ]
+      }
+    },
+    {
+      "name": "Salted Caramel Ice Blended",
+      "slug": "coffee-bean-salted-caramel-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 412.5,
+        "M": 550,
+        "L": 687.5
+      },
+      "calories": {
+        "S": "413",
+        "M": "550",
+        "L": "688"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "116",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "289",
+          "578"
+        ],
+        "M": [
+          "385",
+          "770"
+        ],
+        "L": [
+          "481",
+          "962"
+        ]
+      }
+    },
+    {
+      "name": "Dark Chocolate Ice Blended",
+      "slug": "coffee-bean-dark-chocolate-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 285.0,
+        "M": 380,
+        "L": 475.0
+      },
+      "calories": {
+        "S": "285",
+        "M": "380",
+        "L": "475"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "80",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "200",
+          "399"
+        ],
+        "M": [
+          "266",
+          "532"
+        ],
+        "L": [
+          "333",
+          "665"
+        ]
+      }
+    },
+    {
+      "name": "Hazelnut Ice Blended",
+      "slug": "coffee-bean-hazelnut-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 322.5,
+        "M": 430,
+        "L": 537.5
+      },
+      "calories": {
+        "S": "323",
+        "M": "430",
+        "L": "538"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "91",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "226",
+          "451"
+        ],
+        "M": [
+          "301",
+          "602"
+        ],
+        "L": [
+          "376",
+          "753"
+        ]
+      }
+    },
+    {
+      "name": "The Ultimate Mocha Ice Blended",
+      "slug": "coffee-bean-the-ultimate-mocha-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 315.0,
+        "M": 420,
+        "L": 525.0
+      },
+      "calories": {
+        "S": "315",
+        "M": "420",
+        "L": "525"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "89",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "221",
+          "441"
+        ],
+        "M": [
+          "294",
+          "588"
+        ],
+        "L": [
+          "368",
+          "735"
+        ]
+      }
+    },
+    {
+      "name": "Chai Ice Blended",
+      "slug": "coffee-bean-chai-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 307.5,
+        "M": 410,
+        "L": 512.5
+      },
+      "calories": {
+        "S": "308",
+        "M": "410",
+        "L": "513"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "87",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "215",
+          "431"
+        ],
+        "M": [
+          "287",
+          "574"
+        ],
+        "L": [
+          "359",
+          "718"
+        ]
+      }
+    },
+    {
+      "name": "Matcha Ice Blended",
+      "slug": "coffee-bean-matcha-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 307.5,
+        "M": 410,
+        "L": 512.5
+      },
+      "calories": {
+        "S": "308",
+        "M": "410",
+        "L": "513"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "87",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "215",
+          "431"
+        ],
+        "M": [
+          "287",
+          "574"
+        ],
+        "L": [
+          "359",
+          "718"
+        ]
+      }
+    },
+    {
+      "name": "Pure Vanilla Ice Blended",
+      "slug": "coffee-bean-pure-vanilla-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 307.5,
+        "M": 410,
+        "L": 512.5
+      },
+      "calories": {
+        "S": "308",
+        "M": "410",
+        "L": "513"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "87",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "215",
+          "431"
+        ],
+        "M": [
+          "287",
+          "574"
+        ],
+        "L": [
+          "359",
+          "718"
+        ]
+      }
+    },
+    {
+      "name": "Pure Dark Chocolate Ice Blended",
+      "slug": "coffee-bean-pure-dark-chocolate-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 292.5,
+        "M": 390,
+        "L": 487.5
+      },
+      "calories": {
+        "S": "293",
+        "M": "390",
+        "L": "488"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "82",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "205",
+          "410"
+        ],
+        "M": [
+          "273",
+          "546"
+        ],
+        "L": [
+          "341",
+          "683"
+        ]
+      }
+    },
+    {
+      "name": "Pure Salted Caramel Ice Blended",
+      "slug": "coffee-bean-pure-salted-caramel-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 420.0,
+        "M": 560,
+        "L": 700.0
+      },
+      "calories": {
+        "S": "420",
+        "M": "560",
+        "L": "700"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "118",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "294",
+          "588"
+        ],
+        "M": [
+          "392",
+          "784"
+        ],
+        "L": [
+          "490",
+          "980"
+        ]
+      }
+    },
+    {
+      "name": "Choc Cookie Crumble Ice Blended",
+      "slug": "coffee-bean-choc-cookie-crumble-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 412.5,
+        "M": 550,
+        "L": 687.5
+      },
+      "calories": {
+        "S": "413",
+        "M": "550",
+        "L": "688"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "116",
+      "basis": "Comparable-drink estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "289",
+          "578"
+        ],
+        "M": [
+          "385",
+          "770"
+        ],
+        "L": [
+          "481",
+          "962"
+        ]
+      }
+    },
+    {
+      "name": "California Sunrise Ice Blended",
+      "slug": "coffee-bean-california-sunrise-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 292.5,
+        "M": 390,
+        "L": 487.5
+      },
+      "calories": {
+        "S": "293",
+        "M": "390",
+        "L": "488"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "82",
+      "basis": "Ingredient estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "205",
+          "410"
+        ],
+        "M": [
+          "273",
+          "546"
+        ],
+        "L": [
+          "341",
+          "683"
+        ]
+      }
+    },
+    {
+      "name": "Malibu Dream Ice Blended",
+      "slug": "coffee-bean-malibu-dream-ice-blended",
+      "category": "Ice Blended Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 300.0,
+        "M": 400,
+        "L": 500.0
+      },
+      "calories": {
+        "S": "300",
+        "M": "400",
+        "L": "500"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "85",
+      "basis": "Ingredient estimate",
+      "detail": "US16oz same-named Ice Blended comparator; Ultimate Mocha adds assumed6g chocolate espresso beans at5kcal/g; salted caramel uses Caramel; Chai uses Matcha at same powder load. Pure Salted Caramel uses Caramel plus10kcal milk difference. California Sunrise R: orange juice200ml at.45kcal/ml + vanilla powder60g at2.83 + milk200ml at.65=390. Malibu Dream R: strawberry80g at.32 + banana80g at.89 + vanilla powder50g at2.83 + milk250ml at.65=401. All volume/recipe assumptions, SG not measured. Optional whipped cream excluded; foreign sheet may differ.",
+      "sensitivity": {
+        "S": [
+          "210",
+          "420"
+        ],
+        "M": [
+          "280",
+          "560"
+        ],
+        "L": [
+          "350",
+          "700"
+        ]
+      }
+    },
+    {
+      "name": "Hot Dark Chocolate",
+      "slug": "coffee-bean-hot-dark-chocolate",
+      "category": "Milk-Based Treats",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 290,
+        "M": 410,
+        "L": 520
+      },
+      "calories": {
+        "S": "290",
+        "M": "410",
+        "L": "520"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "87",
+      "basis": "US comparator",
+      "detail": "US Hot Chocolate comparator; SG dark-chocolate powder recipe may differ.",
+      "sensitivity": {
+        "S": [
+          "203",
+          "406"
+        ],
+        "M": [
+          "287",
+          "574"
+        ],
+        "L": [
+          "364",
+          "728"
+        ]
+      }
+    },
+    {
+      "name": "Hot Vanilla",
+      "slug": "coffee-bean-hot-vanilla",
+      "category": "Milk-Based Treats",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 290,
+        "M": 420,
+        "L": 540
+      },
+      "calories": {
+        "S": "290",
+        "M": "420",
+        "L": "540"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "89",
+      "basis": "US comparator",
+      "detail": "US Hot Vanilla12/16/20oz.",
+      "sensitivity": {
+        "S": [
+          "203",
+          "406"
+        ],
+        "M": [
+          "294",
+          "588"
+        ],
+        "L": [
+          "378",
+          "756"
+        ]
+      }
+    },
+    {
+      "name": "Tiramisu Ice Blended",
+      "slug": "coffee-bean-tiramisu-ice-blended",
+      "category": "Seasonal Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 367.5,
+        "M": 490,
+        "L": 612.5
+      },
+      "calories": {
+        "S": "368",
+        "M": "490",
+        "L": "613"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "104",
+      "basis": "Adjusted comparable-drink estimate",
+      "detail": "US Mocha IB390 plus assumed mascarpone25g at4kcal/g, ladyfinger10g at4kcal/g, cocoa2g at2.3kcal/g, minus45kcal to allow displacement; central490. Includes biscuit.",
+      "sensitivity": {
+        "S": [
+          "257",
+          "515"
+        ],
+        "M": [
+          "343",
+          "686"
+        ],
+        "L": [
+          "429",
+          "858"
+        ]
+      }
+    },
+    {
+      "name": "Peppermint Dark Chocolate Ice Blended",
+      "slug": "coffee-bean-peppermint-dark-chocolate-ice-blended",
+      "category": "Seasonal Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 375.0,
+        "M": 500,
+        "L": 625.0
+      },
+      "calories": {
+        "S": "375",
+        "M": "500",
+        "L": "625"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "106",
+      "basis": "Adjusted comparable-drink estimate",
+      "detail": "US dark chocolate IB380 plus peppermint syrup sugar15g at4kcal/g and whipped cream20g at3kcal/g=500. Included peppermint whipped cream.",
+      "sensitivity": {
+        "S": [
+          "263",
+          "525"
+        ],
+        "M": [
+          "350",
+          "700"
+        ],
+        "L": [
+          "438",
+          "875"
+        ]
+      }
+    },
+    {
+      "name": "Pure Peppermint Dark Chocolate Ice Blended",
+      "slug": "coffee-bean-pure-peppermint-dark-chocolate-ice-blended",
+      "category": "Seasonal Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small",
+        "M": "Regular",
+        "L": "Large"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 382.5,
+        "M": 510,
+        "L": 637.5
+      },
+      "calories": {
+        "S": "383",
+        "M": "510",
+        "L": "638"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "108",
+      "basis": "Adjusted comparable-drink estimate",
+      "detail": "US pure dark chocolate IB390 plus sugar15g at4 and whipped cream20g at3=510; non-coffee version.",
+      "sensitivity": {
+        "S": [
+          "268",
+          "536"
+        ],
+        "M": [
+          "357",
+          "714"
+        ],
+        "L": [
+          "446",
+          "893"
+        ]
+      }
+    },
+    {
+      "name": "Hot Peppermint Dark Chocolate Latte",
+      "slug": "coffee-bean-hot-peppermint-dark-chocolate-latte",
+      "category": "Seasonal Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small hot",
+        "M": "Regular hot",
+        "L": "Large hot"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 330,
+        "M": 440,
+        "L": 550
+      },
+      "calories": {
+        "S": "330",
+        "M": "440",
+        "L": "550"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "93",
+      "basis": "US comparator",
+      "detail": "US Dark Chocolate Latte hot + assumed peppermint sugar15g(60kcal); iced +45/60/105kcal before24oz L scaling; no whipped cream inferred from latte announcement.",
+      "sensitivity": {
+        "S": [
+          "231",
+          "462"
+        ],
+        "M": [
+          "308",
+          "616"
+        ],
+        "L": [
+          "385",
+          "770"
+        ]
+      }
+    },
+    {
+      "name": "Iced Peppermint Dark Chocolate Latte",
+      "slug": "coffee-bean-iced-peppermint-dark-chocolate-latte",
+      "category": "Seasonal Drinks",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "labels": {
+        "S": "Small iced",
+        "M": "Regular iced",
+        "L": "Large iced"
+      },
+      "prices": {
+        "S": null,
+        "M": null,
+        "L": null
+      },
+      "rawKcal": {
+        "S": 235,
+        "M": 310,
+        "L": 379.1666666666667
+      },
+      "calories": {
+        "S": "235",
+        "M": "310",
+        "L": "379"
+      },
+      "nominalMl": {
+        "S": 355,
+        "M": 473,
+        "L": 591
+      },
+      "caloriesPer100ml": "66",
+      "basis": "US comparator",
+      "detail": "US Dark Chocolate Latte hot + assumed peppermint sugar15g(60kcal); iced +45/60/105kcal before24oz L scaling; no whipped cream inferred from latte announcement.",
+      "sensitivity": {
+        "S": [
+          "165",
+          "329"
+        ],
+        "M": [
+          "217",
+          "434"
+        ],
+        "L": [
+          "265",
+          "531"
+        ]
+      }
+    }
+  ]
+}

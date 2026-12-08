@@ -1,0 +1,310 @@
+{
+  "requestId": "coffee-bean-menu-461b552c-83c4-434e-b4c4-4256e62d7d4c",
+  "brandId": "recsEV91ijLravrXs",
+  "drinks": [
+    {
+      "id": "recQGHG7OsZ8r6GT9",
+      "slug": "coffee-bean-hot-cafe-latte"
+    },
+    {
+      "id": "recgttcvXr68ZT2Gl",
+      "slug": "coffee-bean-iced-cafe-latte"
+    },
+    {
+      "id": "recvgfJ3fI53taUdM",
+      "slug": "coffee-bean-hot-oat-milk-latte"
+    },
+    {
+      "id": "rec56519Kzjo9KLr7",
+      "slug": "coffee-bean-iced-oat-milk-latte"
+    },
+    {
+      "id": "recGGJJIzSbMXC2mq",
+      "slug": "coffee-bean-hot-flat-white"
+    },
+    {
+      "id": "recL92vP6I9c7C9rJ",
+      "slug": "coffee-bean-hot-spanish-latte"
+    },
+    {
+      "id": "reczvl6bbdc14537n",
+      "slug": "coffee-bean-iced-spanish-latte"
+    },
+    {
+      "id": "recd76Uwll81MFBxl",
+      "slug": "coffee-bean-hot-mocha-latte"
+    },
+    {
+      "id": "recOLM377ZTHhp4wo",
+      "slug": "coffee-bean-iced-mocha-latte"
+    },
+    {
+      "id": "recCwBrDbORsqah13",
+      "slug": "coffee-bean-hot-vanilla-latte"
+    },
+    {
+      "id": "rechOV4at0Qy3YIBq",
+      "slug": "coffee-bean-iced-vanilla-latte"
+    },
+    {
+      "id": "recuxd2d2xVRgzBL2",
+      "slug": "coffee-bean-hot-hazelnut-latte"
+    },
+    {
+      "id": "rec274EKSanoKXqeH",
+      "slug": "coffee-bean-iced-hazelnut-latte"
+    },
+    {
+      "id": "recXIIQcSKBLV2hlX",
+      "slug": "coffee-bean-hot-salted-caramel-latte"
+    },
+    {
+      "id": "recGmObSWVIb3HLIx",
+      "slug": "coffee-bean-iced-salted-caramel-latte"
+    },
+    {
+      "id": "rec21z9TGvVBvIlwj",
+      "slug": "coffee-bean-hot-dark-chocolate-latte"
+    },
+    {
+      "id": "recrb0mRnSu1QQBrt",
+      "slug": "coffee-bean-iced-dark-chocolate-latte"
+    },
+    {
+      "id": "recHYp8LsWDSRZEMB",
+      "slug": "coffee-bean-hot-cappuccino"
+    },
+    {
+      "id": "recrTo8qB0DuzNa1w",
+      "slug": "coffee-bean-iced-cappuccino"
+    },
+    {
+      "id": "recqTqcHZo88zNQsX",
+      "slug": "coffee-bean-hot-americano"
+    },
+    {
+      "id": "recxyyNZxJM5IbfOo",
+      "slug": "coffee-bean-iced-americano"
+    },
+    {
+      "id": "recwQlRHgfIHuoPcA",
+      "slug": "coffee-bean-hot-hazelnut-americano"
+    },
+    {
+      "id": "recjPaiHzr1gff14K",
+      "slug": "coffee-bean-iced-hazelnut-americano"
+    },
+    {
+      "id": "reca8ohT4u7ABxIKN",
+      "slug": "coffee-bean-hot-salted-caramel-macchiato"
+    },
+    {
+      "id": "recDixpfz6TZOhgmi",
+      "slug": "coffee-bean-iced-salted-caramel-macchiato"
+    },
+    {
+      "id": "rectkzxcdxTpGjURY",
+      "slug": "coffee-bean-espresso"
+    },
+    {
+      "id": "recXyC1V4vmtHHh0V",
+      "slug": "coffee-bean-espresso-macchiato"
+    },
+    {
+      "id": "recDn2tesO5N4acgy",
+      "slug": "coffee-bean-hot-today-s-brew"
+    },
+    {
+      "id": "recERkSnrm86JGU5r",
+      "slug": "coffee-bean-hot-cafe-mocha"
+    },
+    {
+      "id": "reckoLJ41zFbQnvIS",
+      "slug": "coffee-bean-hot-cafe-vanilla"
+    },
+    {
+      "id": "rec388KMFVepjogCi",
+      "slug": "coffee-bean-hot-cafe-salted-caramel"
+    },
+    {
+      "id": "recwC1XDCzxNJG4NY",
+      "slug": "coffee-bean-cold-brew"
+    },
+    {
+      "id": "recx3l5mxXqf8ZKzv",
+      "slug": "coffee-bean-cold-brew-vanilla-bean-latte"
+    },
+    {
+      "id": "recaEcTf6su44rNpn",
+      "slug": "coffee-bean-cold-brew-salted-caramel-latte"
+    },
+    {
+      "id": "reclfzfc9LBqWWc6L",
+      "slug": "coffee-bean-hot-chai-latte"
+    },
+    {
+      "id": "recWCRjb551Gcrg9L",
+      "slug": "coffee-bean-iced-chai-latte"
+    },
+    {
+      "id": "recR2XQZTDU26IOJ0",
+      "slug": "coffee-bean-hot-matcha-latte"
+    },
+    {
+      "id": "recV60N4iVeAUSDCO",
+      "slug": "coffee-bean-iced-matcha-latte"
+    },
+    {
+      "id": "recByaV06wu49LNQM",
+      "slug": "coffee-bean-hot-english-breakfast-latte"
+    },
+    {
+      "id": "recAekn6ul5SD5UTL",
+      "slug": "coffee-bean-iced-english-breakfast-latte"
+    },
+    {
+      "id": "recwZgBh8B6lKpMUz",
+      "slug": "coffee-bean-hot-soy-chai-latte"
+    },
+    {
+      "id": "recFHoPYD4eV4auYz",
+      "slug": "coffee-bean-iced-soy-chai-latte"
+    },
+    {
+      "id": "recuAcnArxSlbSru2",
+      "slug": "coffee-bean-hot-soy-matcha-latte"
+    },
+    {
+      "id": "reciSkqd5DT5as63B",
+      "slug": "coffee-bean-iced-soy-matcha-latte"
+    },
+    {
+      "id": "rece53IdsKvDKfdCP",
+      "slug": "coffee-bean-hot-lung-ching-dragonwell"
+    },
+    {
+      "id": "recByEKfBr2abDTDg",
+      "slug": "coffee-bean-hot-genmaicha"
+    },
+    {
+      "id": "rec8D0PnQXs4P4Vhh",
+      "slug": "coffee-bean-hot-english-breakfast"
+    },
+    {
+      "id": "recNGpX8wDaRXsSLu",
+      "slug": "coffee-bean-hot-ginseng-peppermint"
+    },
+    {
+      "id": "rec5IYO8gpkiGLxvN",
+      "slug": "coffee-bean-hot-lemon-chamomile"
+    },
+    {
+      "id": "recS2A7pARvIl2QE9",
+      "slug": "coffee-bean-hot-jasmine-dragon-phoenix-pearl"
+    },
+    {
+      "id": "recrwxOfeCBdt4PIk",
+      "slug": "coffee-bean-hot-pomegranate-blueberry"
+    },
+    {
+      "id": "rec3Lv5USP23NHIB3",
+      "slug": "coffee-bean-peach-jasmine-cold-brew-tea-with-jelly"
+    },
+    {
+      "id": "recOnytRUTF5lkiAZ",
+      "slug": "coffee-bean-watermelon-mint-lychee-cold-brew-tea"
+    },
+    {
+      "id": "recVzu498GZBkQTdH",
+      "slug": "coffee-bean-swedish-berries-cold-brew-tea"
+    },
+    {
+      "id": "rec6F6KC8ei5ofdB5",
+      "slug": "coffee-bean-ceylon-black-cold-brew-tea"
+    },
+    {
+      "id": "rec7nekqY84JLesmv",
+      "slug": "coffee-bean-the-original-mocha-ice-blended"
+    },
+    {
+      "id": "recfcwoC7Evo05lK6",
+      "slug": "coffee-bean-the-original-vanilla-ice-blended"
+    },
+    {
+      "id": "recm52tn39dHB9Bix",
+      "slug": "coffee-bean-salted-caramel-ice-blended"
+    },
+    {
+      "id": "recTs1xwlEndqmbgp",
+      "slug": "coffee-bean-dark-chocolate-ice-blended"
+    },
+    {
+      "id": "rec0S4xvbyt9GCTuP",
+      "slug": "coffee-bean-hazelnut-ice-blended"
+    },
+    {
+      "id": "recGgNVMHKzFlLsDw",
+      "slug": "coffee-bean-the-ultimate-mocha-ice-blended"
+    },
+    {
+      "id": "recFAYM9mXpZBfpKL",
+      "slug": "coffee-bean-chai-ice-blended"
+    },
+    {
+      "id": "recABC7KfNaCGyIHO",
+      "slug": "coffee-bean-matcha-ice-blended"
+    },
+    {
+      "id": "recwVO6zDoVkHg2Js",
+      "slug": "coffee-bean-pure-vanilla-ice-blended"
+    },
+    {
+      "id": "recXHdk7t7K1MjDbs",
+      "slug": "coffee-bean-pure-dark-chocolate-ice-blended"
+    },
+    {
+      "id": "rec2dFjooykxWdkMP",
+      "slug": "coffee-bean-pure-salted-caramel-ice-blended"
+    },
+    {
+      "id": "recQcCKE0klDuIWdf",
+      "slug": "coffee-bean-choc-cookie-crumble-ice-blended"
+    },
+    {
+      "id": "rec8z2irs4I32sjGJ",
+      "slug": "coffee-bean-california-sunrise-ice-blended"
+    },
+    {
+      "id": "rec0bsonP81nh0OSm",
+      "slug": "coffee-bean-malibu-dream-ice-blended"
+    },
+    {
+      "id": "rectmx1QMubxL3zgf",
+      "slug": "coffee-bean-hot-dark-chocolate"
+    },
+    {
+      "id": "recRSLc303ulbIb0h",
+      "slug": "coffee-bean-hot-vanilla"
+    },
+    {
+      "id": "rec8pe2oCdr3Vcdvi",
+      "slug": "coffee-bean-tiramisu-ice-blended"
+    },
+    {
+      "id": "recGYyeDAzJlU3uWt",
+      "slug": "coffee-bean-peppermint-dark-chocolate-ice-blended"
+    },
+    {
+      "id": "rec9K9MVQo4GugdAP",
+      "slug": "coffee-bean-pure-peppermint-dark-chocolate-ice-blended"
+    },
+    {
+      "id": "recaSmhIcQRhOovgj",
+      "slug": "coffee-bean-hot-peppermint-dark-chocolate-latte"
+    },
+    {
+      "id": "recBBi72unjH0wJdm",
+      "slug": "coffee-bean-iced-peppermint-dark-chocolate-latte"
+    }
+  ]
+}

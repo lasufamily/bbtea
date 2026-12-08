@@ -1,0 +1,870 @@
+{
+  "coffee-bean-hot-cafe-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-cafe-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-oat-milk-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-oat-milk-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-flat-white": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-hot-spanish-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-spanish-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-mocha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-mocha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-vanilla-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-vanilla-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-hazelnut-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-hazelnut-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-salted-caramel-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-salted-caramel-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-dark-chocolate-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-dark-chocolate-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-cappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-cappuccino": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-hazelnut-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-hazelnut-americano": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-salted-caramel-macchiato": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-salted-caramel-macchiato": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-espresso": {
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "labels": {
+      "S": "Single",
+      "M": "Double"
+    }
+  },
+  "coffee-bean-espresso-macchiato": {
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "labels": {
+      "S": "Single",
+      "M": "Double"
+    }
+  },
+  "coffee-bean-hot-today-s-brew": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-hot-cafe-mocha": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-hot-cafe-vanilla": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-hot-cafe-salted-caramel": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-cold-brew": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "coffee-bean-cold-brew-vanilla-bean-latte": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "coffee-bean-cold-brew-salted-caramel-latte": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular"
+    }
+  },
+  "coffee-bean-hot-chai-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-chai-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-matcha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-matcha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-english-breakfast-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-english-breakfast-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-soy-chai-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-soy-chai-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-soy-matcha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-soy-matcha-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  },
+  "coffee-bean-hot-lung-ching-dragonwell": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular hot"
+    }
+  },
+  "coffee-bean-hot-genmaicha": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular hot"
+    }
+  },
+  "coffee-bean-hot-english-breakfast": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular hot"
+    }
+  },
+  "coffee-bean-hot-ginseng-peppermint": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular hot"
+    }
+  },
+  "coffee-bean-hot-lemon-chamomile": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular hot"
+    }
+  },
+  "coffee-bean-hot-jasmine-dragon-phoenix-pearl": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular hot"
+    }
+  },
+  "coffee-bean-hot-pomegranate-blueberry": {
+    "sizes": [
+      "M"
+    ],
+    "labels": {
+      "M": "Regular hot"
+    }
+  },
+  "coffee-bean-peach-jasmine-cold-brew-tea-with-jelly": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-watermelon-mint-lychee-cold-brew-tea": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-swedish-berries-cold-brew-tea": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-ceylon-black-cold-brew-tea": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-the-original-mocha-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-the-original-vanilla-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-salted-caramel-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-dark-chocolate-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-hazelnut-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-the-ultimate-mocha-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-chai-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-matcha-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-pure-vanilla-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-pure-dark-chocolate-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-pure-salted-caramel-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-choc-cookie-crumble-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-california-sunrise-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-malibu-dream-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-hot-dark-chocolate": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-hot-vanilla": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-tiramisu-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-peppermint-dark-chocolate-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-pure-peppermint-dark-chocolate-ice-blended": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small",
+      "M": "Regular",
+      "L": "Large"
+    }
+  },
+  "coffee-bean-hot-peppermint-dark-chocolate-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small hot",
+      "M": "Regular hot",
+      "L": "Large hot"
+    }
+  },
+  "coffee-bean-iced-peppermint-dark-chocolate-latte": {
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "labels": {
+      "S": "Small iced",
+      "M": "Regular iced",
+      "L": "Large iced"
+    }
+  }
+}

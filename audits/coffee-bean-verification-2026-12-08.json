@@ -1,0 +1,10 @@
+{
+  "origin": "built dist",
+  "pages": 79,
+  "drinks": 76,
+  "servings": 206,
+  "airtable": "76 exact readbacks; unique slugs and brand links passed",
+  "calories": "independent decimal rounding and serving-density calculations passed",
+  "prices": "206 ASCII hyphens; blank retail fields; no offers",
+  "sourceNotes": "absent from brand menu"
+}

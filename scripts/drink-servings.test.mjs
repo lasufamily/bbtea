@@ -74,3 +74,14 @@ test('single hot and unlabelled servings do not invent other cup sizes', () => {
   assert.deepEqual(servings.menuServingPrices(values, { sizes: ['M'], labels: { M: 'Hot' } }), [{ label: 'Hot', value: 5.6 }]);
   assert.deepEqual(servings.menuServingPrices(values, { sizes: ['M'], labels: { M: 'Serving' } }), [{ label: 'Serving', value: 5.6 }]);
 });
+
+test('small, regular and large prices remain distinct, including missing small and zero regular', () => {
+  assert.deepEqual(servings.menuServingPrices({ priceSmall: 4, priceM: 0 }, {
+    sizes: ['S', 'M', 'L'], labels: { S: 'Small hot', M: 'Regular hot', L: 'Large hot' },
+  }), [
+    { label: 'Small hot', value: 4 }, { label: 'Regular hot', value: 0 }, { label: 'Large hot', value: undefined },
+  ]);
+  assert.deepEqual(servings.menuServingPrices({}, {
+    sizes: ['S', 'M'], labels: { S: 'Single', M: 'Double' },
+  }), [{ label: 'Single', value: undefined }, { label: 'Double', value: undefined }]);
+});

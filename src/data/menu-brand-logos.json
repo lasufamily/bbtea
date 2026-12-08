@@ -258,5 +258,15 @@
     "sourcePage": "https://www.1992sharetea.com/",
     "sourceImage": "https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692086495-86LAD44UNHCZCYEARGQV/logo.png?format=1500w",
     "sha256": "93085287ecf88516061dc42bf2434ea11b21e84c73ceda4d117b3eea7feaccfb"
+  },
+  "coffee-bean": {
+    "name": "Coffee Bean & Tea Leaf",
+    "alt": "Coffee Bean & Tea Leaf logo",
+    "url": "https://images.bbtea.sg/brands/coffee-bean-logo.webp",
+    "width": 640,
+    "height": 640,
+    "sourcePage": "https://www.coffeebean.com.sg/",
+    "sourceImage": "https://www.coffeebean.com.sg/media/logo/stores/1/Untitled-1-01.png",
+    "sha256": "c74721ebfdd64b3a5deae9043b239b6b689178810158de4495c11672550ea8b9"
   }
 }

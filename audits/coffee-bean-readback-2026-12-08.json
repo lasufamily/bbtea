@@ -1,0 +1,1429 @@
+{
+  "records": [
+    {
+      "id": "rec0S4xvbyt9GCTuP",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "323",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hazelnut-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Hazelnut Ice Blended",
+        "fldJR3stkFoVh1ATp": "538",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "430",
+        "fldN4zstqWe07gjSe": "91",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "rec0bsonP81nh0OSm",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "300",
+        "fld6cJn7bkETDWUKy": "coffee-bean-malibu-dream-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Malibu Dream Ice Blended",
+        "fldJR3stkFoVh1ATp": "500",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "400",
+        "fldN4zstqWe07gjSe": "85",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "rec21z9TGvVBvIlwj",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "270",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-dark-chocolate-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Dark Chocolate Latte",
+        "fldJR3stkFoVh1ATp": "490",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "380",
+        "fldN4zstqWe07gjSe": "80",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "rec274EKSanoKXqeH",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "210",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-hazelnut-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Hazelnut Latte",
+        "fldJR3stkFoVh1ATp": "325",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "270",
+        "fldN4zstqWe07gjSe": "57",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "rec2dFjooykxWdkMP",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "420",
+        "fld6cJn7bkETDWUKy": "coffee-bean-pure-salted-caramel-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Pure Salted Caramel Ice Blended",
+        "fldJR3stkFoVh1ATp": "700",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "560",
+        "fldN4zstqWe07gjSe": "118",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "rec388KMFVepjogCi",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "150",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-cafe-salted-caramel",
+        "fldIiPtCUkfBS3BC1": "Hot Café Salted Caramel",
+        "fldJR3stkFoVh1ATp": "360",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "260",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Brewed Coffee"
+      }
+    },
+    {
+      "id": "rec3Lv5USP23NHIB3",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "158",
+        "fld6cJn7bkETDWUKy": "coffee-bean-peach-jasmine-cold-brew-tea-with-jelly",
+        "fldIiPtCUkfBS3BC1": "Peach Jasmine Cold Brew Tea with Jelly",
+        "fldJR3stkFoVh1ATp": "263",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "210",
+        "fldN4zstqWe07gjSe": "44",
+        "fldg31a9rKincFfv8": "Cold Brew Tea"
+      }
+    },
+    {
+      "id": "rec56519Kzjo9KLr7",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "140",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-oat-milk-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Oat Milk Latte",
+        "fldJR3stkFoVh1ATp": "192",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "190",
+        "fldN4zstqWe07gjSe": "40",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "rec5IYO8gpkiGLxvN",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-lemon-chamomile",
+        "fldIiPtCUkfBS3BC1": "Hot Lemon Chamomile",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Hot Brewed Tea"
+      }
+    },
+    {
+      "id": "rec6F6KC8ei5ofdB5",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "2",
+        "fld6cJn7bkETDWUKy": "coffee-bean-ceylon-black-cold-brew-tea",
+        "fldIiPtCUkfBS3BC1": "Ceylon Black Cold Brew Tea",
+        "fldJR3stkFoVh1ATp": "3",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Cold Brew Tea"
+      }
+    },
+    {
+      "id": "rec7nekqY84JLesmv",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "293",
+        "fld6cJn7bkETDWUKy": "coffee-bean-the-original-mocha-ice-blended",
+        "fldIiPtCUkfBS3BC1": "The Original Mocha Ice Blended",
+        "fldJR3stkFoVh1ATp": "488",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "390",
+        "fldN4zstqWe07gjSe": "82",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "rec8D0PnQXs4P4Vhh",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-english-breakfast",
+        "fldIiPtCUkfBS3BC1": "Hot English Breakfast",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Hot Brewed Tea"
+      }
+    },
+    {
+      "id": "rec8pe2oCdr3Vcdvi",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "368",
+        "fld6cJn7bkETDWUKy": "coffee-bean-tiramisu-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Tiramisu Ice Blended",
+        "fldJR3stkFoVh1ATp": "613",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "490",
+        "fldN4zstqWe07gjSe": "104",
+        "fldg31a9rKincFfv8": "Seasonal Drinks"
+      }
+    },
+    {
+      "id": "rec8z2irs4I32sjGJ",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "293",
+        "fld6cJn7bkETDWUKy": "coffee-bean-california-sunrise-ice-blended",
+        "fldIiPtCUkfBS3BC1": "California Sunrise Ice Blended",
+        "fldJR3stkFoVh1ATp": "488",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "390",
+        "fldN4zstqWe07gjSe": "82",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "rec9K9MVQo4GugdAP",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "383",
+        "fld6cJn7bkETDWUKy": "coffee-bean-pure-peppermint-dark-chocolate-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Pure Peppermint Dark Chocolate Ice Blended",
+        "fldJR3stkFoVh1ATp": "638",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "510",
+        "fldN4zstqWe07gjSe": "108",
+        "fldg31a9rKincFfv8": "Seasonal Drinks"
+      }
+    },
+    {
+      "id": "recABC7KfNaCGyIHO",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "308",
+        "fld6cJn7bkETDWUKy": "coffee-bean-matcha-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Matcha Ice Blended",
+        "fldJR3stkFoVh1ATp": "513",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "410",
+        "fldN4zstqWe07gjSe": "87",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "recAekn6ul5SD5UTL",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "130",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-english-breakfast-latte",
+        "fldIiPtCUkfBS3BC1": "Iced English Breakfast Latte",
+        "fldJR3stkFoVh1ATp": "208",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "180",
+        "fldN4zstqWe07gjSe": "38",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recBBi72unjH0wJdm",
+      "createdTime": "2026-12-08T01:40:37.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "235",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-peppermint-dark-chocolate-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Peppermint Dark Chocolate Latte",
+        "fldJR3stkFoVh1ATp": "379",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "310",
+        "fldN4zstqWe07gjSe": "66",
+        "fldg31a9rKincFfv8": "Seasonal Drinks"
+      }
+    },
+    {
+      "id": "recByEKfBr2abDTDg",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-genmaicha",
+        "fldIiPtCUkfBS3BC1": "Hot Genmaicha",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Hot Brewed Tea"
+      }
+    },
+    {
+      "id": "recByaV06wu49LNQM",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "200",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-english-breakfast-latte",
+        "fldIiPtCUkfBS3BC1": "Hot English Breakfast Latte",
+        "fldJR3stkFoVh1ATp": "350",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "280",
+        "fldN4zstqWe07gjSe": "59",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recCwBrDbORsqah13",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "280",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-vanilla-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Vanilla Latte",
+        "fldJR3stkFoVh1ATp": "510",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "400",
+        "fldN4zstqWe07gjSe": "85",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recDixpfz6TZOhgmi",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "210",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-salted-caramel-macchiato",
+        "fldIiPtCUkfBS3BC1": "Iced Salted Caramel Macchiato",
+        "fldJR3stkFoVh1ATp": "308",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "280",
+        "fldN4zstqWe07gjSe": "59",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "recDn2tesO5N4acgy",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "2",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-today-s-brew",
+        "fldIiPtCUkfBS3BC1": "Hot Today's Brew",
+        "fldJR3stkFoVh1ATp": "4",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "3",
+        "fldN4zstqWe07gjSe": "1",
+        "fldg31a9rKincFfv8": "Brewed Coffee"
+      }
+    },
+    {
+      "id": "recERkSnrm86JGU5r",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "170",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-cafe-mocha",
+        "fldIiPtCUkfBS3BC1": "Hot Café Mocha",
+        "fldJR3stkFoVh1ATp": "340",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "250",
+        "fldN4zstqWe07gjSe": "53",
+        "fldg31a9rKincFfv8": "Brewed Coffee"
+      }
+    },
+    {
+      "id": "recFAYM9mXpZBfpKL",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "308",
+        "fld6cJn7bkETDWUKy": "coffee-bean-chai-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Chai Ice Blended",
+        "fldJR3stkFoVh1ATp": "513",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "410",
+        "fldN4zstqWe07gjSe": "87",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "recFHoPYD4eV4auYz",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "110",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-soy-chai-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Soy Chai Latte",
+        "fldJR3stkFoVh1ATp": "183",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "140",
+        "fldN4zstqWe07gjSe": "30",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recGGJJIzSbMXC2mq",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "250",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-flat-white",
+        "fldIiPtCUkfBS3BC1": "Hot Flat White",
+        "fldJR3stkFoVh1ATp": "360",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "310",
+        "fldN4zstqWe07gjSe": "66",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recGYyeDAzJlU3uWt",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "375",
+        "fld6cJn7bkETDWUKy": "coffee-bean-peppermint-dark-chocolate-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Peppermint Dark Chocolate Ice Blended",
+        "fldJR3stkFoVh1ATp": "625",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "500",
+        "fldN4zstqWe07gjSe": "106",
+        "fldg31a9rKincFfv8": "Seasonal Drinks"
+      }
+    },
+    {
+      "id": "recGgNVMHKzFlLsDw",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "315",
+        "fld6cJn7bkETDWUKy": "coffee-bean-the-ultimate-mocha-ice-blended",
+        "fldIiPtCUkfBS3BC1": "The Ultimate Mocha Ice Blended",
+        "fldJR3stkFoVh1ATp": "525",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "420",
+        "fldN4zstqWe07gjSe": "89",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "recGmObSWVIb3HLIx",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "200",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-salted-caramel-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Salted Caramel Latte",
+        "fldJR3stkFoVh1ATp": "350",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "290",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recHYp8LsWDSRZEMB",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "140",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-cappuccino",
+        "fldIiPtCUkfBS3BC1": "Hot Cappuccino",
+        "fldJR3stkFoVh1ATp": "233",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "187",
+        "fldN4zstqWe07gjSe": "40",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "recL92vP6I9c7C9rJ",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "301",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-spanish-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Spanish Latte",
+        "fldJR3stkFoVh1ATp": "459",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "380",
+        "fldN4zstqWe07gjSe": "80",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recNGpX8wDaRXsSLu",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-ginseng-peppermint",
+        "fldIiPtCUkfBS3BC1": "Hot Ginseng Peppermint",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Hot Brewed Tea"
+      }
+    },
+    {
+      "id": "recOLM377ZTHhp4wo",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "200",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-mocha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Mocha Latte",
+        "fldJR3stkFoVh1ATp": "300",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "250",
+        "fldN4zstqWe07gjSe": "53",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recOnytRUTF5lkiAZ",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "120",
+        "fld6cJn7bkETDWUKy": "coffee-bean-watermelon-mint-lychee-cold-brew-tea",
+        "fldIiPtCUkfBS3BC1": "Watermelon Mint Lychee Cold Brew Tea",
+        "fldJR3stkFoVh1ATp": "200",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "160",
+        "fldN4zstqWe07gjSe": "34",
+        "fldg31a9rKincFfv8": "Cold Brew Tea"
+      }
+    },
+    {
+      "id": "recQGHG7OsZ8r6GT9",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "230",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-cafe-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Café Latte",
+        "fldJR3stkFoVh1ATp": "350",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "290",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recQcCKE0klDuIWdf",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "413",
+        "fld6cJn7bkETDWUKy": "coffee-bean-choc-cookie-crumble-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Choc Cookie Crumble Ice Blended",
+        "fldJR3stkFoVh1ATp": "688",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "550",
+        "fldN4zstqWe07gjSe": "116",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "recR2XQZTDU26IOJ0",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "280",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Matcha Latte",
+        "fldJR3stkFoVh1ATp": "510",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "400",
+        "fldN4zstqWe07gjSe": "85",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recRSLc303ulbIb0h",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "290",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-vanilla",
+        "fldIiPtCUkfBS3BC1": "Hot Vanilla",
+        "fldJR3stkFoVh1ATp": "540",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "420",
+        "fldN4zstqWe07gjSe": "89",
+        "fldg31a9rKincFfv8": "Milk-Based Treats"
+      }
+    },
+    {
+      "id": "recS2A7pARvIl2QE9",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-jasmine-dragon-phoenix-pearl",
+        "fldIiPtCUkfBS3BC1": "Hot Jasmine Dragon Phoenix Pearl",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Hot Brewed Tea"
+      }
+    },
+    {
+      "id": "recTs1xwlEndqmbgp",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "285",
+        "fld6cJn7bkETDWUKy": "coffee-bean-dark-chocolate-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Dark Chocolate Ice Blended",
+        "fldJR3stkFoVh1ATp": "475",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "380",
+        "fldN4zstqWe07gjSe": "80",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "recV60N4iVeAUSDCO",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "180",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Matcha Latte",
+        "fldJR3stkFoVh1ATp": "292",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "240",
+        "fldN4zstqWe07gjSe": "51",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recVzu498GZBkQTdH",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "0",
+        "fld6cJn7bkETDWUKy": "coffee-bean-swedish-berries-cold-brew-tea",
+        "fldIiPtCUkfBS3BC1": "Swedish Berries Cold Brew Tea",
+        "fldJR3stkFoVh1ATp": "0",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "0",
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Cold Brew Tea"
+      }
+    },
+    {
+      "id": "recWCRjb551Gcrg9L",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "130",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-chai-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Chai Latte",
+        "fldJR3stkFoVh1ATp": "217",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "170",
+        "fldN4zstqWe07gjSe": "36",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recXHdk7t7K1MjDbs",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "293",
+        "fld6cJn7bkETDWUKy": "coffee-bean-pure-dark-chocolate-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Pure Dark Chocolate Ice Blended",
+        "fldJR3stkFoVh1ATp": "488",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "390",
+        "fldN4zstqWe07gjSe": "82",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "recXIIQcSKBLV2hlX",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "270",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-salted-caramel-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Salted Caramel Latte",
+        "fldJR3stkFoVh1ATp": "530",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "400",
+        "fldN4zstqWe07gjSe": "85",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recXyC1V4vmtHHh0V",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "15",
+        "fld6cJn7bkETDWUKy": "coffee-bean-espresso-macchiato",
+        "fldIiPtCUkfBS3BC1": "Espresso Macchiato",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "25",
+        "fldN4zstqWe07gjSe": "28",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "reca8ohT4u7ABxIKN",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "260",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-salted-caramel-macchiato",
+        "fldIiPtCUkfBS3BC1": "Hot Salted Caramel Macchiato",
+        "fldJR3stkFoVh1ATp": "460",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "360",
+        "fldN4zstqWe07gjSe": "76",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "recaEcTf6su44rNpn",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-cold-brew-salted-caramel-latte",
+        "fldIiPtCUkfBS3BC1": "Cold Brew Salted Caramel Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "230",
+        "fldN4zstqWe07gjSe": "49",
+        "fldg31a9rKincFfv8": "Cold Brew Coffee"
+      }
+    },
+    {
+      "id": "recaSmhIcQRhOovgj",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "330",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-peppermint-dark-chocolate-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Peppermint Dark Chocolate Latte",
+        "fldJR3stkFoVh1ATp": "550",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "440",
+        "fldN4zstqWe07gjSe": "93",
+        "fldg31a9rKincFfv8": "Seasonal Drinks"
+      }
+    },
+    {
+      "id": "recd76Uwll81MFBxl",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "280",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-mocha-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Mocha Latte",
+        "fldJR3stkFoVh1ATp": "500",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "390",
+        "fldN4zstqWe07gjSe": "82",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "rece53IdsKvDKfdCP",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-lung-ching-dragonwell",
+        "fldIiPtCUkfBS3BC1": "Hot Lung Ching Dragonwell",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Hot Brewed Tea"
+      }
+    },
+    {
+      "id": "recfcwoC7Evo05lK6",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "300",
+        "fld6cJn7bkETDWUKy": "coffee-bean-the-original-vanilla-ice-blended",
+        "fldIiPtCUkfBS3BC1": "The Original Vanilla Ice Blended",
+        "fldJR3stkFoVh1ATp": "500",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "400",
+        "fldN4zstqWe07gjSe": "85",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "recgttcvXr68ZT2Gl",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "140",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-cafe-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Café Latte",
+        "fldJR3stkFoVh1ATp": "192",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "190",
+        "fldN4zstqWe07gjSe": "40",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "rechOV4at0Qy3YIBq",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "200",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-vanilla-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Vanilla Latte",
+        "fldJR3stkFoVh1ATp": "308",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "260",
+        "fldN4zstqWe07gjSe": "55",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "reciSkqd5DT5as63B",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "160",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-soy-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Soy Matcha Latte",
+        "fldJR3stkFoVh1ATp": "258",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "210",
+        "fldN4zstqWe07gjSe": "44",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recjPaiHzr1gff14K",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "140",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-hazelnut-americano",
+        "fldIiPtCUkfBS3BC1": "Iced Hazelnut Americano",
+        "fldJR3stkFoVh1ATp": "242",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "190",
+        "fldN4zstqWe07gjSe": "40",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "reckoLJ41zFbQnvIS",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "180",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-cafe-vanilla",
+        "fldIiPtCUkfBS3BC1": "Hot Café Vanilla",
+        "fldJR3stkFoVh1ATp": "350",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "270",
+        "fldN4zstqWe07gjSe": "57",
+        "fldg31a9rKincFfv8": "Brewed Coffee"
+      }
+    },
+    {
+      "id": "reclfzfc9LBqWWc6L",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "210",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-chai-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Chai Latte",
+        "fldJR3stkFoVh1ATp": "370",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "290",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recm52tn39dHB9Bix",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "413",
+        "fld6cJn7bkETDWUKy": "coffee-bean-salted-caramel-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Salted Caramel Ice Blended",
+        "fldJR3stkFoVh1ATp": "688",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "550",
+        "fldN4zstqWe07gjSe": "116",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "recqTqcHZo88zNQsX",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "5",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-americano",
+        "fldIiPtCUkfBS3BC1": "Hot Americano",
+        "fldJR3stkFoVh1ATp": "10",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "10",
+        "fldN4zstqWe07gjSe": "2",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "recrTo8qB0DuzNa1w",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "60",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-cappuccino",
+        "fldIiPtCUkfBS3BC1": "Iced Cappuccino",
+        "fldJR3stkFoVh1ATp": "92",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "90",
+        "fldN4zstqWe07gjSe": "19",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "recrb0mRnSu1QQBrt",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "190",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-dark-chocolate-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Dark Chocolate Latte",
+        "fldJR3stkFoVh1ATp": "292",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "250",
+        "fldN4zstqWe07gjSe": "53",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recrwxOfeCBdt4PIk",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-pomegranate-blueberry",
+        "fldIiPtCUkfBS3BC1": "Hot Pomegranate Blueberry",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "2",
+        "fldN4zstqWe07gjSe": "0",
+        "fldg31a9rKincFfv8": "Hot Brewed Tea"
+      }
+    },
+    {
+      "id": "rectkzxcdxTpGjURY",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "5",
+        "fld6cJn7bkETDWUKy": "coffee-bean-espresso",
+        "fldIiPtCUkfBS3BC1": "Espresso",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "5",
+        "fldN4zstqWe07gjSe": "8",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "rectmx1QMubxL3zgf",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "290",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-dark-chocolate",
+        "fldIiPtCUkfBS3BC1": "Hot Dark Chocolate",
+        "fldJR3stkFoVh1ATp": "520",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "410",
+        "fldN4zstqWe07gjSe": "87",
+        "fldg31a9rKincFfv8": "Milk-Based Treats"
+      }
+    },
+    {
+      "id": "recuAcnArxSlbSru2",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "250",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-soy-matcha-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Soy Matcha Latte",
+        "fldJR3stkFoVh1ATp": "450",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "350",
+        "fldN4zstqWe07gjSe": "74",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recuxd2d2xVRgzBL2",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "300",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-hazelnut-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Hazelnut Latte",
+        "fldJR3stkFoVh1ATp": "530",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "420",
+        "fldN4zstqWe07gjSe": "89",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recvgfJ3fI53taUdM",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "230",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-oat-milk-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Oat Milk Latte",
+        "fldJR3stkFoVh1ATp": "350",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "290",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    },
+    {
+      "id": "recwC1XDCzxNJG4NY",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-cold-brew",
+        "fldIiPtCUkfBS3BC1": "Cold Brew",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "5",
+        "fldN4zstqWe07gjSe": "1",
+        "fldg31a9rKincFfv8": "Cold Brew Coffee"
+      }
+    },
+    {
+      "id": "recwQlRHgfIHuoPcA",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "190",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-hazelnut-americano",
+        "fldIiPtCUkfBS3BC1": "Hot Hazelnut Americano",
+        "fldJR3stkFoVh1ATp": "430",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "290",
+        "fldN4zstqWe07gjSe": "61",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "recwVO6zDoVkHg2Js",
+      "createdTime": "2026-12-08T01:40:36.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "308",
+        "fld6cJn7bkETDWUKy": "coffee-bean-pure-vanilla-ice-blended",
+        "fldIiPtCUkfBS3BC1": "Pure Vanilla Ice Blended",
+        "fldJR3stkFoVh1ATp": "513",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "410",
+        "fldN4zstqWe07gjSe": "87",
+        "fldg31a9rKincFfv8": "Ice Blended Drinks"
+      }
+    },
+    {
+      "id": "recwZgBh8B6lKpMUz",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "180",
+        "fld6cJn7bkETDWUKy": "coffee-bean-hot-soy-chai-latte",
+        "fldIiPtCUkfBS3BC1": "Hot Soy Chai Latte",
+        "fldJR3stkFoVh1ATp": "320",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "250",
+        "fldN4zstqWe07gjSe": "53",
+        "fldg31a9rKincFfv8": "Signature Tea Lattes"
+      }
+    },
+    {
+      "id": "recx3l5mxXqf8ZKzv",
+      "createdTime": "2026-12-08T01:40:35.000Z",
+      "cellValuesByFieldId": {
+        "fld6cJn7bkETDWUKy": "coffee-bean-cold-brew-vanilla-bean-latte",
+        "fldIiPtCUkfBS3BC1": "Cold Brew Vanilla Bean Latte",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "230",
+        "fldN4zstqWe07gjSe": "49",
+        "fldg31a9rKincFfv8": "Cold Brew Coffee"
+      }
+    },
+    {
+      "id": "recxyyNZxJM5IbfOo",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "5",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-americano",
+        "fldIiPtCUkfBS3BC1": "Iced Americano",
+        "fldJR3stkFoVh1ATp": "8",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "10",
+        "fldN4zstqWe07gjSe": "2",
+        "fldg31a9rKincFfv8": "Espresso Drinks"
+      }
+    },
+    {
+      "id": "reczvl6bbdc14537n",
+      "createdTime": "2026-12-08T01:40:33.000Z",
+      "cellValuesByFieldId": {
+        "fld62teYGZl5vtgyt": "211",
+        "fld6cJn7bkETDWUKy": "coffee-bean-iced-spanish-latte",
+        "fldIiPtCUkfBS3BC1": "Iced Spanish Latte",
+        "fldJR3stkFoVh1ATp": "283",
+        "fldKQg2dBe7PPeP06": [
+          {
+            "id": "recsEV91ijLravrXs",
+            "name": "Coffee Bean & Tea Leaf"
+          }
+        ],
+        "fldLrw0evtwSf4IyM": "280",
+        "fldN4zstqWe07gjSe": "59",
+        "fldg31a9rKincFfv8": "Signature Lattes"
+      }
+    }
+  ],
+  "metadata": {
+    "totalRecordCount": 76
+  }
+}
