@@ -16,5 +16,23 @@
       "fullSha256": "b72aae378c79b4bdd23a85caa8cc563a53e5732255eb6f7edc7cbfd1e640d280",
       "previewSha256": "403e811e55a1e47854254169685bf6c7e72ecdf9cc63eb82303942f8cc705909"
     }
+  ],
+  "chagee": [
+    {
+      "id": "306c5eb0ce6673c8",
+      "year": 2026,
+      "url": "https://images.bbtea.sg/menus/chagee/2026/chagee-junction-8-main-menu-2026-12-09-306c5eb0ce.webp",
+      "previewUrl": "https://images.bbtea.sg/menus/chagee/2026/chagee-junction-8-main-menu-2026-12-09-306c5eb0ce-preview.webp",
+      "width": 1280,
+      "height": 960,
+      "previewWidth": 1280,
+      "previewHeight": 960,
+      "alt": "Chagee main menu board at Junction 8 showing tea drinks and prices.",
+      "sha256": "306c5eb0ce6673c878ebd4a354bb36448a28b3f9694f90300e4eaf1baad9bd42",
+      "fullSha256": "e325d44c1963845bf995e35463cc8f41a71361ca068b749da368126f0c16287e",
+      "previewSha256": "b0844ad56b4c4350f71a6a72a89fb5eb1452ed33bb0f61512f4bdc81b91681af",
+      "takenOn": "2026-12-09",
+      "outlet": "Junction 8"
+    }
   ]
 }
