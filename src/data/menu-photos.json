@@ -34,5 +34,55 @@
       "takenOn": "2026-12-09",
       "outlet": "Junction 8"
     }
+  ],
+  "sharetea": [
+    {
+      "id": "34adb8011c48ca2c",
+      "year": 2026,
+      "url": "https://images.bbtea.sg/menus/sharetea/2026/sharetea-woodlands-mrt-main-menu-2026-12-10-34adb8011c.webp",
+      "previewUrl": "https://images.bbtea.sg/menus/sharetea/2026/sharetea-woodlands-mrt-main-menu-2026-12-10-34adb8011c-preview.webp",
+      "width": 1280,
+      "height": 960,
+      "previewWidth": 1280,
+      "previewHeight": 960,
+      "alt": "Sharetea menu board at Woodlands MRT showing drinks, prices, toppings and sugar levels.",
+      "sha256": "34adb8011c48ca2cc25f0f4ac19220f6eb1465101a7fc6a8738f32ddef11d2a4",
+      "fullSha256": "a614f0a03e1473c4a422a18e7ad201c45594f5feb822995b91a3212e6857d43c",
+      "previewSha256": "b75d23e29c12edf40fc797ccbaa7e47c1306a5880063c2d2b1b1abb7604259bc",
+      "takenOn": "2026-12-10",
+      "outlet": "Woodlands MRT"
+    },
+    {
+      "id": "279b7f4aaeef3d96",
+      "year": 2026,
+      "url": "https://images.bbtea.sg/menus/sharetea/2026/sharetea-woodlands-mrt-storefront-drink-menu-2026-12-10-279b7f4aae.webp",
+      "previewUrl": "https://images.bbtea.sg/menus/sharetea/2026/sharetea-woodlands-mrt-storefront-drink-menu-2026-12-10-279b7f4aae-preview.webp",
+      "width": 1280,
+      "height": 960,
+      "previewWidth": 1280,
+      "previewHeight": 960,
+      "alt": "Sharetea storefront at Woodlands MRT with an overhead display of featured drinks.",
+      "sha256": "279b7f4aaeef3d96237f145afb956332ffff3771b060b79fd3c811898a9fdd25",
+      "fullSha256": "74d34026da3e9da4f4008651092eeb382d1ceebe8e9d08e7e49b458f2b913372",
+      "previewSha256": "00ec7f137b27ce519cb74f36baa4fa24796347547a5dfb8f2cf54b055bb6cb64",
+      "takenOn": "2026-12-10",
+      "outlet": "Woodlands MRT"
+    },
+    {
+      "id": "d8b1158bf99fb636",
+      "year": 2026,
+      "url": "https://images.bbtea.sg/menus/sharetea/2026/sharetea-woodlands-mrt-featured-drinks-menu-2026-12-10-d8b1158bf9.webp",
+      "previewUrl": "https://images.bbtea.sg/menus/sharetea/2026/sharetea-woodlands-mrt-featured-drinks-menu-2026-12-10-d8b1158bf9-preview.webp",
+      "width": 2880,
+      "height": 3840,
+      "previewWidth": 1200,
+      "previewHeight": 1600,
+      "alt": "Sharetea drink display at Woodlands MRT showing milk teas, fruit teas and Nutri-Grade labels.",
+      "sha256": "d8b1158bf99fb636bc0b41785747bd3e1eee3ab79ec8d15e88086743696b8a37",
+      "fullSha256": "db8b1bf62b7f7256b31a8a1e0b942671c2af761075b0b05d53453e1fa301f741",
+      "previewSha256": "ffbae8f632944bde6d77a70f81a54cae848361f355ca4c6b50dfd3daeeab6825",
+      "takenOn": "2026-12-10",
+      "outlet": "Woodlands MRT"
+    }
   ]
 }
