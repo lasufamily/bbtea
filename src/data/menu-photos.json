@@ -84,5 +84,23 @@
       "takenOn": "2026-12-10",
       "outlet": "Woodlands MRT"
     }
+  ],
+  "liho-tea": [
+    {
+      "id": "d4c37fdda707311d",
+      "year": 2026,
+      "url": "https://images.bbtea.sg/menus/liho-tea/2026/liho-tea-woodlands-mart-main-menu-2026-12-11-d4c37fdda7.webp",
+      "previewUrl": "https://images.bbtea.sg/menus/liho-tea/2026/liho-tea-woodlands-mart-main-menu-2026-12-11-d4c37fdda7-preview.webp",
+      "width": 1280,
+      "height": 960,
+      "previewWidth": 1280,
+      "previewHeight": 960,
+      "alt": "LiHO TEA menu at Woodlands Mart showing drinks, prices, toppings and sugar levels.",
+      "sha256": "d4c37fdda707311d0175a4cded83793f1fc4b467107b3d458ed41aeb0ed25c2f",
+      "fullSha256": "32e8121ac0c003f0f763de0a1270b51fdecd04dfc748904e46b451183d333675",
+      "previewSha256": "ae35395c10bae44a4582139604aa1fcadfacd5688753d0fe79dae589d0d03d93",
+      "takenOn": "2026-12-11",
+      "outlet": "Woodlands Mart"
+    }
   ]
 }
