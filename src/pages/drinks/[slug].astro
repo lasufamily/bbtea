@@ -67,43 +67,38 @@ const relatedDrinks = allDrinks
   .slice(0, 4);
 const brandMenuLinks = menuLinksForBrands(drink.brands, 6);
 
-const priceRows = (isRbTea || isTomoro || isCoffeeBean || isStarbucks) ? menuServingPrices(drink, isStarbucks ? starbucksServing(drink) : isCoffeeBean ? coffeeBeanServings[drink.slug as keyof typeof coffeeBeanServings] : rbTeaServing) : isHuggs ? [
-  ...(drink.smallServingLabel ? [{ label: drink.smallServingLabel, value: drink.priceSmall }] : []),
-  { label: huggsServing?.label ?? 'Regular', value: drink.priceM },
+const mappedServing = isStarbucks ? starbucksServing(drink) : isCoffeeBean ? coffeeBeanServings[drink.slug as keyof typeof coffeeBeanServings] : rbTeaServing;
+const priceRows = (isRbTea || isTomoro || isCoffeeBean || isStarbucks) ? menuServingPrices(drink, mappedServing).map((row, index) => {
+  const size = mappedServing.sizes[index];
+  return { ...row, calories: isStarbucks ? starbucksCalories(drink, row.label)
+    : size === 'S' ? drink.caloriesSmall : size === 'M' ? drink.caloriesM
+    : size === 'L' ? drink.caloriesL : size === '1L' ? rbTeaServing?.caloriesOneLitre : undefined };
+}) : isHuggs ? [
+  ...(drink.smallServingLabel ? [{ label: drink.smallServingLabel, value: drink.priceSmall, calories: drink.caloriesSmall }] : []),
+  { label: huggsServing?.label ?? 'Regular', value: drink.priceM, calories: drink.caloriesM },
 ] : isKenangan ? [
-  ...(drink.smallServingLabel ? [{ label: drink.smallServingLabel, value: drink.priceSmall }] : []),
+  ...(drink.smallServingLabel ? [{ label: drink.smallServingLabel, value: drink.priceSmall, calories: drink.caloriesSmall }] : []),
   ...(kenanganServing?.labels ?? ['Regular']).map((label, index) => ({
-  label, value: index === 0 ? drink.priceM : drink.priceL,
+  label, value: index === 0 ? drink.priceM : drink.priceL, calories: index === 0 ? drink.caloriesM : drink.caloriesL,
 })),
 ] : isNaisnow ? (naisnowServing?.sizes ?? []).map(size => ({
   label: naisnowServing.sizes.length === 1 ? naisnowServing.servingLabel : size === 'M' ? 'Medium' : 'Large',
-  value: size === 'M' ? drink.priceM : drink.priceL,
+  value: size === 'M' ? drink.priceM : drink.priceL, calories: size === 'M' ? drink.caloriesM : drink.caloriesL,
 })) : [
-  { label: (isWhale || isSweetTalk) ? 'Regular' : isCaiCa ? caiCaServing : drink.brands.some(brand => brand.slug === 'mr-coconut') && drink.name.startsWith('Hot ') ? 'Hot' : isChicha ? (drink.name.startsWith('Hot ') ? 'Hot' : 'Regular') : isMollyTea ? mollyTeaServing : isHeytea ? (drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular') : 'Medium', value: drink.priceM },
-  { label: isBoost ? 'Original' : 'Large', value: drink.priceL },
-  { label: '1 litre', value: drink.priceOneLitre },
+  { label: (isWhale || isSweetTalk) ? 'Regular' : isCaiCa ? caiCaServing : drink.brands.some(brand => brand.slug === 'mr-coconut') && drink.name.startsWith('Hot ') ? 'Hot' : isChicha ? (drink.name.startsWith('Hot ') ? 'Hot' : 'Regular') : isMollyTea ? mollyTeaServing : isHeytea ? (drink.name.endsWith('(Bottle)') ? 'Bottle' : 'Regular') : isBoost ? 'Medium (400ml)' : 'Medium', value: drink.priceM, calories: drink.caloriesM },
+  { label: isBoost ? 'Original (500ml)' : 'Large', value: drink.priceL, calories: drink.caloriesL },
+  { label: '1 litre', value: drink.priceOneLitre, calories: hasEstimatedCalories && drink.caloriesPer100ml && typeof drink.priceOneLitre === 'number' ? String(Math.round(Number(drink.caloriesPer100ml) * 10)) : undefined },
 ].filter((row, index) => ((isSharetea || isWhale || isWanpo || isTaimei) && listedSizes.includes(index === 0 ? 'M' : index === 1 ? 'L' : '1L'))
   || typeof row.value === 'number'
+  || Boolean(row.calories)
   || ((isMollyTea || isChicha || isCaiCa || isSweetTalk) && index === 0)
   || (isHeytea && (index === 0 || (index === 1 && heyteaLargeCupSlugs.includes(drink.slug)))));
 
 const brandNames = drink.brands.map(brand => brand.name).join(', ');
 const nutritionRows = [
   { label: hasEstimatedCalories ? 'Estimated calories per 100ml' : 'Calories per 100ml', value: drink.caloriesPer100ml ? `${drink.caloriesPer100ml} kcal` : undefined },
-  ...(isStarbucks ? starbucksServing(drink).sizes.map(size => {
-    const label = starbucksServing(drink).labels[size];
-    const calories = starbucksCalories(drink, label);
-    return { label: `Calories per ${label} serving`, value: calories ? `${calories} kcal` : undefined };
-  }) : [
-  ...((isKenangan || isHuggs || isCoffeeBean) ? [{ label: isHuggs ? 'Calories per Short serving' : 'Calories per small serving', value: drink.caloriesSmall ? `${drink.caloriesSmall} kcal` : undefined }] : []),
-  { label: hasEstimatedCalories ? 'Estimated calories per M cup' : isBoost ? 'Calories per Medium cup (400ml)' : isHuggs ? `Calories per ${huggsServing?.label.toLowerCase() ?? 'regular serving'}` : (isKenangan || isWhale || isRbTea || isTomoro || isCoffeeBean) ? 'Calories per regular serving' : (isMollyTea || isChicha || isCaiCa || isSweetTalk) ? 'Calories per serving' : isHeytea ? 'Calories per regular serving' : 'Calories per M cup', value: drink.caloriesM ? `${drink.caloriesM} kcal` : undefined },
-  ...(!isHuggs ? [{ label: hasEstimatedCalories ? 'Estimated calories per L cup' : isBoost ? 'Calories per Original cup (500ml)' : (isKenangan || isWhale || isRbTea || isTomoro || isCoffeeBean) ? 'Calories per large serving' : 'Calories per L cup', value: drink.caloriesL ? `${drink.caloriesL} kcal` : undefined }] : []),
-  ]),
-  ...((isRbTea || isTomoro) && rbTeaServing?.sizes.includes('1L') ? [{ label: isTomoro ? 'Calories per 1 litre' : 'Calories per XL serving (1 litre)', value: rbTeaServing.caloriesOneLitre ? `${rbTeaServing.caloriesOneLitre} kcal` : undefined }] : []),
   ...(!drink.caloriesM && !drink.caloriesL && !drink.caloriesPer100ml && drink.calories
     ? [{ label: 'Calories (serving not specified)', value: `${drink.calories} kcal` }] : []),
-  ...(hasEstimatedCalories && typeof drink.priceOneLitre === 'number' && drink.caloriesPer100ml
-    ? [{ label: 'Estimated calories per 1 litre', value: `${Math.round(Number(drink.caloriesPer100ml) * 10)} kcal` }] : []),
   { label: 'Nutri-Grade', value: drink.nutriGrade },
   { label: 'Healthier Choice Type', value: drink.healthierChoiceType },
 ];
@@ -129,113 +124,90 @@ const jsonLd = {
 >
 
   <section class="bg-white border-b border-[var(--color-stone-200)]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-18">
-      <nav class="text-sm text-[var(--color-stone-400)] mb-8 flex items-center gap-1.5" aria-label="Breadcrumb">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12" data-pagefind-body>
+      <nav class="text-sm text-[var(--color-stone-400)] mb-8 flex flex-wrap items-center gap-1.5" aria-label="Breadcrumb">
         <a href="/" class="hover:text-[var(--color-forest-700)] transition-colors">Home</a>
-        <span>/</span>
+        <span aria-hidden="true">/</span>
         <a href="/drinks/" class="hover:text-[var(--color-forest-700)] transition-colors">Drinks</a>
-        <span>/</span>
+        <span aria-hidden="true">/</span>
         <span class="text-[var(--color-stone-700)] font-medium">{drink.name}</span>
       </nav>
 
-      <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-14 items-start">
-        <div class="aspect-[4/3] rounded-lg overflow-hidden bg-[var(--color-cream-100)] border border-[var(--color-stone-200)]">
-          {drink.image ? (
-            <img
-              src={drink.image}
-              alt={drink.name}
-              class="w-full h-full object-cover"
-              loading="eager"
-              decoding="async"
-              width="720"
-              height="540"
-            />
-          ) : (
-            <div class="w-full h-full flex items-center justify-center">
-              <span class="text-sm font-semibold tracking-wide uppercase text-[var(--color-stone-400)]">Drink</span>
-            </div>
-          )}
-        </div>
-
-        <div class="space-y-6" data-pagefind-body>
-          <div class="space-y-3">
-            <div class="flex items-start gap-3 sm:gap-4">
-              <h1 class="text-3xl lg:text-5xl font-display font-bold leading-tight text-[var(--color-stone-900)]">
-                {drink.name} Calories and Prices in Singapore
-              </h1>
-              {drink.healthierChoice && <img src="/healthier-choice-symbol.jpg" alt="Healthier Choice" class="mt-1 h-12 w-12 shrink-0 object-contain" width="48" height="48" loading="eager" decoding="async" />}
-            </div>
-            {drink.description && (
-              <p class="text-[var(--color-stone-600)] text-base leading-relaxed max-w-2xl">
-                {drink.description}
-              </p>
-            )}
+      <div class="flex flex-col sm:flex-row gap-6 sm:gap-8 items-start mb-10">
+        <div class="flex-1 min-w-0 space-y-4">
+          <div class="flex items-start gap-3 sm:gap-4">
+            <h1 class="text-3xl lg:text-5xl font-display font-bold leading-tight text-[var(--color-stone-900)]">
+              {drink.name} Calories and Prices in Singapore
+            </h1>
+            {drink.healthierChoice && <img src="/healthier-choice-symbol.jpg" alt="Healthier Choice" class="mt-1 h-12 w-12 shrink-0 object-contain" width="48" height="48" loading="eager" decoding="async" />}
           </div>
-
+          {drink.description && <p class="text-[var(--color-stone-600)] text-base leading-relaxed max-w-2xl">{drink.description}</p>}
           <div class="flex flex-wrap gap-2">
             {drink.brands.map(brand => (
-              <a
-                href={`/brands/${pathSegment(brand.slug)}/`}
-                class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-[var(--color-cream-100)] text-sm font-semibold text-[var(--color-stone-700)] border border-[var(--color-stone-200)] hover:border-[var(--color-forest-700)] hover:text-[var(--color-forest-700)] transition-colors"
-              >
-                {brand.logo && (
-                  <img src={brand.logo} alt="" class="w-5 h-5 rounded object-cover" loading="lazy" decoding="async" />
-                )}
+              <a href={`/brands/${pathSegment(brand.slug)}/`} class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-[var(--color-cream-100)] text-sm font-semibold text-[var(--color-stone-700)] border border-[var(--color-stone-200)] hover:border-[var(--color-forest-700)] hover:text-[var(--color-forest-700)] transition-colors">
+                {brand.logo && <img src={brand.logo} alt="" class="w-5 h-5 rounded object-cover" loading="lazy" decoding="async" />}
                 {brand.name}
               </a>
             ))}
           </div>
-
-          {brandMenuLinks.length > 0 && (
-            <div class="space-y-2">
-              <h2 class="text-xs font-semibold tracking-[0.16em] uppercase text-[var(--color-stone-400)]">Brand menus</h2>
-              <div class="flex flex-wrap gap-2">
-                {brandMenuLinks.map(link => (
-                  <a href={link.href} class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-white text-sm font-semibold text-[var(--color-stone-700)] border border-[var(--color-stone-200)] hover:border-[var(--color-forest-700)] hover:text-[var(--color-forest-700)] transition-colors">
-                    {link.label}
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/>
-                    </svg>
-                  </a>
-                ))}
-              </div>
-            </div>
-          )}
-
-          <table class="w-full text-sm text-left"><caption class="text-left font-semibold mb-3">{isChapanda ? 'Delivery prices (SGD)' : isHeytea ? 'Prices (SGD)' : 'Listed prices (SGD)'}</caption><thead><tr><th scope="col" class="p-3 border-b">Size</th><th scope="col" class="p-3 border-b">Price</th></tr></thead><tbody>
-            {priceRows.map(row => <tr><th scope="row" class="p-3 border-b">{row.label}</th><td class="p-3 border-b">{typeof row.value === 'number' ? `$${row.value.toFixed(2)}` : '-'}</td></tr>)}
-          </tbody></table>
-          {priceRows.length === 0 && <p>Prices are not recorded for this drink.</p>}
-          <table class="w-full text-sm text-left">
-            <caption class="text-left font-semibold mb-3">Nutrition and labels</caption>
-            <thead><tr><th scope="col" class="p-3 border-b">Details</th><th scope="col" class="p-3 border-b">Listed value</th></tr></thead>
-            <tbody>{nutritionRows.map(row => <tr><th scope="row" class="p-3 border-b">{row.label}</th><td class="p-3 border-b">{row.value ?? 'Not listed'}</td></tr>)}</tbody>
-          </table>
-          <a href="/contact/" class="underline text-sm">Report a menu correction</a>
         </div>
+        {drink.image && (
+          <div class="w-28 sm:w-40 lg:w-48 shrink-0 aspect-square rounded-lg overflow-hidden bg-[var(--color-cream-100)] border border-[var(--color-stone-200)]">
+            <img src={drink.image} alt={drink.name} class="w-full h-full object-contain" loading="eager" decoding="async" width="192" height="192" />
+          </div>
+        )}
       </div>
+
+      <section aria-labelledby="calories-prices-heading" class="space-y-5">
+        <h2 id="calories-prices-heading" class="text-2xl font-display font-semibold text-[var(--color-stone-900)]">Calories and Prices by Size</h2>
+        <div class="overflow-x-auto rounded-lg border border-[var(--color-stone-200)] focus-visible:outline-2 focus-visible:outline-[var(--color-forest-700)]" role="region" aria-labelledby="calories-prices-heading" tabindex="0">
+          <table class="w-full text-sm text-left">
+            <caption class="sr-only">{drink.name} calories and {isChapanda ? 'delivery prices' : 'prices'} by size</caption>
+            <thead class="bg-[var(--color-cream-100)]"><tr>
+              <th scope="col" class="p-3 sm:p-4 border-b">Size</th>
+              <th scope="col" class="p-3 sm:p-4 border-b text-right">{hasEstimatedCalories ? 'Estimated calories (kcal)' : 'Calories (kcal)'}</th>
+              <th scope="col" class="p-3 sm:p-4 border-b text-right">{isChapanda ? 'Delivery price (S$)' : 'Price (S$)'}</th>
+            </tr></thead>
+            <tbody>{priceRows.map(row => <tr class="border-b last:border-b-0 border-[var(--color-stone-200)]">
+              <th scope="row" class="p-3 sm:p-4 font-medium">{row.label}</th>
+              <td class="p-3 sm:p-4 text-right tabular-nums">{row.calories ?? 'Not listed'}</td>
+              <td class="p-3 sm:p-4 text-right tabular-nums">{typeof row.value === 'number' ? `$${row.value.toFixed(2)}` : 'Not listed'}</td>
+            </tr>)}</tbody>
+          </table>
+        </div>
+        {priceRows.length === 0 && <p>Prices and serving sizes are not recorded for this drink.</p>}
+      </section>
+
+      <section aria-labelledby="nutrition-heading" class="mt-10 space-y-5">
+        <h2 id="nutrition-heading" class="text-2xl font-display font-semibold text-[var(--color-stone-900)]">Nutrition Information</h2>
+        <table class="w-full text-sm text-left">
+          <caption class="sr-only">{drink.name} nutrition information</caption>
+          <thead class="bg-[var(--color-cream-100)]"><tr><th scope="col" class="p-3 sm:p-4 border-b">Details</th><th scope="col" class="p-3 sm:p-4 border-b text-right">Listed value</th></tr></thead>
+          <tbody>{nutritionRows.map(row => <tr><th scope="row" class="p-3 sm:p-4 border-b font-medium">{row.label}</th><td class="p-3 sm:p-4 border-b text-right tabular-nums">{row.value ?? 'Not listed'}</td></tr>)}</tbody>
+        </table>
+        <a href="/contact/" class="inline-block underline text-sm">Report a menu correction</a>
+      </section>
     </div>
   </section>
 
-  {stockists.length > 0 && <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12 space-y-5"><h2 class="text-2xl font-display font-semibold">Find {brandNames} outlets</h2><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">{stockists.map(outlet => <ListingCard outlet={outlet} />)}</div></section>}
+  {(stockists.length > 0 || brandMenuLinks.length > 0) && (
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-5" aria-labelledby="where-to-buy-heading">
+      <h2 id="where-to-buy-heading" class="text-2xl font-display font-semibold">Where to Buy {drink.name}</h2>
+      {brandMenuLinks.length > 0 && <div class="flex flex-wrap gap-2">
+        {brandMenuLinks.map(link => <a href={link.href} class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-white text-sm font-semibold text-[var(--color-stone-700)] border border-[var(--color-stone-200)] hover:border-[var(--color-forest-700)] hover:text-[var(--color-forest-700)] transition-colors">{link.label}</a>)}
+      </div>}
+      {stockists.length > 0 && <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">{stockists.map(outlet => <ListingCard outlet={outlet} />)}</div>}
+    </section>
+  )}
   {relatedDrinks.length > 0 && (
-    <section class="bg-[var(--color-cream-100)] border-t border-[var(--color-stone-200)] py-14">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+    <section class="bg-[var(--color-cream-100)] border-t border-[var(--color-stone-200)] py-12" aria-labelledby="similar-drinks-heading">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
         <div class="flex items-end justify-between gap-4">
-          <h2 class="text-xl font-display font-semibold text-[var(--color-stone-900)]">
-            More {drink.category} Drinks
-          </h2>
-          {drink.categorySlug && (
-            <a href={`/drinks/?category=${drink.categorySlug}`} class="text-sm font-semibold text-[var(--color-forest-700)] hover:underline">
-              View all
-            </a>
-          )}
+          <h2 id="similar-drinks-heading" class="text-2xl font-display font-semibold text-[var(--color-stone-900)]">Similar Drinks</h2>
+          {drink.categorySlug && <a href={`/drinks/?category=${drink.categorySlug}`} class="text-sm font-semibold text-[var(--color-forest-700)] hover:underline">View all</a>}
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {relatedDrinks.map(item => <DrinkCard drink={item} />)}
-        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">{relatedDrinks.map(item => <DrinkCard drink={item} />)}</div>
       </div>
     </section>
   )}
-
 </Layout>
