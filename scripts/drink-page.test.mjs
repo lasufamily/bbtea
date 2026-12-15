@@ -12,6 +12,6 @@ test('drink detail pages give prices and outlet navigation with recorded nutriti
   assert.match(source, /alt="Healthier Choice"/);
   assert.match(source, /<table/);
   assert.match(source, /ListingCard outlet=/);
-  assert.match(source, /Check with the brand/);
+  assert.doesNotMatch(source, /Check with the brand|Confirm current prices|NutritionNote|sourceBrands/);
   assert.match(source, /Report a menu correction/);
 });
